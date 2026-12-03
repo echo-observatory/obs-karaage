@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 3146,
  "text_sha256": "10c2f7b99b327985340acbe38eb3b77458ce12b9f98e23547067b9d775e5eb5c",
- "main_point": "Michael Moore's upcoming documentary 'Sicko,' which criticizes the U.S. healthcare system by contrasting it with Cuba's model, has been leaked online and is under federal investigation for violating the Cuban embargo, while the film's release faces opposition from health insurance companies.",
+ "main_point": "Michael Moore's documentary 'Sicko,' which criticizes the U.S. healthcare system by contrasting it with Cuba's model, has been leaked online and is under federal investigation for violating the Cuban embargo, while the film's release faces opposition from health insurance companies.",
  "main_point_method": "single",
  "actors": [
   {
@@ -55,8 +55,8 @@
   {
    "canonical_name": "Office of Foreign Assets Control",
    "aliases": [
-    "agency",
-    "Office of Foreign Assets Control within the United States Department of the Treasury",
+    "agency reports",
+    "Office of Foreign Assets Control",
     "Treasury department"
    ],
    "kind": "organisation",
@@ -89,14 +89,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Lionsgate Studios, the distributor, has faced a second pre-release leak this month. The film 'Sicko' was shared on peer-to-peer networks. This movie criticizes the U.S. healthcare system by contrasting it with Cuba's model. These leaks hurt the planned release strategy. They also create worry about how the film will affect public discussion on healthcare reform before it officially opens.",
-   "text_short": "A leaked copy of the controversial healthcare documentary 'Sicko' marks a second pre-release breach for its distributor.",
+   "text": "The upcoming documentary 'Sicko,' produced by Lionsgate Studios and scheduled for release in the United States and Canada, has already been distributed on peer-to-peer networks. This incident represents a second unauthorized pre-release leak within a single month, raising concerns about the film's ability to reach its intended audience before its official June 2007 premiere.",
+   "text_short": "A Lionsgate film comparing American and worldwide medical systems was released on the internet again this month, marking its second leak in 30 days.",
    "char_start": 0,
    "char_end": 1945,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2381,
+    "rouge2_precision": 0.1754,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -108,14 +108,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The documentary 'Sicko' highlights a stark contrast between the U.S. and Cuba's healthcare systems by documenting how 9/11 volunteers denied aid in the United States were able to receive free treatment in Havana. This comparison, which includes data showing an inhaler costs five cents in Cuba versus 120 dollars in the U.S., serves as evidence that the current American system fails to provide affordable care even to those with insurance, thereby challenging the necessity of the existing private-sector-dominated model.",
-   "text_short": "The film 'Sicko' uses the case of 9/11 victims to argue that the U.S. healthcare system is fundamentally broken compared to Cuba's model.",
+   "text": "The documentary 'Sicko' highlights a stark disparity in healthcare access by documenting how victims of the September 11 attacks were denied necessary medical aid by U.S. funds, only to receive free treatment in Cuba. By illustrating that a simple inhaler costs roughly five cents in Havana compared to one hundred and twenty dollars in the United States, the film argues that the current American system prioritizes profit over human life, effectively forcing citizens to seek care abroad when domestic options fail them.",
+   "text_short": "The film 'Sicko' exposes U.S. healthcare failures by contrasting denied domestic care for 9/11 victims with free treatment in Cuba.",
    "char_start": 1945,
    "char_end": 2852,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
+    "rouge2_precision": 0.2381,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -129,16 +129,16 @@
     "America's Health Insurance Plans",
     "AHIP"
    ],
-   "text": "In response to the release of the documentary 'Sicko,' which calls for a healthcare system modeled after Canada, France, or the UK, the health insurance industry insists that the United States must develop a unique solution. This approach requires the public and private sectors to work together to ensure everyone has access to high-quality, affordable healthcare, rejecting the notion of adopting a foreign system in favor of a hybrid domestic reform.",
-   "text_short": "Health insurance companies oppose adopting foreign healthcare models, advocating instead for a unique American hybrid of public and private sectors.",
+   "text": "In response to the growing debate over healthcare reform, the American health insurance industry, represented by America's Health Insurance Plans, insists that the solution must be a uniquely American model. This approach requires a specific collaboration between public and private sectors designed to ensure every citizen receives high-quality, affordable healthcare, rather than adopting the foreign systems criticized in recent documentaries.",
+   "text_short": "Health insurers advocate for a hybrid public-private healthcare model that ensures affordable, high-quality care for all Americans.",
    "char_start": 2852,
    "char_end": 3067,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1579,
+    "rouge2_precision": 0.1311,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "no"
    }
   }

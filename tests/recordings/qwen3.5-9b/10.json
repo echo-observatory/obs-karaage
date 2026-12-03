@@ -1,5 +1,87 @@
 {
- "0390fbc638272800491b2dfbaaf4aa1b1b3cc2379a4299e660685cf9533e1a5b": {
+ "066fe94eefc5349674117893f4472db4514e629bf170248165e1d0c7f28b5784": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"main_point\": \"Swedish police raided The Pirate Bay and Piratbyrån on copyright violation charges, sparking debate over the legality of the site, the involvement of US media corporations, and concerns regarding the seizure of unrelated servers and the arrest of a web host without a public defender.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300045,
+  "id": "chatcmpl-3yhzb35xbq1w12evzrvyk",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 61,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1273,
+   "prompt_tokens_details": null,
+   "total_tokens": 1334
+  }
+ },
+ "0d385da6489d72202ade16eb55022940d43fa52c2ca7397a41499fd19e75abed": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Dan Glickman\": [\"applauded the police move, citing it as a reminder that 'there are no safe harbors for copyright thieves'.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300051,
+  "id": "chatcmpl-5lhfn4yp7sxgksszwodnzd",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 34,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 821,
+   "prompt_tokens_details": null,
+   "total_tokens": 855
+  }
+ },
+ "0def2f680d62e8d40dc72340a0df43d70314b229fe11e7cf79b00313bff59ba8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -17,8 +99,8 @@
     }
    }
   ],
-  "created": 1793701330,
-  "id": "chatcmpl-5a2p09d0zugzxf5ad4lydd",
+  "created": 1796300085,
+  "id": "chatcmpl-co5f746pnpvuzdbkwjz12o",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -35,91 +117,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 288,
+   "prompt_tokens": 214,
    "prompt_tokens_details": null,
-   "total_tokens": 303
-  }
- },
- "066fe94eefc5349674117893f4472db4514e629bf170248165e1d0c7f28b5784": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"main_point\": \"Swedish police raided The Pirate Bay and Piratbyrån on copyright violation grounds, sparking debate over the legality of the site, the involvement of US media corporations, and the lawfulness of seizing unrelated servers.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701278,
-  "id": "chatcmpl-6jd75fcg9jx16yautiuis",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 50,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1273,
-   "prompt_tokens_details": null,
-   "total_tokens": 1323
-  }
- },
- "0cf9a037a8420bed583a94ecb1f7688a46e9ff374a0e69bc84afe4dbc6c890e0": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"8\": {\"original\": \"Police told Mr. Svartholm they were not obligated to provide a public defender, \", \"rephrased\": \"Swedish authorities informed the owner of the hosting company that they were not required to assign a public defender during the interrogation, reasoning that the copyright charges did not carry a potential prison sentence. This decision to withhold legal representation for the accused, who faced no risk of incarceration, stands in contrast to the broader legal protections typically afforded to individuals facing criminal prosecution, even within the context of the raid on The Pirate Bay.\", \"summary\": \"Swedish police denied the right to a public defender for the hosting owner, citing the lack of a prison sentence for the copyright charges.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701312,
-  "id": "chatcmpl-fr2fmmuekugd8v14uyb04",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 150,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1744,
-   "prompt_tokens_details": null,
-   "total_tokens": 1894
+   "total_tokens": 229
   }
  },
  "0f90e91652e489ea07476a17da6b9c66230d3a880a685480c10b62774ff234bf": {
@@ -131,7 +131,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"The Swedish National Criminal Police\", \"other\": [\"the police\", \"police\"], \"kind\": \"organisation\", \"segments\": [[0, 2], [3, 4], [9, 11], [18, 19], [39, 41], [61, 62]]}, {\"main\": \"The Pirate Bay\", \"other\": [\"the site\", \"the site operators\", \"they\"], \"kind\": \"organisation\", \"segments\": [[0, 1], [6, 7], [13, 14], [22, 23], [33, 34], [36, 37], [44, 46], [50, 52]]}, {\"main\": \"Piratbyrån\", \"other\": [\"the Pirate Bureau\", \"its antagonists\"], \"kind\": \"organisation\", \"segments\": [[0, 1], [22, 23]]}, {\"main\": \"Rickard Falkvinge\", \"other\": [\"head of the Swedish Pirate Party\"], \"kind\": \"person\", \"segments\": [[8, 9], [18, 20]]}, {\"main\": \"The Swedish Pirate Party\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[8, 9]]}, {\"main\": \"The Associated Press\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[10, 11]]}, {\"main\": \"Ulf Goranzon\", \"other\": [\"a police spokesman\"], \"kind\": \"person\", \"segments\": [[11, 11]]}, {\"main\": \"United States media corporations\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[15, 15]]}, {\"main\": \"Sveriges Television\", \"other\": [\"Swedish public broadcaster\"], \"kind\": \"organisation\", \"segments\": [[16, 17]]}, {\"main\": \"The Svenska antipiratbyrån\", \"other\": [\"the Svenska antipiratbyrån\", \"The Antipiratbyrån\", \"the Antipiratbyrån\"], \"kind\": \"organisation\", \"segments\": [[18, 19], [22, 23]]}, {\"main\": \"Tobias Andersson\", \"other\": [\"of Piratbyrån\"], \"kind\": \"person\", \"segments\": [[21, 22]]}, {\"main\": \"The IFPI\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[20, 20]]}, {\"main\": \"Dan Glickman\", \"other\": [\"CEO of the Motion Picture Association of America\", \"CEO of the MPAA\"], \"kind\": \"person\", \"segments\": [[26, 27]]}, {\"main\": \"The Motion Picture Association of America\", \"other\": [\"the MPAA\", \"MPAA\"], \"kind\": \"organisation\", \"segments\": [[26, 27], [28, 29], [30, 31]]}, {\"main\": \"Kori Bernards\", \"other\": [\"an MPAA representative\"], \"kind\": \"person\", \"segments\": [[28, 29]]}, {\"main\": \"Gottfrid Svartholm\", \"other\": [\"owner of webhotel PRQ\", \"Mr. Svartholm\"], \"kind\": \"person\", \"segments\": [[53, 59], [60, 62]]}]}",
+     "content": "{\"sources\": [{\"main\": \"The Swedish National Criminal Police\", \"other\": [\"the police\", \"police\"], \"kind\": \"organisation\", \"segments\": [[0, 2], [3, 4], [9, 11], [18, 20], [39, 41], [61, 63]]}, {\"main\": \"The Pirate Bay\", \"other\": [\"the site\", \"the site operators\", \"they\"], \"kind\": \"organisation\", \"segments\": [[0, 1], [6, 7], [13, 14], [22, 24], [33, 34], [35, 37], [44, 46], [50, 52]]}, {\"main\": \"Piratbyrån\", \"other\": [\"the Pirate Bureau\", \"its antagonists\"], \"kind\": \"organisation\", \"segments\": [[0, 1], [22, 24]]}, {\"main\": \"Rickard Falkvinge\", \"other\": [\"head of the Swedish Pirate Party\"], \"kind\": \"person\", \"segments\": [[8, 9], [18, 20]]}, {\"main\": \"The Swedish Pirate Party\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[8, 9]]}, {\"main\": \"The Associated Press\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[10, 11]]}, {\"main\": \"Ulf Goranzon\", \"other\": [\"a police spokesman\"], \"kind\": \"person\", \"segments\": [[11, 11]]}, {\"main\": \"United States media corporations\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[15, 15]]}, {\"main\": \"Sveriges Television\", \"other\": [\"Swedish public broadcaster\"], \"kind\": \"organisation\", \"segments\": [[16, 17]]}, {\"main\": \"The Svenska antipiratbyrån\", \"other\": [\"the Svenska antipiratbyrån\", \"The Antipiratbyrån\", \"the Antipiratbyrån\"], \"kind\": \"organisation\", \"segments\": [[18, 18], [22, 22], [23, 24]]}, {\"main\": \"Tobias Andersson\", \"other\": [], \"kind\": \"person\", \"segments\": [[21, 22]]}, {\"main\": \"The Motion Picture Association of America\", \"other\": [\"MPAA\"], \"kind\": \"organisation\", \"segments\": [[26, 27], [28, 29], [30, 31]]}, {\"main\": \"Kori Bernards\", \"other\": [\"an MPAA representative\"], \"kind\": \"person\", \"segments\": [[28, 29]]}, {\"main\": \"Dan Glickman\", \"other\": [\"CEO of the Motion Picture Association of America\"], \"kind\": \"person\", \"segments\": [[26, 27]]}, {\"main\": \"Gottfrid Svartholm\", \"other\": [\"owner of webhotel PRQ\", \"Mr. Svartholm\"], \"kind\": \"person\", \"segments\": [[53, 59], [60, 62]]}, {\"main\": \"webhotel PRQ\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[53, 53], [64, 65]]}, {\"main\": \"The MPAA\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[30, 31]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[29, 29]]}, {\"main\": \"Mission: Impossible III\", \"other\": [], \"kind\": \"document\", \"segments\": [[31, 31]]}, {\"main\": \"X-Men 3\", \"other\": [], \"kind\": \"document\", \"segments\": [[31, 31]]}, {\"main\": \"some Linux distributions\", \"other\": [], \"kind\": \"document\", \"segments\": [[35, 35]]}, {\"main\": \"independent music\", \"other\": [], \"kind\": \"document\", \"segments\": [[35, 35]]}, {\"main\": \"independent film\", \"other\": [], \"kind\": \"document\", \"segments\": [[35, 35]]}, {\"main\": \"The Antipiratbyrån\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[22, 22]]}, {\"main\": \"Bahnhof\", \"other\": [\"the Swedish ISP Bahnhof\"], \"kind\": \"organisation\", \"segments\": [[24, 24]]}, {\"main\": \"The Antipiratbyrån\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[23, 24]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[29, 29]]}, {\"main\": \"The MPAA\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[30, 31]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}, {\"main\": \"The Pirate Bay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[33, 34], [36, 37]]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +140,8 @@
     }
    }
   ],
-  "created": 1793701263,
-  "id": "chatcmpl-huz8311jzt8uptqa1r7ene",
+  "created": 1796300014,
+  "id": "chatcmpl-z9z8zxghyswrkeikebwyh",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -150,7 +150,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 765,
+   "completion_tokens": 1593,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -160,10 +160,10 @@
    },
    "prompt_tokens": 1578,
    "prompt_tokens_details": null,
-   "total_tokens": 2343
+   "total_tokens": 3171
   }
  },
- "11a7d642ee3f9f8d8ff4087d1abb22011f5c39945cbf46cbc4dd965a681d20b3": {
+ "11e88d18f197574086cbfff23c1154d3a81cda12ef1147e94c5ebeb93df75d21": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"The Pirate Bay\": [\"Claims to be the world's largest BitTorrent tracker.\", \"Previously claimed a similar raid was a promotional stunt, a possibility now dismissed.\"]}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +181,8 @@
     }
    }
   ],
-  "created": 1793701286,
-  "id": "chatcmpl-8jf1uiug2eq4p4wxdtqdqd",
+  "created": 1796300086,
+  "id": "chatcmpl-kwb6adhp0vimnpfq2l1fgd",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -191,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 35,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 878,
+   "prompt_tokens": 212,
    "prompt_tokens_details": null,
-   "total_tokens": 913
+   "total_tokens": 227
   }
  },
- "1273e97fbc2a188693532eb660a1fa83dd87a9def45ed44f7caee3a9e71008c0": {
+ "15140f318bbf3b4c5a4262be5f0b44fb747c9a2d91998efa18e73f027b58d6d8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -213,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -222,8 +222,8 @@
     }
    }
   ],
-  "created": 1793701331,
-  "id": "chatcmpl-w4tgsx1yvgfbofwbh9vkj",
+  "created": 1796300088,
+  "id": "chatcmpl-n0v1pn84v7dfyz6z4t07rm",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -245,7 +245,7 @@
    "total_tokens": 242
   }
  },
- "1530b4d518cc8bf417b8a7da12ec218b2523bf2ba762975853eb8e2d1b2104d9": {
+ "2714dfe92b93f541a20cb356d237b219b2a51009ee5527106b5f624b674885dd": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -254,7 +254,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The Swedish National Criminal Police launched an operation against the servers of The Pirate Bay and Piratbyrån. This Swedish group created the website. The raid involved 50 officers. The police acted because they claimed the site broke copyright laws.\"}",
+     "content": "{\"4\": {\"original\": \"MPAA targets The Pirate Bay for hosting 150,000 files, yet the site argues it 只d\", \"rephrased\": \"The Motion Picture Association of America asserts that The Pirate Bay is a primary target for copyright infringement because it allegedly distributes over 150,000 files, including major summer blockbusters. However, the site maintains that it merely hosts .torrent files which are not themselves copyrighted material, arguing this technical distinction means their operations do not violate copyright laws. This fundamental disagreement over the legal definition of the site's function highlights the core conflict between the US media industry's enforcement goals and the tracker's defense of its specific business model.\", \"summary\": \"The MPAA accuses The Pirate Bay of copyright infringement, while the site defends itself by claiming it only distributes metadata files.\"}, \"5\": {\"original\": \"Initially, there were rumors this raid was a stunt to promote awareness.\", \"rephrased\": \"While some observers initially speculated that the police raid on The Pirate Bay was merely a publicity stunt designed to generate awareness about copyright issues, subsequent evidence has largely dismissed this theory. The operation appears to be a serious law enforcement action rather than a marketing exercise, a conclusion supported by the fact that the raid occurred approximately one year after a similar event where the site simply updated its servers without any actual takedown attempt. This shift from rumor to confirmed enforcement action underscores the escalating legal pressure facing the organization.\", \"summary\": \"Initial rumors suggested the police raid was a publicity stunt, but evidence indicates it was a serious law enforcement action.\"}, \"6\": {\"original\": \"Officials confirm the raid's authenticity; TPB site went down on June 1st with a\", \"rephrased\": \"Swedish officials have officially confirmed the authenticity of the police raid on The Pirate Bay, a move that coincided with the site going down on June 1st with a promise to return within 48 hours. Concurrently, the web host responsible for the site's servers, Gottfrid Svartholm, was arrested for interrogation regarding his connections to the organization, raising immediate concerns about the procedural fairness of the operation. These developments confirm that the raid was a genuine and significant legal intervention rather than a temporary disruption, marking a pivotal moment in the conflict over the site's operations.\", \"summary\": \"Swedish officials confirmed the raid's authenticity, leading to the site's temporary shutdown and the arrest of the web host.\"}, \"7\": {\"original\": \"Police told Mr. Svartholm they were not obligated to provide a public defender\", \"rephrased\": \"The Swedish National Criminal Police informed the arrested web host, Gottfrid Svartholm, that they were not legally obligated to provide him with a public defender because the specific crime he was accused of did not carry a potential jail sentence. This decision has sparked significant controversy regarding the adequacy of legal representation for individuals facing complex digital investigations, even when the immediate charges appear minor, as the host was simultaneously detained alongside his regular legal representative who was also under arrest. The situation highlights a critical tension between procedural justice and the specific legal thresholds for mandatory defense in the context of the raid.\", \"summary\": \"Police denied Svartholm a public defender, arguing the charge carried no jail risk, despite his detention alongside his own lawyer.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -263,8 +263,8 @@
     }
    }
   ],
-  "created": 1793701316,
-  "id": "chatcmpl-zu29vv6o1c7mqpfxeluy3",
+  "created": 1796300068,
+  "id": "chatcmpl-ec75s7wktxu74go7glp9a5",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -273,7 +273,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 59,
+   "completion_tokens": 696,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -281,12 +281,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 208,
+   "prompt_tokens": 2279,
    "prompt_tokens_details": null,
-   "total_tokens": 267
+   "total_tokens": 2975
   }
  },
- "1f4c559bcaa833815501f2f0d1e42f2b3ba422c864511e043bb882d549b5a998": {
+ "672b775674f3067ec818a4b107c02d9f885623ea50ba1890bd3d09eee6489538": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -295,7 +295,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"The Swedish National Criminal Police\": []}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -304,8 +304,8 @@
     }
    }
   ],
-  "created": 1793701327,
-  "id": "chatcmpl-4czwskj0to2e0qsync2om8",
+  "created": 1796300050,
+  "id": "chatcmpl-wfxy8finkwfduagwsyyap",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -314,7 +314,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 10,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -322,12 +322,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 213,
+   "prompt_tokens": 792,
    "prompt_tokens_details": null,
-   "total_tokens": 228
+   "total_tokens": 802
   }
  },
- "243d91add66bd251e3196b1690806298dccc875b589893d0fba8d142c74608c7": {
+ "672f73a64bd5f820250aad46e40d522323858d5b2e2407fe143f31e4ddd79b2e": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -336,7 +336,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Authorities in Sweden executed a raid on the servers for The Pirate Bay and Piratbyrån, based on claims of copyright infringement.\"}",
+     "content": "{\"0\": {\"original\": \"50 Swedish police raided the site's servers on copyright violation charges.\", \"rephrased\": \"Swedish National Criminal Police officers, acting on allegations of copyright infringement, executed a raid to seize the servers of The Pirate Bay, a major Swedish file-sharing platform, and Piratbyrån, the organization that originally developed the site. This law enforcement action represents a significant escalation in the ongoing legal and public debate regarding the site's operations.\", \"summary\": \"Swedish police seized The Pirate Bay servers based on copyright infringement allegations, escalating a long-standing legal debate.\"}, \"1\": {\"original\": \"The raid on The Pirate Bay and Piratbyrån was a surprise given the site's three‑\", \"rephrased\": \"The sudden police raid on The Pirate Bay and Piratbyrån is notable because the legality of the site had been under intense public scrutiny and debate for over three years, with operators frequently issuing press releases to defend their operations. This unexpected move suggests a shift in the legal or political landscape that has not been anticipated by the site's defenders.\", \"summary\": \"The surprise nature of the raid stems from the site's long history of public debate over its legality.\"}, \"2\": {\"original\": \"Rickard Falkvinge, head of the Swedish Pirate Party, was arrested by police\", \"rephrased\": \"Rickard Falkvinge, the head of the Swedish Pirate Party, was arrested by Swedish police during the raid on The Pirate Bay, alongside two other staff members, raising immediate concerns about the proportionality of the action and the rights of digital activists. This arrest contradicts reports suggesting no one was taken into custody, highlighting a significant discrepancy in the official narrative versus the claims of the site's leadership.\", \"summary\": \"The arrest of the Swedish Pirate Party head during the raid contradicts police claims and raises concerns about the action's proportionality.\"}, \"3\": {\"original\": \"applauded the police move, citing it as a reminder that 'there are no safe harb\", \"rephrased\": \"Dan Glickman, CEO of the Motion Picture Association of America, strongly supports the police raid on The Pirate Bay, characterizing the action as a necessary enforcement measure that demonstrates there are no safe harbors for copyright thieves. This stance by the US media industry underscores the international pressure exerted on Swedish authorities to aggressively pursue digital piracy, regardless of the specific legal nuances of the case.\", \"summary\": \"The US MPAA CEO supports the raid as a vital enforcement action against copyright infringement, reflecting international industry pressure.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -345,8 +345,8 @@
     }
    }
   ],
-  "created": 1793701318,
-  "id": "chatcmpl-4cfgb3jmp9f3r6apvek03h",
+  "created": 1796300057,
+  "id": "chatcmpl-nbswszfqzlbyf2rts429a",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -355,7 +355,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 37,
+   "completion_tokens": 535,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -363,12 +363,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 177,
+   "prompt_tokens": 2265,
    "prompt_tokens_details": null,
-   "total_tokens": 214
+   "total_tokens": 2800
   }
  },
- "31d90c9ee420c5905f1148ba1d12245e581618265a1fc8ae1a6a9807ea66bdff": {
+ "7748c67e598d7fd304af1fa17c848820291bcdb0b31d3bb23f0650a58f71690e": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -377,7 +377,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The Pirate Bay claims to be the biggest BitTorrent tracker globally. It argues that seizing servers not connected to its operations is illegal.\"}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -386,172 +386,8 @@
     }
    }
   ],
-  "created": 1793701324,
-  "id": "chatcmpl-gk2unvteu0mbcvgnlym6fi",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 36,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 184,
-   "prompt_tokens_details": null,
-   "total_tokens": 220
-  }
- },
- "4520032ab5646d0dfdc85c10d1bb64695027c276a05f0c86e2cc11d9f28ba2e8": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Rickard Falkvinge\": [\"Rickard Falkvinge, head of the Swedish Pirate Party, was arrested by police on copyright violation grounds, though only two staff members were taken into custody.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701282,
-  "id": "chatcmpl-0fm7b1serzbp1rcq8nrpeim",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 42,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 761,
-   "prompt_tokens_details": null,
-   "total_tokens": 803
-  }
- },
- "4c79db276e4fb9ae76a4c04936efa1618e8093e9429edc549edc6586e4b13252": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"According to The Pirate Bay, it operates as the largest BitTorrent tracker on the planet. The organization contends that law enforcement actions involving the seizure of servers with no connection to its activities violate the law.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701325,
-  "id": "chatcmpl-j9g765qjdi9ouetva9flkq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 50,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 239,
-   "prompt_tokens_details": null,
-   "total_tokens": 289
-  }
- },
- "521267eecc95ca11a7d8e54950dfa017a845518cc13b7fcf967b0cea8d10ec8d": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"50 Swedish police raided the site's servers on copyright violation grounds.\", \"rephrased\": \"The Swedish National Criminal Police, deploying 50 officers, executed a raid on the servers of The Pirate Bay and Piratbyrån, a Swedish organization that originally developed the site, citing alleged copyright violations as the legal justification for the operation.\", \"summary\": \"Swedish police raided The Pirate Bay and Piratbyrån servers citing alleged copyright violations.\"}, \"1\": {\"original\": \"Police seized unrelated servers under a copyright violation warrant, surprising\", \"rephrased\": \"The seizure of private servers unconnected to The Pirate Bay under a warrant for copyright violation has sparked controversy, as this action appears disproportionate given that the legality of the site itself has been under public debate for over three years.\", \"summary\": \"Seizing unrelated servers under a copyright warrant is controversial given the site's long-standing legal debate.\"}, \"2\": {\"original\": \"Rickard Falkvinge, head of the Swedish Pirate Party, was arrested by police on\", \"rephrased\": \"Rickard Falkvinge, head of the Swedish Pirate Party, reported that while 50 police officers raided the organization's servers, only two staff members were ultimately taken into custody, a discrepancy that contradicts initial reports of multiple arrests.\", \"summary\": \"Rickard Falkvinge reported that only two staff members were taken into custody during the police raid.\"}, \"3\": {\"original\": \"Dan Glickman, CEO of the MPAA, applauded the raid, citing it as proof that\", \"rephrased\": \"Dan Glickman, CEO of the Motion Picture Association of America, applauded the Swedish police raid on The Pirate Bay, characterizing the operation as necessary proof that there are no safe harbors for copyright thieves and citing the site's alleged distribution of major blockbusters.\", \"summary\": \"Dan Glickman of the MPAA applauded the raid as proof that there are no safe harbors for copyright thieves.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701290,
-  "id": "chatcmpl-bbye9dbst14xu9o97gjsxt",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 422,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2254,
-   "prompt_tokens_details": null,
-   "total_tokens": 2676
-  }
- },
- "5908f5c45755950cbac9ac75f8f45ead4eb25bdcae05121f087b607bca7d2ff2": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701328,
-  "id": "chatcmpl-49at0o9sn2a2qeej1b0o8",
+  "created": 1796300085,
+  "id": "chatcmpl-ww2vj71ugzl5gxmg668j",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -568,94 +404,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 235,
+   "prompt_tokens": 204,
    "prompt_tokens_details": null,
-   "total_tokens": 250
+   "total_tokens": 219
   }
  },
- "622655c6b0c0755f52d3d11d91a64294c4e3c672064739d240c181c48b003c6b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Officials confirm the raid's authenticity; the site posted a notice promising restoration within a day or two; Svartholm was arrested and interrogated without a public defender or legal representation present.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701287,
-  "id": "chatcmpl-n3mlcwt3fnh892gs6vsend",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 46,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 881,
-   "prompt_tokens_details": null,
-   "total_tokens": 927
-  }
- },
- "672f77c1ef70cf5dd643af1d535100eab466e086819edd72ff75bdc3348e0206": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701329,
-  "id": "chatcmpl-7nmfi8tbnoe0jjn4dwncd5",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 285,
-   "prompt_tokens_details": null,
-   "total_tokens": 300
-  }
- },
- "6fba276286e62ca74268fefea8cbbe2bf25960eadb309a9ba8b3f99fe3a3fc13": {
+ "874e9cf8122b86ea9f91b575939eb15e6ba86c20f8c65c9061dc4c66112c415c": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -673,8 +427,8 @@
     }
    }
   ],
-  "created": 1793701328,
-  "id": "chatcmpl-ug6stxpfwtcydh9jjl52u",
+  "created": 1796300086,
+  "id": "chatcmpl-oo4kpz58ejaxh5eksacdz",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -691,258 +445,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 231,
+   "prompt_tokens": 220,
    "prompt_tokens_details": null,
-   "total_tokens": 246
+   "total_tokens": 235
   }
  },
- "7aa3e27784364e4871f13602f5b4b10bc2d26b1c1a8da7e5723675152e4c6d4d": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"original\": \"MPAA representative Kori Bernards identifies The Pirate Bay as a top target, 150\", \"rephrased\": \"The Motion Picture Association of America (MPAA) in the United States identifies The Pirate Bay as a primary target for enforcement, alleging the Swedish site hosts over 150,000 files including major Hollywood blockbusters like 'Mission: Impossible III' and 'X-Men 3' to justify the Swedish police raid on copyright violation grounds. This assertion frames the operation as a necessary defense of intellectual property rights, directly supporting the view that the raid was a legitimate response to widespread piracy rather than a pretext for seizing unrelated servers.\", \"summary\": \"The US-based MPAA identifies The Pirate Bay as a top piracy target, justifying the Swedish raid as a necessary defense of intellectual property rights.\"}, \"5\": {\"original\": \"Claims to be the world's largest BitTorrent tracker.\", \"rephrased\": \"The Pirate Bay asserts that it operates as the world's largest BitTorrent tracker, a claim that underscores its role as a central hub for file distribution even as Swedish police seize its servers and those of unrelated private entities on copyright violation grounds. This positioning highlights the site's technical function and challenges the lawfulness of confiscating assets that are not directly involved in the alleged infringement.\", \"summary\": \"The Pirate Bay asserts its status as the world's largest BitTorrent tracker, challenging the lawfulness of police seizures of unrelated servers.\"}, \"6\": {\"original\": \"Previously claimed a similar raid was a promotional stunt, a possibility now 150\", \"rephrased\": \"The Pirate Bay states that the current police raid is not a promotional stunt, a possibility that had previously been considered but is now dismissed given the site's history of similar actions. This clarification distinguishes the present event as a genuine law enforcement operation, reinforcing the debate over whether the Swedish authorities are acting in good faith or exploiting the situation to shut down the site and its antagonists.\", \"summary\": \"The Pirate Bay clarifies that the raid is a genuine law enforcement operation, not a promotional stunt, reinforcing the debate over the authorities' motives.\"}, \"7\": {\"original\": \"Officials confirm the raid's authenticity; the site posted a notice promising 15\", \"rephrased\": \"Swedish officials and the site owner confirm the authenticity of the police raid, with the site posting a notice promising restoration within a day or two, while the owner was arrested and interrogated without a public defender or legal representation present. This sequence of events validates the raid as a real occurrence but simultaneously raises serious concerns about the procedural fairness and the potential for rights violations during the investigation into the copyright infringement case.\", \"summary\": \"Swedish officials and the site owner confirm the raid's authenticity, but the arrest without legal representation raises concerns about procedural fairness.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701299,
-  "id": "chatcmpl-k0lvd9wlg2cdv0rbrffxc",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 591,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2253,
-   "prompt_tokens_details": null,
-   "total_tokens": 2844
-  }
- },
- "7b2e0d10ff4879a0bab1828b0bf2ab11726713665b835fa7ef9914d69250a9ac": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Dan Glickman, who works for the MPAA, said the raid showed that copyright thieves have no safe harbors.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701323,
-  "id": "chatcmpl-fir1mzjlodstkf90y7n1tm",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 35,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 182,
-   "prompt_tokens_details": null,
-   "total_tokens": 217
-  }
- },
- "873f5d04f46fea6ead1f9529861e3a3d1c02c6aec75a72e3272ee57801be2d28": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"MPAA representative Kori Bernards identifies The Pirate Bay as a top target, alleging the site hosts over 150,000 files including major blockbusters like 'Mission: Impossible III' and 'X-Men 3'.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701285,
-  "id": "chatcmpl-7h5tlg82p3bekrfehv4kj4",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 55,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 780,
-   "prompt_tokens_details": null,
-   "total_tokens": 835
-  }
- },
- "9ebace2ed194d328b5016bac34560c99d1407f9735db34a86f10eafa4ed80612": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Dan Glickman, who leads the Motion Picture Association of America, praised the Swedish police raid on The Pirate Bay. He stated that this action proves there are no safe havens for those who steal copyrights. He also noted that the site was accused of sharing major blockbusters.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701321,
-  "id": "chatcmpl-712lsidxukv3dyvzocoqu7",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 66,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 211,
-   "prompt_tokens_details": null,
-   "total_tokens": 277
-  }
- },
- "9f1ca231b0af4a46e6b159644df6833e179237555efad1ea5799a63bfd515820": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701327,
-  "id": "chatcmpl-7endkuif3lbo7nmct9c7s8",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 211,
-   "prompt_tokens_details": null,
-   "total_tokens": 226
-  }
- },
- "b13ea50e8ed3233e76a5f9b650cea7567e0ed8963e3db4474f75f61f33531c7e": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Dan Glickman\": [\"Dan Glickman, CEO of the MPAA, applauded the raid, citing it as proof that 'there are no safe harbors for copyright thieves'.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701284,
-  "id": "chatcmpl-2yupt7a1yxwc6pirtqgkj",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 41,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 785,
-   "prompt_tokens_details": null,
-   "total_tokens": 826
-  }
- },
- "b2bdeefe4b6ae7f71df3e95a18d3e609636fa46fa974698c419326e861f315c0": {
+ "9c478333a920f5c90d44ac3b23dd0ab202580463d78b7c8d60a3d33c638487d1": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -960,8 +468,8 @@
     }
    }
   ],
-  "created": 1793701288,
-  "id": "chatcmpl-4jm8pp4xgdqriytw80tgug",
+  "created": 1796300055,
+  "id": "chatcmpl-wxi8vhts9pghcd3wqpcez",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -978,12 +486,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 809,
+   "prompt_tokens": 820,
    "prompt_tokens_details": null,
-   "total_tokens": 848
+   "total_tokens": 859
   }
  },
- "b2d263cce148687cc986ff3c1bef54358e56ad53585126d5d8135b07474b3e12": {
+ "9d86e37a5f565ba7bf9b23a0d727991062c6c8d8bc029484310456de4d6f64cf": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -992,7 +500,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
+     "content": "{\"base_author\": [\"Officials confirm the raid's authenticity; TPB site went down on June 1st with a promise to return in 48 hours; Svartholm was arrested without a public defender while his regular lawyer was also detained.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -1001,8 +509,8 @@
     }
    }
   ],
-  "created": 1793701329,
-  "id": "chatcmpl-fglhgn98px7kc66fnobfoh",
+  "created": 1796300054,
+  "id": "chatcmpl-v5wmivk1nxup8h8unb6c",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -1011,7 +519,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 54,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -1019,53 +527,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 274,
+   "prompt_tokens": 877,
    "prompt_tokens_details": null,
-   "total_tokens": 289
+   "total_tokens": 931
   }
  },
- "bcc0aa94d0fddc127a7bf0fc75ea6636e73a0406d1d7590d2a3dd6348c0ce41a": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Police seized unrelated servers under a copyright violation warrant, surprising observers given the site's three-year public legal debate.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701281,
-  "id": "chatcmpl-9soebbzvogd4x7apru88zp",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 29,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 737,
-   "prompt_tokens_details": null,
-   "total_tokens": 766
-  }
- },
- "bee617ed57c274083e39297fd48f1a02f053ba8cf46e6514369d6e9bb4db7c4b": {
+ "a2f366f66cef4ca68ccda0c8255c0efd57ef5a62bff21df61f0af9480e09ae88": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -1083,8 +550,8 @@
     }
    }
   ],
-  "created": 1793701327,
-  "id": "chatcmpl-0oi2pjgz3mfpv1zighoy5d",
+  "created": 1796300087,
+  "id": "chatcmpl-1z0ent0q0jwfiq60nhr36",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -1101,12 +568,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 207,
+   "prompt_tokens": 257,
    "prompt_tokens_details": null,
-   "total_tokens": 222
+   "total_tokens": 272
   }
  },
- "c2e5a80792ec7bdb9e0e75f8d1f863043e96b3cc92280546a648f83b74990e58": {
+ "adbd2f486316ebdb2b71d3c8dabae0f5f6a5a1cb8e35f81b8835753a9f8a26ac": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -1115,7 +582,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Swedish law enforcement officers conducted a search of The Pirate Bay and Piratbyrån servers, acting on reports of possible copyright breaches.\"}",
+     "content": "{\"base_author\": [\"MPAA targets The Pirate Bay for hosting 150,000 files, yet the site argues it only distributes .torrent files, not copyrighted material.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -1124,8 +591,8 @@
     }
    }
   ],
-  "created": 1793701319,
-  "id": "chatcmpl-8i73f5fts90gj36wwix3e",
+  "created": 1796300052,
+  "id": "chatcmpl-b7o6a4ggy4428os6poodwe",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -1134,7 +601,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 38,
+   "completion_tokens": 40,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -1142,12 +609,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 232,
+   "prompt_tokens": 795,
    "prompt_tokens_details": null,
-   "total_tokens": 270
+   "total_tokens": 835
   }
  },
- "e6ab728638ac9305005e4710dffa2642d72d3b0a04801821b3230bde9202ca7d": {
+ "c3e960ae728898b73b194985f5d4a22c537b8c64b6516c6eb07b3a086f6bbf03": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -1156,7 +623,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Authorities obtained a warrant for copyright infringement to take down private servers that have no link to The Pirate Bay. This move has caused an uproar. Critics argue the action is too harsh, especially since the legal status of the site has been questioned by the public for more than three years.\"}",
+     "content": "{\"Rickard Falkvinge\": [\"Rickard Falkvinge, head of the Swedish Pirate Party, was arrested by police along with two other staff members during a raid on The Pirate Bay.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -1165,8 +632,8 @@
     }
    }
   ],
-  "created": 1793701320,
-  "id": "chatcmpl-q0fk45sdrcrtexd5a1t38i",
+  "created": 1796300049,
+  "id": "chatcmpl-t7es6a723re8tqvrgqpge",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -1175,7 +642,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 67,
+   "completion_tokens": 41,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -1183,12 +650,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 202,
+   "prompt_tokens": 772,
    "prompt_tokens_details": null,
-   "total_tokens": 269
+   "total_tokens": 813
   }
  },
- "eee9aaeb8ae6f3148a97d2f81be5fdfaa1b6527562be63a75022e8972150411c": {
+ "c78ca0829ef6a8cf4b20c3bc56cccad116d07ce591fc43c610efe2dc0075f891": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -1197,7 +664,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"The Pirate Bay\": [\"50 Swedish police raided the site's servers on copyright violation grounds.\"]}",
+     "content": "{\"The Pirate Bay\": [\"Initially, there were rumors this raid was a stunt to promote awareness.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -1206,8 +673,8 @@
     }
    }
   ],
-  "created": 1793701280,
-  "id": "chatcmpl-oj3gj32zh5q2fclcjzebh9",
+  "created": 1796300053,
+  "id": "chatcmpl-oegn9bwuj2g4hgvhwzm1o",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -1224,9 +691,214 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 683,
+   "prompt_tokens": 859,
    "prompt_tokens_details": null,
-   "total_tokens": 705
+   "total_tokens": 881
+  }
+ },
+ "cb3c7efbea0543cf4a536be028aa79a24eff59fef00a259bf7b6371547bbbe4d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300088,
+  "id": "chatcmpl-bbzaexy91v947bubjvqp",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 287,
+   "prompt_tokens_details": null,
+   "total_tokens": 302
+  }
+ },
+ "d099f35d5aafcc1d67310228bb3b1af7086c04e9c31b7c365d108c43f4554f0e": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"The raid on The Pirate Bay and Piratbyrån was a surprise given the site's three-year public debate over its legality.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300048,
+  "id": "chatcmpl-s2hmu29l9iggr9roe0iks",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 34,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 748,
+   "prompt_tokens_details": null,
+   "total_tokens": 782
+  }
+ },
+ "d20946546adf9b0a3f8f3e30c4ca49f1c475a157047ffb0bffc1521b978c81f9": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"The Pirate Bay\": [\"50 Swedish police raided the site's servers on copyright violation charges.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300047,
+  "id": "chatcmpl-8xuxmd29ai45bva1zlnz87",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 22,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 694,
+   "prompt_tokens_details": null,
+   "total_tokens": 716
+  }
+ },
+ "e4274ef239280788e0e495f493b38aba04c05a2f14484c1f256a34bef8824df5": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300087,
+  "id": "chatcmpl-gqeoj1lme1gfdnqkq87ke4",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 252,
+   "prompt_tokens_details": null,
+   "total_tokens": 267
+  }
+ },
+ "f72a6d3c2cf8e8a65f480ec668b8ccbfb7996bdbfdd18c67992bc3172148c907": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Dan Glickman, who leads the Motion Picture Association of America, backs the police raid on The Pirate Bay. He views this operation as a required enforcement step that proves there are no safe harbors for those stealing copyrights. This position from the US media sector highlights the global pressure placed on Swedish officials to fight digital piracy hard, even if the legal details of the case are complex.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300083,
+  "id": "chatcmpl-zoe9z0catxp2dpj7b4neq",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 87,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 235,
+   "prompt_tokens_details": null,
+   "total_tokens": 322
   }
  }
 }

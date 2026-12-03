@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 2391,
  "text_sha256": "4655ad1ba8f9cff8f91e1057ed6d33bc8a32fe0f839067a0fc85d27ea04413a7",
- "main_point": "The Delhi High Court has restored a copyright infringement case against Delhi University's photocopy service, ruling that the issue requires expert evidence to determine if the practice constitutes fair use rather than absolute violation.",
+ "main_point": "The Delhi High Court has restored a copyright infringement case against Delhi University's photocopy service, ruling that the issue requires expert evidence to determine if the practice constitutes fair use or violates copyright law, while temporarily allowing the service to continue operating under strict reporting conditions.",
  "main_point_method": "single",
  "actors": [
   {
@@ -64,27 +64,28 @@
    ]
   },
   {
-   "canonical_name": "Delhi High Court",
+   "canonical_name": "The High Court",
    "aliases": [
-    "The bench",
-    "The High Court"
+    "Delhi High Court",
+    "the bench"
    ],
    "kind": "organisation",
    "spans": [
     [
-     0,
-     165
-    ],
-    [
      1109,
      1408
+    ],
+    [
+     1673,
+     1803
     ]
    ]
   },
   {
    "canonical_name": "Justice Rajiv Sahan Endlaw",
    "aliases": [
-    "Justice Endlaw"
+    "Justice Endlaw",
+    "judge Sahani"
    ],
    "kind": "person",
    "spans": [
@@ -93,38 +94,25 @@
      2391
     ]
    ]
-  },
-  {
-   "canonical_name": "Judge Sahani",
-   "aliases": [],
-   "kind": "person",
-   "spans": [
-    [
-     1693,
-     1800
-    ]
-   ]
   }
  ],
  "statements": [
   {
    "id": "27-s1",
-   "actor": "Delhi High Court",
+   "actor": "base_author",
    "actor_aliases": [
-    "Delhi High Court",
-    "The bench",
-    "The High Court"
+    "base_author"
    ],
-   "text": "The Delhi High Court has reinstated legal proceedings against the Rameshwari Photocopy Service at Delhi University, overturning a previous dismissal that had cleared the shop of copyright violations. This decision acknowledges that the legality of distributing course packs containing materials from publishers like Oxford University Press and Cambridge University Press depends on a nuanced legal test rather than a simple yes-or-no verdict. The court determined that expert testimony is necessary to evaluate whether the specific circumstances of the photocopying constitute a fair use of the works or an absolute infringement of intellectual property rights.",
-   "text_short": "The Delhi High Court reinstated a copyright case against a university photocopy service, ruling that expert evidence is needed to determine if the practice is fair use.",
+   "text": "The Delhi High Court has reinstated a lawsuit regarding copyright violations by Delhi University's photocopying service, overturning a prior September ruling that had dismissed the infringement charges against the institution.",
+   "text_short": "A copyright infringement suit targeting Delhi University's photocopying service has been reinstated by the Delhi High Court.",
    "char_start": 0,
    "char_end": 341,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1538,
-    "paraphrased": false,
-    "in_text": "no",
+    "rouge2_precision": 0.2941,
+    "paraphrased": true,
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -134,17 +122,17 @@
    "actor_aliases": [
     "Oxford University Press"
    ],
-   "text": "The publishers Oxford University Press, Cambridge University Press, and Taylor and Francis assert that their legal case concerns the unauthorized reproduction of their academic publications into study materials sold by a university photocopy shop. They maintain that this specific practice of aggregating and distributing their copyrighted content without permission constitutes a clear violation of Indian copyright law, challenging the argument that such course packs should be treated as fair use.",
-   "text_short": "Major academic publishers argue that the university photocopying of their study materials is an unauthorized violation of their copyright.",
+   "text": "As a primary claimant in the dispute over Delhi University's photocopying practices, the publishing house asserts that the service distributes unauthorized reproductions of its copyrighted academic texts, which are essential for university course materials.",
+   "text_short": "The publishing house asserts that the photocopying service distributes unauthorized reproductions of its copyrighted academic texts.",
    "char_start": 341,
    "char_end": 693,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1449,
+    "rouge2_precision": 0.0,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "uncertain"
+    "actor_correct": "yes"
    }
   },
   {
@@ -155,35 +143,35 @@
     "Dharam Pal",
     "The owner of the photocopy service shop"
    ],
-   "text": "Dharam Pal Singh, the owner of the Rameshwari Photocopy Service, defends the shop's operations by stating that course packs are essential for students because many required books are unavailable, too expensive, or out of print. He argues that the shop only reproduces specific sections of books that professors explicitly require or recommend, contending that this selective copying serves a legitimate educational purpose and does not infringe on the rights of the original authors or publishers.",
-   "text_short": "The photocopy shop owner argues that reproducing specific book sections for students is necessary due to high costs and scarcity, serving a legitimate educational purpose.",
+   "text": "The owner of the photocopying shop operating within Delhi University argues that the service merely reproduces specific, professor-recommended sections of books required by the curriculum, contending that there is no legal or educational justification for creating full course packs that go beyond these specific instructional needs.",
+   "text_short": "The photocopy shop owner argues that the service only reproduces specific, professor-recommended book sections required by the curriculum.",
    "char_start": 693,
    "char_end": 1109,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1733,
+    "rouge2_precision": 0.1304,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "27-s4",
-   "actor": "Delhi High Court",
+   "actor": "The High Court",
    "actor_aliases": [
+    "The High Court",
     "Delhi High Court",
-    "The bench",
-    "The High Court"
+    "the bench"
    ],
-   "text": "The Delhi High Court bench clarified that Indian copyright law does not determine infringement based on whether a course pack functions as a substitute textbook. Instead, the court established that the legal analysis must focus on whether the inclusion of copyrighted works within the pack is justified by the specific educational purpose of the course, a distinction that requires detailed expert evidence to apply correctly to the facts of the case.",
-   "text_short": "The court ruled that Indian copyright law assesses infringement based on the justification for including works in a course pack, not on whether the pack replaces a textbook.",
+   "text": "The judicial bench ruling on the copyright dispute clarifies that Indian law requires evaluating whether the inclusion of copyrighted works in course packs is justified by the specific educational purpose of the pack, rather than simply determining if the resulting compilation functions as a standalone textbook.",
+   "text_short": "The judicial bench clarifies that Indian law requires evaluating whether the inclusion of copyrighted works is justified by the specific educational purpose of the pack.",
    "char_start": 1109,
    "char_end": 1408,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1571,
+    "rouge2_precision": 0.2917,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -197,14 +185,14 @@
     "Dharam Pal",
     "The owner of the photocopy service shop"
    ],
-   "text": "The owner of the photocopy service shop argues that the current restrictions on book availability, high prices, and limited circulation in the region necessitate the creation of course packs to ensure students have access to essential reading materials. He contends that these packs contain only specific sections recommended by professors, making the practice a necessary adaptation to market failures rather than a simple violation of intellectual property rights.",
-   "text_short": "The photocopy shop owner argues that market limitations on book availability and price justify the distribution of course packs containing copyrighted excerpts.",
+   "text": "The owner of the Rameshwari Photocopy Service, Dharam Pal Singh, argues that the photocopying of course packs is a necessary response to severe market failures in the academic publishing sector. He contends that students require these materials because original textbooks are often unavailable, prohibitively expensive, or suffer from poor circulation, with some titles costing over ₹2,000 and others being out of print for decades. Consequently, he maintains that the practice preserves vital data for students and serves a legitimate educational purpose rather than constituting an illegal act of copyright infringement.",
+   "text_short": "The photocopy shop owner argues that student course packs are a necessary response to high textbook costs and scarcity, serving a legitimate educational purpose.",
    "char_start": 1408,
    "char_end": 1871,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0476,
+    "rouge2_precision": 0.0667,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -215,16 +203,17 @@
    "actor": "Justice Rajiv Sahan Endlaw",
    "actor_aliases": [
     "Justice Rajiv Sahan Endlaw",
-    "Justice Endlaw"
+    "Justice Endlaw",
+    "judge Sahani"
    ],
-   "text": "The presiding judge asserts that copyright law in the region is not designed to grant authors absolute ownership over their creations, but rather to serve as a mechanism for increasing public knowledge and motivating creative activity for the benefit of society. Consequently, the court must evaluate whether the use of copyrighted material in educational settings constitutes a fair use that aligns with the law's intent to facilitate the harvest of knowledge, rather than treating it as an inevitable infringement.",
-   "text_short": "The judge asserts that copyright is intended to benefit the public by increasing knowledge, not to grant authors absolute ownership, and must be evaluated based on this purpose.",
+   "text": "Justice Endlaw of the Delhi High Court asserts that copyright law in India should not be interpreted as granting authors absolute, divine ownership over their creations. Instead, the judge emphasizes that the legal framework is designed to increase the public harvest of knowledge and motivate creative activity for the benefit of society, rather than to impede access to information. Therefore, the court must evaluate whether the inclusion of copyrighted works in educational course packs is justified by the specific purpose of the course, rather than simply checking if the material has become a standalone textbook.",
+   "text_short": "Justice Endlaw argues that copyright law aims to benefit the public by increasing knowledge, not by granting authors absolute ownership.",
    "char_start": 1871,
    "char_end": 2391,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2963,
+    "rouge2_precision": 0.2632,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

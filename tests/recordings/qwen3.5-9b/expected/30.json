@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 39332,
  "text_sha256": "9c12a0574b5cfe54e4d6a44a9f1aa698f413ef7b98cc7aa4e6f4302d871626c0",
- "main_point": "Richard Stallman argues that the current software and copyright system is fundamentally corrupt, asserting that DRM and the DMCA act as shackles that deny users freedom and consolidate corporate power.",
+ "main_point": "Richard Stallman argues that DRM and the DMCA are corrupt systems designed to protect corporate power by subjugating users, and he calls for the elimination of these laws to restore user freedom and trust in software.",
  "main_point_method": "chunked",
  "actors": [
   {
@@ -21,12 +21,52 @@
      363
     ],
     [
-     1161,
-     1882
-    ],
-    [
      3320,
      3392
+    ],
+    [
+     3705,
+     3970
+    ]
+   ]
+  },
+  {
+   "canonical_name": "GitHub",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     0,
+     122
+    ],
+    [
+     416,
+     554
+    ],
+    [
+     1161,
+     1214
+    ],
+    [
+     2383,
+     2577
+    ],
+    [
+     7576,
+     7616
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Recording Industry Association of America",
+   "aliases": [
+    "RIAA"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     824,
+     978
     ]
    ]
   },
@@ -76,32 +116,15 @@
    ]
   },
   {
-   "canonical_name": "GitHub",
+   "canonical_name": "Uberspace",
    "aliases": [
-    "code-sharing and hosting service GitHub"
+    "main website hoster"
    ],
    "kind": "organisation",
    "spans": [
     [
-     0,
-     122
-    ],
-    [
-     416,
-     554
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Recording Industry Association of America",
-   "aliases": [
-    "RIAA"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     789,
-     824
+     3411,
+     3622
     ]
    ]
   },
@@ -109,32 +132,29 @@
    "canonical_name": "Richard Stallman",
    "aliases": [
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
    "kind": "person",
    "spans": [
     [
      6844,
-     7304
+     7124
     ],
     [
      11928,
      12303
-    ],
-    [
-     12617,
-     17722
     ],
     [
      17843,
@@ -142,6 +162,10 @@
     ],
     [
      19379,
+     21186
+    ],
+    [
+     21333,
      23436
     ],
     [
@@ -173,12 +197,63 @@
      35497
     ],
     [
-     35685,
-     36061
-    ],
-    [
      38314,
      39332
+    ]
+   ]
+  },
+  {
+   "canonical_name": "youtube-dl",
+   "aliases": [
+    "software",
+    "free/libré open source software"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     568,
+     694
+    ],
+    [
+     4846,
+     5509
+    ]
+   ]
+  },
+  {
+   "canonical_name": "video2commons",
+   "aliases": [
+    "tool"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     4145,
+     4206
+    ]
+   ]
+  },
+  {
+   "canonical_name": "LiveLeak",
+   "aliases": [
+    "video-sharing platform for citizen journalism"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     4227,
+     4314
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Creative Commons",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     4410,
+     4684
     ]
    ]
   },
@@ -188,12 +263,8 @@
    "kind": "organisation",
    "spans": [
     [
-     2383,
-     2557
-    ],
-    [
      2851,
-     2977
+     2980
     ],
     [
      4684,
@@ -213,52 +284,32 @@
    ]
   },
   {
-   "canonical_name": "video2commons",
+   "canonical_name": "Free Software Foundation",
    "aliases": [
-    "a tool"
+    "FSF"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     6559,
+     6668
+    ]
+   ]
+  },
+  {
+   "canonical_name": "DMCA",
+   "aliases": [
+    "Digital Millennium Copyright Act"
    ],
    "kind": null,
    "spans": [
     [
-     4145,
-     4206
-    ]
-   ]
-  },
-  {
-   "canonical_name": "LiveLeak",
-   "aliases": [
-    "a video-sharing platform for citizen journalism"
-   ],
-   "kind": "organisation",
-   "spans": [
+     694,
+     824
+    ],
     [
-     4227,
-     4314
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Creative Commons",
-   "aliases": [
-    "Creative Commons-licensed"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     4410,
-     4558
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Wikimedia Commons",
-   "aliases": [],
-   "kind": "organisation",
-   "spans": [
-    [
-     4033,
-     4145
+     6668,
+     6712
     ]
    ]
   },
@@ -274,15 +325,26 @@
    ]
   },
   {
-   "canonical_name": "Uberspace",
+   "canonical_name": "developer defense fund",
+   "aliases": [],
+   "kind": null,
+   "spans": [
+    [
+     5690,
+     5867
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Recording Industries Association of America",
    "aliases": [
-    "main website hoster Uberspace"
+    "RIAA"
    ],
    "kind": "organisation",
    "spans": [
     [
-     3411,
-     3622
+     7124,
+     7251
     ]
    ]
   },
@@ -295,33 +357,33 @@
    "spans": [
     [
      7496,
-     7545
+     7562
+    ],
+    [
+     33136,
+     33307
     ]
    ]
   },
   {
-   "canonical_name": "17 U.S. Code § 1201",
-   "aliases": [
-    "Circumvention of copyright protection systems"
-   ],
-   "kind": null,
+   "canonical_name": "Speaker 2 (Narrator)",
+   "aliases": [],
+   "kind": "person",
    "spans": [
     [
-     694,
-     789
+     9558,
+     11401
     ]
    ]
   },
   {
-   "canonical_name": "DMCA",
-   "aliases": [
-    "Digital Millennium Copyright Act"
-   ],
-   "kind": null,
+   "canonical_name": "Speaker 3 (Narrator)",
+   "aliases": [],
+   "kind": "person",
    "spans": [
     [
-     7886,
-     9184
+     11401,
+     11720
     ]
    ]
   },
@@ -337,6 +399,22 @@
     [
      12303,
      12545
+    ],
+    [
+     14477,
+     14552
+    ],
+    [
+     15228,
+     15342
+    ],
+    [
+     17722,
+     17843
+    ],
+    [
+     21186,
+     21333
     ]
    ]
   },
@@ -348,49 +426,58 @@
     "most people",
     "a conspiracy of publishers",
     "browser developers like Firefox and stores",
-    "the users",
     "people",
-    "most users",
-    "people who share",
-    "artists",
-    "businesses",
-    "copyright system",
-    "Mozilla",
-    "the Free Software Foundation",
-    "SF Conservancy",
-    "the Electronic Frontier Foundation",
-    "a senator",
-    "the w3c",
-    "EME",
-    "Encrypted Media Extensions",
-    "browsers",
-    "digital publishers",
-    "publishers",
-    "the GNU",
-    "GPLv3",
-    "GNU/Linux",
-    "snap",
-    "flatpaks",
-    "software developers",
-    "distributions"
+    "users",
+    "the software developers",
+    "distributions",
+    "people who share"
    ],
    "kind": null,
    "spans": [
     [
-     30731,
+     30645,
      31800
     ],
     [
      32318,
      32897
-    ],
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Mozilla",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
     [
-     33129,
-     33307
-    ],
+     36092,
+     36201
+    ]
+   ]
+  },
+  {
+   "canonical_name": "W3C",
+   "aliases": [
+    "World Wide Web Consortium"
+   ],
+   "kind": "organisation",
+   "spans": [
     [
-     37169,
-     37226
+     35501,
+     35616
+    ]
+   ]
+  },
+  {
+   "canonical_name": "copyright versus community",
+   "aliases": [
+    "the article in the page I told you about"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     34997,
+     35162
     ]
    ]
   }
@@ -404,14 +491,14 @@
     "Senior Staff Attorney of the Electronic Frontier Foundation (EFF)",
     "EFF's attorney Stoltz"
    ],
-   "text": "The Electronic Frontier Foundation, representing the creators of the open-source tool youtube-dl, formally requested that the code-sharing platform GitHub restore access to the software. This action was taken to counter a takedown notice issued by the Recording Industry Association of America, which claimed the tool violated copyright laws by bypassing digital locks on music streams. The Foundation argues that the specific code in question consists only of temporary, automated checks to ensure the software functions correctly, a practice that falls squarely within legal fair use exemptions and does not infringe on intellectual property rights.",
-   "text_short": "The Electronic Frontier Foundation petitioned GitHub to reinstate a copyright tool, arguing its temporary testing code constitutes fair use.",
-   "char_start": 204,
-   "char_end": 416,
+   "text": "Mitchell Stoltz, a senior attorney for the Electronic Frontier Foundation, urged the code-hosting platform GitHub to restore public access to the youtube-dl repository, arguing that the tool's temporary streaming of clips for software testing constitutes fair use and does not violate copyright laws. This intervention was necessary because the platform had previously removed the software following a takedown notice from the Recording Industry Association of America, a move that threatened to deprive users of a free tool for downloading legally available content.",
+   "text_short": "The Electronic Frontier Foundation's attorney urged GitHub to restore access to the youtube-dl software, framing its testing functions as fair use to counter a copyright takedown notice.",
+   "char_start": 0,
+   "char_end": 363,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1667,
+    "rouge2_precision": 0.1786,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
@@ -423,14 +510,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Recording Industry Association of America, a major music industry trade group, issued a legal demand to the code-hosting service GitHub, asserting that the open-source program youtube-dl was engineered to bypass technological protection measures on streaming platforms. The notice further claimed the software was intended to illegally redistribute copyrighted music videos without permission, citing specific sections of U.S. copyright law regarding the circumvention of anti-piracy systems. This legal action was based on the argument that the tool's ability to access encrypted content and download files from various websites constituted a direct violation of intellectual property rights.",
-   "text_short": "The RIAA demanded GitHub block a video downloader, alleging it illegally bypassed digital locks and redistributed music without permission.",
-   "char_start": 645,
-   "char_end": 1161,
+   "text": "The source code for the free, open-source youtube-dl software contained unit tests that referenced copyrighted songs, yet these tests merely streamed brief seconds of audio to verify functionality rather than permanently downloading or distributing the music. This distinction is critical because it demonstrates that the software's operation relies on fair use principles, allowing users to access content they have a right to view without infringing on the rights of copyright holders or requiring the removal of the entire tool.",
+   "text_short": "The youtube-dl software's source code includes temporary streaming tests for copyrighted songs, a practice that constitutes fair use and does not involve permanent distribution.",
+   "char_start": 978,
+   "char_end": 1993,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1386,
+    "rouge2_precision": 0.28,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -438,158 +525,155 @@
   },
   {
    "id": "30-s3",
-   "actor": "Mitchell Stoltz",
+   "actor": "base_author",
    "actor_aliases": [
-    "Mitchell Stoltz",
-    "Senior Staff Attorney of the Electronic Frontier Foundation (EFF)",
-    "EFF's attorney Stoltz"
+    "base_author"
    ],
-   "text": "The legal counsel for the open-source project youtube-dl clarified that the specific code segment in question contains only automated scripts designed to verify the software's operational functionality. These tests temporarily stream a few seconds of audio to ensure the program works correctly, rather than permanently downloading or distributing the full copyrighted songs. Consequently, the presence of these brief, transient data samples within the source code does not amount to an illegal distribution of music, as the code itself does not store or share the actual audio files with the public.",
-   "text_short": "Legal counsel for the video downloader clarified that its code contains only temporary functional tests, not illegal permanent copies of music.",
-   "char_start": 1161,
-   "char_end": 1882,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Any program that executes JavaScript can locate and retrieve a video stream's URL, even if the software lacks YouTube's official approval. This proves the platform's access restrictions are random and can be overcome by code. This situation exposes a conflict within the Digital Millennium Copyright Act. The law makes it a crime to build tools that bypass technological protection measures, even when those tools serve legal ends. Consequently, the law favors corporate control instead of user freedom and innovation.",
+   "text_short": "The ability to access video streams via JavaScript proves that YouTube's access controls are arbitrary, exposing the contradiction in laws that criminalize such legitimate circumvention.",
+   "char_start": 2205,
+   "char_end": 2577,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1413,
-    "paraphrased": false,
-    "in_text": "yes",
+    "rouge2_precision": 0.0247,
+    "paraphrased": true,
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "30-s4",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "YouTube presents instructions on accessing video streams to everyone, yet the door opens only after users say 'friend', mirroring a restrictive analogy that underscores the absurdity of the current copyright enforcement regime. This scenario reveals how digital rights management systems create artificial barriers that subjugate users, forcing them to comply with arbitrary conditions to access content that is already publicly available, a dynamic that demands urgent reform to restore trust in the software ecosystem.",
+   "text_short": "The analogy of a door that only opens after saying 'friend' illustrates how digital rights management creates arbitrary barriers that subjugate users and undermine trust in software.",
+   "char_start": 2779,
+   "char_end": 3320,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1644,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "30-s5",
+   "actor": "Uberspace",
+   "actor_aliases": [
+    "Uberspace",
+    "main website hoster"
+   ],
+   "text": "The German hosting provider Uberspace is facing legal action for hosting a small website and has already incurred thousands of Euros in legal defense costs, highlighting the severe financial burdens placed on infrastructure providers by aggressive copyright enforcement measures.",
+   "text_short": "German hosting provider Uberspace faces costly legal action for hosting a small website.",
+   "char_start": 3320,
+   "char_end": 3705,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1579,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "30-s6",
    "actor": "Mitchell Stoltz",
    "actor_aliases": [
     "Mitchell Stoltz",
     "Senior Staff Attorney of the Electronic Frontier Foundation (EFF)",
     "EFF's attorney Stoltz"
    ],
-   "text": "The legal argument presented by the Electronic Frontier Foundation asserts that streaming a brief, temporary segment of a copyrighted song solely to test the functionality of independently created software qualifies as fair use under U.S. copyright law. This legal framework permits the limited use of copyrighted material without permission when it serves a specific, transformative purpose, such as debugging or verifying that a new program operates as intended, rather than for the purpose of commercial exploitation or permanent retention of the original work.",
-   "text_short": "Legal experts argue that temporarily streaming a song to test software functionality constitutes fair use under copyright law.",
-   "char_start": 1161,
-   "char_end": 1882,
+   "text": "The creator of the youtube-dl tool views the software as a modern successor to the videocassette recorder, arguing that it empowers individuals to control their personal use of free-to-air video, a function that was previously threatened by restrictive copyright enforcement before being restored by the platform hosting the code.",
+   "text_short": "The developer of youtube-dl sees the program as a necessary replacement for the VCR, giving users control over their own media.",
+   "char_start": 3705,
+   "char_end": 3970,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2941,
+    "rouge2_precision": 0.2549,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "uncertain"
+   }
+  },
+  {
+   "id": "30-s7",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The open-source tool known as youtube-dl is utilized by thousands of people worldwide for legitimate purposes, such as downloading media from public domain sources and uploading Creative Commons-licensed content to Wikimedia Commons, demonstrating that the software serves significant non-infringing functions beyond simple copyright circumvention.",
+   "text_short": "The youtube-dl tool is widely used globally for legitimate purposes like accessing public domain and Creative Commons content.",
+   "char_start": 3970,
+   "char_end": 4227,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1915,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "30-s5",
-   "actor": "Mitchell Stoltz",
-   "actor_aliases": [
-    "Mitchell Stoltz",
-    "Senior Staff Attorney of the Electronic Frontier Foundation (EFF)",
-    "EFF's attorney Stoltz"
-   ],
-   "text": "The current legal framework treats the mere ability to access copyrighted content as infringement, even when the tool itself does not bypass encryption. Under this system, software like youtube-dl is threatened with takedown notices for containing test cases that reference protected material, despite the tool explicitly lacking the capability to decrypt commercial Digital Rights Management (DRM) streams. This approach effectively criminalizes the development of legitimate utilities by conflating access with decryption, thereby punishing users for possessing code that respects existing security measures while denying them the freedom to use freely available content.",
-   "text_short": "The current copyright system punishes tools that respect encryption by conflating access with decryption, denying users freedom.",
-   "char_start": 1161,
-   "char_end": 1882,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0217,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "30-s6",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "In response to a takedown notice from the Recording Industry Association of America, the platform hosting the open-source project removed specific test cases referencing copyrighted songs, replacing them with a public domain video to avoid legal liability. This action demonstrates how the threat of copyright enforcement forces developers to sanitize their code, even when the software's primary function is to download legally available or fair-use material, effectively altering the tool's integrity to satisfy corporate demands rather than user needs.",
-   "text_short": "Copyright enforcement forces developers to sanitize open-source code, altering tools to satisfy corporate demands.",
-   "char_start": 1882,
-   "char_end": 2321,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0714,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "30-s7",
-   "actor": "YouTube",
-   "actor_aliases": [
-    "YouTube"
-   ],
-   "text": "The platform's own technical architecture reveals that any software running its standard code can access video streams, regardless of whether the tool has been officially approved. This inherent design flaw means that the platform's instructions for accessing content are publicly available to everyone, yet the system functions like a locked door requiring a specific code to enter, creating a contradictory environment where legitimate access is technically possible but legally restricted.",
-   "text_short": "The platform's design allows universal access to instructions, yet the system legally restricts entry like a locked door.",
-   "char_start": 2321,
-   "char_end": 2557,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0845,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
    "id": "30-s8",
-   "actor": "base_author",
+   "actor": "Creative Commons",
    "actor_aliases": [
-    "base_author"
+    "Creative Commons"
    ],
-   "text": "The current system presents clear instructions for accessing video streams to everyone, yet the legal framework treats the use of these instructions without a specific code as a violation. This creates a paradox where the platform's own technology acts as an open door for all, but the copyright laws impose a locked door that requires a specific password, effectively criminalizing the use of the platform's own public information by third-party tools.",
-   "text_short": "The system presents open instructions but uses copyright laws to create a locked door that criminalizes public information.",
-   "char_start": 2761,
-   "char_end": 3320,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "The group managing the Creative Commons Attribution license states that if a copyright owner puts their material under this specific license, they allow all people to take, distribute, or change the work. This is allowed as long as new users credit the original creator. This setup creates a definite system for legally using digital content.",
+   "text_short": "The Creative Commons Attribution license grants users the right to freely share and modify works if proper credit is given.",
+   "char_start": 4227,
+   "char_end": 4846,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0685,
-    "paraphrased": false,
-    "in_text": "no",
+    "rouge2_precision": 0.1579,
+    "paraphrased": true,
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "30-s9",
-   "actor": "Uberspace",
+   "actor": "base_author",
    "actor_aliases": [
-    "Uberspace",
-    "main website hoster Uberspace"
+    "base_author"
    ],
-   "text": "The hosting provider Uberspace, which supports the open-source project youtube-dl, is facing legal action in Germany for hosting a minimal website that serves as a public access point for the software. This provider has already incurred thousands of Euros in legal defense costs, highlighting the severe financial burden that copyright enforcement actions place on independent digital infrastructure and the broader ecosystem of free software development.",
-   "text_short": "Uberspace faces costly legal action in Germany for hosting the open-source tool that bypasses digital restrictions.",
-   "char_start": 3320,
-   "char_end": 3622,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "In response to the widespread disruption caused by the Recording Industries Association of America's (RIAA) copyright enforcement actions, the platform hosting the open-source tool in question has committed a substantial financial contribution to a specialized defense fund. This fund is designed to assist software developers in challenging unwarranted legal takedown notices, thereby providing a critical resource for creators to fight against the very mechanisms that have recently restricted their work online.",
+   "text_short": "The hosting platform pledges a million-dollar fund to help developers challenge unwarranted copyright takedown notices.",
+   "char_start": 5509,
+   "char_end": 6245,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1875,
+    "rouge2_precision": 0.1333,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "30-s10",
-   "actor": "base_author",
+   "actor": "Sergey M",
    "actor_aliases": [
-    "base_author"
+    "Sergey M",
+    "one of the maintainers of youtube-dl"
    ],
-   "text": "Mitch Stoltz, a legal advocate for digital rights, frames the open-source tool youtube-dl as a modern successor to the VCR, arguing that it restores user control over media in the same way the VCR did for broadcast television. He contends that this technology must be shielded from aggressive copyright enforcement by industry cartels, asserting that the tool's ability to access content is essential for personal freedom and fair use, even when it involves copyrighted material.",
-   "text_short": "Mitch Stoltz argues that the open-source tool youtube-dl is a vital freedom tool that must be protected from copyright cartels.",
-   "char_start": 3622,
-   "char_end": 4145,
+   "text": "Following the restoration of public access to a controversial open-source tool by the primary code-sharing platform, the original developer of that tool voluntarily removed the project from the alternative hosting site. This decision by the developer to make the repository private occurred immediately after the legal pressure was lifted, suggesting a strategic retreat from the public sphere rather than a continuation of the project's availability.",
+   "text_short": "The original developer made the project private on an alternative site after the primary platform restored access.",
+   "char_start": 6245,
+   "char_end": 6461,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1039,
+    "rouge2_precision": 0.0625,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -601,37 +685,36 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "GitHub, the platform hosting the open-source project, clarified that its initial removal of the software was a mistake, asserting that code capable of accessing copyrighted works can also serve legitimate purposes such as accessibility, journalism, and fair use. The company pledged to carefully scrutinize future takedown notices, side with developers on ambiguous claims, and donate one million dollars to a defense fund to protect open-source creators from unwarranted legal threats.",
-   "text_short": "GitHub reversed its takedown of the open-source tool, pledging to protect developers from unwarranted copyright claims.",
-   "char_start": 4145,
-   "char_end": 6164,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Digital rights management systems are fundamentally flawed because they function as instruments of oppression that grant excessive power to large corporations over individual users. Rather than serving the legitimate purpose of protecting intellectual property rights, these technologies are designed to restrict user freedom and consolidate corporate dominance, creating an imbalance of power that constitutes a moral injustice within the digital ecosystem.",
+   "text_short": "Digital rights management is an injustice that empowers corporations to restrict users rather than protect rights.",
+   "char_start": 6712,
+   "char_end": 7616,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1972,
+    "rouge2_precision": 0.2667,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s12",
-   "actor": "Sergey M",
+   "actor": "base_author",
    "actor_aliases": [
-    "Sergey M",
-    "one of the maintainers of youtube-dl"
+    "base_author"
    ],
-   "text": "The maintainer of the open-source project youtube-dl temporarily hosted the software on an alternative platform, GitLab, during the period when the primary hosting service blocked access due to a copyright complaint. Once the primary service restored public access to the repository, the maintainer moved the project back to the original platform and made the alternative copy private, demonstrating a pragmatic approach to navigating the legal risks posed by the current copyright enforcement system.",
-   "text_short": "The youtube-dl maintainer temporarily used an alternative host to bypass a copyright block before returning to the original platform.",
-   "char_start": 6164,
-   "char_end": 6461,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The legal action taken by the Recording Industries Association of America to remove a specific open-source tool from the internet represents a fundamental misapplication of copyright legislation. This enforcement action distorted the law by targeting a tool with legitimate uses for journalists and researchers, a legal error that was subsequently recognized by legal experts and the hosting platform itself.",
+   "text_short": "The RIAA's legal action against the tool was a distortion of the law that was later recognized by experts.",
+   "char_start": 6712,
+   "char_end": 7616,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1081,
+    "rouge2_precision": 0.2632,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -640,86 +723,72 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "To investigate the specific harms caused by digital rights management and the Digital Millennium Copyright Act, the news outlet reached out to the founder of the Free Software Foundation, a long-time critic of these technologies, to obtain expert analysis on how these legal frameworks function as tools of control rather than protection.",
-   "text_short": "The news outlet sought expert analysis from a free software advocate regarding the harms of digital rights management and copyright laws.",
-   "char_start": 6461,
-   "char_end": 6844,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.25,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "30-s14",
-   "actor": "Richard Stallman",
-   "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
-   ],
-   "text": "Digital rights management is fundamentally a system of digital restrictions designed to limit how users interact with copies of works, an injustice that grants powerful corporations additional authority over the general public under the guise of protecting rights.",
-   "text_short": "Digital rights management is an unjust system that grants powerful corporations excessive control over users.",
-   "char_start": 6844,
-   "char_end": 7304,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2432,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "30-s15",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The Digital Millennium Copyright Act functions as a system of oppression primarily designed to repress users and prevent the sharing of works, a legal framework that prioritizes the interests of large publishing companies over the fundamental right to share information.",
-   "text_short": "The Digital Millennium Copyright Act is a repressive legal system that prioritizes corporate interests over user freedom.",
-   "char_start": 7304,
-   "char_end": 7886,
+   "text": "The Digital Millennium Copyright Act (DMCA) was introduced to grant publishing companies and artists the power to stop people from sharing works, a goal that fundamentally serves to repress users rather than protect rights, constituting an attack on society that undermines the ability of individuals to share copies of published works.",
+   "text_short": "The DMCA functions as a tool for corporate repression that illegally restricts user sharing of works.",
+   "char_start": 6712,
+   "char_end": 7616,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1026,
+    "rouge2_precision": 0.0667,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
    }
   },
   {
-   "id": "30-s16",
-   "actor": "DMCA",
+   "id": "30-s14",
+   "actor": "base_author",
    "actor_aliases": [
-    "DMCA",
-    "Digital Millennium Copyright Act"
+    "base_author"
    ],
-   "text": "The Digital Millennium Copyright Act grants large publishing companies the legal power to stop people from sharing works, effectively acting as a tool of oppression designed to repress users and consolidate corporate control over information.",
-   "text_short": "The Digital Millennium Copyright Act empowers corporations to repress users and stop the sharing of works.",
-   "char_start": 7886,
-   "char_end": 9512,
+   "text": "The Digital Millennium Copyright Act (DMCA) functions as an oppressive framework built to suppress individuals and simplify corporate efforts to block content sharing. This approach aims to fracture society and curtail liberty.",
+   "text_short": "The DMCA functions as a harsh framework built to suppress individuals and limit content distribution.",
+   "char_start": 7616,
+   "char_end": 9558,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2647,
+    "rouge2_precision": 0.0714,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "30-s15",
+   "actor": "Speaker 2 (Narrator)",
+   "actor_aliases": [
+    "Speaker 2 (Narrator)"
+   ],
+   "text": "Digital Rights Management (DRM) schemes increase corporate control by forcing industry-wide monopolies on technical standards, a strategy that stifles competition and forces users to surrender to restrictive systems because effective competition would otherwise allow people to access copies without such restrictions.",
+   "text_short": "DRM increases corporate control by enforcing monopolistic standards that stifle competition.",
+   "char_start": 9558,
+   "char_end": 11401,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.0488,
     "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "30-s16",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The term 'intellectual property' is a misleading over-generalization that conflates distinct laws like patents, trade secrets, and trademarks into a single concept, causing unnecessary confusion and preventing people from understanding that these laws have different purposes and apply to different areas.",
+   "text_short": "The phrase 'intellectual property' acts as a misleading broad label that merges separate legal systems.",
+   "char_start": 12545,
+   "char_end": 14477,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.2683,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
    }
@@ -730,16 +799,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Digital Rights Management (DRM) systems actively advance the goal of restricting user sharing by forcing the entire publishing industry to adopt identical, restrictive technical standards. This artificial alignment eliminates genuine market competition, compelling users to surrender their freedom and accept uniform restrictions rather than choosing diverse, non-restrictive alternatives.",
-   "text_short": "DRM harms society by forcing industry-wide monopolies that eliminate competition and restrict user freedom.",
-   "char_start": 9512,
-   "char_end": 11525,
+   "text": "The term 'protecting software' is frequently misleading because, in common usage, it implies merely preventing a physical disk from being destroyed or erased, rather than addressing the actual restriction of user rights to access or modify the program's functionality. This semantic confusion obscures the real issue, which is the intentional limitation of user control over the software itself, a distinction that must be made clear to understand the true nature of the harm.",
+   "text_short": "The term 'protecting software' is misleading as it confuses preventing physical destruction with restricting user control.",
+   "char_start": 14477,
+   "char_end": 15760,
    "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0714,
+    "rouge2_precision": 0.1333,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "no"
    }
   },
@@ -749,17 +818,17 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The mandatory inclusion of Digital Rights Management (DRM) in Blu-ray discs represents a significant regression compared to the previous DVD standard, as it legally prevents manufacturers from producing discs that allow users to copy content freely.",
-   "text_short": "Mandatory DRM in Blu-ray discs is a harmful step backward that prevents users from copying content.",
-   "char_start": 11525,
-   "char_end": 11787,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Vague assertions about 'protecting software' are rejected as meaningless gobbledygook that prevents clear analysis of the actual problem. Instead, the focus must shift to concrete questions regarding whether anyone should possess the legal power to stop an owner from making a copy of their own software or from modifying it to suit their needs, as these are the specific actions that constitute a genuine infringement on user freedom.",
+   "text_short": "Vague claims about protecting software are rejected in favor of focusing on concrete restrictions on copying and modifying.",
+   "char_start": 15760,
+   "char_end": 17722,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.125,
+    "rouge2_precision": 0.1493,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -768,29 +837,30 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "Unlike the earlier DVD format, which allowed for the creation of discs without restrictive controls, the current industry standard for Blu-ray discs legally forbids the production of any disc that does not include Digital Rights Management (DRM) technology.",
-   "text_short": "The industry standard for Blu-ray discs legally forbids the creation of discs without restrictive DRM technology.",
-   "char_start": 11787,
-   "char_end": 13941,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "From a moral standpoint, all computer software should be classified as free, ensuring that users always receive the source code and retain the fundamental freedom to study, change, and publish modified versions of the programs they use. This ethical standard is necessary to guarantee that users maintain control over their computing tools and are not subjugated by proprietary restrictions that prevent them from understanding or improving the software running on their devices.",
+   "text_short": "From an ethical standpoint, every software application ought to be available without cost. This approach guarantees that people keep command over the tools and possess the liberty to alter the code.",
+   "char_start": 17722,
+   "char_end": 19075,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0,
-    "paraphrased": false,
-    "in_text": "no",
+    "rouge2_precision": 0.1408,
+    "paraphrased": true,
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -800,27 +870,28 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "The broad term 'intellectual property' is a fundamentally misleading concept that falsely conflates distinct legal frameworks such as patents, trademarks, trade secrets, and copyright laws. This over-generalization causes significant public confusion regarding the specific purposes and applications of each separate law, making it impossible to address legal issues with clarity and precision.",
-   "text_short": "The term 'intellectual property' is a misleading concept that conflates distinct laws and causes public confusion.",
-   "char_start": 13941,
-   "char_end": 15958,
+   "text": "The current legal framework for software is the result of corporate lobbying that successfully convinced lawmakers to grant companies dual protections under copyright and trade secret laws simultaneously. This strategy allows corporations to claim that the compiled executable code is a published work protected by copyright while keeping the source code secret as a trade secret, thereby creating a legal trap that restricts users from both studying and modifying the software they are forced to use.",
+   "text_short": "Corporate lobbying secured dual copyright and trade secret protections to legally trap users and restrict software modification.",
+   "char_start": 19075,
+   "char_end": 21136,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2667,
+    "rouge2_precision": 0.1333,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -832,27 +903,28 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "The current legal framework often uses the vague term 'protecting software' to justify stopping users from destroying or damaging physical media, but this definition is fundamentally flawed because it confuses the preservation of a disk with the protection of the software's functionality. Instead of accepting this misleading terminology, the system should be reformed to require specific, concrete descriptions of what exactly creators wish to prevent, rather than relying on broad and deceptive labels that obscure the true nature of the restrictions being imposed on users.",
-   "text_short": "The vague concept of 'protecting software' by preventing physical destruction is rejected as misleading, demanding instead that laws specify exactly what actions creators wish to restrict.",
-   "char_start": 13941,
-   "char_end": 15958,
+   "text": "Just as car manufacturers currently prevent owners from opening hoods or modifying vehicle components, the software embedded in modern tractors and automobiles acts as digital shackles that strip users of control over their own tools. Consequently, manufacturers must be legally required to release the source code for this embedded software as free software, ensuring that vehicle owners retain the freedom to study, modify, and repair their machines without corporate obstruction.",
+   "text_short": "Manufacturers must release embedded vehicle software as free code to prevent digital shackling and restore user repair rights.",
+   "char_start": 21136,
+   "char_end": 23185,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.12,
+    "rouge2_precision": 0.058,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -864,30 +936,31 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "Vague arguments relying on broad generalizations about intellectual property are dismissed as confusing nonsense that prevents people from understanding the specific legal issues at hand. Consequently, the approach must shift to demanding concrete, specific descriptions of the exact restrictions being sought, such as whether anyone should have the power to stop a user from making a copy to share with a friend, rather than engaging with intentionally ambiguous terminology that hinders clear legal analysis.",
-   "text_short": "Vague arguments about intellectual property are dismissed as confusing, necessitating a shift toward demanding concrete descriptions of specific restrictions.",
-   "char_start": 13941,
-   "char_end": 15958,
+   "text": "All software must be free as in freedom, guaranteeing users the right to run, study, modify, and share programs, while criminalizing the distribution of non-free software is counterproductive and should never be enacted. Although charging money for copies is acceptable, making the sharing of such software a crime fails to achieve its goals and disproportionately harms the public, as seen in the failure of drug prohibition laws.",
+   "text_short": "Software must be free as in freedom, and criminalizing its distribution is counterproductive and unjust.",
+   "char_start": 21136,
+   "char_end": 23185,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0556,
+    "rouge2_precision": 0.2857,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "uncertain"
    }
   },
   {
@@ -896,30 +969,31 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "The term 'intellectual property' is rejected as misleading gobbledygook because it falsely treats distinct legal regimes—such as patents, trade secrets, trademarks, and copyright—as if they were minor variations of a single concept. This confusion prevents people from understanding the unique purposes and applications of each law, so the legal system must abandon this umbrella term in favor of precise, separate discussions regarding each specific type of law to ensure clarity and prevent public misunderstanding.",
-   "text_short": "The term 'intellectual property' is rejected as misleading gobbledygook that conflates distinct legal regimes, necessitating a shift toward precise, separate discussions of each law.",
-   "char_start": 15958,
-   "char_end": 17960,
+   "text": "Digital Rights Management systems and restrictive laws like the DMCA are fundamentally flawed because they actively prevent users from sharing copies and exercising the right to repair, thereby subjugating consumers to corporate control. Companies must be held accountable for using these mechanisms to strip users of ownership rights, particularly when they lease products or employ vague legal terms to justify taking away control over things people physically possess.",
+   "text_short": "DRM and restrictive laws unjustly prevent sharing and repair, subjugating users to corporate control.",
+   "char_start": 23185,
+   "char_end": 25195,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0,
+    "rouge2_precision": 0.1045,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "yes"
+    "actor_correct": "uncertain"
    }
   },
   {
@@ -928,28 +1002,29 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "No individual or entity should possess the legal power to stop others from making copies of software to share with friends or acquaintances, as this restriction fundamentally violates user freedom and consolidates corporate control. While the current system allows companies to restrict copying through copyright and trade secret laws, this approach must be challenged by establishing a clear principle that users must retain the right to share copies, thereby dismantling the monopolistic grip that non-free software currently exerts over society.",
-   "text_short": "Allowing users to copy software is essential because blocking this action harms user freedom and strengthens corporate dominance.",
-   "char_start": 15958,
-   "char_end": 17960,
+   "text": "The term 'service-as-a-software-substitute' accurately describes business models where a service consists of running a specific program for a customer, unlike the overly broad and vague concept of 'software-as-a-service.' In these specific cases, users must run the program themselves on their own devices to maintain genuine control, rather than relying on a third party to execute the software.",
+   "text_short": "Users must run software themselves to maintain control, requiring specific terms like 'service-as-a-software-substitute'.",
+   "char_start": 25195,
+   "char_end": 27219,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0875,
-    "paraphrased": true,
+    "rouge2_precision": 0.25,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -960,28 +1035,29 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "Just as owners of physical tools like chairs or cars are permitted to modify them, users of software must possess the same fundamental freedom to alter programs as they wish. This moral equivalence applies to all software, meaning that denying users the ability to change the code they run is an unacceptable restriction on personal control over their computing devices.",
-   "text_short": "The liberty to alter software must match the freedom people have when changing physical tools.",
-   "char_start": 15958,
-   "char_end": 17960,
+   "text": "When a company sells a software product, the buyer should own that copy just as they would own a physical chair, yet many companies impose End User License Agreements that claim the user does not own the software but merely holds a restricted right to run it. This distinction between true ownership and limited licensing constitutes a fundamental mistreatment of the public, a practice that must be rejected because it strips individuals of the control they rightfully expect when they purchase a product.",
+   "text_short": "Software buyers should own purchased copies with full control, rejecting restrictive licenses that strip users of ownership rights.",
+   "char_start": 25195,
+   "char_end": 27219,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1356,
-    "paraphrased": true,
+    "rouge2_precision": 0.122,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -992,94 +1068,79 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "Software that restricts users from modifying it effectively subjugates them by stripping away their control over their own computing, a condition that is morally unacceptable and must be rejected. Consequently, individuals should refuse to use such non-free programs, as they prevent users from exercising the essential freedom to change the tools they rely on for their daily tasks.",
-   "text_short": "Non-free software subjugates users by denying them control over their computing.",
-   "char_start": 15958,
-   "char_end": 17960,
+   "text": "To qualify as free software, a program must provide four specific liberties. First, users must be able to execute the software for whatever reason they choose. Second, they must have access to the source code so they can examine and alter it. Third, they must be allowed to create precise duplicates for sharing. Fourth, they must be permitted to distribute versions they have changed. These rights differ from the ability to sell one physical copy. The main goal is to let people change and share the software, not merely to pass on an unchangeable original.",
+   "text_short": "Free software must grant users four essential freedoms to run, study, copy, and share modified versions, distinct from simple resale rights.",
+   "char_start": 27219,
+   "char_end": 28588,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2727,
-    "paraphrased": false,
+    "rouge2_precision": 0.2,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "30-s27",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "To ensure software remains a true tool for the public good, users must be granted the specific right to change software and publish those modified versions for others to benefit from. This approach ensures that improvements made by one user are not locked away, allowing the entire community to advance the technology rather than having it held back by proprietary restrictions.",
-   "text_short": "People must have the ability to alter software and release the updated version for the public good.",
-   "char_start": 17960,
-   "char_end": 19113,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Digital Rights Management systems and restrictive contracts represent an additional level of oppression that subjugates users by preventing them from sharing or copying digital books, even when they legally own the physical medium. No company should have the authority to stop individuals from non-commercially copying and redistributing digital works, as the goal of restricting sharing is fundamentally wrong and should be replaced by a system that respects user freedom.",
+   "text_short": "DRM and restrictive contracts unjustly subjugate users by preventing the sharing of digital works they legally own.",
+   "char_start": 28588,
+   "char_end": 30599,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.05,
-    "paraphrased": true,
+    "rouge2_precision": 0.2319,
+    "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "uncertain"
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s28",
-   "actor": "Richard Stallman",
+   "actor": "Unknown",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
+    "Unknown",
+    "the seller",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "most people",
+    "a conspiracy of publishers",
+    "browser developers like Firefox and stores",
+    "people",
+    "users",
+    "the software developers",
+    "distributions",
+    "people who share"
    ],
-   "text": "Corporate lobbying successfully manipulated legal systems to grant companies the ability to claim source code as a trade secret while simultaneously publishing compiled executables under copyright. This strategy allowed corporations to exploit both legal frameworks at once, creating a dual system that restricts users from accessing or modifying the code they need to understand and repair their software.",
-   "text_short": "Firms used legal gaps to limit users by combining dual copyright and trade secret arguments.",
-   "char_start": 19113,
-   "char_end": 21136,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Restrictions on fixing a purchased car are not truly analogous to the restrictions imposed by proprietary software, because the latter prevent users from accessing the source code necessary to understand and repair the device. While both scenarios limit user control, the inability to access the underlying code in software makes the restriction far more severe, effectively making repair impossible for the average user.",
+   "text_short": "Proprietary software restrictions are more severe than car restrictions because they prevent access to source code needed for repairs.",
+   "char_start": 30599,
+   "char_end": 31800,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1429,
-    "paraphrased": true,
+    "rouge2_precision": 0.1667,
+    "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -1088,318 +1149,202 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "The revolving door between business and government, where officials leave public office to take lucrative jobs in the very companies they once regulated, constitutes a fundamental form of corruption. This cycle of exchanging public service for future corporate employment leads lawmakers to design laws that please specific industries rather than serving the public interest, thereby enabling the consolidation of corporate power over essential technologies.",
-   "text_short": "When politicians accept positions in corporations after serving in office, this practice is a type of corruption. It happens because they make laws that help businesses so they can get hired later.",
-   "char_start": 19113,
-   "char_end": 21136,
+   "text": "During the 1970s, proprietary software became the dominant force, causing free software to nearly disappear from existence. It was not until the 1980s that a specific movement was launched to re-establish free software and liberate users from these restrictive conditions.",
+   "text_short": "Proprietary software dominated the 1970s until a 1980s movement re-established user freedom.",
+   "char_start": 31800,
+   "char_end": 32318,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1746,
-    "paraphrased": true,
+    "rouge2_precision": 0.275,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "30-s30",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "The current legal framework, which combines copyright protection with trade secret laws, leaves users helplessly under the power of software companies. Because the source code is kept secret while the executable is published, users are denied the ability to study, modify, or share the programs they rely on, a situation that necessitates a complete overhaul of the software distribution system to restore user freedom.",
-   "text_short": "This system leaves users helplessly under corporate power, unable to change or share software, which led to the development of free software.",
-   "char_start": 19113,
-   "char_end": 21136,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The historical narrative indicates that the 1970s were defined by the near-total absence of free software, replaced by a proprietary landscape, marking the 1980s as the critical turning point when efforts to restore user freedom began.",
+   "text_short": "The 1970s saw free software nearly vanish, replaced by proprietary dominance until the 1980s.",
+   "char_start": 31800,
+   "char_end": 32318,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1905,
+    "rouge2_precision": 0.2308,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s31",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "Non-free software relies on secrecy or technical shackles to restrict users, a practice that must be stopped. Since users cannot effectively remove restrictions they do not understand, software that prevents modification or sharing must be replaced with free software that grants users the freedom to control their own computing tools and share their improvements with the community.",
-   "text_short": "Non-free software relies on secrecy or technical shackles to restrict users, a practice that must be stopped.",
-   "char_start": 19113,
-   "char_end": 21136,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The complete prohibition on distributing tools capable of breaking digital rights management is identified as the most harmful aspect of current laws. Consequently, the proposal is to eliminate these anti-circumvention restrictions entirely and instead make the creation, sale, or leasing of any product containing digital rights management a criminal offense.",
+   "text_short": "Anti-circumvention laws should be abolished and replaced with criminal penalties for DRM products.",
+   "char_start": 32998,
+   "char_end": 34997,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2353,
+    "rouge2_precision": 0.08,
     "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s32",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "Software manufacturers like car and tractor makers are currently acting evilly by selling products with non-free software that users cannot change, a practice that should be banned and replaced with a requirement for free software. Just as car owners are allowed to open hoods and modify mechanical parts, consumers of modern vehicles and agricultural machinery must be granted the same right to access and alter the proprietary software controlling their equipment.",
-   "text_short": "Software manufacturers like car and tractor makers are currently acting evilly by selling products with non-free software that users cannot change, a practice that should be banned and replaced with a requirement for free software.",
-   "char_start": 21136,
-   "char_end": 23185,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Digital rights management is fundamentally rejected as an evil system designed to restrict user freedom and sharing. Because accepting such technology would mean participating in a system that subjugates users, the stance is one of absolute refusal to ever accept or support any copy of a work protected by digital rights management.",
+   "text_short": "DRM is an evil system that must be rejected and never accepted by users.",
+   "char_start": 32998,
+   "char_end": 34997,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1714,
+    "rouge2_precision": 0.0769,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s33",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "Digital Rights Management systems and laws restricting the right to repair are fundamentally wrong because they prevent users from studying how their devices work and performing necessary repairs, thereby denying them essential freedoms that should be guaranteed to all product owners.",
-   "text_short": "DRM and anti-repair laws are wrong because they deny users the freedom to study and fix their own devices.",
-   "char_start": 23185,
-   "char_end": 25195,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The speaker refuses to engage with the concepts of 'piracy' and 'protected' works, arguing that these terms are misleading labels used to shame individuals who share content. Instead, the speaker asserts that sharing is a positive act that should be encouraged, while restricting access to information is inherently harmful and unjustifiable.",
+   "text_short": "The speaker rejects the labels of piracy and protection, defining sharing as a positive act and restriction as inherently harmful.",
+   "char_start": 32998,
+   "char_end": 34997,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1,
+    "rouge2_precision": 0.12,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s34",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "Product leasing models and vague 'software-as-a-service' arrangements are unacceptable because long-term possession of a physical product should guarantee that the embedded software remains free, modifiable, and under the user's direct control rather than being managed by a third party.",
-   "text_short": "Product leasing models and vague 'software-as-a-service' arrangements are unacceptable because long-term possession of a physical product should guarantee that the embedded software remains free, modifiable, and under the user's direct control rather than being managed by a third party.",
-   "char_start": 23185,
-   "char_end": 25195,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The speaker characterizes Digital Rights Management systems as morally evil because they fundamentally restrict user freedom to copy and modify works. Consequently, the speaker refuses to accept any digital content protected by these systems, viewing the current copyright framework as a hypocritical mechanism that prioritizes corporate profit over the well-being of artists and the public good.",
+   "text_short": "The speaker condemns DRM as a hypocritical system that harms artists to benefit corporations, refusing to accept any content protected by it.",
+   "char_start": 32998,
+   "char_end": 34997,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1395,
+    "rouge2_precision": 0.0476,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s35",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "Copyright law should explicitly permit the non-commercial redistribution of exact copies of works, as the ability to share copies with friends and community members is a fundamental, friendly act that should not be criminalized or restricted by legal frameworks.",
-   "text_short": "Copyright law should explicitly permit the non-commercial redistribution of exact copies of works, as the ability to share copies with friends and community members is a fundamental, friendly act that should not be criminalized or restricted by legal frameworks.",
-   "char_start": 23185,
-   "char_end": 25195,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The speaker proposes replacing the current restrictive copyright model with alternative community-based systems designed to support artists without relying on Digital Rights Management. This approach aims to allow creators to distribute their work freely while ensuring fair compensation, arguing that the existing system fails to adequately support the artists it claims to protect.",
+   "text_short": "The speaker proposes replacing the current copyright model with alternative community-based systems that support artists without relying on restrictive DRM.",
+   "char_start": 34997,
+   "char_end": 36345,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0513,
+    "rouge2_precision": 0.0566,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s36",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "The term 'service-as-a-software-substitute' provides a necessary, specific definition for services that run programs on behalf of users, unlike the overly broad concept of 'software-as-a-service,' because users must retain the ability to run the program themselves to maintain genuine control over the software's behavior.",
-   "text_short": "The term 'service-as-a-software-substitute' provides a necessary, specific definition for services that run programs on behalf of users, unlike the overly broad concept of 'software-as-a-service,' because users must retain the ability to run the program themselves to maintain genuine control over.",
-   "char_start": 25195,
-   "char_end": 27219,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The speaker insists that society must accept the reality that individuals will share digital art freely, arguing that attempting to legally stop this sharing is fundamentally wrong. This stance is grounded in the belief that users have an inherent right to non-commercially share copies of published works, a right that the current Digital Rights Management laws explicitly violate.",
+   "text_short": "The speaker insists that society must accept the reality that individuals will share digital art freely, arguing that attempting to legally stop this sharing is fundamentally wrong.",
+   "char_start": 34997,
+   "char_end": 36345,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.22,
+    "rouge2_precision": 0.0517,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s37",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "When a consumer purchases a software product, they should acquire full ownership of that copy, similar to buying a physical chair, rather than merely receiving a limited license that restricts their rights. Current licensing models that deny users this fundamental sense of ownership constitute a mistreatment of the public and undermine the ethical relationship between creators and users.",
-   "text_short": "Consumers purchasing software should obtain full ownership rights rather than restricted licenses.",
-   "char_start": 25195,
-   "char_end": 27219,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Allowing Encrypted Media Extensions in web browsers means that free browsers can no longer support the entire web, forcing users to choose between maintaining software freedom or surrendering to Digital Rights Management to access specific content. This creates a scenario where the only way to access DRM-protected works is to use non-free browsers, effectively prioritizing corporate control over user liberty.",
+   "text_short": "Allowing DRM in browsers forces a choice between software freedom and access to content.",
+   "char_start": 34997,
+   "char_end": 36345,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0877,
+    "rouge2_precision": 0.2308,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "30-s38",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
+    "base_author"
    ],
-   "text": "For software to meet ethical standards, it must provide four specific liberties to users. First, users must be able to execute the program for whatever reason they choose. Second, they must have access to the source code for study. Third, they must be allowed to alter the code to fit their requirements. Fourth, they must be permitted to share exact or changed copies with other people. It is vital to understand that the liberty to distribute altered versions means making new copies for others. This action is legally and morally different from just selling one used item.",
-   "text_short": "Ethical software must grant users four essential freedoms, including the right to share modified copies.",
-   "char_start": 27219,
-   "char_end": 28588,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Most users lack an understanding of software freedom and prioritize superficial short-term desires, such as obtaining copies of media, over the long-term value of maintaining control and liberty in digital tools. This tendency allows a conspiracy of publishers to successfully impose restrictive systems on the public by offering them a convenient but subjugated alternative to free software.",
+   "text_short": "Users prioritize short-term desires over software freedom, enabling corporate control.",
+   "char_start": 34997,
+   "char_end": 36345,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2857,
-    "paraphrased": true,
+    "rouge2_precision": 0.2,
+    "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -1408,16 +1353,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "In the current digital landscape, companies impose End User License Agreements (EULAs) primarily as a mechanism to restrict and subjugate users, stripping them of the control and rights they would naturally expect when purchasing a product. These contracts serve to enforce limitations that prevent users from exercising basic freedoms, such as sharing or modifying the software they have paid for.",
-   "text_short": "Companies impose EULAs primarily to restrict and subjugate users rather than to protect legitimate interests.",
-   "char_start": 28588,
-   "char_end": 30599,
+   "text": "Digital Rights Management is an evil system designed by a conspiracy of publishers to force users into accepting subjugated tools, and it is morally unjustifiable because it prohibits the non-commercial sharing of copies. While the existing copyright system claims to support artists, it actually supports businesses that exploit creators, making the current model a scandal that must be replaced rather than fixed.",
+   "text_short": "DRM is a morally unjustifiable conspiracy by publishers that restricts user freedom.",
+   "char_start": 36345,
+   "char_end": 38314,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2857,
+    "rouge2_precision": 0.1129,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "no"
    }
   },
@@ -1427,351 +1372,28 @@
    "actor_aliases": [
     "Richard Stallman",
     "founder of Free Software Foundation",
-    "you",
     "I",
+    "you",
     "we",
-    "your",
-    "our",
     "they",
-    "their",
-    "us",
-    "me",
-    "my",
+    "your question",
+    "your statement",
+    "I decided",
+    "I want",
+    "I talk",
+    "I don't believe",
     "the speaker",
+    "me",
     "people like me"
    ],
-   "text": "While non-free, proprietary software dominated the global market throughout the 1970s, effectively erasing the availability of free software, a dedicated movement was launched in the 1980s to re-establish free software and liberate users from corporate control. This historical shift highlights the necessity of organized action to counter the trend toward software that denies users the freedom to study, modify, and share the programs they use.",
-   "text_short": "Decades of control by proprietary software ended when a movement began in the 1980s to restore free software.",
-   "char_start": 31906,
-   "char_end": 32217,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.1765,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "30-s41",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The current copyright framework must be replaced entirely because it criminalizes the distribution of tools needed to bypass digital restrictions, effectively forcing users into an underground market for essential utilities. Furthermore, the law should be amended to make the creation, sale, or leasing of any product containing these restrictive digital locks a serious crime, thereby removing the legal barriers that prevent users from accessing and modifying the content they own.",
-   "text_short": "The current copyright framework must be replaced entirely because it criminalizes the distribution of tools needed to bypass digital restrictions, effectively forcing users into an underground market for essential utilities.",
-   "char_start": 32998,
-   "char_end": 35139,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0435,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s42",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Digital Rights Management technology is fundamentally harmful and must be rejected, as it imposes artificial barriers that deny users the freedom to control their own purchased media. Consequently, any individual or organization committed to user liberty must refuse to accept, install, or utilize any software or media that relies on these restrictive mechanisms, regardless of the convenience they might offer.",
-   "text_short": "Digital Rights Management technology is fundamentally harmful and must be rejected, as it imposes artificial barriers that deny users the freedom to control their own purchased media.",
-   "char_start": 32998,
-   "char_end": 35139,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0508,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s43",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Terms such as 'piracy' and 'protected' are misleading labels used to shame individuals who simply wish to share information and restrict access to content. These concepts should be reframed as 'sharing,' which is a positive and necessary activity, and 'restricting,' which represents an unjust limitation on user rights that harms the community.",
-   "text_short": "Terms such as 'piracy' and 'protected' are misleading labels used to shame individuals who simply wish to share information and restrict access to content.",
-   "char_start": 32998,
-   "char_end": 35139,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.0435,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s44",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The existing copyright system has become a scandal because it has shifted its primary focus from supporting creative artists to protecting the profits of large businesses, ultimately driving musicians and other creators into financial ruin. This hypocrisy demands a complete overhaul of the current legal structure in favor of new models that genuinely prioritize the well-being of artists over corporate interests.",
-   "text_short": "The existing copyright system has become a scandal because it has shifted its primary focus from supporting creative artists to protecting the profits of large businesses, ultimately driving musicians and other creators into financial ruin.",
-   "char_start": 32998,
-   "char_end": 35139,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.1765,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s45",
-   "actor": "Richard Stallman",
-   "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
-   ],
-   "text": "Digital Rights Management systems are fundamentally harmful because they strip users of the freedom to copy, modify, and share creative works. Consequently, accepting these restrictions is equivalent to surrendering personal liberty, a choice that must be rejected in favor of preserving user autonomy over digital content.",
-   "text_short": "Digital Rights Management systems are fundamentally harmful because they strip users of the freedom to copy, modify, and share creative works.",
-   "char_start": 35139,
-   "char_end": 36061,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s46",
-   "actor": "Richard Stallman",
-   "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
-   ],
-   "text": "Implementing industry-standard encryption protocols in web browsers creates an unavoidable conflict: users must choose between maintaining the freedom to inspect and modify browser code or retaining access to a complete range of online content. Adopting these restrictive standards effectively forces free software browsers to become obsolete, as they cannot legally or technically support the encrypted media required by modern publishers.",
-   "text_short": "Implementing industry-standard encryption protocols in web browsers creates an unavoidable conflict: users must choose between maintaining the freedom to inspect and modify browser code or retaining access to a complete range of online content.",
-   "char_start": 35139,
-   "char_end": 36061,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.05,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s47",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Artists and publishers must find alternative methods to distribute digital works that do not rely on restrictive encryption, ensuring that consumers retain the right to share and redistribute content non-commercially. The current model, which depends on these barriers, fails to address the ethical imperative that users should be free to access and circulate information without artificial constraints imposed by copyright enforcement.",
-   "text_short": "Artists and publishers must find alternative methods to distribute digital works that do not rely on restrictive encryption, ensuring that consumers retain the right to share and redistribute content non-commercially.",
-   "char_start": 35139,
-   "char_end": 36061,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.1,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "30-s48",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The integration of mandatory encryption extensions into web browsers presents a critical dilemma where the technical requirements for accessing protected content directly undermine the principles of open-source software. This technological compromise forces browser developers to abandon free and open-source options, thereby consolidating control within proprietary ecosystems and limiting the ability of users to verify or modify the software they use to access the internet.",
-   "text_short": "The integration of mandatory encryption extensions into web browsers presents a critical dilemma where the technical requirements for accessing protected content directly undermine the principles of open-source software.",
-   "char_start": 35139,
-   "char_end": 36061,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.0154,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s49",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The vast majority of people do not grasp the concept of digital freedom and instead prioritize immediate, superficial gratification over long-term liberty. Because of this, when a coordinated group of publishers proposes a system that restricts access to content, the public readily accepts the necessary restrictions, effectively surrendering their freedom to control the tools they use. This dynamic allows the industry to lock users into a cycle of dependency, where the only way to access desired media is to abandon free software entirely.",
-   "text_short": "Most users prioritize short-term access over long-term digital freedom, willingly accepting restrictive systems when offered by publishers.",
-   "char_start": 36061,
-   "char_end": 37226,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.1111,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s50",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "A coordinated effort by major publishers has created a situation where the only legal way for the public to access a wide range of digital content is by accepting restrictive encryption technologies. This strategy relies on the public's limited understanding of digital rights, effectively forcing a surrender of user freedom in exchange for access to the works they desire. The result is a system that prioritizes corporate control over individual liberty, trapping users in a cycle where they must rely on proprietary tools to view or listen to material.",
-   "text_short": "Publishers have conspired to restrict user freedom by making restrictive encryption the only legal way to access digital content.",
-   "char_start": 36061,
-   "char_end": 37226,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.0556,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s51",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The implementation of the GNU General Public License version 3 arrived too late to stop the widespread adoption of restrictive digital rights management systems that have already caused significant harm to user freedoms. While it is impossible to know what might have occurred under different historical circumstances, the current reality is that the damage to the open software ecosystem has already been done, leaving little room for the license to fully reverse the trend toward proprietary control.",
-   "text_short": "The GNU GPLv3 was implemented too late to prevent the widespread damage to user freedom caused by the entrenched adoption of restrictive digital rights management.",
-   "char_start": 36061,
-   "char_end": 37226,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.2083,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s52",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Digital rights management systems are fundamentally non-free software designed specifically to prevent users from copying, modifying, and sharing published works. This prohibition is particularly unjustifiable in the realm of art, where users should be permitted to distribute modified versions of creative works for non-commercial purposes. By strictly forbidding these essential activities, DRM violates the natural rights of creators and consumers, undermining the very purpose of copyright which is to support artistic expression rather than restrict it.",
-   "text_short": "DRM is non-free software that unjustifiably prevents users from copying and sharing art, violating the natural rights of creators and consumers.",
-   "char_start": 37226,
-   "char_end": 38314,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.2857,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s53",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The current copyright system, which ostensibly aims to support artists, has become a scandal by prioritizing corporate profits over creators, often leaving musicians broke through streaming services. Within this flawed framework, Digital Rights Management (DRM) acts as a tool that strictly prohibits users from non-commercially sharing copies of published works, a fundamental restriction that must be rejected. Consequently, the system must be replaced entirely rather than patched, as the existing laws effectively stop people from sharing art and modifying software, thereby eroding the freedom necessary for a healthy creative community.",
-   "text_short": "The author argues that the current copyright system is broken and DRM must be rejected because it illegally prevents users from sharing art.",
-   "char_start": 37226,
-   "char_end": 38314,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0909,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "30-s54",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "A truly free operating system must guarantee that users retain the ultimate authority to install any software they choose, including non-free programs, because no technical mechanism can ethically or legally stop them from doing so. This principle ensures that the software remains free and that users maintain collective control over their computing environment, preventing any single entity from imposing restrictions on what can be installed or modified. Therefore, platforms that lock users into proprietary ecosystems by hiding source code or preventing installation of specific applications are fundamentally incompatible with the values of free software.",
-   "text_short": "Free software must allow users to install any program, as technical restrictions on software installation violate the core principle of user freedom.",
-   "char_start": 37226,
-   "char_end": 38314,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0957,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "30-s55",
-   "actor": "Richard Stallman",
-   "actor_aliases": [
-    "Richard Stallman",
-    "founder of Free Software Foundation",
-    "you",
-    "I",
-    "we",
-    "your",
-    "our",
-    "they",
-    "their",
-    "us",
-    "me",
-    "my",
-    "the speaker",
-    "people like me"
-   ],
-   "text": "The proposed Snap and Flatpak application distribution platforms represent a dangerous regression for digital freedom because they distribute non-free software and technically prevent users from verifying the complete source code or fixing bugs. By locking users into binary-only packages that cannot be inspected or modified, these platforms undermine the collective ability of users to maintain control over their own software, effectively surrendering autonomy to the developers who created the packages. Consequently, relying on such systems contradicts the essential requirement that users must be able to trust and audit the software they run on their computers.",
-   "text_short": "Snap and Flatpak platforms are condemned for distributing non-free software and preventing source code access, which undermines user control and trust.",
+   "text": "Snap and Flatpak platforms are foolish and untrustworthy because they distribute non-free software, preventing users from verifying source code or fixing programs, which undermines the collective control that free operating systems provide. These platforms are a bad idea because they rely on binary distributions that hide the complete source code, making it impossible for users to ensure the software is free or to modify it as needed.",
+   "text_short": "Snap and Flatpak platforms undermine user control by distributing untrustworthy non-free software.",
    "char_start": 38314,
    "char_end": 39332,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0952,
+    "rouge2_precision": 0.1667,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

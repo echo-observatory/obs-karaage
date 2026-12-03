@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 13988,
  "text_sha256": "d51b34e175641c88f9fc98358d12edb545b284a4b2e9c0c293d340fa1f3a0cfa",
- "main_point": "The Swedish Pirate Party argues that current copyright laws are unsustainable and criminalize ordinary citizens, proposing to reform them to legalize file-sharing and protect privacy, while leveraging the public backlash against the Pirate Bay raid to gain political influence and shift the national debate.",
+ "main_point": "The Swedish Pirate Party argues that current copyright laws are unsustainable and criminalize ordinary citizens, proposing to reform them to legalize file-sharing and protect privacy, a stance that has gained significant political traction following the shutdown of the Pirate Bay.",
  "main_point_method": "single",
  "actors": [
   {
@@ -25,19 +25,15 @@
     ],
     [
      1711,
-     1763
+     1787
+    ],
+    [
+     3100,
+     3310
     ],
     [
      4385,
      4713
-    ],
-    [
-     5482,
-     6077
-    ],
-    [
-     8121,
-     8925
     ],
     [
      9305,
@@ -46,10 +42,6 @@
     [
      10289,
      10419
-    ],
-    [
-     13974,
-     13977
     ]
    ]
   },
@@ -71,26 +63,20 @@
      1427
     ],
     [
-     3310,
-     3693
-    ],
-    [
-     3999,
-     4224
-    ],
-    [
      5128,
      5300
     ],
     [
      6077,
-     6259
+     6256
     ]
    ]
   },
   {
    "canonical_name": "Wikinews",
-   "aliases": [],
+   "aliases": [
+    "Wikinews coverage"
+   ],
    "kind": null,
    "spans": [
     [
@@ -113,8 +99,37 @@
      2810
     ],
     [
-     3100,
-     3310
+     4231,
+     4286
+    ],
+    [
+     6997,
+     7017
+    ],
+    [
+     7363,
+     7400
+    ],
+    [
+     7660,
+     7850
+    ],
+    [
+     8392,
+     8925
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Swedish government",
+   "aliases": [
+    "the Swedish government"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     1524,
+     1646
     ]
    ]
   },
@@ -126,93 +141,71 @@
    "kind": "organisation",
    "spans": [
     [
-     1524,
-     1646
-    ],
-    [
      1945,
      2137
-    ]
-   ]
-  },
-  {
-   "canonical_name": "U.S. interests",
-   "aliases": [],
-   "kind": null,
-   "spans": [
-    [
-     1658,
-     1708
-    ]
-   ]
-  },
-  {
-   "canonical_name": "The Minister of Justice",
-   "aliases": [
-    "Bodström",
-    "his name"
-   ],
-   "kind": "person",
-   "spans": [
+    ],
     [
      3796,
      3999
     ],
     [
      4289,
-     4382
+     4385
+    ],
+    [
+     12729,
+     12811
+    ],
+    [
+     13008,
+     13115
+    ],
+    [
+     13658,
+     13977
     ]
    ]
   },
   {
-   "canonical_name": "The media",
+   "canonical_name": "Media",
    "aliases": [
-    "the media",
+    "media",
     "national media",
-    "media"
+    "established parties",
+    "the established parties",
+    "media conglomerates",
+    "the media",
+    "national television",
+    "channels on national television"
    ],
    "kind": "organisation",
    "spans": [
+    [
+     577,
+     756
+    ],
+    [
+     3310,
+     3585
+    ],
+    [
+     5675,
+     5941
+    ],
     [
      7537,
      7583
     ],
     [
-     10110,
-     10176
+     13146,
+     13482
     ]
    ]
   },
   {
-   "canonical_name": "The Department of Justice",
+   "canonical_name": "European Union",
    "aliases": [
-    "the Department of Justice"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     10176,
-     10289
-    ]
-   ]
-  },
-  {
-   "canonical_name": "The music industry",
-   "aliases": [
-    "the music industry"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     11192,
-     11915
-    ]
-   ]
-  },
-  {
-   "canonical_name": "The European Union",
-   "aliases": [
-    "European Union"
+    "EU"
    ],
    "kind": "organisation",
    "spans": [
@@ -223,42 +216,29 @@
    ]
   },
   {
-   "canonical_name": "The government of Sweden",
+   "canonical_name": "United States",
    "aliases": [
-    "the next government of Sweden"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     6259,
-     6353
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Established politicians",
-   "aliases": [
-    "established politicians"
-   ],
-   "kind": "person",
-   "spans": [
-    [
-     7114,
-     7229
-    ]
-   ]
-  },
-  {
-   "canonical_name": "The United States",
-   "aliases": [
-    "countries",
-    "a foreign power"
+    "a foreign power",
+    "countries"
    ],
    "kind": "organisation",
    "spans": [
     [
      9913,
-     9961
+     10110
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Department of Justice",
+   "aliases": [
+    "the Department of Justice"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     10110,
+     10289
     ]
    ]
   },
@@ -266,7 +246,7 @@
    "canonical_name": "Hollywood studios",
    "aliases": [
     "foreign companies",
-    "Hollywood studios"
+    "Hollywood"
    ],
    "kind": "organisation",
    "spans": [
@@ -277,7 +257,33 @@
    ]
   },
   {
-   "canonical_name": "The Xerox copier",
+   "canonical_name": "Electronic Frontier Foundation",
+   "aliases": [
+    "the Electronic Frontier Foundation"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     5372,
+     5482
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Creative Commons",
+   "aliases": [
+    "Creative Commons"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     11915,
+     11919
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Xerox copier",
    "aliases": [
     "the Xerox copier"
    ],
@@ -290,13 +296,15 @@
    ]
   },
   {
-   "canonical_name": "Sister link",
-   "aliases": [],
+   "canonical_name": "US constitution",
+   "aliases": [
+    "the US constitution"
+   ],
    "kind": null,
    "spans": [
     [
-     13977,
-     13988
+     8237,
+     8278
     ]
    ]
   }
@@ -304,45 +312,6 @@
  "statements": [
   {
    "id": "11-s1",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The newly formed Swedish Pirate Party asserts that the current framework for intellectual property rights is fundamentally broken and criminalizes ordinary citizens, necessitating a complete overhaul to legalize digital file-sharing and safeguard personal privacy. This political movement, which has recently gained significant public attention following a police raid on a popular file-sharing website, aims to leverage this widespread backlash against foreign copyright enforcement to shift the national debate and secure a foothold in the upcoming parliamentary election.",
-   "text_short": "The Swedish Pirate Party argues that current copyright laws are unsustainable and criminalize ordinary citizens, proposing to reform them to legalize file-sharing and protect privacy, while leveraging the public backlash against the Pirate Bay raid to gain political influence and shift the national.",
-   "char_start": 0,
-   "char_end": 850,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.093,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "11-s2",
-   "actor": "Rickard Falkvinge",
-   "actor_aliases": [
-    "Rickard Falkvinge",
-    "leader of the Pirate Party"
-   ],
-   "text": "The leader of the Swedish Pirate Party contends that the existing legal framework governing intellectual property is inherently unsustainable and fails to function effectively in the modern digital age. By adopting the controversial label of 'Internet pirates,' the party's leadership argues that the current system is not merely outdated but actively harmful, thereby justifying a radical rethinking of how content is shared and protected online.",
-   "text_short": "The leader of the Swedish Pirate Party argues that current copyright laws are unsustainable and require a radical rethinking of how content is shared and protected online.",
-   "char_start": 850,
-   "char_end": 1097,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.1923,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "11-s3",
    "actor": "The Pirate Party",
    "actor_aliases": [
     "The Pirate Party",
@@ -350,52 +319,102 @@
     "the party",
     "Pirate Party"
    ],
-   "text": "The Swedish Pirate Party advocates for a comprehensive restructuring of the nation's legal landscape, specifically calling for a drastic reduction in the scope and enforcement of copyright laws alongside the total abolition of patent legislation. Furthermore, the party emphasizes the urgent need to protect individual privacy rights against what it describes as an emerging 'control and surveillance society,' positioning these demands as essential reforms to ensure a free and open internet for all Swedish citizens.",
-   "text_short": "The Swedish Pirate Party supports severely restricting copyright rules and enforcement, ending patent legislation, and defending privacy from a society focused on control and surveillance.",
-   "char_start": 1097,
-   "char_end": 1521,
+   "text": "The Swedish Pirate Party asserts that the current framework for intellectual property rights is fundamentally flawed and must be reformed to permit the legal distribution of music, films, and software over the internet, thereby removing criminal penalties for ordinary citizens who share digital files.",
+   "text_short": "The Swedish Pirate Party demands legalizing digital file-sharing to fix unsustainable copyright laws.",
+   "char_start": 0,
+   "char_end": 253,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0769,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "11-s2",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The recent police raid on The Pirate Bay, a popular Swedish BitTorrent tracker facilitating the download of copyrighted material, has generated substantial media coverage that has significantly increased public awareness of the group's cause.",
+   "text_short": "A police raid on a file-sharing site has boosted media attention for the Swedish Pirate Party.",
+   "char_start": 253,
+   "char_end": 577,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.2059,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "11-s3",
+   "actor": "Media",
+   "actor_aliases": [
+    "Media",
+    "media",
+    "national media",
+    "established parties",
+    "the established parties",
+    "media conglomerates",
+    "the media",
+    "national television",
+    "channels on national television"
+   ],
+   "text": "The Pirate Bay has achieved international cult status, driven largely by its defiant and irreverent public responses to aggressive legal threats issued by major multinational corporations protecting their intellectual property.",
+   "text_short": "The Pirate Bay gained international fame for its defiant responses to corporate legal threats.",
+   "char_start": 577,
+   "char_end": 850,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1467,
-    "paraphrased": true,
+    "rouge2_precision": 0.2308,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "11-s4",
-   "actor": "base_author",
+   "actor": "Rickard Falkvinge",
    "actor_aliases": [
-    "base_author"
+    "Rickard Falkvinge",
+    "leader of the Pirate Party"
    ],
-   "text": "The Swedish Pirate Party leadership states that the Swedish government received direct orders from the U.S. Motion Picture Association to close the Pirate Bay website. Although rumors about foreign interference existed, this confirmation is now clear. Many Swedes are very angry because they feel their own officials were told by a foreign country to destroy a site that was legal under Swedish rules. These citizens believe the group was not charged for breaking the law, but was instead shut down by foreign command.",
-   "text_short": "The Swedish Pirate Party confirms that Swedish authorities acted on U.S. MPAA orders to shut down the Pirate Bay, a move that has caused significant outrage in Sweden as it appears to be foreign interference in domestic legal matters.",
-   "char_start": 1521,
-   "char_end": 3100,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "text": "Rickard Falkvinge, the leader of the Swedish Pirate Party, contends that existing copyright legislation is unsustainable and effectively criminalizes the public, necessitating a complete overhaul of the legal system to align with modern digital realities.",
+   "text_short": "The head of the Swedish Pirate Party claims that existing copyright rules cannot be maintained.",
+   "char_start": 850,
+   "char_end": 1097,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2564,
+    "rouge2_precision": 0.1765,
     "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
    "id": "11-s5",
-   "actor": "base_author",
+   "actor": "The Pirate Party",
    "actor_aliases": [
-    "base_author"
+    "The Pirate Party",
+    "a new Swedish political party",
+    "the party",
+    "Pirate Party"
    ],
-   "text": "The Swedish public has reacted with significant anger to the police action against the Pirate Bay, largely because many believe the authorities were acting on instructions from a foreign power rather than based on Swedish law. This perception of external control has become a major source of controversy in the country.",
-   "text_short": "Swedish public anger stems from the belief that the Pirate Bay raid was driven by foreign powers.",
-   "char_start": 1521,
-   "char_end": 3100,
+   "text": "The Swedish Pirate Party asserts that the current framework of copyright laws is fundamentally broken and must be drastically reformed to limit their scope and enforcement. Furthermore, the party advocates for the complete abolition of patent law and the implementation of robust privacy protections to shield citizens from what they describe as a pervasive control and surveillance society. These measures are proposed as necessary steps to create a sustainable digital environment that respects individual freedoms.",
+   "text_short": "The Swedish Pirate Party demands drastic copyright reform, patent abolition, and privacy protection to counteract a surveillance state.",
+   "char_start": 1097,
+   "char_end": 1521,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1875,
+    "rouge2_precision": 0.1351,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -407,33 +426,34 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Pirate Party currently has over 6,500 registered members who pay electronic fees, generating enough funds to purchase millions of ballots for the upcoming September election. This financial stability ensures the party can participate effectively without relying on external fundraising, even if they do not achieve a full victory.",
-   "text_short": "The Pirate Party has secured sufficient membership and funds to compete in the upcoming election.",
+   "text": "The Swedish Pirate Party contends that the recent police raid on the Pirate Bay, a popular file-sharing site legal under Swedish law, was not an independent judicial decision but rather the result of the Swedish government acting on direct orders from the U.S. Motion Picture Association. This accusation highlights a perceived lack of sovereignty and suggests that foreign corporate interests are overriding local legal standards to suppress digital sharing.",
+   "text_short": "The Swedish Pirate Party claims the Pirate Bay raid was a foreign-backed violation of Swedish law.",
    "char_start": 1521,
    "char_end": 3100,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.0714,
-    "paraphrased": false,
-    "in_text": "no",
+    "rouge2_precision": 0.3125,
+    "paraphrased": true,
+    "in_text": "yes",
     "actor_correct": "no"
    }
   },
   {
    "id": "11-s7",
-   "actor": "base_author",
+   "actor": "Rickard Falkvinge",
    "actor_aliases": [
-    "base_author"
+    "Rickard Falkvinge",
+    "leader of the Pirate Party"
    ],
-   "text": "Additional donations received following the police raid have provided the Pirate Party with enough ballots to guarantee their presence in the next parliament, preventing a scenario where they would run out of voting materials on election day. This surge in support demonstrates that the incident has successfully translated public concern into tangible political resources for the party.",
-   "text_short": "Post-raid donations have secured enough ballots for the Pirate Party to remain competitive in the election.",
-   "char_start": 1521,
-   "char_end": 3100,
+   "text": "The leadership of the Swedish Pirate Party states that the police raid on the Pirate Bay has successfully transformed the party's political standing, leading to a tripling of its membership base. Consequently, the party concludes that it no longer requires traditional advertising to gain public attention, as the controversy has already secured them extensive media coverage across national television channels.",
+   "text_short": "The Swedish Pirate Party claims the Pirate Bay raid boosted their membership and eliminated the need for advertising.",
+   "char_start": 3100,
+   "char_end": 3310,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.125,
+    "rouge2_precision": 0.1176,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
@@ -441,65 +461,56 @@
   },
   {
    "id": "11-s8",
-   "actor": "The Pirate Bay",
+   "actor": "base_author",
    "actor_aliases": [
-    "The Pirate Bay",
-    "an extremely popular BitTorrent tracker",
-    "the site",
-    "Pirate Bay"
+    "base_author"
    ],
-   "text": "The police raid on the Pirate Bay has dramatically increased the group's visibility, leading to a tripling of their membership and eliminating the need for paid advertising campaigns. Consequently, the organization now receives extensive free media coverage on national television, allowing them to reach a much wider audience without additional marketing costs.",
-   "text_short": "The raid has boosted the Pirate Bay's membership and media exposure, removing the need for paid advertising.",
-   "char_start": 3100,
-   "char_end": 3310,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The author of the report observes that established political parties in Sweden are increasingly adopting the Swedish Pirate Party's critical stance on copyright laws, describing the current system as non-functional. However, the report notes that these mainstream parties appear to be merely echoing the Pirate Party's conclusions without fully grasping the underlying reasoning or the specific arguments regarding the unsustainability of the existing legal framework.",
+   "text_short": "Swedish mainstream parties are adopting the Pirate Party's critique of copyright laws without fully understanding the reasoning.",
+   "char_start": 3585,
+   "char_end": 3796,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1765,
+    "rouge2_precision": 0.0149,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "11-s9",
-   "actor": "The Pirate Party",
+   "actor": "Swedish authorities",
    "actor_aliases": [
-    "The Pirate Party",
-    "a new Swedish political party",
-    "the party",
-    "Pirate Party"
+    "Swedish authorities"
    ],
-   "text": "While established political parties in Sweden have begun to acknowledge that the current copyright framework is failing, they remain unable to articulate the specific reasons for this failure, merely repeating the Pirate Party's diagnosis without grasping the underlying mechanics of the legal system.",
-   "text_short": "Established Swedish parties acknowledge failing copyright laws but lack the understanding to explain why.",
-   "char_start": 3310,
-   "char_end": 3796,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The Minister of Justice in Sweden has publicly expressed openness to reforming current copyright legislation to legalize file-sharing, a significant shift that acknowledges the unsustainable nature of existing laws and the growing public demand for digital freedom. This willingness to reconsider the legal framework marks a departure from previous rigid stances, suggesting that the government recognizes the need to balance intellectual property rights with the realities of modern digital consumption.",
+   "text_short": "Sweden's Minister of Justice signals openness to legalizing file-sharing, acknowledging the need for copyright reform.",
+   "char_start": 3796,
+   "char_end": 3999,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0233,
+    "rouge2_precision": 0.1875,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "11-s10",
-   "actor": "The Pirate Party",
+   "actor": "base_author",
    "actor_aliases": [
-    "The Pirate Party",
-    "a new Swedish political party",
-    "the party",
-    "Pirate Party"
+    "base_author"
    ],
-   "text": "The Pirate Party in Sweden asserts that it must educate both the political establishment and the general public on the true meaning of copyright laws, as the current system is broken and politicians are currently misinterpreting the legal reality that ordinary citizens are already violating.",
-   "text_short": "The Swedish Pirate Party pledges to educate politicians and voters on the broken nature of current copyright laws.",
-   "char_start": 3310,
-   "char_end": 3796,
+   "text": "Following the shutdown of the Pirate Bay, national media outlets have begun placing the Pirate Party's commentary directly alongside official government statements regarding file-sharing, a strategic positioning that highlights the party's rapid rise in political relevance and its ability to frame the national debate on digital rights. This media behavior reflects a broader societal shift where the party's arguments for copyright reform and privacy protection are now considered central to the public conversation, validating the group's claim that their message has gained significant traction.",
+   "text_short": "Media outlets now place the Pirate Party's comments alongside government statements, highlighting the party's growing political influence.",
+   "char_start": 3999,
+   "char_end": 4289,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0588,
+    "rouge2_precision": 0.2778,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
@@ -507,65 +518,60 @@
   },
   {
    "id": "11-s11",
-   "actor": "The Minister of Justice",
-   "actor_aliases": [
-    "The Minister of Justice",
-    "Bodström",
-    "his name"
-   ],
-   "text": "The Swedish Minister of Justice has publicly stated an openness to reforming copyright legislation to legalize file-sharing, a position that directly contradicts the prevailing strict enforcement stance and aligns with the Pirate Party's argument that the existing legal framework criminalizes the majority of the population.",
-   "text_short": "The Swedish Minister of Justice signals openness to legalizing file-sharing through copyright reform.",
-   "char_start": 3796,
-   "char_end": 3999,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2308,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "11-s12",
-   "actor": "The Pirate Party",
-   "actor_aliases": [
-    "The Pirate Party",
-    "a new Swedish political party",
-    "the party",
-    "Pirate Party"
-   ],
-   "text": "The increased media visibility of the Swedish Pirate Party, driven by the public outcry following the raid on the Pirate Bay, has resulted in news outlets placing the party's comments alongside the Minister of Justice's statements, effectively amplifying the party's voice in the national debate on digital rights.",
-   "text_short": "Post-Pirate Bay raid media coverage has elevated the Pirate Party's influence by pairing their comments with government statements.",
-   "char_start": 3999,
-   "char_end": 4289,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2105,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "11-s13",
    "actor": "Rickard Falkvinge",
    "actor_aliases": [
     "Rickard Falkvinge",
     "leader of the Pirate Party"
    ],
-   "text": "The Swedish Pirate Party acknowledges that funding traditional television advertising campaigns is currently unfeasible due to budget constraints, noting that such marketing efforts would only become viable if a single, exceptionally wealthy individual provided a substantial donation. This limitation shapes their current strategy, which relies on leveraging public interest and media coverage rather than purchasing airtime to communicate their message about copyright reform and digital privacy to the Swedish electorate.",
-   "text_short": "The Swedish Pirate Party relies on alternative funding and media leverage rather than expensive TV ads due to budget constraints.",
+   "text": "The leadership of the Swedish Pirate Party asserts that the organization will be unable to fund television advertising campaigns to reach a mass audience, as such expenses require capital far beyond the reach of a small, grassroots movement unless a single wealthy individual provides a substantial donation. This financial limitation underscores the party's reliance on alternative funding strategies and public donations, while acknowledging that their current growth strategy focuses on leveraging media attention and grassroots mobilization rather than purchasing traditional airtime.",
+   "text_short": "The Swedish Pirate Party states it cannot afford TV ads without a wealthy donor, relying instead on alternative funding.",
    "char_start": 4289,
    "char_end": 4713,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0526,
+    "rouge2_precision": 0.1111,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
+   }
+  },
+  {
+   "id": "11-s12",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "While the Pirate Party's initiatives for copyright reform and privacy protection have achieved critical mass in Sweden, the organization notes that similar movements in other countries have yet to generate comparable momentum or political success. The party attributes this disparity to the unique context of the Swedish political landscape and expects that their strategy of entering parliament to hold the balance of power will be the necessary catalyst for achieving their goals elsewhere, rather than relying on external pressure alone.",
+   "text_short": "The Pirate Party notes its unique momentum in Sweden, expecting success there before it can spread globally.",
+   "char_start": 4713,
+   "char_end": 5300,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.125,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "11-s13",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The Swedish Pirate Party asserts that existing copyright legislation in Sweden unjustly criminalizes a significant portion of the population, specifically noting that approximately 20% of voters engage in file-sharing activities that carry the threat of imprisonment. They argue that while established political parties incorrectly frame these citizens as broken, the actual fault lies with the laws themselves, which must be reformed to decriminalize such behavior and align legal standards with public reality.",
+   "text_short": "The Swedish Pirate Party argues that current copyright laws criminalize ordinary citizens and must be reformed.",
+   "char_start": 5300,
+   "char_end": 7255,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0417,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
@@ -574,68 +580,10 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Swedish Pirate Party asserts that while similar initiatives for copyright reform exist in other nations, none have yet generated the critical mass of public support or political momentum that their own movement has achieved within Sweden. This unique position is attributed to the specific context of the recent raid on the Pirate Bay, which has significantly amplified their profile and allowed them to demonstrate that their proposed legal framework for file-sharing is politically viable in the current Swedish landscape.",
-   "text_short": "The Swedish Pirate Party claims their movement uniquely possesses the momentum for copyright reform compared to similar initiatives abroad.",
-   "char_start": 4713,
-   "char_end": 5482,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.1111,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "11-s15",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The Swedish Pirate Party recognizes that their organization's name carries a negative connotation in the public consciousness, as it is frequently associated with illegal software and media piracy, a stigma that could potentially alienate undecided voters. Despite this risk, the party argues that the name serves a strategic purpose by reclaiming a derogatory label used by media conglomerates and transforming it into a symbol of pride and resistance against an unjust legal system that criminalizes ordinary citizens.",
-   "text_short": "The Swedish Pirate Party acknowledges the negative stigma of their name but argues it strategically reclaims a label used to shame them.",
-   "char_start": 4713,
-   "char_end": 5482,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0519,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "11-s16",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The Swedish Pirate Party anticipates that their name, which implies criminal behavior, may hinder alliances with established international advocacy groups such as the Electronic Frontier Foundation or Creative Commons, who support a more balanced copyright regime. However, the party maintains that their specific approach to legalizing file-sharing and protecting privacy is distinct enough that these organizations should still be willing to engage with them, provided the party can clearly articulate how their goals align with broader digital rights objectives.",
-   "text_short": "The Swedish Pirate Party expects their name might alienate international allies but believes their specific goals align with digital rights advocates.",
-   "char_start": 4713,
-   "char_end": 5482,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.1899,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "11-s17",
-   "actor": "Rickard Falkvinge",
-   "actor_aliases": [
-    "Rickard Falkvinge",
-    "leader of the Pirate Party"
-   ],
-   "text": "Current copyright laws criminalize ordinary citizens by threatening jail time for activities performed by approximately 20% of the Swedish electorate, a situation that must be corrected by reforming the legal framework to decriminalize these acts.",
-   "text_short": "Current laws criminalize 20% of voters, necessitating reform.",
-   "char_start": 5482,
-   "char_end": 6077,
+   "text": "The Swedish Pirate Party rejects the stigma imposed by media conglomerates who label them as criminals, instead embracing the term 'pirate' with pride and wearing it in bright colors to reclaim the word. This defiant stance is supported by the Pirate Bureau's long-standing public education efforts since 2003, which have successfully normalized the concept of piracy in Sweden, thereby reducing the negative impact of the label on their political image.",
+   "text_short": "The Swedish Pirate Party reclaims the term 'pirate' with pride, aided by public education efforts that have normalized the label in Sweden.",
+   "char_start": 5300,
+   "char_end": 7255,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
@@ -646,23 +594,80 @@
    }
   },
   {
-   "id": "11-s18",
-   "actor": "Rickard Falkvinge",
+   "id": "11-s15",
+   "actor": "base_author",
    "actor_aliases": [
-    "Rickard Falkvinge",
-    "leader of the Pirate Party"
+    "base_author"
    ],
-   "text": "The party is actively reclaiming the stigmatized label 'pirate' from media conglomerates that use it to shame activists, arguing that wearing the term proudly serves to neutralize negative public perception and reframe the debate around copyright reform.",
-   "text_short": "The party reclaims the 'pirate' label to neutralize stigma.",
-   "char_start": 5482,
-   "char_end": 6077,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The Swedish Pirate Party plans to remain outside the formal government structure while supporting it from parliament, a strategy designed to maintain leverage by preventing a vested interest in the administration's survival. By aiming to hold the balance of power, they intend to sell their votes to whichever political bloc offers the strongest commitment to their core issues, ensuring their agenda is prioritized without compromising their independence.",
+   "text_short": "The Swedish Pirate Party plans to support the government from parliament to maintain leverage and prioritize their issues.",
+   "char_start": 5300,
+   "char_end": 7255,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0278,
+    "rouge2_precision": 0.2353,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "11-s16",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Although the Swedish Pirate Party has made initial contacts with established politicians, particularly within youth leagues, they explicitly state that they cannot yet commit to specific modes of cooperation. This hesitation is a strategic necessity to preserve their bargaining position, as they must not express a preference for any specific party until they have secured the balance of power in parliament.",
+   "text_short": "The Swedish Pirate Party has made initial contacts but cannot commit to specific cooperation modes to preserve their bargaining position.",
+   "char_start": 5300,
+   "char_end": 7255,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1167,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "11-s17",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "While the Swedish Pirate Party is gaining recognition among youth leagues and at least one established political party, it refuses to commit to specific cooperation partners at this time. This restraint is a strategic necessity to maintain a balance of power within the parliament, ensuring the party does not alienate potential allies before securing the votes required to influence government policy.",
+   "text_short": "The Swedish Pirate Party delays committing to specific political allies to preserve its leverage for future legislative influence.",
+   "char_start": 7255,
+   "char_end": 7855,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1167,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "11-s18",
+   "actor": "European Union",
+   "actor_aliases": [
+    "European Union",
+    "EU"
+   ],
+   "text": "The right to attribution must be strictly preserved, as the core objective of copyright law is to promote culture by ensuring artists receive recognition for their work. Furthermore, the right to publish anonymously or pseudonymously should remain intact, since anonymous publishing is a common and legitimate practice on the modern internet that facilitates the free flow of information.",
+   "text_short": "The Swedish Pirate Party advocates for preserving the right to attribution and anonymous publishing to support cultural promotion and digital freedom.",
+   "char_start": 7855,
+   "char_end": 8073,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1053,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
@@ -671,57 +676,61 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The author characterizes the Pirate Party's approach as a calculated political strategy designed to gain influence by holding the balance of power in parliament, rather than forming a formal coalition, to preserve their bargaining position against established parties.",
-   "text_short": "The author frames the strategy as a calculated power play.",
-   "char_start": 6077,
-   "char_end": 7855,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Regarding the right to integrity, the party argues that the law should be reformed to prioritize the creation of new culture over rigid limitations on how existing works are used. They contend that allowing free sampling and the creation of derivative works, provided the new work adds significant creative value, fosters a vibrant cultural landscape similar to the historical evolution of rock and roll from classical music.",
+   "text_short": "The Swedish Pirate Party proposes reforming copyright to allow free sampling and derivative works to encourage the creation of new culture.",
+   "char_start": 8073,
+   "char_end": 8392,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1579,
+    "rouge2_precision": 0.0455,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "11-s20",
-   "actor": "The European Union",
+   "actor": "The Pirate Bay",
    "actor_aliases": [
-    "The European Union",
-    "European Union"
+    "The Pirate Bay",
+    "an extremely popular BitTorrent tracker",
+    "the site",
+    "Pirate Bay"
    ],
-   "text": "EU copyright law requires that three specific moral rights be maintained: the right of attribution, the right to ensure a work remains anonymous or is published under a pseudonym, and the right to the integrity of the work.",
-   "text_short": "EU law mandates specific moral rights for creators.",
-   "char_start": 7855,
-   "char_end": 8121,
+   "text": "While the party leans toward prioritizing the promotion of new culture over strict integrity rights, they acknowledge that unconsidered cases may complicate this approach. On the issue of trademark law, however, they assert that the current framework is adequate and necessary for reducing transaction costs in markets where buyers and sellers are not personally acquainted.",
+   "text_short": "The Swedish Pirate Party tentatively supports reforming integrity rights to favor new culture while maintaining the current adequacy of trademark laws.",
+   "char_start": 8392,
+   "char_end": 8925,
    "valid": false,
-   "rejection_reason": "too similar to source",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.4324,
-    "paraphrased": true,
-    "in_text": "yes",
+    "rouge2_precision": 0.0185,
+    "paraphrased": false,
+    "in_text": "no",
     "actor_correct": "no"
    }
   },
   {
    "id": "11-s21",
-   "actor": "Rickard Falkvinge",
+   "actor": "The Pirate Bay",
    "actor_aliases": [
-    "Rickard Falkvinge",
-    "leader of the Pirate Party"
+    "The Pirate Bay",
+    "an extremely popular BitTorrent tracker",
+    "the site",
+    "Pirate Bay"
    ],
-   "text": "The Swedish Pirate Party asserts that while the right to attribution must be preserved to encourage cultural creation, the right to integrity should be reformed to allow free sampling and derivative works, arguing that current restrictions stifle the promotion of new culture. This position aligns with the party's broader goal of updating copyright laws to reflect modern digital realities rather than punishing ordinary citizens for sharing content.",
-   "text_short": "The Swedish Pirate Party prioritizes cultural promotion by supporting free sampling and reforming the right to integrity while maintaining attribution rights.",
-   "char_start": 8121,
+   "text": "The organization advocates for a legal framework that permits individuals to freely sample audio elements, such as sounds or phrases, from existing musical works to create new compositions, arguing that this practice aligns with the goal of fostering cultural evolution rather than restricting creative reuse.",
+   "text_short": "The organization advocates for legalizing free audio sampling to foster cultural evolution.",
+   "char_start": 8392,
    "char_end": 8925,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2,
+    "rouge2_precision": 0.0,
     "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
@@ -730,16 +739,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Historical precedents show that rock bands in the 1950s and 1960s successfully created new cultural forms by covering classical music, even though such acts technically violated the original artists' rights to integrity. This historical evidence suggests that legal frameworks protecting the integrity of works may be outdated and should be adjusted to accommodate the evolution of culture and the creation of derivative works.",
-   "text_short": "Historical examples of successful musical covers suggest that current integrity laws are outdated and should be reformed to accommodate cultural evolution.",
+   "text": "Historical precedents from the 1950s and 1960s, where rock bands covered classical music despite legal objections regarding artist integrity, demonstrate that challenging traditional copyright norms can successfully generate new and valuable cultural forms, suggesting that current laws may stifle necessary artistic innovation.",
+   "text_short": "Historical precedents show that challenging copyright integrity can generate new culture.",
    "char_start": 8925,
    "char_end": 9305,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0806,
+    "rouge2_precision": 0.1,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -750,17 +759,17 @@
     "Rickard Falkvinge",
     "leader of the Pirate Party"
    ],
-   "text": "The leadership of the Swedish Pirate Party indicates a preference for prioritizing the promotion of new culture over strict limitations on intellectual property rights, while acknowledging that specific edge cases might require further examination. This stance supports the party's central argument that copyright laws must evolve to reflect the reality of how culture is created and shared in the digital age, rather than enforcing rigid rules that criminalize everyday behavior.",
-   "text_short": "The Swedish Pirate Party leadership prioritizes promoting new culture over strict copyright limitations, while noting the need to address specific edge cases.",
+   "text": "While prioritizing the promotion of new culture over strict limitations on rights, the position acknowledges that specific edge cases remain unexamined, yet maintains that the primary objective is to shift legal frameworks to reflect the reality of digital information exchange rather than to enforce outdated restrictions that criminalize ordinary citizens.",
+   "text_short": "The position prioritizes new culture over strict rights while acknowledging unexamined edge cases.",
    "char_start": 9305,
    "char_end": 9727,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0571,
+    "rouge2_precision": 0.0833,
     "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "uncertain"
    }
   },
   {
@@ -770,16 +779,16 @@
     "Rickard Falkvinge",
     "leader of the Pirate Party"
    ],
-   "text": "The Swedish Pirate Party maintains that current trademark laws are sufficient because they effectively reduce transaction costs in markets where buyers and sellers are not personally acquainted, with no observed hidden costs outweighing these benefits. This assessment supports the party's broader argument that not all intellectual property laws require reform, distinguishing between areas where the law aligns with economic reality and those where it does not.",
-   "text_short": "The Swedish Pirate Party argues that current trademark laws are adequate because they reduce transaction costs without significant negative consequences.",
+   "text": "Current trademark laws are deemed sufficient because they effectively reduce transaction costs in markets where buyers and sellers are not personally acquainted, with no observed hidden costs that outweigh the benefits of the existing system.",
+   "text_short": "Current trademark laws are deemed sufficient for reducing transaction costs.",
    "char_start": 9305,
    "char_end": 9727,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0758,
+    "rouge2_precision": 0.2647,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "no"
    }
   },
@@ -789,10 +798,10 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Swedish Pirate Party asserts that national governments must adopt a pragmatic, cost-benefit approach to international intellectual property enforcement, arguing that states should accept unavoidable penalties rather than attempting to impose fines that exceed the actual societal cost of infringement. This stance challenges the current legal framework by suggesting that the pursuit of such excessive penalties is economically irrational and that nations should prioritize minimizing harm to the public over rigidly enforcing outdated treaties.",
-   "text_short": "The Swedish Pirate Party argues that nations should accept fines exceeding societal costs rather than enforcing irrational intellectual property laws.",
+   "text": "The Swedish Pirate Party asserts that the state must adopt a pragmatic, cost-benefit approach to intellectual property enforcement, arguing that nations should accept unavoidable penalties rather than attempting to impose fines that exceed the actual societal cost of infringement. This stance challenges the current legal framework by suggesting that governments are currently overreacting to digital realities, and it frames the conflict as a choice between maintaining an unenforceable regulatory regime or accepting the financial consequences of a more flexible system.",
+   "text_short": "The Swedish Pirate Party argues that states should accept fines rather than enforce unenforceable intellectual property laws.",
    "char_start": 9727,
-   "char_end": 10110,
+   "char_end": 9928,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
@@ -808,14 +817,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Swedish Pirate Party maintains that the primary goal of copyright reform is not to alter individual consumer habits, but rather to update legislation so it aligns with the reality of how people currently share digital content. This position frames the conflict as a necessary legal adjustment to modern technological usage, rejecting the idea that the law should force a return to restrictive distribution models that no longer reflect actual market behavior.",
-   "text_short": "The Swedish Pirate Party argues that copyright reform should update laws to match reality rather than trying to change human behavior.",
+   "text": "The Swedish Pirate Party contends that legal systems must be reformed to align with the actual technological and social reality of digital communication, rather than attempting to force individuals to alter their natural behavior through restrictive laws. This position posits that the current copyright regime is fundamentally misaligned with how people share information in the digital age, creating a false dichotomy between legal compliance and human action that the law must resolve by adapting to the status quo.",
+   "text_short": "The Swedish Pirate Party argues that laws must adapt to digital reality instead of forcing people to change their behavior.",
    "char_start": 10419,
-   "char_end": 11192,
+   "char_end": 12383,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0563,
+    "rouge2_precision": 0.1053,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
@@ -823,19 +832,18 @@
   },
   {
    "id": "11-s27",
-   "actor": "The music industry",
+   "actor": "base_author",
    "actor_aliases": [
-    "The music industry",
-    "the music industry"
+    "base_author"
    ],
-   "text": "The music industry faces an existential threat as its traditional role as a distribution gatekeeper becomes obsolete, since it no longer provides essential value to the final product in a digital environment where non-commercial copying is permitted. Consequently, the sector will likely be forced to transform into a mere service bureau for artists, losing its ability to control how music is distributed to the public.",
-   "text_short": "If copying for non-commercial purposes is allowed, the music business will no longer manage how music is shared. It will exist only as a service bureau.",
-   "char_start": 11192,
-   "char_end": 11919,
+   "text": "The Swedish Pirate Party predicts that the traditional music industry will inevitably lose its monopoly over distribution channels as non-commercial copying becomes legally permissible, forcing these entities to evolve into value-adding service bureaus or face extinction. This forecast is based on the premise that the industry's current business model relies on controlling access to content rather than providing essential services, a strategy that will become unsustainable once legal barriers to sharing are removed.",
+   "text_short": "According to the Swedish Pirate Party, the music industry will no longer control how music is distributed. Instead, it will exist solely as a service provider.",
+   "char_start": 10419,
+   "char_end": 12383,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2308,
+    "rouge2_precision": 0.28,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
@@ -843,78 +851,102 @@
   },
   {
    "id": "11-s28",
-   "actor": "The music industry",
+   "actor": "base_author",
    "actor_aliases": [
-    "The music industry",
-    "the music industry"
+    "base_author"
    ],
-   "text": "The music industry is expected to survive only as a service bureau for artists, completely stripped of its power to control distribution channels. This outcome is presented as a natural market correction, where the industry will only remain viable if it can offer a service that consumers actively want to purchase, rather than relying on forced sales of unnecessary intermediaries.",
-   "text_short": "Artists will probably keep the music business alive, but the sector will likely function merely as a service bureau that cannot manage distribution.",
-   "char_start": 11192,
-   "char_end": 11919,
+   "text": "The Swedish Pirate Party criticizes the current copyright framework for compelling consumers to purchase services that no longer add value to the final product, characterizing this requirement as an unsustainable economic model that cannot endure in the long term. This argument highlights a fundamental disconnect between the legal obligation to buy and the actual utility provided by the industry, suggesting that the law is currently protecting a business structure that has already lost its functional relevance in the digital marketplace.",
+   "text_short": "The Swedish Pirate Party argues that current copyright laws force people to buy services that add no value.",
+   "char_start": 10419,
+   "char_end": 12383,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2373,
-    "paraphrased": true,
+    "rouge2_precision": 0.1139,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
    }
   },
   {
    "id": "11-s29",
-   "actor": "The music industry",
+   "actor": "base_author",
    "actor_aliases": [
-    "The music industry",
-    "the music industry"
+    "base_author"
    ],
-   "text": "The music industry must provide a service that consumers actually want to purchase, or the sector will disappear entirely. This is because the industry currently operates as an unnecessary middleman that adds no value to the final product, and it has forced legislation requiring people to buy this redundant service regardless of its utility. In a world where non-commercial copying is permitted, the industry's survival depends entirely on its ability to adapt and offer a valuable service rather than relying on outdated legal chokepoints.",
-   "text_short": "The music industry must adapt by offering valuable services or face extinction as non-commercial copying renders its current distribution model obsolete.",
-   "char_start": 11192,
-   "char_end": 11919,
+   "text": "Modern technology now makes it possible to transmit copyrighted material through secure, private digital channels, a reality that existing copyright laws have failed to accommodate. This shift forces a choice between maintaining restrictive legal frameworks or adapting the law to reflect how people actually share information today.",
+   "text_short": "Digital technology enables private sharing of copyrighted works, challenging outdated laws.",
+   "char_start": 10419,
+   "char_end": 12383,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2381,
+    "rouge2_precision": 0.1,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "no"
    }
   },
   {
    "id": "11-s30",
-   "actor": "The music industry",
-   "actor_aliases": [
-    "The music industry",
-    "the music industry"
-   ],
-   "text": "Existing copyright laws compel individuals to purchase music services even when those services no longer add value to the consumer experience. This legal framework forces the music industry to maintain a monopoly on distribution despite the fact that the industry itself has lost its ability to control how music is shared, creating a situation where people are punished for accessing content they cannot legally obtain through traditional channels.",
-   "text_short": "Current copyright laws force consumers to buy unnecessary music services, punishing them for accessing content that is already widely available.",
-   "char_start": 11192,
-   "char_end": 11919,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0746,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "11-s31",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Enforcing current copyright laws would require the constant monitoring of all private digital communications, a measure that is both technically unfeasible and a violation of fundamental privacy rights. Society faces a critical choice: either sacrifice the ability to communicate privately to protect intellectual property, or allow copyright laws to evolve and adapt to the reality of digital technology where private sharing is inevitable.",
-   "text_short": "Enforcing copyright requires invasive monitoring of private communications, forcing a choice between sacrificing privacy or reforming outdated laws.",
-   "char_start": 11919,
-   "char_end": 13974,
+   "text": "Enforcing current copyright rules on private digital messages would require authorities to constantly monitor all private communications, a surveillance approach that is both impractical and a regression to the invasive methods used for physical mail in the past.",
+   "text_short": "Enforcing copyright on digital messages demands invasive, constant surveillance.",
+   "char_start": 12383,
+   "char_end": 13146,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1351,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "11-s31",
+   "actor": "Media",
+   "actor_aliases": [
+    "Media",
+    "media",
+    "national media",
+    "established parties",
+    "the established parties",
+    "media conglomerates",
+    "the media",
+    "national television",
+    "channels on national television"
+   ],
+   "text": "Society faces a fundamental choice: either value copyright so highly that it justifies abandoning the concept of private communication entirely, or accept that the right to unmonitored private communication must take precedence over copyright enforcement.",
+   "text_short": "Society must choose between sacrificing privacy or limiting copyright.",
+   "char_start": 13146,
+   "char_end": 13482,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1129,
+    "rouge2_precision": 0.0294,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "11-s32",
+   "actor": "Swedish authorities",
+   "actor_aliases": [
+    "Swedish authorities"
+   ],
+   "text": "Government officials face a stark decision: either recognize that their laws requiring the monitoring of all private communications are unenforceable due to technical limitations and public opposition, or they must commit to implementing a total surveillance system to enforce them.",
+   "text_short": "Authorities must choose between unenforceable laws or total surveillance.",
+   "char_start": 13482,
+   "char_end": 13977,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.0769,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"

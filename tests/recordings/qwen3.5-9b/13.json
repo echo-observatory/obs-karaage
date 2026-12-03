@@ -1,169 +1,5 @@
 {
- "2f56937486085bedd919293d8275acf565d83ff36b039028cc97fe6818a2981f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Michael Moore\", \"other\": [\"Moore\"], \"kind\": \"person\", \"segments\": [[1, 1], [4, 4], [8, 8], [13, 13], [28, 28], [35, 35]]}, {\"main\": \"Lionsgate Studios\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[2, 2]]}, {\"main\": \"Office of Foreign Assets Control\", \"other\": [\"agency\", \"Office of Foreign Assets Control within the United States Department of the Treasury\", \"Treasury department\"], \"kind\": \"organisation\", \"segments\": [[5, 5], [8, 8]]}, {\"main\": \"Associated Press\", \"other\": [\"Associated Press\"], \"kind\": \"organisation\", \"segments\": [[13, 13]]}, {\"main\": \"David Boies\", \"other\": [\"David Boies\", \"attorney for Michael Moore\"], \"kind\": \"person\", \"segments\": [[13, 13], [14, 14]]}, {\"main\": \"Health insurance companies\", \"other\": [\"America's Health Insurance Plans\", \"AHIP\"], \"kind\": \"organisation\", \"segments\": [[40, 40]]}, {\"main\": \"Karen Ignagni\", \"other\": [\"Karen Ignagni\", \"president of AHIP\"], \"kind\": \"person\", \"segments\": [[40, 40], [41, 41]]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701572,
-  "id": "chatcmpl-0kd8bjhm8f24e2yedif5vq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 328,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1274,
-   "prompt_tokens_details": null,
-   "total_tokens": 1602
-  }
- },
- "43fed3ef5a2d4fc2559aa018ed7587be2eca9d3748ea4ccdb46ad8d3053fdf61": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"main_point\": \"Michael Moore's upcoming documentary 'Sicko,' which criticizes the U.S. healthcare system by contrasting it with Cuba's model, has been leaked online and is under federal investigation for violating the Cuban embargo, while the film's release faces opposition from health insurance companies.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701579,
-  "id": "chatcmpl-4yb32xo101412mxiu9hpmff",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 61,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 974,
-   "prompt_tokens_details": null,
-   "total_tokens": 1035
-  }
- },
- "61511b7b27ee286b2f9c47f0660e00d91ed7c29bf79f4fd158d3426cebb46397": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Reports confirm Michael Moore's documentary 'Sicko' was leaked to peer-to-peer networks, marking a second pre-release leak in a month for Lionsgate Studios.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701581,
-  "id": "chatcmpl-nr28ktn094i4lnsgowril6",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 40,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1151,
-   "prompt_tokens_details": null,
-   "total_tokens": 1191
-  }
- },
- "94162fb610ec6ec3721fbb02ef6869729383e9e651a7cad68529ab2db2776155": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"Reports confirm Michael Moore's documentary 'Sicko' was leaked to peer-to-peer\\n\\n\", \"rephrased\": \"The upcoming documentary 'Sicko,' which critiques the U.S. healthcare system by comparing it to Cuba's model, has been leaked onto peer-to-peer networks. This incident represents a second pre-release leak in a month for Lionsgate Studios, the studio distributing the film. Such leaks undermine the controlled release strategy and raise concerns about the film's potential impact on public discourse regarding healthcare reform before its official debut.\", \"summary\": \"A leaked copy of the controversial healthcare documentary 'Sicko' marks a second pre-release breach for its distributor.\"}, \"1\": {\"original\": \"Moore's film contrasts U.S. healthcare with Cuba's model, showing 9/11\\n\\n\", \"rephrased\": \"The documentary 'Sicko' highlights a stark contrast between the U.S. and Cuba's healthcare systems by documenting how 9/11 volunteers denied aid in the United States were able to receive free treatment in Havana. This comparison, which includes data showing an inhaler costs five cents in Cuba versus 120 dollars in the U.S., serves as evidence that the current American system fails to provide affordable care even to those with insurance, thereby challenging the necessity of the existing private-sector-dominated model.\", \"summary\": \"The film 'Sicko' uses the case of 9/11 victims to argue that the U.S. healthcare system is fundamentally broken compared to Cuba's model.\"}, \"2\": {\"original\": \"\\\"We need a uniquely American solution in which the public and private sectors\\n\\n\", \"rephrased\": \"In response to the release of the documentary 'Sicko,' which calls for a healthcare system modeled after Canada, France, or the UK, the health insurance industry insists that the United States must develop a unique solution. This approach requires the public and private sectors to work together to ensure everyone has access to high-quality, affordable healthcare, rejecting the notion of adopting a foreign system in favor of a hybrid domestic reform.\", \"summary\": \"Health insurance companies oppose adopting foreign healthcare models, advocating instead for a unique American hybrid of public and private sectors.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701585,
-  "id": "chatcmpl-eurzb7zwtvvtzlbbeiyn68",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 466,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2128,
-   "prompt_tokens_details": null,
-   "total_tokens": 2594
-  }
- },
- "99031f3c301867a6c5e64b9dab1221d8a03a5d5cf891e64368450d647628f0f1": {
+ "088722620e935c3a4c8b8868d7564db27f3c3eafa9013cb956770a842a6ccc85": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -181,8 +17,8 @@
     }
    }
   ],
-  "created": 1793701599,
-  "id": "chatcmpl-nzgq2lai9eltplwvsz94n",
+  "created": 1796300339,
+  "id": "chatcmpl-v0q1k3ku2xdxg236bt0qe",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -199,53 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 355,
+   "prompt_tokens": 543,
    "prompt_tokens_details": null,
-   "total_tokens": 370
+   "total_tokens": 558
   }
  },
- "aea0f79bb5ab3824dc1dcab59b705953debb96026d68570c12c1e01779005f11": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Lionsgate Studios, the distributor, has faced a second pre-release leak this month. The film 'Sicko' was shared on peer-to-peer networks. This movie criticizes the U.S. healthcare system by contrasting it with Cuba's model. These leaks hurt the planned release strategy. They also create worry about how the film will affect public discussion on healthcare reform before it officially opens.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1793701596,
-  "id": "chatcmpl-c705aczspilsvwfii6wt1e",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 89,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 240,
-   "prompt_tokens_details": null,
-   "total_tokens": 329
-  }
- },
- "b2a4c5631d205acb54503319e95e159967266770856c0031ce8dcdabb94ddb02": {
+ "19cc41791c13517f6678f2e48c97c04942df1aab559b49d7ed232ced0de3abd7": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -263,8 +58,8 @@
     }
    }
   ],
-  "created": 1793701584,
-  "id": "chatcmpl-zq4t7zaka6sj20kvy18uom",
+  "created": 1796300327,
+  "id": "chatcmpl-1eeegdcm9qprb8omok6ue",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -281,12 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 853,
+   "prompt_tokens": 852,
    "prompt_tokens_details": null,
-   "total_tokens": 888
+   "total_tokens": 887
   }
  },
- "c4c50f622a06fac6615cc10a04ced7d63db18faa74b9ea2e2848ef1016ae54f8": {
+ "2f56937486085bedd919293d8275acf565d83ff36b039028cc97fe6818a2981f": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -295,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
+     "content": "{\"sources\": [{\"main\": \"Michael Moore\", \"other\": [\"Moore\"], \"kind\": \"person\", \"segments\": [[1, 1], [4, 4], [8, 8], [13, 13], [28, 28], [35, 35]]}, {\"main\": \"Lionsgate Studios\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[2, 2]]}, {\"main\": \"Office of Foreign Assets Control\", \"other\": [\"agency reports\", \"Office of Foreign Assets Control\", \"Treasury department\"], \"kind\": \"organisation\", \"segments\": [[5, 5], [8, 8]]}, {\"main\": \"Associated Press\", \"other\": [\"Associated Press\"], \"kind\": \"organisation\", \"segments\": [[13, 13]]}, {\"main\": \"David Boies\", \"other\": [\"David Boies\"], \"kind\": \"person\", \"segments\": [[13, 13]]}, {\"main\": \"Health insurance companies\", \"other\": [\"America's Health Insurance Plans\", \"AHIP\"], \"kind\": \"organisation\", \"segments\": [[40, 40]]}, {\"main\": \"Karen Ignagni\", \"other\": [\"Karen Ignagni\"], \"kind\": \"person\", \"segments\": [[40, 40]]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -304,8 +99,8 @@
     }
    }
   ],
-  "created": 1793701599,
-  "id": "chatcmpl-sm8mo48ayb71fdob1mco9",
+  "created": 1796300316,
+  "id": "chatcmpl-ijuz3wl1h7fto4esyp38ii",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -314,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 291,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -322,12 +117,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 202,
+   "prompt_tokens": 1274,
    "prompt_tokens_details": null,
-   "total_tokens": 217
+   "total_tokens": 1565
   }
  },
- "d6e7cef26484a216c532edf2da3e1e25a8b79bf0a4bf34f66ec5a8dd71771f02": {
+ "3970ad52c8a2bd2508c2ee2d701bc172fc5e9d6c1a966d84fbaa4edc2db4babb": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -336,7 +131,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"Moore's film contrasts U.S. healthcare with Cuba's model, showing 9/11 volunteers denied aid in the U.S. but treated free in Havana, where an inhaler costs 5 cents versus $120 in the U.S.\"]}",
+     "content": "{\"0\": {\"original\": \"Reports confirm Michael Moore's documentary 'Sicko' was leaked online, marking a\", \"rephrased\": \"The upcoming documentary 'Sicko,' produced by Lionsgate Studios and scheduled for release in the United States and Canada, has already been distributed on peer-to-peer networks. This incident represents a second unauthorized pre-release leak within a single month, raising concerns about the film's ability to reach its intended audience before its official June 2007 premiere.\", \"summary\": \"A Lionsgate documentary contrasting U.S. and global healthcare has been leaked online for the second time in a month.\"}, \"1\": {\"original\": \"Moore's film contrasts U.S. denial of care with Cuba's free treatment, citing 9/\", \"rephrased\": \"The documentary 'Sicko' highlights a stark disparity in healthcare access by documenting how victims of the September 11 attacks were denied necessary medical aid by U.S. funds, only to receive free treatment in Cuba. By illustrating that a simple inhaler costs roughly five cents in Havana compared to one hundred and twenty dollars in the United States, the film argues that the current American system prioritizes profit over human life, effectively forcing citizens to seek care abroad when domestic options fail them.\", \"summary\": \"The film 'Sicko' exposes U.S. healthcare failures by contrasting denied domestic care for 9/11 victims with free treatment in Cuba.\"}, \"2\": {\"original\": \"\\\"We need a uniquely American solution in which the public and private sectors wo\", \"rephrased\": \"In response to the growing debate over healthcare reform, the American health insurance industry, represented by America's Health Insurance Plans, insists that the solution must be a uniquely American model. This approach requires a specific collaboration between public and private sectors designed to ensure every citizen receives high-quality, affordable healthcare, rather than adopting the foreign systems criticized in recent documentaries.\", \"summary\": \"Health insurers advocate for a hybrid public-private healthcare model that ensures affordable, high-quality care for all Americans.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -345,8 +140,90 @@
     }
    }
   ],
-  "created": 1793701582,
-  "id": "chatcmpl-5jyh7y1l0ltxkj7j38upo",
+  "created": 1796300329,
+  "id": "chatcmpl-2v0cjopq7m43dj1sxtipxf",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 426,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 2123,
+   "prompt_tokens_details": null,
+   "total_tokens": 2549
+  }
+ },
+ "43fed3ef5a2d4fc2559aa018ed7587be2eca9d3748ea4ccdb46ad8d3053fdf61": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"main_point\": \"Michael Moore's documentary 'Sicko,' which criticizes the U.S. healthcare system by contrasting it with Cuba's model, has been leaked online and is under federal investigation for violating the Cuban embargo, while the film's release faces opposition from health insurance companies.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300323,
+  "id": "chatcmpl-xv9kd0ripqrwtgr03i5lm",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 60,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 974,
+   "prompt_tokens_details": null,
+   "total_tokens": 1034
+  }
+ },
+ "56f00613fe1996bf02a0235714964ee609c5e7dd91a2be7e3f23c5344c634f3a": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"Moore's film contrasts U.S. denial of care with Cuba's free treatment, citing 9/11 victims denied aid in the U.S. but treated gratis in Havana, and notes a $120 inhaler costs 5 cents there.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300326,
+  "id": "chatcmpl-u76gcfepz4j7kdme28r7",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -363,12 +240,135 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1201,
+   "prompt_tokens": 1200,
    "prompt_tokens_details": null,
-   "total_tokens": 1260
+   "total_tokens": 1259
   }
  },
- "f2c5f4bbd6b6b380c46a6c4f8bb531608959005f41edff8b5117d33a3abcdf87": {
+ "71efb8dde8cecf1ff1f083b862300afa0cde5975e975ac6481c0c82fbf9a3783": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300340,
+  "id": "chatcmpl-p9fsj66jffadfyk3qdm6bp",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 201,
+   "prompt_tokens_details": null,
+   "total_tokens": 216
+  }
+ },
+ "9e56f971b222df95a72e3e0dd5f4732f98ec72e508176dc53264efcb738c59c0": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"A Lionsgate film comparing American and worldwide medical systems was released on the internet again this month, marking its second leak in 30 days.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300338,
+  "id": "chatcmpl-vpjyfe9jdar74uzmbg1p5j",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 39,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 181,
+   "prompt_tokens_details": null,
+   "total_tokens": 220
+  }
+ },
+ "d0b9b08d4c57876fa935ca7d25bf4eb3ed218a9c6dce199c1770070acf09a950": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"Reports confirm Michael Moore's documentary 'Sicko' was leaked online, marking a second pre-release leak in a month from Lionsgate Studios.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796300324,
+  "id": "chatcmpl-w9ihzeap1vvg8zu7mius",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 36,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1150,
+   "prompt_tokens_details": null,
+   "total_tokens": 1186
+  }
+ },
+ "e1fcfc6d79a0859a4d0a076ecce52e6492f0592116862e59fd137af72e175865": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -386,8 +386,8 @@
     }
    }
   ],
-  "created": 1793701598,
-  "id": "chatcmpl-b7fgvca4zichs8unv8mku",
+  "created": 1796300340,
+  "id": "chatcmpl-twanxpjw4pni81l00eeefc",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -404,9 +404,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 537,
+   "prompt_tokens": 351,
    "prompt_tokens_details": null,
-   "total_tokens": 552
+   "total_tokens": 366
   }
  }
 }

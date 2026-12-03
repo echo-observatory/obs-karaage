@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 1707,
  "text_sha256": "c7836c555258302a131a14ddf6cbadfdcc6257301b29bc9ed39bc909a93e1861",
- "main_point": "The U.S. Supreme Court unanimously ruled that companies intentionally designed to facilitate copyright infringement are liable for the resulting violations, sending a strong message against file-swapping services while leaving the specific legal application to lower courts.",
+ "main_point": "The U.S. Supreme Court unanimously ruled that companies designed to facilitate copyright infringement, like file-swapping services, are liable for the illegal acts of their users, a decision that sends a strong message against violating the law while leaving the specific legal test for inducement unclear.",
  "main_point_method": "single",
  "actors": [
   {
@@ -21,8 +21,8 @@
      111
     ],
     [
-     1266,
-     1403
+     328,
+     895
     ]
    ]
   },
@@ -40,29 +40,13 @@
    ]
   },
   {
-   "canonical_name": "David Souter",
-   "aliases": [
-    "Justice David Souter"
-   ],
-   "kind": "person",
-   "spans": [
-    [
-     498,
-     895
-    ]
-   ]
-  },
-  {
    "canonical_name": "Fred von Lohmann",
-   "aliases": [
-    "Fred von Lohmann",
-    "senior staff attorney for the EFF"
-   ],
+   "aliases": [],
    "kind": "person",
    "spans": [
     [
      1406,
-     1707
+     1614
     ]
    ]
   }
@@ -70,38 +54,41 @@
  "statements": [
   {
    "id": "4-s1",
-   "actor": "base_author",
+   "actor": "U.S. Supreme Court",
    "actor_aliases": [
-    "base_author"
+    "U.S. Supreme Court",
+    "the court",
+    "the Justices"
    ],
-   "text": "The U.S. Supreme Court has issued a unanimous decision stating that businesses intentionally created to enable copyright violations must be held legally responsible for the resulting infringements, a verdict that resolves a long-standing debate over how digital technologies should be regulated while leaving specific legal applications to lower courts.",
-   "text_short": "The U.S. Supreme Court unanimously ruled that companies designed to facilitate copyright infringement are liable for resulting violations.",
-   "char_start": 203,
-   "char_end": 498,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "According to a ruling by the U.S. Supreme Court, Internet file-sharing networks face legal liability for copyright infringement caused by their users. This holds true even if the technology can be used legally. The Court determined that these networks, built to help share copyrighted files without permission, can be sued for the illegal acts of their users.",
+   "text_short": "The U.S. Supreme Court determined that file-sharing networks must be held responsible for copyright violations committed by their users.",
+   "char_start": 0,
+   "char_end": 895,
+   "valid": false,
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.1111,
-    "paraphrased": false,
+    "rouge2_precision": 0.45,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "4-s2",
-   "actor": "David Souter",
+   "actor": "U.S. Supreme Court",
    "actor_aliases": [
-    "David Souter",
-    "Justice David Souter"
+    "U.S. Supreme Court",
+    "the court",
+    "the Justices"
    ],
-   "text": "Justice David Souter, speaking on behalf of the U.S. Supreme Court, ruled that a person or organization is responsible for infringement committed by others if they sell a tool knowing it will be used to break copyright laws. This liability applies even if the tool can also be used legally, as long as the seller made it obvious through words or deeds that they wanted people to violate the law.",
-   "text_short": "Justice David Souter defined liability for copyright infringement as attaching to those who distribute devices with the specific intent to promote illegal use.",
-   "char_start": 498,
+   "text": "The U.S. Supreme Court ruled that a company must face legal responsibility for copyright infringement if it was formed specifically to push people into breaking copyright laws. This rule applies even when the technology the company uses can also be used legally.",
+   "text_short": "The U.S. Supreme Court decided that companies built to encourage copyright breaking must take responsibility for rule-breaking by their users.",
+   "char_start": 0,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1364,
+    "rouge2_precision": 0.1905,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -113,16 +100,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The U.S. Supreme Court's unexpected unanimous ruling against file-swapping services signals a zero-tolerance stance toward companies designed to violate copyright law, marking a significant shift in judicial approach to digital media regulation after years of inaction on major Internet copyright cases.",
-   "text_short": "The U.S. Supreme Court's unexpected unanimous ruling against file-swapping services signals a zero-tolerance stance toward companies designed to violate copyright law.",
+   "text": "The unanimous decision by the U.S. Supreme Court sends a powerful message condemning companies designed to violate copyright law, yet the ruling leaves the specific legal criteria for establishing inducement liability ambiguous and undefined.",
+   "text_short": "The U.S. Supreme Court's unanimous ruling sends a strong anti-infringement message but leaves the legal test for inducement unclear.",
    "char_start": 895,
-   "char_end": 1266,
-   "valid": true,
-   "rejection_reason": null,
+   "char_end": 1406,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1667,
+    "rouge2_precision": 0.1905,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
@@ -130,18 +117,17 @@
    "id": "4-s4",
    "actor": "Fred von Lohmann",
    "actor_aliases": [
-    "Fred von Lohmann",
-    "senior staff attorney for the EFF"
+    "Fred von Lohmann"
    ],
-   "text": "Fred von Lohmann, who serves as a senior staff attorney at the Electronic Frontier Foundation, stated that the U.S. Supreme Court did not establish a clear legal standard for determining inducement of copyright infringement. He argued that this lack of clarity might deter innovators from creating new technologies because they would be unsure if their projects are legal.",
-   "text_short": "Fred von Lohmann criticized the U.S. Supreme Court for failing to provide a clear legal test for inducement of copyright infringement.",
-   "char_start": 1266,
+   "text": "Fred von Lohmann, a senior staff attorney for the Electronic Frontier Foundation, criticized the U.S. Supreme Court for failing to provide a clear legal test for inducement, warning that this ambiguity will discourage innovators who are unsure whether their new projects comply with the law.",
+   "text_short": "Fred von Lohmann of the EFF criticized the Supreme Court for an unclear inducement test that could stifle innovation.",
+   "char_start": 1406,
    "char_end": 1707,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2381,
-    "paraphrased": true,
+    "rouge2_precision": 0.2222,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
