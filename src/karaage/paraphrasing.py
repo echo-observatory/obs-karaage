@@ -12,6 +12,9 @@ verbose = False
 ROUGE2_THRESHOLD = 0.3
 TARGET_COSINE = 0.75
 MAX_ITERATIONS = 2
+# Output limit: the schema allows 800 characters, which take fewer than 400 tokens.
+# A model caught in a loop then fails within that, not after the whole context (#49).
+MAX_TOKENS = 1_000
 
 PARAPHRASE_SYSTEM = (
     "You are a precise paraphrasing assistant. Rewrite the given statement using "
@@ -85,7 +88,7 @@ def _paraphrase_text(text, initial_rouge2, excerpt, sim_model, schema):
     )
 
     for i in range(MAX_ITERATIONS):
-        result = llm.complete_model(PARAPHRASE_SYSTEM, prompt, schema, max_tokens=llm.context_tokens())
+        result = llm.complete_model(PARAPHRASE_SYSTEM, prompt, schema, max_tokens=MAX_TOKENS)
         candidate = result.rephrased_statement
         cosine, rouge2 = get_metrics(text, candidate, excerpt, sim_model)
 

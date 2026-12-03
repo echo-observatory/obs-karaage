@@ -102,3 +102,30 @@ def test_a_failed_validation_keeps_its_answer(monkeypatch):
     monkeypatch.setattr(validation.llm, "context_tokens", lambda: 8000)
     statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "summary": "A summary."}]
     assert run_validation(statements)[0]["validation_answer"] == ANSWER
+
+
+def test_each_step_sends_the_output_limit_of_its_schema(monkeypatch):
+    # Sized to the longest answer the schema allows, not to the context (#49).
+    from karaage import paraphrasing
+    sent = []
+    def recording_call(system, user, model_cls, *, max_tokens, **kwargs):
+        sent.append(max_tokens)
+        raise RuntimeError("stop here")
+    for module in (rephrasing, paraphrasing, validation):
+        monkeypatch.setattr(module.llm, "complete_model", recording_call)
+    monkeypatch.setattr(rephrasing, "make_batch_prompt", lambda batch, excerpts, main_point: "prompt")
+
+    statements = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0} for n in range(7)]
+    rephrasing.rephrase_statements(statements, [], "main point")
+    assert sent == [4 * 512, 3 * 512]   # batches of 4 and 3 statements
+
+    sent.clear()
+    run_validation([{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "summary": "A summary."}])
+    assert sent == [200]
+
+    sent.clear()
+    try:
+        paraphrasing._paraphrase_text("A statement.", 0.9, "An excerpt.", None, paraphrasing.ParaphraseResult)
+    except RuntimeError:
+        pass
+    assert sent == [1000]

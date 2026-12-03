@@ -195,7 +195,7 @@ All LLM calls go through one client (`karaage.llm`), activated by `setup()`. It:
 
 Two problems in the pre-1.1.0 code that this resolves:
 - **Inconsistent reasoning switch-off.** Attribution prepends `/no_think`, which the current LM Studio build ignores (section 4.2); rephrasing, paraphrasing and validation pre-fill an empty `<think>` block; extraction (main point and excerpts) does neither. So on this build, attribution and extraction ran with reasoning on. Main-point output is capped at 250 tokens, so reasoning output would exhaust it. This may explain the truncated main points.
-- **Token budgets that ignore the profile.** Budget constants assume an 8,000-token context; rephrasing even asks for up to 8,000 output tokens. Budgets that depend on the context size must derive from the profile's `context_tokens`.
+- **Token budgets that ignore the profile.** Budget constants assume an 8,000-token context; rephrasing even asks for up to 8,000 output tokens. Budgets that depend on the context size must derive from the profile's `context_tokens`. Output limits are not such budgets: each call's limit is the longest answer its step's schema allows, so that a model caught in a loop fails within it rather than after the whole context (#49). Validation gets 200 tokens, paraphrasing 1,000, rephrasing 512 per statement of its batch; extraction and the main point already had theirs. Only attribution, whose answer grows with the text, gets what the context leaves.
 
 Attribution's answer grows with the text, so a long text can have an answer that the token limit cuts off. When the answer is cut off, empty or not valid JSON, or when the backend refuses the request as invalid (HTTP 400, e.g. a prompt longer than the context), attribution splits the segments in two at a sentence end and attributes each half, as it does when the prompt is estimated not to fit (#48). A part that still fails after three such splits, or a single segment, fails the step: a model that fails at every size, such as one caught in a loop, would otherwise cost about two calls per segment. Other errors (403, 429, connection) are raised as they are: a smaller request would not help.
 - *Reason:* in the evals, 7 documents failed as a whole on an attribution answer cut off by the token limit: long answers with many actors and ranges, not loops.
@@ -355,7 +355,7 @@ Tests run without an LLM server by replaying recorded responses.
 - **Expected outputs:** recording also saves each article's output in `tests/recordings/<profile>/expected/`. In `replay` mode, the article test compares the output with it, so any change in behaviour shows up as a failing test, and as a diff of the expected outputs when recorded again.
 - **Same results on any machine:** the embedding model runs on the CPU, so that results do not depend on the machine's GPU.
 - **Missing recording:** in `replay` mode, a missing recording fails the test with a clear message. It never falls back to a live call.
-- **When to redo:** recordings come only from the test dataset, and are redone whenever prompts, schemas or profiles change. Doing so needs a live backend; the command is in `tests/test_articles.py` and the README.
+- **When to redo:** recordings come only from the test dataset, and are redone whenever prompts, schemas, output limits or profiles change: they are part of the request. Doing so needs a live backend; the command is in `tests/test_articles.py` and the README.
 
 ### 7.2 Human check of method changes
 

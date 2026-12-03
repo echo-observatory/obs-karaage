@@ -271,7 +271,7 @@ The tests need the models (`uv run karaage download-models`) but no LLM: they re
 
 Recording and replaying belong to the test suite, which reads `KARAAGE_LLM_MODE` from the shell. `karaage run` and `karaage.setup()` always call the LLM, whatever the environment or a `.env` file says.
 
-After a change to prompts, schemas or the default profile, record again, with the profile's model loaded in LM Studio. It takes about 40 minutes:
+After a change to prompts, schemas, output limits or the default profile, record again, with the profile's model loaded in LM Studio. It takes about 40 minutes:
 
 ```bash
 KARAAGE_LLM_MODE=record uv run pytest tests/test_articles.py
