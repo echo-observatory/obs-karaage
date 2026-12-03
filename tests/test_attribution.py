@@ -155,3 +155,113 @@ def test_kind_survives_normalization_merging_and_resolution():
 def test_kinds_follow_the_snapshot_specification():
     assert [snapshot_kind(k) for k in ("person", "organisation", "document", "unknown", None)] == [
         "person", "organisation", None, None, None]
+
+
+# Split after an unusable answer (#48), with a stubbed LLM.
+
+import json
+import re
+
+import httpx
+import openai
+import pytest
+
+from karaage import attribution, llm
+
+
+def sentences(n):
+    """Segments that each end a sentence, as attribution receives them."""
+    return [{"id": i, "text": f"Sentence {i}. ", "start": i * 13, "end": (i + 1) * 13} for i in range(n)]
+
+
+def answer_for(prompt, parse):
+    """Attribute every segment of the prompt to Ann, as a model would."""
+    ids = [int(i) for i in re.findall(r"^\[(\d+)\]", prompt, re.MULTILINE)]
+    return parse(json.dumps({"sources": [
+        {"main": "Ann", "other": [], "kind": "person", "segments": [[ids[0], ids[-1]]]}]}))
+
+
+def cut_off():
+    error = ValueError("The answer was cut off by the token limit (max_tokens=2500).")
+    error.answer = {"content": '{"sources": [', "finish_reason": "length", "usage": None, "provider": None}
+    return error
+
+
+def http_error(cls, status):
+    request = httpx.Request("POST", "http://127.0.0.1:1234/v1/chat/completions")
+    return cls("refused", response=httpx.Response(status, request=request), body=None)
+
+
+def stub(monkeypatch, error, longer_than=None):
+    """The LLM raises `error` on any prompt with more than `longer_than` segments
+    (all of them when None), and answers the others."""
+    calls = []
+
+    def complete_json(system, prompt, schema, *, parse, **kwargs):
+        n = len(re.findall(r"^\[\d+\]", prompt, re.MULTILINE))
+        calls.append(n)
+        if longer_than is None or n > longer_than:
+            raise error
+        return answer_for(prompt, parse)
+    monkeypatch.setattr(attribution.llm, "complete_json", complete_json)
+    return calls
+
+
+@pytest.mark.parametrize("error", [
+    cut_off(),
+    http_error(openai.BadRequestError, 400),
+    type("BadRequestError", (llm.RecordedError,), {})("refused"),   # as replay raises it
+], ids=["cut-off", "http-400", "http-400-replayed"])
+def test_a_range_whose_answer_cant_be_used_is_split(monkeypatch, error):
+    calls = stub(monkeypatch, error, longer_than=5)
+    splits = []
+    result = attribution.run_attribution(sentences(8), 0, 7, 8000, splits)
+    assert calls == [8, 5, 3]   # split after segment 4, the middle
+    assert [(a.canonical_name, a.segments) for a in result.actors] == [("Ann", [[0, 4], [5, 7]])]
+    assert [(s["start"], s["end"], s["mid"]) for s in splits] == [(0, 7, 4)]
+    assert splits[0]["error"].startswith(type(error).__name__)
+    html = attribution.attribution_monitoring_html(result, sentences(8), "model", splits)
+    assert "Split after an unusable answer" in html and "Segments 0–7, split at segment 4" in html
+
+
+def test_a_range_that_cant_be_split_still_fails(monkeypatch):
+    calls = stub(monkeypatch, cut_off())
+    with pytest.raises(ValueError, match="cut off"):
+        attribution.run_attribution(sentences(1), 0, 0, 8000)
+    assert calls == [1]
+
+
+def test_splitting_goes_down_to_single_segments(monkeypatch):
+    calls = stub(monkeypatch, cut_off())
+    with pytest.raises(ValueError, match="cut off"):
+        attribution.run_attribution(sentences(2), 0, 1, 8000)
+    assert calls == [2, 1]   # split once, then the first half fails and can't be split
+
+
+def test_splitting_stops_after_three_levels(monkeypatch):
+    # A model that fails at every size costs 1 + 2 + 4 + 8 calls, not two per segment.
+    calls = stub(monkeypatch, cut_off())
+    with pytest.raises(ValueError, match="cut off"):
+        attribution.run_attribution(sentences(100), 0, 99, 100_000)
+    assert len(calls) == 4 and calls[-1] < 20   # one part per level, failing on the first part of each
+
+
+@pytest.mark.parametrize("error", [
+    http_error(openai.PermissionDeniedError, 403),
+    type("PermissionDeniedError", (llm.RecordedError,), {})("key limit"),
+    RuntimeError("backend down"),
+], ids=["http-403", "http-403-replayed", "other"])
+def test_other_errors_are_not_split(monkeypatch, error):
+    calls = stub(monkeypatch, error)
+    with pytest.raises(type(error)):
+        attribution.run_attribution(sentences(8), 0, 7, 8000)
+    assert calls == [8]
+
+
+def test_the_split_leaves_segments_on_both_sides():
+    # Only the last segment ends a sentence: splitting there would send the same range again.
+    segments = [{"id": i, "text": t, "start": 0, "end": 0} for i, t in enumerate(["a", "b", "c", "d."])]
+    assert attribution.find_split(segments, 0, 3) < 3
+    # No sentence end at all, in a range of two segments: the fallback, the middle, is the last one.
+    segments = [{"id": i, "text": t, "start": 0, "end": 0} for i, t in enumerate(["a", "b"])]
+    assert attribution.find_split(segments, 0, 1) == 0

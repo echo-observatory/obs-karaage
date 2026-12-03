@@ -118,7 +118,11 @@ def build_prompt(formatted_segments: str) -> str:
 
 
 def find_split(segments: list, start: int, end: int) -> int:
-    """Return a segment ID near the middle of [start, end] that ends a sentence."""
+    """Return a segment ID near the middle of [start, end] that ends a sentence.
+
+    The ID is never `end`, so that both halves, [start, mid] and [mid + 1, end], hold
+    segments: splitting at `end` would send the same range again, endlessly.
+    """
     ids = [seg["id"] for seg in segments if start <= seg["id"] <= end]
     mid_pos = len(ids) // 2
     sentence_enders = ('.', '!', '?', '."', '!"', '?"')
@@ -127,12 +131,12 @@ def find_split(segments: list, start: int, end: int) -> int:
     for offset in range(0, search_radius + 1):
         for delta in ([0] if offset == 0 else [offset, -offset]):
             idx = mid_pos + delta
-            if 0 <= idx < len(ids):
+            if 0 <= idx < len(ids) - 1:
                 candidate = ids[idx]
                 text = segments[candidate]["text"].strip()
                 if any(text.endswith(e) for e in sentence_enders):
                     return candidate
-    return ids[mid_pos]  # fallback: exact middle regardless of punctuation
+    return ids[min(mid_pos, len(ids) - 2)]  # fallback: the middle regardless of punctuation, never `end`
 
 
 def merge_results(left: AttributionResult, right: AttributionResult) -> AttributionResult:
@@ -152,7 +156,28 @@ def merge_results(left: AttributionResult, right: AttributionResult) -> Attribut
     return AttributionResult(actors=list(by_name.values()))
 
 
-def run_attribution(segments: list, start: int, end: int, max_context_tokens: int) -> AttributionResult:
+def split_may_help(error: Exception) -> bool:
+    """Whether attributing a smaller part of the text may avoid `error`: an answer that is
+    cut off, empty or not valid JSON, or a request the backend refuses as invalid (HTTP 400),
+    such as a prompt longer than the context. Other errors (403, 429, connection) are not
+    about the size of the request."""
+    return llm.answer_of(error) is not None or llm.is_bad_request(error)
+
+
+# How many times a part of the text is split again after an unusable answer, at most:
+# a model that fails at every size, such as one caught in a loop, then costs at most
+# 15 calls, instead of about two per segment. Halving once was enough in the evals (#48).
+MAX_SPLIT_DEPTH = 3
+
+
+def run_attribution(segments: list, start: int, end: int, max_context_tokens: int,
+                    splits: list | None = None, depth: int = 0) -> AttributionResult:
+    """Attribute segments [start, end], splitting them in two when the prompt is estimated
+    not to fit the context, or when the answer can't be used (`split_may_help`), up to
+    MAX_SPLIT_DEPTH times. Splits made after an unusable answer are added to `splits`,
+    for the report; `depth` counts them on the way to this part."""
+    if splits is None:
+        splits = []
     formatted = format_segments_range(segments, start, end)
     prompt = build_prompt(formatted)
     estimated = estimate_tokens(SYSTEM_PROMPT_ATTRIBUTION + prompt) + RESERVED_TOKENS_ATTRIBUTION
@@ -160,13 +185,16 @@ def run_attribution(segments: list, start: int, end: int, max_context_tokens: in
     if verbose:
         print(f"  Segments [{start}–{end}]: ~{estimated:,} tokens estimated", end="")
 
+    def attribute_halves(mid, depth):
+        left = run_attribution(segments, start, mid, max_context_tokens, splits, depth)
+        right = run_attribution(segments, mid + 1, end, max_context_tokens, splits, depth)
+        return merge_results(left, right)
+
     if estimated > max_context_tokens and end > start + 1:
         mid = find_split(segments, start, end)
         if verbose:
             print(f"  → splitting at segment {mid}")
-        left = run_attribution(segments, start, mid, max_context_tokens)
-        right = run_attribution(segments, mid + 1, end, max_context_tokens)
-        return merge_results(left, right)
+        return attribute_halves(mid, depth)
 
     if verbose:
         print("  → calling LLM", end="")
@@ -175,9 +203,20 @@ def run_attribution(segments: list, start: int, end: int, max_context_tokens: in
     # repetition loop keeps generating until the request times out.
     max_tokens = max(RESERVED_TOKENS_ATTRIBUTION,
                      max_context_tokens - estimate_tokens(SYSTEM_PROMPT_ATTRIBUTION + prompt))
-    return normalize_answer(llm.complete_json(SYSTEM_PROMPT_ATTRIBUTION, prompt, ATTRIBUTION_SCHEMA,
-                                              name="AttributionResult", strict=False, max_tokens=max_tokens,
-                                              parse=AttributionResult.model_validate_json))
+    try:
+        answer = llm.complete_json(SYSTEM_PROMPT_ATTRIBUTION, prompt, ATTRIBUTION_SCHEMA,
+                                   name="AttributionResult", strict=False, max_tokens=max_tokens,
+                                   parse=AttributionResult.model_validate_json)
+    except Exception as e:
+        # The answer grows with the text: half the text gives an answer about half as long (#48).
+        if end <= start or depth >= MAX_SPLIT_DEPTH or not split_may_help(e):
+            raise
+        mid = find_split(segments, start, end)
+        message = f"{type(e).__name__}: {e}".splitlines()[0]
+        print(f"  ⚠️  Attribution of segments [{start}–{end}] failed ({message}); splitting at segment {mid}.")
+        splits.append({"start": start, "end": end, "mid": mid, "error": message})
+        return attribute_halves(mid, depth + 1)
+    return normalize_answer(answer)
 
 
 def normalize_answer(result: AttributionResult) -> AttributionResult:
@@ -491,9 +530,10 @@ def resolve_actor_ranges(
     return AttributionResult(actors=new_actors)
 
 
-def extract_actor_attribution(segments: list, max_context_tokens: int) -> AttributionResult:
+def extract_actor_attribution(segments: list, max_context_tokens: int,
+                              splits: list | None = None) -> AttributionResult:
     seg_ids = [seg["id"] for seg in segments]
-    result = run_attribution(segments, seg_ids[0], seg_ids[-1], max_context_tokens)
+    result = run_attribution(segments, seg_ids[0], seg_ids[-1], max_context_tokens, splits)
     return resolve_actor_ranges(result, segments)
 
 
@@ -506,7 +546,8 @@ def step_2_attribute_actors(
         print("\nAttributionResult schema:\n")
         print(AttributionResult.model_json_schema())
 
-    attribution = extract_actor_attribution(segments, max_context_tokens)
+    splits = []   # made after an unusable answer, shown in the report
+    attribution = extract_actor_attribution(segments, max_context_tokens, splits)
 
     n = len(attribution.actors)
     if verbose:
@@ -515,7 +556,7 @@ def step_2_attribute_actors(
     else:
         print(f"Attribution -> {n} actor{'s' if n != 1 else ''} identified.")
 
-    html_content = attribution_monitoring_html(attribution, segments, model)
+    html_content = attribution_monitoring_html(attribution, segments, model, splits)
     return attribution, html_content
 
 
@@ -535,8 +576,12 @@ def attribution_monitoring_html(
     attribution: AttributionResult,
     segments: list,
     model: str,
+    splits=(),
 ) -> str:
-    """Return attribution_content for the monitoring report."""
+    """Return attribution_content for the monitoring report.
+
+    `splits` lists the splits made after an unusable answer (`run_attribution`).
+    """
     method_description = (
         f"The fine-grained segments are sent to an LLM (<strong>{model}</strong>) "
         "that identifies every actor (person, organisation or document) "
@@ -545,7 +590,9 @@ def attribution_monitoring_html(
         "<ul>"
         "<li><b>Context-window splitting.</b> When the total prompt would exceed the token budget, "
         "the segment list is recursively bisected at a sentence boundary; "
-        "the two halves are attributed independently and their results merged by matching actor names.</li>"
+        "the two halves are attributed independently and their results merged by matching actor names. "
+        "The same happens when the answer can't be used (cut off, empty or invalid) "
+        "or the backend refuses the request as invalid.</li>"
         "<li><b>Range resolution (4 stages).</b> "
         "The goal is to ensure each segment is attributed to exactly 1 actor "
         "(by default base_author, the text's own voice) as an acceptable simplification. "
@@ -594,9 +641,19 @@ def attribution_monitoring_html(
         )
     legend_html = "\n".join(legend_items)
 
+    splits_html = ""
+    if splits:
+        items = "".join(
+            f"<li>Segments {s['start']}–{s['end']}, split at segment {s['mid']}: "
+            f"<code>{html_lib.escape(s['error'])}</code></li>"
+            for s in splits
+        )
+        splits_html = (f"\n<p><mark><strong>Split after an unusable answer:</strong></mark></p>"
+                       f"\n<ul>{items}</ul>\n")
+
     attribution_content = f"""
 <article><h3>Method</h3>{method_description}</article>
-
+{splits_html}
 <h3>Actors</h3>
 <ul>
 {legend_html}

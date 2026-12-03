@@ -10,7 +10,7 @@ Karaage takes one English text and returns the statements made in it, each with 
 It runs seven steps, one module each:
 
 1. **Segmentation** (`segmentation.py`): splits the text into clause-level segments with spaCy and benepar. Lossless: the segments joined give back the text.
-2. **Attribution** (`attribution.py`): an LLM assigns ranges of segments to the actors quoted or cited in the text, then overlapping ranges are resolved.
+2. **Attribution** (`attribution.py`): an LLM assigns ranges of segments to the actors quoted or cited in the text, then overlapping ranges are resolved. A text whose prompt doesn't fit the context, or whose answer can't be used, is split in two at a sentence end, and each half is attributed (section 4.3).
 3. **Excerpts** (`excerpts.py`): groups consecutive segments into short excerpts, each dominated by one actor where possible.
 4. **Extraction** (`extraction.py`): an LLM states the main point of the text, then extracts up to four statements per actor and excerpt.
 5. **Rephrasing** (`rephrasing.py`): an LLM rewrites each statement so that it stands alone, plus a one-sentence version.
@@ -196,6 +196,10 @@ All LLM calls go through one client (`karaage.llm`), activated by `setup()`. It:
 Two problems in the pre-1.1.0 code that this resolves:
 - **Inconsistent reasoning switch-off.** Attribution prepends `/no_think`, which the current LM Studio build ignores (section 4.2); rephrasing, paraphrasing and validation pre-fill an empty `<think>` block; extraction (main point and excerpts) does neither. So on this build, attribution and extraction ran with reasoning on. Main-point output is capped at 250 tokens, so reasoning output would exhaust it. This may explain the truncated main points.
 - **Token budgets that ignore the profile.** Budget constants assume an 8,000-token context; rephrasing even asks for up to 8,000 output tokens. Budgets that depend on the context size must derive from the profile's `context_tokens`.
+
+Attribution's answer grows with the text, so a long text can have an answer that the token limit cuts off. When the answer is cut off, empty or not valid JSON, or when the backend refuses the request as invalid (HTTP 400, e.g. a prompt longer than the context), attribution splits the segments in two at a sentence end and attributes each half, as it does when the prompt is estimated not to fit (#48). A part that still fails after three such splits, or a single segment, fails the step: a model that fails at every size, such as one caught in a loop, would otherwise cost about two calls per segment. Other errors (403, 429, connection) are raised as they are: a smaller request would not help.
+- *Reason:* in the evals, 7 documents failed as a whole on an attribution answer cut off by the token limit: long answers with many actors and ranges, not loops.
+- A split is printed and shown in the report's attribution section, not in the output: warnings are about the input (section 6.3).
 
 ## 5. Input
 
