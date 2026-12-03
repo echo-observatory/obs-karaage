@@ -62,7 +62,10 @@
   },
   {
    "canonical_name": "US Constitution",
-   "aliases": [],
+   "aliases": [
+    "copyright clause of the US Constitution",
+    "original text"
+   ],
    "kind": null,
    "spans": [
     [
@@ -116,19 +119,21 @@
    "id": "3-s3",
    "actor": "US Constitution",
    "actor_aliases": [
-    "US Constitution"
+    "US Constitution",
+    "copyright clause of the US Constitution",
+    "original text"
    ],
-   "text": "The original text of the US Constitution's copyright clause mandates that laws must promote the progress of science and useful arts by securing exclusive rights to authors and inventors for limited times, rather than granting absolute monopolies that stifle innovation.",
-   "text_short": "The US Constitution's copyright clause aims to promote progress by limiting exclusive rights.",
+   "text": "The original text of the US Constitution's copyright clause mandates that laws must promote the progress of science and useful arts by securing exclusive rights to authors and inventors for limited times, rather than granting absolute monopolies.",
+   "text_short": "The US Constitution requires copyright laws to promote progress by limiting exclusive rights.",
    "char_start": 1458,
    "char_end": 1876,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.5,
+    "rouge2_precision": 0.5405,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -137,16 +142,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The original text of the US Constitution's copyright clause reads: 'To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;' which establishes that copyright laws are intended to advance public knowledge rather than merely protect private interests.",
-   "text_short": "The original US Constitution copyright clause prioritizes public progress over private rights.",
+   "text": "The original text of the US Constitution's copyright clause reads: 'To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;' which establishes that copyright protection is intended to advance public knowledge rather than solely protect private interests.",
+   "text_short": "The US Constitution's copyright clause aims to promote public progress through limited exclusive rights.",
    "char_start": 1458,
    "char_end": 1876,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
     "rouge2_precision": 0.6111,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   }

@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 9098,
  "text_sha256": "b37e2319c3c8a77b8450ab2290ba1d5eb1e17dc7d338ce9bfb0e58199da56c56",
- "main_point": "GitHub removed the open-source video downloader youtube-dl following a DMCA notice from the RIAA, a move criticized by digital rights advocates as an overreaction that ignores the tool's legitimate uses for public domain content and fair use, prompting users to bypass the ban by hosting the code elsewhere.",
+ "main_point": "GitHub removed the open-source video downloader youtube-dl following a DMCA notice from the RIAA, sparking criticism that the takedown was unjustified because the tool has legitimate uses for public domain and licensed content, while the RIAA's claim of copyright infringement relies on a single test case and ignores that web browsers can also download content.",
  "main_point_method": "single",
  "actors": [
   {
@@ -28,10 +28,6 @@
      427
     ],
     [
-     5189,
-     5310
-    ],
-    [
      5677,
      5744
     ]
@@ -43,7 +39,6 @@
     "the script",
     "the software",
     "the source code",
-    "the binary files",
     "the project"
    ],
    "kind": null,
@@ -57,28 +52,32 @@
      3018
     ],
     [
-     3525,
-     3554
-    ],
-    [
-     3779,
-     3863
+     3139,
+     3370
     ],
     [
      5025,
      5160
     ],
     [
+     5345,
+     5415
+    ],
+    [
      6117,
      6200
     ],
     [
-     7318,
+     7275,
      7409
     ],
     [
      7580,
      7643
+    ],
+    [
+     8877,
+     8948
     ]
    ]
   },
@@ -86,8 +85,9 @@
    "canonical_name": "Recording Industry Association of America",
    "aliases": [
     "RIAA",
-    "the RIAA",
-    "our member companies"
+    "our member companies",
+    "copyright holder",
+    "the RIAA"
    ],
    "kind": "organisation",
    "spans": [
@@ -105,11 +105,11 @@
     ],
     [
      1981,
-     2061
+     2090
     ],
     [
-     5650,
-     5677
+     3779,
+     3863
     ],
     [
      8948,
@@ -132,11 +132,14 @@
    "canonical_name": "Creative Commons",
    "aliases": [
     "Creative Commons Attribution license",
-    "Creative Commons Attribution (CC BY) license",
-    "Creative Commons"
+    "Creative Commons Attribution (CC BY) license"
    ],
    "kind": "organisation",
    "spans": [
+    [
+     2289,
+     2516
+    ],
     [
      2824,
      2936
@@ -174,8 +177,12 @@
      1981
     ],
     [
-     2289,
-     2357
+     2093,
+     2157
+    ],
+    [
+     2274,
+     2289
     ],
     [
      7526,
@@ -198,29 +205,6 @@
    ]
   },
   {
-   "canonical_name": "users",
-   "aliases": [
-    "thousands of people",
-    "users",
-    "everyone",
-    "Some people",
-    "multiple users",
-    "multiple GitHub users",
-    "One user"
-   ],
-   "kind": "person",
-   "spans": [
-    [
-     4672,
-     4795
-    ],
-    [
-     5509,
-     5650
-    ]
-   ]
-  },
-  {
    "canonical_name": "Wikinews",
    "aliases": [],
    "kind": "organisation",
@@ -235,48 +219,17 @@
    "canonical_name": "Sergey M.",
    "aliases": [
     "Sergey",
-    "one of the maintainers of youtube-dl script",
-    "he"
+    "one of the maintainers of youtube-dl script"
    ],
    "kind": "person",
    "spans": [
     [
-     6280,
-     6384
+     5937,
+     6117
     ],
     [
-     6503,
-     6622
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Electronic Frontier Foundation",
-   "aliases": [
-    "EFF"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     6626,
-     6637
-    ],
-    [
-     8674,
-     8768
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Richard Stallman",
-   "aliases": [
-    "the founder of the Free Software Foundation"
-   ],
-   "kind": "person",
-   "spans": [
-    [
-     5744,
-     5913
+     6384,
+     6626
     ]
    ]
   },
@@ -294,171 +247,137 @@
    ]
   },
   {
+   "canonical_name": "Electronic Frontier Foundation",
+   "aliases": [
+    "EFF"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     6626,
+     6637
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Richard Stallman",
+   "aliases": [
+    "the founder of the Free Software Foundation"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     5744,
+     5913
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Streisand effect",
+   "aliases": [
+    "Streisand effect"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     4795,
+     4895
+    ]
+   ]
+  },
+  {
    "canonical_name": "Internet Relay Chat",
    "aliases": [
-    "IRC channel"
+    "Internet Relay Chat"
    ],
    "kind": "organisation",
    "spans": [
     [
      4025,
      4107
-    ],
-    [
-     6056,
-     6103
     ]
    ]
   },
   {
-   "canonical_name": "DMCA",
+   "canonical_name": "GitHub users",
    "aliases": [
-    "Digital Millennium Copyright Act (DMCA)",
-    "the DMCA notice",
-    "the DMCA repository",
-    "the DMCA"
+    "multiple GitHub users"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     5249,
+     5310
+    ]
+   ]
+  },
+  {
+   "canonical_name": "one user",
+   "aliases": [
+    "One user"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     5310,
+     5345
+    ]
+   ]
+  },
+  {
+   "canonical_name": "users",
+   "aliases": [
+    "users",
+    "Multiple users",
+    "thousands of people around the world",
+    "Multiple Creative Commons-licensed and public domain videos",
+    "Some people"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     4672,
+     4795
+    ]
+   ]
+  },
+  {
+   "canonical_name": "a web-browser",
+   "aliases": [
+    "Web browsers",
+    "a web-browser"
    ],
    "kind": null,
    "spans": [
     [
-     763,
-     790
-    ],
-    [
-     8231,
-     8341
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Fair use",
-   "aliases": [
-    "fair use"
-   ],
-   "kind": null,
-   "spans": [
-    [
-     3139,
-     3201
-    ]
-   ]
-  },
-  {
-   "canonical_name": "public domain",
-   "aliases": [
-    "public domain"
-   ],
-   "kind": null,
-   "spans": [
-    [
-     606,
-     665
-    ],
-    [
-     2631,
-     2703
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Creative Commons Attribution license",
-   "aliases": [
-    "Creative Commons Attribution (CC BY) license"
-   ],
-   "kind": null,
-   "spans": [
-    [
-     2357,
-     2516
-    ]
-   ]
-  },
-  {
-   "canonical_name": "JavaScript",
-   "aliases": [
-    "JavaScript"
-   ],
-   "kind": null,
-   "spans": [
-    [
-     3201,
-     3254
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Microsoft",
-   "aliases": [
-    "Microsoft's GitHub"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     4466,
-     4520
-    ]
-   ]
-  },
-  {
-   "canonical_name": "GitHub account",
-   "aliases": [
-    "a GitHub account"
-   ],
-   "kind": null,
-   "spans": [
-    [
-     4520,
-     4590
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Raspberry Pi",
-   "aliases": [
-    "Raspberry Pi"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     7892,
-     8181
-    ]
-   ]
-  },
-  {
-   "canonical_name": "copyrighted material",
-   "aliases": [
-    "copyrighted material",
-    "copyrighted songs",
-    "copyrighted photos",
-    "copyrighted videos"
-   ],
-   "kind": null,
-   "spans": [
-    [
-     1444,
-     1505
-    ],
-    [
-     2093,
-     2200
-    ],
-    [
-     3643,
+     3525,
      3698
     ]
    ]
   },
   {
-   "canonical_name": "author",
+   "canonical_name": "the world wide web",
    "aliases": [
-    "the author"
+    "the world wide web"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     3706,
+     3732
+    ]
+   ]
+  },
+  {
+   "canonical_name": "the device",
+   "aliases": [
+    "the device"
    ],
    "kind": "person",
    "spans": [
     [
-     2516,
-     2631
+     3432,
+     3525
     ]
    ]
   },
@@ -486,6 +405,108 @@
     [
      8389,
      8465
+    ],
+    [
+     8674,
+     8808
+    ]
+   ]
+  },
+  {
+   "canonical_name": "they",
+   "aliases": [],
+   "kind": "person",
+   "spans": [
+    [
+     8289,
+     8389
+    ]
+   ]
+  },
+  {
+   "canonical_name": "we",
+   "aliases": [],
+   "kind": "person",
+   "spans": [
+    [
+     7892,
+     8181
+    ]
+   ]
+  },
+  {
+   "canonical_name": "everyone",
+   "aliases": [],
+   "kind": "person",
+   "spans": [
+    [
+     2516,
+     2631
+    ]
+   ]
+  },
+  {
+   "canonical_name": "my maintainership",
+   "aliases": [
+    "my maintainership"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     6959,
+     7089
+    ]
+   ]
+  },
+  {
+   "canonical_name": "I don't know",
+   "aliases": [
+    "I don't know"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     7089,
+     7116
+    ]
+   ]
+  },
+  {
+   "canonical_name": "I'm not up to date",
+   "aliases": [
+    "I'm not up to date"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     7409,
+     7481
+    ]
+   ]
+  },
+  {
+   "canonical_name": "I'm not sure",
+   "aliases": [
+    "I'm not sure"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     8465,
+     8487
+    ]
+   ]
+  },
+  {
+   "canonical_name": "I could",
+   "aliases": [
+    "I could"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     6280,
+     6369
     ]
    ]
   }
@@ -497,16 +518,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Recording Industry Association of America sent a Digital Millennium Copyright Act notice to the code hosting platform GitHub, requesting the removal of the open-source video downloader youtube-dl. This legal action was based on the claim that the software's source code explicitly contained instructions for bypassing the technological protections used by authorized streaming services to distribute music without permission, even though the tool is also capable of downloading public domain and freely licensed content.",
-   "text_short": "The RIAA demanded GitHub remove the open-source video downloader by citing alleged code designed to bypass streaming protections.",
+   "text": "The code hosting platform GitHub removed access to the open-source video downloader youtube-dl after receiving a Digital Millennium Copyright Act (DMCA) takedown notice from the Recording Industry Association of America (RIAA). This action effectively blocked a free, public domain tool that is capable of downloading content from various websites, including those licensed under Creative Commons or in the public domain, even though the RIAA's legal claim relies on a single test case involving copyrighted material rather than evidence of actual infringement or harm to the tool's legitimate users.",
+   "text_short": "GitHub blocked the public domain video downloader youtube-dl based on a DMCA notice from the RIAA that critics argue relies on a single test case while ignoring the tool's legitimate uses for licensed and public domain content.",
    "char_start": 327,
-   "char_end": 1222,
-   "valid": true,
-   "rejection_reason": null,
+   "char_end": 790,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1447,
+    "rouge2_precision": 0.1316,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
@@ -519,14 +540,14 @@
     "YouTube community",
     "YouTube Movies"
    ],
-   "text": "The Recording Industry Association of America relied on a specific unit test within the software's code, which included a link to a copyrighted song, to argue that the open-source video downloader was intentionally designed to circumvent digital rights management systems. This evidence was used to justify a takedown request against the project, despite the fact that the software includes numerous other tests verifying its ability to download legally available, public domain, and Creative Commons licensed material.",
-   "text_short": "The RIAA used a single unit test downloading copyrighted music to claim the tool was designed to bypass digital protections.",
-   "char_start": 1222,
-   "char_end": 1721,
+   "text": "The Recording Industry Association of America (RIAA) alleged that the open-source script youtube-dl was specifically designed and marketed with the sole purpose of circumventing technological protection measures used by authorized streaming services like YouTube, thereby enabling the unauthorized reproduction and distribution of music videos owned by its member companies without any permission or compensation.",
+   "text_short": "The RIAA alleged that the youtube-dl script was designed to circumvent technological protection measures on streaming services to distribute copyrighted music without authorization.",
+   "char_start": 790,
+   "char_end": 1064,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0526,
+    "rouge2_precision": 0.2182,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
@@ -534,218 +555,205 @@
   },
   {
    "id": "29-s3",
-   "actor": "Recording Industry Association of America",
+   "actor": "base_author",
    "actor_aliases": [
-    "Recording Industry Association of America",
-    "RIAA",
-    "the RIAA",
-    "our member companies"
+    "base_author"
    ],
-   "text": "The Recording Industry Association of America filed a formal complaint alleging that the open-source video downloader violated Section 1201 of the U.S. Copyright Act, which prohibits circumventing technological measures that control access to protected works. The association argued that the software's existence itself constituted a violation of this federal law, regardless of whether any specific user had actually infringed on copyright or caused measurable harm.",
-   "text_short": "The RIAA alleged the video downloader violated U.S. law by circumventing technological measures that control access to protected works.",
-   "char_start": 1721,
-   "char_end": 2061,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The code hosting platform GitHub removed access to the open-source video downloader youtube-dl following a Digital Millennium Copyright Act (DMCA) takedown notice from the Recording Industry Association of America (RIAA). This decision sparked criticism because the tool is a free, public domain software with legitimate uses for downloading public domain and licensed content, yet the RIAA's claim of copyright infringement relied on a single test case found within the software's source code that tested functionality on copyrighted songs.",
+   "text_short": "GitHub removed the public domain video downloader youtube-dl after a DMCA notice from the RIAA, a move criticized for ignoring the tool's legitimate uses for licensed and public domain content while relying on a single test case for infringement.",
+   "char_start": 1064,
+   "char_end": 1523,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1053,
+    "rouge2_precision": 0.0494,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "29-s4",
+   "actor": "YouTube",
+   "actor_aliases": [
+    "YouTube",
+    "authorized streaming services",
+    "YouTube community",
+    "YouTube Movies"
+   ],
+   "text": "The Recording Industry Association of America (RIAA) argued that comments embedded within the source code of the open-source video downloader youtube-dl clearly demonstrated that the software was designed and marketed specifically for the purpose of circumventing technological measures used by authorized streaming services such as YouTube, which formed the basis of their legal claim against the platform hosting the tool.",
+   "text_short": "According to the RIAA, the youtube-dl source code contains comments that show the tool was built to bypass technological protections on streaming platforms such as YouTube.",
+   "char_start": 1523,
+   "char_end": 1725,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1803,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "29-s5",
    "actor": "Recording Industry Association of America",
    "actor_aliases": [
     "Recording Industry Association of America",
     "RIAA",
-    "the RIAA",
-    "our member companies"
+    "our member companies",
+    "copyright holder",
+    "the RIAA"
    ],
-   "text": "Following the initial complaint, the Recording Industry Association of America provided a list of alternative versions of the software hosted on the same platform and demanded that the code hosting service make all of them inaccessible. This broad request sought to eliminate the entire ecosystem of the open-source project, effectively banning the tool for all users rather than targeting only the specific instance that triggered the legal notice.",
-   "text_short": "The RIAA requested that the code hosting service make all alternative versions of the software inaccessible.",
-   "char_start": 1721,
-   "char_end": 2061,
+   "text": "The Recording Industry Association of America asserts that the open-source tool youtube-dl violates U.S. federal law by circumventing technological measures designed to control access to copyrighted works, arguing that the software's source code explicitly demonstrates an intent to bypass these protections on platforms like YouTube.",
+   "text_short": "According to the RIAA, the tool youtube-dl bypasses copyright safeguards in an unlawful manner.",
+   "char_start": 1725,
+   "char_end": 2090,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0,
-    "paraphrased": false,
+    "rouge2_precision": 0.0714,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "29-s5",
-   "actor": "Creative Commons Attribution license",
-   "actor_aliases": [
-    "Creative Commons Attribution license",
-    "Creative Commons Attribution (CC BY) license"
-   ],
-   "text": "When copyright holders voluntarily release their work under a Creative Commons Attribution license, they explicitly grant the public the right to freely own, share, and modify that content, provided users properly attribute the original author. This legal framework ensures that legitimate uses of such material remain protected even when platforms attempt to restrict access through copyright enforcement measures.",
-   "text_short": "Voluntary Creative Commons licenses grant public rights to share and modify content, countering claims that such tools facilitate copyright infringement.",
-   "char_start": 2289,
-   "char_end": 2516,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.1404,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
    "id": "29-s6",
-   "actor": "base_author",
+   "actor": "Recording Industry Association of America",
    "actor_aliases": [
-    "base_author"
+    "Recording Industry Association of America",
+    "RIAA",
+    "our member companies",
+    "copyright holder",
+    "the RIAA"
    ],
-   "text": "The open-source video downloader supports legitimate activities like gathering evidence and exercising fair use, while standard web browsers already possess the inherent ability to download copyrighted content through screenshots and screen recording, demonstrating that technological barriers to access are often weak or non-existent.",
-   "text_short": "The tool facilitates legitimate uses and evidence gathering, while standard browsers can already download content, proving technological barriers are weak.",
-   "char_start": 3105,
-   "char_end": 4466,
+   "text": "The Recording Industry Association of America demands that the platform GitHub disable not only the original youtube-dl repository but also numerous derivative versions, arguing that these forks collectively constitute a violation of copyright protection laws and must be rendered inaccessible to prevent unauthorized distribution of music and video recordings.",
+   "text_short": "GitHub must stop all copies of youtube-dl, according to the RIAA.",
+   "char_start": 1725,
+   "char_end": 2090,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1136,
-    "paraphrased": false,
+    "rouge2_precision": 0.1818,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "29-s7",
-   "actor": "base_author",
+   "actor": "Creative Commons",
    "actor_aliases": [
-    "base_author"
+    "Creative Commons",
+    "Creative Commons Attribution license",
+    "Creative Commons Attribution (CC BY) license"
    ],
-   "text": "The removal of the open-source video downloader by the platform hosting it triggered a 'Streisand effect,' where the attempt to censor the software caused users to bypass the ban by hosting the code on decentralized self-hosted servers, anonymous Tor sites, and via the torrent protocol, thereby increasing the software's availability.",
-   "text_short": "Removing the tool triggered a 'Streisand effect,' causing users to bypass the ban by hosting the code on decentralized servers and via torrents.",
-   "char_start": 4466,
-   "char_end": 5025,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The organization behind the Creative Commons licensing framework highlights that the video-sharing platform YouTube hosts a significant volume of content licensed under Creative Commons Attribution, which legally permits anyone to freely own, share, and modify these works provided they properly credit the original authors, thereby establishing a legitimate use case for downloading such material.",
+   "text_short": "Creative Commons emphasizes YouTube hosts legally shareable content.",
+   "char_start": 2090,
+   "char_end": 2516,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2692,
+    "rouge2_precision": 0.1429,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "uncertain",
     "actor_correct": "yes"
    }
   },
   {
    "id": "29-s8",
-   "actor": "base_author",
+   "actor": "youtube-dl",
    "actor_aliases": [
-    "base_author"
+    "youtube-dl",
+    "the script",
+    "the software",
+    "the source code",
+    "the project"
    ],
-   "text": "Following the takedown notice, users of the platform vandalized the repository by merging the software's source code directly into the official complaint folder, a workaround that allows anyone with the specific commit ID to access the code despite the ban.",
-   "text_short": "Users vandalized the repository by merging the code into the DMCA folder, allowing access if users know the commit ID.",
-   "char_start": 5249,
-   "char_end": 5509,
+   "text": "The open-source video downloader youtube-dl functions similarly to a standard web browser by automatically handling the technical process of downloading media, enabling users to access content for purposes such as fair use, evidence gathering, and downloading from various sources including citizen journalism platforms and public domain archives.",
+   "text_short": "youtube-dl functions as a browser for downloading material under fair use.",
+   "char_start": 3139,
+   "char_end": 3370,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1053,
-    "paraphrased": false,
+    "rouge2_precision": 0.2727,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "29-s9",
-   "actor": "Richard Stallman",
+   "actor": "base_author",
    "actor_aliases": [
-    "Richard Stallman",
-    "the founder of the Free Software Foundation"
+    "base_author"
    ],
-   "text": "Richard Stallman, the founder of the Free Software Foundation, has long maintained that Digital Rights Management systems are fundamentally flawed and harmful to the public interest, a stance that informs his strong opposition to the current legal framework.",
-   "text_short": "Richard Stallman believes that Digital Rights Management systems cause serious harm.",
-   "char_start": 5744,
-   "char_end": 6013,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "Since standard web browsers and simple recording methods already allow users to capture and save copyrighted material, the argument that specific download tools are necessary for illegal access is fundamentally flawed. The reality is that no technological measure effectively prevents the recording of online content, rendering claims about the need to remove such tools as unjustified.",
+   "text_short": "Technological measures cannot prevent content recording, invalidating claims that download tools enable infringement.",
+   "char_start": 3370,
+   "char_end": 4672,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.3,
-    "paraphrased": true,
-    "in_text": "no",
+    "rouge2_precision": 0.0364,
+    "paraphrased": false,
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "29-s10",
-   "actor": "Sergey M.",
-   "actor_aliases": [
-    "Sergey M.",
-    "Sergey",
-    "one of the maintainers of youtube-dl script",
-    "he"
-   ],
-   "text": "The project maintainers could restore the open-source video downloader's code on GitHub by the weekend, yet they view the conditions required to do so as an unacceptable compromise that fails to address the root cause of the conflict.",
-   "text_short": "Project maintainers could restore the code but view the required conditions as unacceptable.",
-   "char_start": 6280,
-   "char_end": 6622,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.0,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "29-s11",
-   "actor": "Sergey M.",
-   "actor_aliases": [
-    "Sergey M.",
-    "Sergey",
-    "one of the maintainers of youtube-dl script",
-    "he"
-   ],
-   "text": "The project team cannot guarantee they will fully comply with the copyright holder's demands, noting that the pressure to surrender the software's functionality creates a difficult situation where legal safety might come at the cost of the tool's utility.",
-   "text_short": "The project team cannot guarantee full compliance with the copyright holder's demands.",
-   "char_start": 6280,
-   "char_end": 6622,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0244,
-    "paraphrased": false,
-    "in_text": "uncertain",
-    "actor_correct": "uncertain"
-   }
-  },
-  {
-   "id": "29-s12",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Digital rights advocates have not yet issued a formal public statement regarding the removal of the tool, while independent journalists have reached out to former project leaders to document the community's reaction to the takedown notice.",
-   "text_short": "Digital rights advocates have not yet issued a formal public statement regarding the removal.",
-   "char_start": 6622,
-   "char_end": 6898,
+   "text": "When the code repository for the video downloader was locked, the community responded by merging the source code into the official complaint record, allowing public access to the software despite the takedown order. This reaction highlights a strong public belief that the tool's removal was an overreach that threatened legitimate uses of open-source software.",
+   "text_short": "Community vandalism of the takedown repository demonstrates public resistance to the tool's removal.",
+   "char_start": 5160,
+   "char_end": 5677,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0769,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "29-s11",
+   "actor": "Richard Stallman",
+   "actor_aliases": [
+    "Richard Stallman",
+    "the founder of the Free Software Foundation"
+   ],
+   "text": "The decision to remove the open-source video downloader from the central code hosting platform is a counterproductive action that harms the software community more than it protects copyright. By forcing the deletion of a tool with lawful applications, the rights holder undermines the decentralized nature of software development and fails to address the actual legal issues at hand.",
+   "text_short": "Removing the tool from the hosting platform is a counterproductive move that harms the software community.",
+   "char_start": 5677,
+   "char_end": 5913,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1389,
+    "rouge2_precision": 0.1333,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "29-s13",
-   "actor": "base_author",
+   "id": "29-s12",
+   "actor": "Sergey M.",
    "actor_aliases": [
-    "base_author"
+    "Sergey M.",
+    "Sergey",
+    "one of the maintainers of youtube-dl script"
    ],
-   "text": "The removal of the open-source video downloader youtube-dl by GitHub, triggered by a Digital Millennium Copyright Act notice from the Recording Industry Association of America, represents a significant disruption to a tool widely used for accessing public domain content and conducting research. While the tool's functionality for downloading legally available media remains intact, the takedown action has forced the community to host the code on alternative platforms to preserve its utility for users who rely on it for fair use purposes.",
-   "text_short": "GitHub's removal of the open-source video downloader youtube-dl following a copyright notice disrupts access to a tool used for legal research and public domain content.",
-   "char_start": 6898,
-   "char_end": 7116,
+   "text": "The primary developer of the video downloader has chosen to remain silent regarding the takedown notice, citing the need to first negotiate the reinstatement of the software under specific technical conditions. This hesitation reflects a pragmatic approach to preserving the tool's functionality while attempting to mitigate the immediate legal pressure from the rights holder.",
+   "text_short": "The developer remains silent while seeking to reinstate the tool under specific technical conditions.",
+   "char_start": 5913,
+   "char_end": 6117,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
@@ -756,38 +764,59 @@
    }
   },
   {
-   "id": "29-s14",
-   "actor": "you",
+   "id": "29-s13",
+   "actor": "Sergey M.",
    "actor_aliases": [
-    "you"
+    "Sergey M.",
+    "Sergey",
+    "one of the maintainers of youtube-dl script"
    ],
-   "text": "Digital Rights Management technology is actively employed by the video platform to restrict access to its premium movie content, creating a technical barrier that standard web browsers cannot easily overcome. This encryption strategy is specifically designed to protect copyrighted films from unauthorized downloading and redistribution, distinguishing them from standard user-generated videos that remain freely accessible.",
-   "text_short": "The video platform employs Digital Rights Management technology to restrict access to its premium movie content, preventing unauthorized downloading.",
-   "char_start": 7116,
-   "char_end": 7318,
+   "text": "The project maintainers acknowledge that the current situation involves significant legal risks and are uncertain whether they can preserve the maximum number of available features while simultaneously mitigating potential legal issues arising from the takedown notice.",
+   "text_short": "Maintainers face uncertainty in preserving features while mitigating legal risks.",
+   "char_start": 6384,
+   "char_end": 6626,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0,
+    "rouge2_precision": 0.0571,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "no"
    }
   },
   {
-   "id": "29-s15",
-   "actor": "Raspberry Pi",
+   "id": "29-s14",
+   "actor": "base_author",
    "actor_aliases": [
-    "Raspberry Pi"
+    "base_author"
    ],
-   "text": "The open-source video downloader allows users to play high-quality video files on hardware devices, such as the Raspberry Pi, where the official streaming services fail to function properly due to compatibility issues or restrictive licensing. This capability ensures that individuals with limited internet connections or older hardware can still access and view content that would otherwise be inaccessible through standard web interfaces.",
-   "text_short": "The open-source video downloader enables video playback on hardware devices where official streaming services fail to function properly.",
-   "char_start": 7892,
-   "char_end": 8181,
+   "text": "While the Electronic Frontier Foundation has not yet responded to inquiries regarding the takedown, the news outlet also reached out to a former project maintainer to discuss the circumstances surrounding the removal of the software repository.",
+   "text_short": "The EFF has not yet responded to inquiries about the takedown.",
+   "char_start": 6626,
+   "char_end": 6898,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "29-s15",
+   "actor": "you",
+   "actor_aliases": [
+    "you"
+   ],
+   "text": "The platform implements digital rights management protections specifically for its movie content, distinguishing these files from standard video streams that are not covered by such restrictions.",
+   "text_short": "The platform implements DRM protections specifically for its movie content.",
+   "char_start": 7116,
+   "char_end": 7318,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1667,
+    "rouge2_precision": 0.1111,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
@@ -795,21 +824,40 @@
   },
   {
    "id": "29-s16",
+   "actor": "we",
+   "actor_aliases": [
+    "we"
+   ],
+   "text": "The tool enables video playback on specific devices where official services fail, allows users to access high-quality content over poor internet connections, assists disabled users in accessing media, and supports archival and research purposes.",
+   "text_short": "The tool enables playback on devices where official services fail.",
+   "char_start": 7892,
+   "char_end": 8181,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2353,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "29-s17",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The inclusion of copyrighted material within the source code of the video downloader was a direct result of user requests to support specific video formats, a decision that has now become a legal liability for the project. Although these specific test cases can be easily removed without compromising the tool's overall functionality, their presence has triggered legal challenges that threaten the project's existence on major hosting platforms.",
-   "text_short": "The inclusion of copyrighted material in the video downloader's source code was a result of user requests, creating a legal liability that threatens the project's existence.",
+   "text": "The maintainers of the open-source video downloader youtube-dl acknowledge that specific copyrighted test cases were included in the codebase only after users requested support for those particular videos, a situation that arose despite the tool's primary function of accessing public domain and licensed content across thousands of services. These specific test cases can be removed trivially to resolve the legal dispute with the RIAA without compromising the software's ability to download content from other platforms or its utility for archival and research purposes. Consequently, the project could be restored to its original open-source status by excising these isolated examples rather than disabling the entire application.",
+   "text_short": "The youtube-dl maintainers admit copyrighted test cases were user-requested additions that can be easily removed to restore the tool's functionality and resolve the legal dispute.",
    "char_start": 8465,
-   "char_end": 8948,
+   "char_end": 8674,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
     "rouge2_precision": 0.1111,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   }
  ],

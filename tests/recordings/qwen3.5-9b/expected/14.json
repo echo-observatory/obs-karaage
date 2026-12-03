@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 3399,
  "text_sha256": "80d0948645bdd5ee4790369fa0e7cc4945e70fe28a1d4d099a6e589713df3afb",
- "main_point": "Following an FCC investigation into Comcast's file-sharing restrictions, major U.S. ISPs are testing controversial network management strategies that either throttle heavy users or charge them extra fees, sparking debate over whether these measures unfairly ration bandwidth and protect inadequate infrastructure.",
+ "main_point": "Following an FCC investigation into Comcast's file-sharing restrictions, two major U.S. ISPs are testing controversial network management strategies that could throttle heavy users or charge them extra fees, sparking debate over whether these measures are necessary for network stability or merely a way to ration limited infrastructure.",
  "main_point_method": "single",
  "actors": [
   {
@@ -43,8 +43,7 @@
   {
    "canonical_name": "Free Press",
    "aliases": [
-    "an advocacy group",
-    "that pushes for better oversight of cable operators such as Comcast"
+    "an advocacy group that pushes for better oversight of cable operators such as Comcast"
    ],
    "kind": "organisation",
    "spans": [
@@ -141,14 +140,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Following the Federal Communications Commission's investigation into Comcast's file-sharing restrictions, two of the largest Internet service providers in North America announced plans to test controversial network management strategies. These tests involve either throttling the internet speed for their most active customers or implementing metered billing to charge extra fees for higher data usage, measures designed to manage network congestion while avoiding direct price hikes for all consumers.",
-   "text_short": "Two major U.S. ISPs announced tests to throttle heavy users or charge extra fees following an FCC investigation.",
+   "text": "Following the Federal Communications Commission's investigation into Comcast's file-sharing restrictions, two of the largest Internet service providers in North America announced plans to test controversial network management strategies. These tests involve either slowing down web access for their most active customers or charging them additional fees for extra speed, measures that are being debated as either necessary for network stability or merely a way to ration limited infrastructure.",
+   "text_short": "Two major U.S. ISPs announced tests to slow web access or charge fees for heavy users following an FCC investigation.",
    "char_start": 0,
    "char_end": 200,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1111,
+    "rouge2_precision": 0.25,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
@@ -160,14 +159,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Federal Communications Commission's inquiry into whether Comcast restricted customers from sharing files has ignited a significant debate within the U.S. Congress regarding the appropriate level of control Internet service providers should possess over the flow of customer data. This legislative discussion centers on the tension between protecting consumer rights and allowing companies to manage their aging infrastructure effectively.",
-   "text_short": "An FCC investigation into Comcast's file-sharing restrictions sparked a U.S. Congress debate over ISP control of customer data.",
+   "text": "The Federal Communications Commission's investigation into Comcast's specific targeting of customers using the BitTorrent file-sharing system has ignited a debate within the U.S. Congress regarding the appropriate level of control Internet service providers should have over the flow of customer data. This legislative discussion centers on whether ISPs require broad authority to manage network congestion or if such restrictions unfairly infringe upon consumer rights to access legal content and applications.",
+   "text_short": "An FCC investigation into Comcast's file-sharing restrictions has sparked a U.S. Congress debate over ISP control of customer data.",
    "char_start": 412,
    "char_end": 841,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.3,
+    "rouge2_precision": 0.2857,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -178,18 +177,17 @@
    "actor": "Free Press",
    "actor_aliases": [
     "Free Press",
-    "an advocacy group",
-    "that pushes for better oversight of cable operators such as Comcast"
+    "an advocacy group that pushes for better oversight of cable operators such as Comcast"
    ],
-   "text": "Advocacy groups argue that Comcast's specific targeting of customers using the BitTorrent file-sharing system constitutes discrimination against users of legal technology. These organizations contend that the cable company's practices unfairly penalize consumers who are simply accessing content they have the right to view, rather than addressing the underlying issue of network capacity.",
-   "text_short": "Advocacy groups claim Comcast's file-sharing restrictions discriminate against users of legal technology.",
+   "text": "Comcast's network management practices are discriminatory because they specifically target and penalize users of legal technology, such as the BitTorrent system, while failing to address the root cause of network congestion which is actually driven by a small minority of heavy users consuming the majority of bandwidth. This approach unfairly disadvantages the vast majority of consumers who use the internet for standard, legal purposes, effectively punishing them for the behavior of a few high-volume users.",
+   "text_short": "Comcast treats people who use legal technology unfairly.",
    "char_start": 841,
    "char_end": 1199,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1538,
-    "paraphrased": false,
+    "rouge2_precision": 0.1429,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -201,14 +199,14 @@
     "Ben Scott",
     "head of the group"
    ],
-   "text": "Industry leaders suggest that cable companies are frantically devising new strategies to mitigate the negative public perception resulting from the Federal Communications Commission's investigation. Rather than addressing the root causes of network congestion, these providers are attempting to reframe their network management tactics to appear less like discriminatory actions and more like necessary utility-style services.",
-   "text_short": "After regulators began looking closely, wire service providers are rushing to make it seem like they did not break any rules.",
+   "text": "Cable companies are scrambling to reduce the appearance of wrongdoing by rapidly adopting new network management strategies that mimic the controversial practices of Comcast, even though these measures are designed to address a specific problem where a tiny fraction of users consume the majority of available bandwidth. This shift in strategy suggests that the industry is reacting to regulatory pressure by trying to justify throttling or metering services as a necessary utility model, rather than addressing the underlying issue of unbalanced traffic distribution that threatens network stability for all users.",
+   "text_short": "Telecom firms are rushing to make it look like they did not break any rules.",
    "char_start": 841,
    "char_end": 1199,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0179,
+    "rouge2_precision": 0.0899,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -221,16 +219,16 @@
     "Roger Entner",
     "a senior vice president from Nielsen IAG"
    ],
-   "text": "With a small fraction of users consuming the majority of available bandwidth, the current approach to managing internet traffic is effectively a politically correct adaptation of previous discriminatory practices, designed to limit heavy users while sparing occasional peer-to-peer traffic. This strategy assumes that network capacity is insufficient for current usage levels and that prioritizing investment in infrastructure is necessary to prevent service degradation for the general public.",
-   "text_short": "Uneven bandwidth usage justifies managing traffic by limiting heavy users.",
+   "text": "Because a tiny fraction of internet users consumes the majority of available bandwidth, network operators are justified in implementing management strategies that prioritize heavy data usage over equal access for all users. This approach represents a politically acceptable method for rationing limited infrastructure, even if it inadvertently exempts specific peer-to-peer technologies from strict controls.",
+   "text_short": "A minority of users consume most bandwidth, justifying network management as necessary infrastructure rationing.",
    "char_start": 1199,
    "char_end": 1550,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0588,
+    "rouge2_precision": 0.0545,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -242,7 +240,7 @@
     "a Comcast spokesperson"
    ],
    "text": "Comcast will not filter traffic types but still needs to manage the network.",
-   "text_short": "Comcast will manage network traffic without filtering content types.",
+   "text_short": "Comcast will not filter traffic types but still needs to manage the network.",
    "char_start": 1550,
    "char_end": 1810,
    "valid": true,
@@ -260,16 +258,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Time Warner Cable plans to meter and bill clients for faster speeds and larger data amounts, functioning like a traditional public utility. This approach treats internet access as a commodity where consumers pay extra for higher usage, aiming to generate revenue specifically from those who consume excessive amounts rather than raising prices for all customers. The strategy relies on the premise that current infrastructure cannot support unlimited high-speed data for everyone, necessitating a utility-style model to fund necessary network upgrades.",
-   "text_short": "Time Warner Cable proposes billing heavy users to fund network upgrades.",
+   "text": "Time Warner Cable intends to charge customers based on speed and data volume, operating the service like a standard utility. This approach moves the expense of using the network onto users, viewing internet access as a paid service similar to power or mobile phone plans instead of an unlimited public benefit.",
+   "text_short": "Time Warner Cable intends to charge customers based on usage levels and speed tiers, operating in a manner similar to standard public utilities.",
    "char_start": 1810,
    "char_end": 2348,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
-    "paraphrased": false,
-    "in_text": "no",
+    "rouge2_precision": 0.1818,
+    "paraphrased": true,
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -280,14 +278,14 @@
     "Alex Dudley",
     "a Time Warner Cable spokesman"
    ],
-   "text": "Billing customers extra fees for exceeding their data limits is clearly the fairest way to fund the investment required to support that use. This perspective argues that since a small minority of users consumes the bulk of bandwidth, charging them directly for the additional capacity they demand is the most equitable method to finance the infrastructure improvements needed to handle growing internet traffic demands.",
-   "text_short": "To finance network investment, the most equitable method is to charge heavy users.",
+   "text": "Usage-based billing represents the most equitable method for financing the necessary investment to support this usage. This approach charges clients only for the additional data they use past their plan caps. Consequently, the individuals who increase network expenses are the ones who must pay to keep the infrastructure running.",
+   "text_short": "Paying according to how much you use is the most just method for financing the capital needed to back that consumption.",
    "char_start": 2348,
    "char_end": 2752,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1905,
+    "rouge2_precision": 0.0204,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -301,14 +299,14 @@
     "communications director of Public Knowledge",
     "a consumer advocacy group in Washington D.C."
    ],
-   "text": "The proposed network management strategy by Time Warner Cable in Texas, which charges extra fees for exceeding data limits, functions primarily as a rationing scheme rather than a method to relieve network congestion. This approach effectively protects the cable company's inadequate infrastructure by restricting access for high-volume users, a practice that critics argue unfairly limits consumer choice and fails to address the root cause of network bottlenecks.",
-   "text_short": "Critics argue that Time Warner Cable's paid data caps function as a method to restrict usage. This approach safeguards poor network conditions instead of solving traffic jams.",
+   "text": "The proposed strategy by Time Warner Cable to charge extra fees for exceeding data limits functions primarily as a rationing scheme rather than a method to relieve network congestion, effectively protecting an inadequate infrastructure from the cable company while restricting consumer access to high-definition content.",
+   "text_short": "Time Warner Cable uses paid data caps to limit usage, which serves as a way to manage a weak network system.",
    "char_start": 2752,
    "char_end": 3399,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1111,
+    "rouge2_precision": 0.2444,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"

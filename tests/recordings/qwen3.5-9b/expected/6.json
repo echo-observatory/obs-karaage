@@ -54,10 +54,6 @@
    "kind": null,
    "spans": [
     [
-     812,
-     941
-    ],
-    [
      2576,
      2952
     ]
@@ -85,14 +81,14 @@
     "Andrej Preston",
     "Sloncek"
    ],
-   "text": "Andrej Preston, the founder of the now-defunct Suprnova file-sharing site, asserts that it is necessary for the public to learn the full reality of the events that led to his website's shutdown, marking a definitive end to his previous silence regarding the incident. He emphasizes that he must now cease pretending that the legal and operational challenges his site faced were merely temporary or insignificant, as the situation involved serious police raids and legal proceedings that fundamentally altered the landscape for his project and the wider file-sharing community.",
-   "text_short": "Preston demands public transparency regarding the severe legal consequences his file-sharing site faced, ending his previous silence on the matter.",
+   "text": "Following twelve months of public speculation regarding the shutdown of the Suprnova BitTorrent site, the founder asserts that it is now necessary to disclose the full reality of the events and cease any pretense that the incident never occurred. This call for transparency comes after a year of uncertainty for former users and competing sites attempting to fill the void left by the defunct platform.",
+   "text_short": "The Suprnova founder demands an end to public speculation by revealing the true timeline of the site's shutdown.",
    "char_start": 0,
    "char_end": 812,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.044,
+    "rouge2_precision": 0.1094,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -100,18 +96,19 @@
   },
   {
    "id": "6-s2",
-   "actor": "base_author",
+   "actor": "Andrej Preston",
    "actor_aliases": [
-    "base_author"
+    "Andrej Preston",
+    "Sloncek"
    ],
-   "text": "Following police raids on his residence and the seizure of digital equipment, Andrej Preston was summoned to a formal hearing a month later, where he chose to remain completely silent during the interview with law enforcement, a decision that resulted in the case being transferred to a prosecutor for further review. This strategic refusal to answer questions during the initial police interview was a calculated move to avoid self-incrimination while the authorities prepared to escalate the matter to the prosecutorial level, highlighting the intense legal pressure faced by the site's operator.",
-   "text_short": "Preston strategically remained silent during a police hearing a month after raids, leading to the case being transferred to prosecutors.",
-   "char_start": 1061,
-   "char_end": 1588,
+   "text": "The founder of the Suprnova BitTorrent site describes the initial police raid on his servers in November 2004 as the start of a personal nightmare, a traumatic event that occurred without prior warning or communication from law enforcement. This unannounced intrusion by authorities marked the beginning of a legal battle that would eventually force the closure of the popular file-sharing platform.",
+   "text_short": "The Suprnova founder identifies an unannounced police raid on his servers in 2004 as the traumatic origin of his legal troubles.",
+   "char_start": 0,
+   "char_end": 812,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.087,
+    "rouge2_precision": 0.0984,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -119,18 +116,19 @@
   },
   {
    "id": "6-s3",
-   "actor": "base_author",
+   "actor": "Andrej Preston",
    "actor_aliases": [
-    "base_author"
+    "Andrej Preston",
+    "Sloncek"
    ],
-   "text": "Although Andrej Preston initially experienced profound emotional distress upon receiving a notice to collect a letter regarding his legal case, he was ultimately relieved to discover that the criminal charges against him had been completely dropped and that his seized computers and other property had been returned to him. This positive legal outcome, which reversed the grim expectations he had formed, signifies a complete resolution of the legal conflict that had threatened his livelihood and the future of his file-sharing project.",
-   "text_short": "Preston's initial despair over legal notices turned to relief when charges were dropped and his property was returned.",
-   "char_start": 1588,
-   "char_end": 1818,
+   "text": "After seeing his name reported in various Slovenian newspapers in early December, the Suprnova founder made the difficult decision to voluntarily take his website offline. This proactive move to shut down the service was a direct response to the negative media coverage, which he feared would lead to further legal consequences for the BitTorrent site.",
+   "text_short": "The Suprnova founder voluntarily shut down his website after reading negative reports about himself in the Slovenian press.",
+   "char_start": 0,
+   "char_end": 812,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0494,
+    "rouge2_precision": 0.2941,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -138,30 +136,88 @@
   },
   {
    "id": "6-s4",
+   "actor": "Andrej Preston",
+   "actor_aliases": [
+    "Andrej Preston",
+    "Sloncek"
+   ],
+   "text": "Upon receiving a formal legal notice to appear at the post office in October 2005, the Suprnova founder experienced severe emotional distress, describing himself as completely depressed and sad. This specific moment of receiving the summons, which required a signature, triggered a deep sense of despair before he later discovered that the legal charges against him had been unexpectedly dropped.",
+   "text_short": "The Suprnova founder describes receiving a legal summons in 2005 as a moment of severe emotional distress before the charges were dropped.",
+   "char_start": 0,
+   "char_end": 812,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "6-s5",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Following the shutdown of the Suprnova file-sharing site, authorities conducted a raid on the founder's residence, seizing personal computers and documents before summoning him for a formal police hearing where he chose to remain silent.",
+   "text_short": "Authorities raided the Suprnova founder's home, seized property, and summoned him for a hearing where he remained silent.",
+   "char_start": 812,
+   "char_end": 1818,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1667,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "6-s6",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "After enduring months of legal uncertainty, the Suprnova founder received a summons to collect a court notice that initially caused severe distress, only to discover upon arrival that the criminal charges against him had been dropped and his seized property returned.",
+   "text_short": "The Suprnova founder's legal case was eventually dropped, returning his property and ending his ordeal.",
+   "char_start": 812,
+   "char_end": 1818,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "6-s7",
    "actor": "BitTorrent protocol",
    "actor_aliases": [
     "BitTorrent protocol"
    ],
-   "text": "The BitTorrent protocol operates by utilizing small metadata files to connect client applications to central trackers, which then facilitate the location of peers and the verification of file integrity, thereby enabling users to download content without hosting the actual files on a central server. This decentralized architecture was originally perceived as a safer alternative to traditional file sharing systems from a legal standpoint, as it distributed the storage burden entirely across individual users' computers rather than relying on a single, easily targeted central repository.",
-   "text_short": "The BitTorrent protocol uses metadata to connect clients to trackers, offering a decentralized file-sharing method originally seen as legally safer.",
+   "text": "The BitTorrent protocol relies on distributed .torrent metadata files to direct client applications to peer-to-peer trackers and provide necessary verification data for downloading files.",
+   "text_short": "BitTorrent relies on distributed metadata files to link clients with trackers and confirm downloads.",
    "char_start": 1818,
    "char_end": 2267,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2,
-    "paraphrased": false,
+    "rouge2_precision": 0.28,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
    }
   },
   {
-   "id": "6-s5",
+   "id": "6-s8",
    "actor": "BitTorrent protocol",
    "actor_aliases": [
     "BitTorrent protocol"
    ],
-   "text": "The BitTorrent protocol was initially perceived as a legally safer alternative to traditional file sharing systems because it distributed data files directly across individual users' computers instead of hosting them on centralized servers, thereby reducing the risk of legal action against the service provider.",
+   "text": "The BitTorrent protocol was initially perceived as legally safer than traditional file sharing because it did not host copyrighted files on centralized servers, instead distributing them directly across users' personal computers.",
    "text_short": "BitTorrent was initially viewed as legally safer than traditional file sharing due to its decentralized nature.",
    "char_start": 1818,
    "char_end": 2267,
@@ -175,38 +231,38 @@
    }
   },
   {
-   "id": "6-s6",
+   "id": "6-s9",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "While BitTorrent trackers are considered legal targets for assisting in the distribution of data, the administrators of these trackers possess the practical capacity to easily remove specific torrents and halt user downloads, offering a mechanism for legal compliance.",
-   "text_short": "BitTorrent administrators can easily remove torrents to stop illegal downloads despite the protocol's legal risks.",
+   "text": "While BitTorrent trackers face legal scrutiny for assisting in data distribution, administrators possess the technical capacity to remove specific torrents and halt downloads at will. This inherent flexibility allows operators to mitigate legal risks by disabling content, distinguishing the protocol's architecture from systems that host files on centralized servers.",
+   "text_short": "BitTorrent administrators can easily remove illegal content to avoid legal liability.",
    "char_start": 2267,
    "char_end": 2576,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0667,
+    "rouge2_precision": 0.0408,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "6-s7",
+   "id": "6-s10",
    "actor": "eXeem",
    "actor_aliases": [
     "eXeem"
    ],
-   "text": "The eXeem file-sharing network was engineered as a completely decentralized system that eliminated the need for centralized trackers by having each peer assist others, yet its development ultimately ceased after the software was found to bundle unwanted Cydoor adware.",
-   "text_short": "The decentralized eXeem network ceased development after being discovered to bundle adware.",
+   "text": "Unlike centralized file-sharing systems, the eXeem project was engineered as a fully decentralized network where every user's computer acted as a tracker, eliminating the need for a central server. However, the project's development ultimately ceased after the software was found to bundle unwanted Cydoor adware, which damaged its reputation within the internet community.",
+   "text_short": "The decentralized eXeem project failed due to bundled adware rather than legal pressure.",
    "char_start": 2576,
    "char_end": 3001,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1282,
+    "rouge2_precision": 0.1818,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"

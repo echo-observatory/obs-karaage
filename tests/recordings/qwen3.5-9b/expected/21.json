@@ -12,14 +12,16 @@
    "canonical_name": "Apple",
    "aliases": [
     "the company",
-    "the Apple iPod"
+    "the Apple iPod",
+    "Apple's devices",
+    "Apple's iTunes music store",
+    "Apple",
+    "the iPod",
+    "the iTunes store",
+    "the App Store"
    ],
    "kind": "organisation",
    "spans": [
-    [
-     0,
-     319
-    ],
     [
      517,
      627
@@ -29,67 +31,63 @@
      1252
     ],
     [
-     2595,
-     2901
+     3526,
+     3723
     ],
     [
-     3083,
-     3252
+     4381,
+     4558
+    ],
+    [
+     5336,
+     5511
     ]
    ]
   },
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
+    "Arthur",
     "technology editor of The Guardian",
-    "Arthur"
+    "The Guardian"
    ],
    "kind": "person",
    "spans": [
     [
-     716,
+     773,
      1065
     ],
     [
-     1939,
-     2131
-    ],
-    [
-     2411,
+     2453,
      2595
     ],
     [
-     4033,
+     4049,
      4097
     ],
     [
-     5125,
-     5541
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Mark Mulligan",
-   "aliases": [
-    "a music and digital media analyst at Forrester Research"
-   ],
-   "kind": "person",
-   "spans": [
-    [
-     1252,
-     1588
+     6374,
+     6496
     ],
     [
-     4574,
-     4921
+     6701,
+     6892
     ]
    ]
   },
   {
    "canonical_name": "Alex Jacob",
    "aliases": [
+    "Jacob",
     "a spokesperson for the International Federation of the Phonographic Industry",
-    "Jacob"
+    "the International Federation of the Phonographic Industry",
+    "the IFPI",
+    "the music industry",
+    "British singer Peter Gabriel",
+    "Peter Gabriel",
+    "the Canadian rock band Rush",
+    "the industrial rock band Nine Inch Nails",
+    "Trent Reznor"
    ],
    "kind": "person",
    "spans": [
@@ -98,33 +96,95 @@
      1939
     ],
     [
-     2242,
+     2259,
      2411
-    ],
-    [
-     6374,
-     6681
     ]
    ]
   },
   {
-   "canonical_name": "International Federation of the Phonographic Industry",
+   "canonical_name": "Robert",
    "aliases": [
-    "the IFPI",
-    "the worldwide music industry"
+    "Robert"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     6331,
+     6374
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The International Federation of the Phonographic Industry",
+   "aliases": [
+    "the IFPI"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     2595,
+     2901
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The record companies",
+   "aliases": [
+    "record companies",
+    "the record business",
+    "the record labels"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     3859,
+     4033
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The music industry",
+   "aliases": [
+    "the music industry"
    ],
    "kind": "organisation",
    "spans": [
     [
      6160,
-     6278
+     6237
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Spotify",
+   "aliases": [
+    "streaming services such as Spotify"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     4972,
+     5125
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Rush",
+   "aliases": [
+    "the Canadian rock band Rush"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     5653,
+     5905
     ]
    ]
   },
   {
    "canonical_name": "Peter Gabriel",
    "aliases": [
-    "British singer"
+    "British singer Peter Gabriel"
    ],
    "kind": "person",
    "spans": [
@@ -135,30 +195,83 @@
    ]
   },
   {
-   "canonical_name": "Trent Reznor",
+   "canonical_name": "The iPod",
    "aliases": [
-    "leader of the industrial rock band Nine Inch Nails"
+    "the iPod",
+    "the little device"
    ],
-   "kind": "person",
+   "kind": null,
    "spans": [
     [
-     5671,
-     6102
+     3083,
+     3252
+    ],
+    [
+     4672,
+     4815
     ]
    ]
   },
   {
-   "canonical_name": "Robert",
-   "aliases": [],
-   "kind": "person",
+   "canonical_name": "The CD",
+   "aliases": [
+    "the CD",
+    "CD sales"
+   ],
+   "kind": null,
    "spans": [
     [
-     6331,
-     6374
+     1348,
+     1588
     ],
     [
-     6681,
-     7099
+     1989,
+     2131
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Digital downloads",
+   "aliases": [
+    "digital music sales",
+    "digital",
+    "digital music",
+    "digital downloads",
+    "digital download sales"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     5138,
+     5302
+    ]
+   ]
+  },
+  {
+   "canonical_name": "iBooks",
+   "aliases": [
+    "iBooks",
+    "a new e-book store"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     4279,
+     4381
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The iPod Nano 5th generation",
+   "aliases": [
+    "the iPod Nano 5th generation",
+    "the Nano"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     47,
+     191
     ]
    ]
   }
@@ -166,20 +279,18 @@
  "statements": [
   {
    "id": "21-s1",
-   "actor": "Apple",
+   "actor": "base_author",
    "actor_aliases": [
-    "Apple",
-    "the company",
-    "the Apple iPod"
+    "base_author"
    ],
-   "text": "Apple has released its quarterly sales figures, revealing that while overall device revenue remains strong due to the iPhone and iPad, the specific sales of its dedicated music players have dropped significantly compared to previous years.",
-   "text_short": "Apple reports a significant decline in dedicated music player sales despite strong revenue from other devices.",
+   "text": "With the world's most successful music device, the Apple iPod, recording only 9 million sales in the quarter to June—the lowest figure since 2006—the music industry faces a critical juncture where its primary driver for digital music consumption is losing momentum, raising urgent questions about the viability of current distribution models.",
+   "text_short": "Recorded music's primary hardware driver, the Apple iPod, has hit historic sales lows, threatening the industry's digital revenue model.",
    "char_start": 0,
-   "char_end": 319,
+   "char_end": 517,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1143,
+    "rouge2_precision": 0.2642,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
@@ -187,18 +298,21 @@
   },
   {
    "id": "21-s2",
-   "actor": "base_author",
+   "actor": "Charles Arthur",
    "actor_aliases": [
-    "base_author"
+    "Charles Arthur",
+    "Arthur",
+    "technology editor of The Guardian",
+    "The Guardian"
    ],
-   "text": "Record labels are actively shifting their business strategies away from exclusive reliance on Apple's platform, recognizing that digital downloads have failed to fully replace CD revenue. Consequently, these industry players are now prioritizing mobile applications as a more viable method to generate income and address the persistent issue of music piracy.",
-   "text_short": "Record labels are pivoting to mobile apps to replace failing digital download revenue and combat piracy.",
-   "char_start": 319,
-   "char_end": 716,
+   "text": "The sharp decline in standalone MP3 player sales presents a significant problem for record companies, as these devices were the essential hardware required to access and purchase digital music files from online stores, a dependency that is now eroding under the weight of falling hardware demand.",
+   "text_short": "Record labels face a crisis because the declining sales of standalone MP3 players are severing the link between hardware ownership and digital music purchases.",
+   "char_start": 773,
+   "char_end": 1065,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0196,
+    "rouge2_precision": 0.1304,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
@@ -209,20 +323,21 @@
    "actor": "Charles Arthur",
    "actor_aliases": [
     "Charles Arthur",
+    "Arthur",
     "technology editor of The Guardian",
-    "Arthur"
+    "The Guardian"
    ],
-   "text": "The sharp decline in sales of standalone MP3 players presents a critical challenge for record companies, as the anticipated surge in digital music consumption has not materialized to match the growth of the devices themselves. This disconnect suggests that the traditional model of selling individual songs is losing its appeal to consumers.",
-   "text_short": "The decline in MP3 player sales poses a significant problem for record companies due to stagnant digital song sales.",
-   "char_start": 716,
+   "text": "Digital music sales are currently growing at the exact same rate as Apple's device sales, indicating that the market for digital downloads remains entirely tethered to the fortunes of the iPod rather than expanding independently, which suggests the technology has failed to become a standalone consumer habit.",
+   "text_short": "Digital music sales growth is inextricably linked to iPod sales, proving the format has failed to establish itself as an independent market force.",
+   "char_start": 773,
    "char_end": 1065,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2778,
+    "rouge2_precision": 0.1064,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "yes"
+    "actor_correct": "uncertain"
    }
   },
   {
@@ -230,17 +345,18 @@
    "actor": "Charles Arthur",
    "actor_aliases": [
     "Charles Arthur",
+    "Arthur",
     "technology editor of The Guardian",
-    "Arthur"
+    "The Guardian"
    ],
-   "text": "Current data indicates that the growth rate of digital music sales is merely mirroring the growth of Apple's hardware devices rather than driving a broader market expansion. This correlation implies that the industry is not yet seeing the explosive adoption of digital downloads that was once predicted to replace physical media entirely.",
-   "text_short": "Digital music sales growth currently tracks with Apple device sales rather than driving independent market expansion.",
-   "char_start": 716,
+   "text": "As standalone digital music players inevitably disappear from the market, consumers are likely to lose interest in purchasing individual songs from digital stores, creating a dangerous scenario where the entire digital download ecosystem collapses without a new, compelling hardware platform to drive adoption.",
+   "text_short": "The eventual disappearance of standalone music players will likely cause consumers to stop buying digital downloads, threatening the future of the digital music market.",
+   "char_start": 773,
    "char_end": 1065,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1333,
+    "rouge2_precision": 0.1429,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -248,43 +364,49 @@
   },
   {
    "id": "21-s5",
-   "actor": "Charles Arthur",
+   "actor": "Apple",
    "actor_aliases": [
-    "Charles Arthur",
-    "technology editor of The Guardian",
-    "Arthur"
+    "Apple",
+    "the company",
+    "the Apple iPod",
+    "Apple's devices",
+    "Apple's iTunes music store",
+    "the iPod",
+    "the iTunes store",
+    "the App Store"
    ],
-   "text": "As the market for dedicated portable music players begins to collapse, consumers are likely to stop purchasing individual tracks from online digital music retailers, creating a significant risk for the music industry's primary revenue stream.",
-   "text_short": "Declining hardware sales threaten consumer interest in standalone digital music purchases.",
-   "char_start": 716,
-   "char_end": 1065,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The music industry's strategy for selling digital music was built on the assumption that the iPod would serve as the primary device for consumers to access and purchase tracks from Apple's iTunes store, creating a direct dependency on the hardware manufacturer for digital distribution revenue.",
+   "text_short": "Digital music sales relied on the iPod for growth within the music industry.",
+   "char_start": 1065,
+   "char_end": 1348,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2,
-    "paraphrased": false,
+    "rouge2_precision": 0.25,
+    "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "21-s6",
-   "actor": "Mark Mulligan",
+   "actor": "The CD",
    "actor_aliases": [
-    "Mark Mulligan",
-    "a music and digital media analyst at Forrester Research"
+    "The CD",
+    "the CD",
+    "CD sales"
    ],
-   "text": "The transition from physical CDs to digital downloads should have resulted in explosive, exponential growth, yet current data indicates that digital sales are merely following a slow, niche trajectory rather than replacing the physical format as expected.",
-   "text_short": "Digital music downloads are failing to replace CD sales with the anticipated rapid growth.",
-   "char_start": 1065,
+   "text": "Current market data indicates that digital music downloads are failing to replace the revenue generated by physical CDs, as their growth trajectory resembles that of a niche technology rather than the anticipated exponential expansion required to sustain the industry's financial health.",
+   "text_short": "Digital downloads are failing to replace CD revenue.",
+   "char_start": 1348,
    "char_end": 1588,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0,
+    "rouge2_precision": 0.0976,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -292,17 +414,25 @@
    "actor": "Alex Jacob",
    "actor_aliases": [
     "Alex Jacob",
+    "Jacob",
     "a spokesperson for the International Federation of the Phonographic Industry",
-    "Jacob"
+    "the International Federation of the Phonographic Industry",
+    "the IFPI",
+    "the music industry",
+    "British singer Peter Gabriel",
+    "Peter Gabriel",
+    "the Canadian rock band Rush",
+    "the industrial rock band Nine Inch Nails",
+    "Trent Reznor"
    ],
-   "text": "While the global market for digital music downloads continues to expand, the rate of this growth has decelerated significantly compared to previous years, even though the overall sales volume has increased.",
-   "text_short": "Digital music download growth is slowing despite an overall increase in sales volume.",
+   "text": "While the global market for digital music downloads continues to expand, the rate of this growth has slowed significantly compared to previous years, even though the total volume of sales is now based on a much larger number of transactions.",
+   "text_short": "Digital download growth is slowing despite a higher sales base.",
    "char_start": 1588,
    "char_end": 1939,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0,
+    "rouge2_precision": 0.2222,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -310,86 +440,89 @@
   },
   {
    "id": "21-s8",
-   "actor": "Charles Arthur",
+   "actor": "base_author",
    "actor_aliases": [
-    "Charles Arthur",
-    "technology editor of The Guardian",
-    "Arthur"
+    "base_author"
    ],
-   "text": "Recent financial data reveals that while CD sales have plummeted by 12.7%, representing a loss of $1.6 billion, digital music downloads have only grown by 9.2%, generating less than $400 million in value.",
-   "text_short": "The sharp decline in CD revenue has not been offset by proportional growth in digital download sales.",
+   "text": "Recent financial figures reveal that the decline in physical CD sales has not been offset by the rise in digital downloads, with the former losing billions in value while the latter gains only a fraction of that amount, leaving the overall music industry revenue in the red.",
+   "text_short": "CD sales declines are not being compensated by digital download growth.",
    "char_start": 1939,
-   "char_end": 2242,
-   "valid": true,
-   "rejection_reason": null,
+   "char_end": 2259,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2857,
+    "rouge2_precision": 0.2,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "21-s9",
-   "actor": "Charles Arthur",
+   "actor": "Alex Jacob",
    "actor_aliases": [
-    "Charles Arthur",
-    "technology editor of The Guardian",
-    "Arthur"
+    "Alex Jacob",
+    "Jacob",
+    "a spokesperson for the International Federation of the Phonographic Industry",
+    "the International Federation of the Phonographic Industry",
+    "the IFPI",
+    "the music industry",
+    "British singer Peter Gabriel",
+    "Peter Gabriel",
+    "the Canadian rock band Rush",
+    "the industrial rock band Nine Inch Nails",
+    "Trent Reznor"
    ],
-   "text": "The music industry's long-held expectation that compact discs would eventually disappear, only to be fully replaced by digital music downloads, has not materialized in reality. Instead, data indicates that while digital sales are growing, they are failing to offset the significant decline in CD revenue, meaning the transition to a purely digital format is not occurring as previously predicted.",
-   "text_short": "Digital music growth has failed to replace declining CD sales, disproving the industry's expectation of a full digital transition.",
-   "char_start": 1939,
-   "char_end": 2242,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The music industry must recognize that digital downloads have failed to replace CD revenue, a reality confirmed by data showing a decline in physical sales that has not been offset by the growth in digital formats. This shift away from the anticipated total replacement of CDs by downloads suggests that the sector is currently navigating a transitional period where the expected technological substitution has not yet materialized.",
+   "text_short": "Digital downloads have failed to replace CD sales as previously anticipated by the music industry.",
+   "char_start": 2259,
+   "char_end": 2595,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0526,
+    "rouge2_precision": 0.0714,
     "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
    "id": "21-s10",
-   "actor": "Charles Arthur",
+   "actor": "The International Federation of the Phonographic Industry",
    "actor_aliases": [
-    "Charles Arthur",
-    "technology editor of The Guardian",
-    "Arthur"
+    "The International Federation of the Phonographic Industry",
+    "the IFPI"
    ],
-   "text": "Because digital music sales have been tightly linked to the sales of Apple's iPod, a slowdown in the device's popularity is causing a corresponding decline in digital music purchases. This dependency means that the future of digital music revenue is currently inextricably tied to the continued success of the iPod hardware.",
-   "text_short": "Digital music sales are declining because they depend on iPod hardware sales, which are slowing down.",
-   "char_start": 2242,
-   "char_end": 2595,
+   "text": "Before 2004, global sales of digital music were almost zero. That changed when Apple opened its iTunes store worldwide that year. From then on, income grew consistently alongside the total number of iPods and iPhones sold. This pattern shows that the broad use of digital music depends on the popularity of certain mobile devices, not on its own.",
+   "text_short": "International digital music sales only grew significantly after 2004, coinciding with the launch of Apple's iTunes store and rising iPod sales.",
+   "char_start": 2595,
+   "char_end": 2901,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
-    "paraphrased": false,
+    "rouge2_precision": 0.1905,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "21-s11",
-   "actor": "Alex Jacob",
+   "actor": "base_author",
    "actor_aliases": [
-    "Alex Jacob",
-    "a spokesperson for the International Federation of the Phonographic Industry",
-    "Jacob"
+    "base_author"
    ],
-   "text": "While digital music sales are growing in specific regions like the UK, they are not compensating for the overall global drop in CD sales across the board. Consequently, the total revenue for the music industry is shrinking, as the anticipated surge in digital income is insufficient to cover the losses from physical media.",
-   "text_short": "Global digital music growth is too low to offset the worldwide decline in CD sales, causing total industry revenue to fall.",
-   "char_start": 2242,
-   "char_end": 2595,
+   "text": "Following the decline in iPod sales and the failure of digital downloads to fully replace CD revenue, record labels are actively abandoning their exclusive reliance on Apple's platform. Instead, these industry players are now experimenting with mobile applications to discover new revenue streams and develop alternative strategies to combat music piracy.",
+   "text_short": "Record labels are shifting away from reliance on Apple to experiment with mobile apps as digital downloads fail to replace CD revenue.",
+   "char_start": 2901,
+   "char_end": 3526,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1731,
+    "rouge2_precision": 0.0952,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -398,16 +531,21 @@
    "actor_aliases": [
     "Apple",
     "the company",
-    "the Apple iPod"
+    "the Apple iPod",
+    "Apple's devices",
+    "Apple's iTunes music store",
+    "the iPod",
+    "the iTunes store",
+    "the App Store"
    ],
-   "text": "International digital music sales have risen steadily since 2004, a trend that mirrors the total sales figures for Apple's iPod and iPhone devices. This correlation suggests that the growth in digital music is directly driven by the popularity of Apple's mobile hardware rather than by a fundamental shift in consumer listening habits.",
-   "text_short": "International digital music sales have grown steadily since 2004, closely matching the sales of Apple's mobile devices.",
-   "char_start": 2595,
-   "char_end": 2901,
+   "text": "The iPod was not a significant source of revenue for the music industry until late 2004, when a sales boom caused the iTunes store to generate substantial income. This surge in earnings occurred only after the device gained market traction, fundamentally changing the financial landscape for music retailers who had previously struggled to compete with the new digital model.",
+   "text_short": "The iPod became a major revenue source only after a sales boom in late 2004, transforming the financial landscape for music retailers.",
+   "char_start": 3526,
+   "char_end": 3760,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2941,
+    "rouge2_precision": 0.1724,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
@@ -415,59 +553,66 @@
   },
   {
    "id": "21-s13",
-   "actor": "base_author",
+   "actor": "The record companies",
    "actor_aliases": [
-    "base_author"
+    "The record companies",
+    "record companies",
+    "the record business",
+    "the record labels"
    ],
-   "text": "As the music industry faces a crisis where digital downloads have failed to replace the lost revenue from declining CD sales, record labels have shifted their strategy away from depending on Apple's iTunes store. Recognizing that their previous business model is unsustainable, these companies are now turning to mobile applications as a viable alternative to generate new income and reduce the widespread problem of online piracy.",
-   "text_short": "Record labels are pivoting to mobile apps to replace lost CD revenue and combat piracy.",
-   "char_start": 2901,
-   "char_end": 4574,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "In response to the record industry's struggle to maintain profitability as CD sales have collapsed, the major record labels are attempting to regain control over pricing strategies. They are seeking to implement a tiered pricing model that charges different fees for older versus newer tracks, as well as for popular and less popular songs, in an effort to compete with the dominant digital player market and establish a viable alternative to the current monopoly.",
+   "text_short": "Record labels attempt to regain pricing control over music to compete with the digital player monopoly.",
+   "char_start": 3760,
+   "char_end": 4033,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0714,
+    "rouge2_precision": 0.0676,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "21-s14",
-   "actor": "Mark Mulligan",
+   "actor": "base_author",
    "actor_aliases": [
-    "Mark Mulligan",
-    "a music and digital media analyst at Forrester Research"
+    "base_author"
    ],
-   "text": "While the music industry explores mobile applications as a future revenue source, the current technology on devices like the iPhone and iPad cannot yet deliver the high-quality audio experience that listeners expect from standalone music files. Consequently, the industry must wait for mobile platforms to evolve before they can effectively compete with traditional music formats, as existing apps lack the necessary fidelity to match a purchased song.",
-   "text_short": "Current mobile apps fail to deliver the high-quality audio needed to compete with standalone music.",
-   "char_start": 4574,
-   "char_end": 5125,
+   "text": "As the traditional music market faces a severe decline in CD revenue that digital downloads have failed to replace, the major record labels are actively shifting their business strategy. They are moving away from their exclusive dependence on a single mobile device manufacturer to discover new income sources, specifically by developing and promoting their own mobile applications to capture value directly from consumers and combat widespread music piracy.",
+   "text_short": "Record labels are shifting away from exclusive reliance on Apple to develop independent mobile apps as a new revenue strategy.",
+   "char_start": 4033,
+   "char_end": 4279,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
     "rouge2_precision": 0.0,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
    "id": "21-s15",
-   "actor": "Charles Arthur",
+   "actor": "Apple",
    "actor_aliases": [
-    "Charles Arthur",
-    "technology editor of The Guardian",
-    "Arthur"
+    "Apple",
+    "the company",
+    "the Apple iPod",
+    "Apple's devices",
+    "Apple's iTunes music store",
+    "the iPod",
+    "the iTunes store",
+    "the App Store"
    ],
-   "text": "The recording industry has entered a period of decline where the most profitable era is over, and existing digital formats like downloads are insufficient to replace the value of physical CDs. However, a glimmer of hope exists in the emerging app-based economy, where artists and labels can bypass traditional retailers to sell premium content directly to consumers, potentially unlocking a new path for growth.",
-   "text_short": "The music industry's golden age is over, but direct-to-consumer apps offer a potential path forward.",
-   "char_start": 5125,
-   "char_end": 5541,
+   "text": "The technology company behind the dominant music player and digital store has successfully expanded its ecosystem by launching a dedicated online store for electronic books. This strategic move demonstrates the company's ability to generate significant revenue from digital content beyond music, proving that a diversified digital marketplace can thrive even as physical media sales continue to erode.",
+   "text_short": "The technology company has successfully expanded its digital revenue streams by launching a dedicated e-book store.",
+   "char_start": 4279,
+   "char_end": 4558,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0625,
+    "rouge2_precision": 0.1875,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -475,61 +620,226 @@
   },
   {
    "id": "21-s16",
-   "actor": "Trent Reznor",
+   "actor": "Apple",
    "actor_aliases": [
-    "Trent Reznor",
-    "leader of the industrial rock band Nine Inch Nails"
+    "Apple",
+    "the company",
+    "the Apple iPod",
+    "Apple's devices",
+    "Apple's iTunes music store",
+    "the iPod",
+    "the iTunes store",
+    "the App Store"
    ],
-   "text": "In a significant move to adapt to the changing market, the industrial rock band Nine Inch Nails, led by frontman Trent Reznor, launched its first mobile application in April 2009. This release by a prominent artist serves as a concrete example of how major music acts are beginning to experiment with digital distribution methods to reach audiences directly, moving beyond the traditional record label model.",
-   "text_short": "Nine Inch Nails released its first app in 2009, signaling a shift toward direct artist distribution.",
-   "char_start": 5541,
-   "char_end": 6102,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "text": "The technology company has demonstrated the viability of its app-based economy by generating hundreds of millions of dollars in revenue from mobile applications within a short period. This substantial financial success from apps, which the company retains a significant portion of, highlights a lucrative alternative revenue stream that contrasts sharply with the declining sales of physical music CDs and the slower growth of digital music downloads.",
+   "text_short": "The technology company has proven the profitability of its app-based economy with hundreds of millions in revenue.",
+   "char_start": 4279,
+   "char_end": 4558,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2667,
+    "rouge2_precision": 0.0606,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
    "id": "21-s17",
-   "actor": "Alex Jacob",
+   "actor": "Apple",
    "actor_aliases": [
-    "Alex Jacob",
-    "a spokesperson for the International Federation of the Phonographic Industry",
-    "Jacob"
+    "Apple",
+    "the company",
+    "the Apple iPod",
+    "Apple's devices",
+    "Apple's iTunes music store",
+    "the iPod",
+    "the iTunes store",
+    "the App Store"
    ],
-   "text": "While the music industry faces a severe crisis as CD sales collapse and digital downloads fail to generate sufficient revenue, the sector is currently in a transitional phase where record labels and artists are cautiously testing mobile applications to offer premium content and combat piracy. However, experts caution that despite this experimentation, it is too early to conclude that the traditional album format will disappear, as these new digital tools are still finding their footing in the market.",
-   "text_short": "Music industry experimentation with mobile apps for premium content is premature regarding the album's demise.",
-   "char_start": 6374,
-   "char_end": 6681,
+   "text": "Apple retains a 30% commission on every application sold through its App Store, a revenue model that has proven highly lucrative for the company. While this fee structure generates significant income for Apple, it also highlights the company's strategic shift toward mobile applications as a primary growth engine following the decline of physical music sales.",
+   "text_short": "Apple generates substantial revenue by taking a 30% commission on app sales, marking a strategic pivot toward mobile applications.",
+   "char_start": 4279,
+   "char_end": 4558,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0545,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "21-s18",
+   "actor": "Apple",
+   "actor_aliases": [
+    "Apple",
+    "the company",
+    "the Apple iPod",
+    "Apple's devices",
+    "Apple's iTunes music store",
+    "the iPod",
+    "the iTunes store",
+    "the App Store"
+   ],
+   "text": "Apple's App Store facilitated five billion application downloads within just two years of its launch, demonstrating the massive scale and rapid adoption of the mobile app economy. This explosive growth in digital downloads contrasts sharply with the slower pace of music purchases, suggesting that the industry's future lies in software rather than audio files.",
+   "text_short": "Apple's App Store achieved five billion downloads in two years, signaling a rapid shift in consumer behavior toward mobile applications.",
+   "char_start": 4279,
+   "char_end": 4558,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0667,
+    "rouge2_precision": 0.15,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
    }
   },
   {
-   "id": "21-s18",
-   "actor": "Robert",
+   "id": "21-s19",
+   "actor": "base_author",
    "actor_aliases": [
-    "Robert"
+    "base_author"
    ],
-   "text": "Although the music industry is currently searching for a new growth path after the iPod failed to permanently solve the problem of piracy and declining CD sales, experts argue that it is premature to declare the device dead, yet it is highly unlikely that Apple or its founder will ever successfully revive it to restore the industry's former prosperity.",
-   "text_short": "The iPod is unlikely to be revived by Apple, forcing the music industry to seek new growth paths.",
-   "char_start": 6681,
-   "char_end": 7099,
+   "text": "Industry expert Mulligan argues that current mobile applications lack the audio fidelity required to match the listening experience of high-quality music files. Consequently, he contends that simply downloading tracks to mobile devices does not yet leverage the full technical strengths of modern hardware, limiting the immediate appeal of apps as a primary music delivery method.",
+   "text_short": "Expert Mulligan argues that current mobile apps lack the audio quality to match music, limiting their appeal as a primary delivery method.",
+   "char_start": 4558,
+   "char_end": 4972,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.0545,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "21-s20",
+   "actor": "Digital downloads",
+   "actor_aliases": [
+    "Digital downloads",
+    "digital music sales",
+    "digital",
+    "digital music",
+    "digital downloads",
+    "digital download sales"
+   ],
+   "text": "Although revenues from emerging streaming services like Spotify reached $800 million in 2009, industry analyst Arthur believes this figure is insufficient to compensate for the massive decline in CD sales. He concludes that the record business's most profitable era has likely passed, as digital alternatives fail to fully replace the financial value of physical media.",
+   "text_short": "Analyst Arthur argues that streaming revenues are too low to replace lost CD sales, signaling the end of the record industry's peak profitability.",
+   "char_start": 4972,
+   "char_end": 5302,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1818,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "21-s21",
+   "actor": "Spotify",
+   "actor_aliases": [
+    "Spotify",
+    "streaming services such as Spotify"
+   ],
+   "text": "While the music industry faces a significant decline in CD sales, the rapid growth of streaming services like Spotify is viewed as a contributing factor to this downturn, even though these services have not yet generated enough revenue to offset the losses from physical media.",
+   "text_short": "Streaming services are identified as a partial cause of declining music sales.",
+   "char_start": 4972,
+   "char_end": 5302,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1818,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "21-s22",
+   "actor": "Apple",
+   "actor_aliases": [
+    "Apple",
+    "the company",
+    "the Apple iPod",
+    "Apple's devices",
+    "Apple's iTunes music store",
+    "the iPod",
+    "the iTunes store",
+    "the App Store"
+   ],
+   "text": "As the music industry struggles with falling revenues, the shift toward an app-based economy pioneered by mobile phone manufacturers presents a viable path forward, suggesting that record labels and artists should adopt similar digital strategies to find new income sources.",
+   "text_short": "The music industry should adopt app-based models to replace declining CD revenue.",
+   "char_start": 5302,
+   "char_end": 5541,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "21-s23",
+   "actor": "Rush",
+   "actor_aliases": [
+    "Rush",
+    "the Canadian rock band Rush"
+   ],
+   "text": "The Canadian rock band Rush has successfully launched a dedicated mobile application, demonstrating that established music acts are actively experimenting with new digital formats to engage audiences and generate revenue.",
+   "text_short": "Rush, the band, has launched a mobile application in order to generate additional income.",
+   "char_start": 5541,
+   "char_end": 5905,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1724,
+    "paraphrased": true,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "21-s24",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Because mobile applications are typically tied to specific devices or user accounts, they are considered a more effective tool for reducing online piracy than physical CDs, offering a potential solution to the industry's widespread copyright infringement issues.",
+   "text_short": "Device-specific apps are expected to reduce online piracy more effectively than CDs.",
+   "char_start": 5905,
+   "char_end": 6331,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2034,
+    "rouge2_precision": 0.25,
     "paraphrased": false,
     "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "21-s25",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "As the music industry struggles with declining iPod sales and digital downloads that fail to replace CD revenue, record labels are shifting away from their dependence on Apple. This strategic pivot involves experimenting with mobile applications to generate new revenue streams and combat the persistent problem of online piracy, a move that industry insiders view as a necessary adaptation despite the premature nature of predicting the album's demise.",
+   "text_short": "Record labels are pivoting to mobile apps to replace failing iPod and download revenue while fighting piracy.",
+   "char_start": 6331,
+   "char_end": 7099,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0588,
+    "paraphrased": false,
+    "in_text": "no",
     "actor_correct": "yes"
    }
   }

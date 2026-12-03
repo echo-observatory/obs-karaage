@@ -7,6 +7,10 @@ from karaage.paraphrasing import ROUGE2_THRESHOLD
 
 verbose = False
 
+# Output limit: the answer is two enum values, under 20 tokens.
+# A model caught in a loop then fails within that, not after the whole context (#49).
+MAX_TOKENS = 200
+
 
 class StatementValidation(BaseModel):
     in_text: Literal["yes", "uncertain", "no"]
@@ -37,7 +41,7 @@ def run_validation(statements: list) -> list[dict]:
         try:
             t0 = time.perf_counter()
             result = llm.complete_model(SYSTEM_PROMPT_VALIDATION, user_prompt, StatementValidation,
-                                        max_tokens=llm.context_tokens())
+                                        max_tokens=MAX_TOKENS)
             elapsed = time.perf_counter() - t0
             validated.append({**s, "in_text": result.in_text, "actor_correct": result.actor_correct})
             if verbose:

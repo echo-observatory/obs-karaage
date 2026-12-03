@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 5206,
  "text_sha256": "4b5c7788ce52cb590ab613d7e5053dab85ef0509f436420bb54584f2785ed7f4",
- "main_point": "Anonymous launched 'Operation Baylout' to DDOS websites of the IFPI and MAQS in retaliation for the Pirate Bay prosecution, though the group's decentralized nature and participants' 'lulz' motivation cast doubt on the campaign's legitimacy and long-term effectiveness.",
+ "main_point": "Anonymous launched 'Operation Baylout' to DDOS websites of the IFPI and MAQS in retaliation for the Pirate Bay trial, though the group's decentralized nature and participants' 'lulz' motivation cast doubt on the campaign's legitimacy and long-term effectiveness.",
  "main_point_method": "single",
  "actors": [
   {
@@ -15,9 +15,9 @@
     "Operation Baylout",
     "the group",
     "Anon",
-    "this group",
     "this assertion",
-    "this moralfag personal army"
+    "this group",
+    "the same group"
    ],
    "kind": "organisation",
    "spans": [
@@ -30,16 +30,16 @@
      2135
     ],
     [
+     2333,
+     2742
+    ],
+    [
      2978,
      3162
     ],
     [
-     4014,
-     4107
-    ],
-    [
-     4340,
-     4520
+     3350,
+     3488
     ],
     [
      4776,
@@ -86,11 +86,11 @@
    ]
   },
   {
-   "canonical_name": "MPAA",
+   "canonical_name": "Monique Wadsted",
    "aliases": [
-    "the MPAA's anti-piracy office"
+    "prosecuting attorney"
    ],
-   "kind": "organisation",
+   "kind": "person",
    "spans": [
     [
      721,
@@ -123,6 +123,20 @@
      5206
     ]
    ]
+  },
+  {
+   "canonical_name": "888chan.org",
+   "aliases": [
+    "a message board",
+    "where the Baylout raids originated"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     3514,
+     4542
+    ]
+   ]
   }
  ],
  "statements": [
@@ -132,15 +146,15 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The loosely defined online activist group Anonymous, historically recognized for organizing mass protests against the Church of Scientology, has initiated a new campaign termed 'Operation Baylout' to target the digital infrastructure of organizations involved in the Pirate Bay Trial. This coordinated effort aims to disrupt the operations of the International Federation of the Phonographic Industry and the law firm MAQS, which are actively prosecuting the Pirate Bay case, signaling a direct escalation of conflict between online activists and the legal establishment.",
-   "text_short": "Anonymous launched Operation Baylout to DDOS websites of the IFPI and MAQS in retaliation for the Pirate Bay prosecution.",
+   "text": "The digital collective Anonymous, previously famous for staging large-scale demonstrations against the Church of Scientology, has launched a fresh initiative called 'Operation Baylout.' This new action aims to attack the online presence of groups linked to the prosecution in the Pirate Bay Trial. Such a unified push marks a major step up in online activism directed at the corporations and legal teams behind the famous copyright lawsuit.",
+   "text_short": "Anonymous launched Operation Baylout to DDOS websites of the IFPI and MAQS in retaliation for the Pirate Bay trial.",
    "char_start": 0,
    "char_end": 307,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.275,
-    "paraphrased": false,
+    "rouge2_precision": 0.2778,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -154,14 +168,14 @@
     "this trade body",
     "this trade group"
    ],
-   "text": "Volunteers from many groups are working together to disrupt the websites of the International Federation of the Phonographic Industry and the law firm MAQS. MAQS acts as a legal partner to the prosecution in the Pirate Bay case. These groups use basic denial-of-service programs to overwhelm the target servers. This floods the systems and creates major problems for the organizations' ability to function online and run their operations.",
-   "text_short": "To stop the Pirate Bay prosecution, many volunteers are flooding the IFPI and MAQS websites.",
+   "text": "Volunteers from many groups are joining together to launch distributed denial of service attacks. These attacks target the websites of the International Federation of the Phonographic Industry and MAQS, a law firm assisting the prosecution in the Pirate Bay case. The goal is to disrupt these organizations by flooding them with traffic. This strategy uses the decentralized structure of the online activist group to overload their digital systems.",
+   "text_short": "Many volunteers are working together to disrupt the online sites of the IFPI and MAQS.",
    "char_start": 307,
    "char_end": 529,
    "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.2857,
+    "rouge2_precision": 0.3134,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
@@ -173,16 +187,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The decentralized and informal nature of the online activist group Anonymous, combined with the 'lulz' motivation of its participants seeking cheap entertainment, casts serious doubt on the legitimacy and long-term effectiveness of the 'Operation Baylout' campaign targeting the International Federation of the Phonographic Industry and MAQS. While the group claims to act in solidarity with the Pirate Bay, the reliance on casual volunteers and unverified coordination suggests the operation may be more of a chaotic raid than a genuine political movement.",
-   "text_short": "Anonymous launched Operation Baylout to DDOS IFPI and MAQS websites in retaliation for the Pirate Bay prosecution, though the group's decentralized nature and 'lulz' motivation cast doubt on the campaign's legitimacy and long-term effectiveness.",
+   "text": "MAQS, a law firm representing the prosecution in the Pirate Bay Trial, was forced to shut down its website after a coordinated attack caused it to go offline. In addition to targeting the digital presence of the International Federation of the Phonographic Industry, protesters are also jamming the fax lines of the MPAA's anti-piracy office and prosecuting attorney Monique Wadsted to disrupt their communication channels.",
+   "text_short": "MAQS shut down its website due to a coordinated attack, and protesters are also jamming fax lines to the MPAA and attorney Monique Wadsted.",
    "char_start": 529,
    "char_end": 1040,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0494,
+    "rouge2_precision": 0.2424,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -195,14 +209,14 @@
     "this trade body",
     "this trade group"
    ],
-   "text": "The International Federation of the Phonographic Industry is currently prioritizing the increase of short-term profits over long-term growth and customer satisfaction, a strategic focus that has contributed to the current adversarial situation with digital piracy advocates. By failing to address the demands of customers for the last decade, the trade body has alienated a significant portion of the public, creating an environment where opposition to its anti-piracy actions is widespread and justified by those seeking a more balanced approach to intellectual property.",
-   "text_short": "The IFPI aims to boost immediate earnings instead of pursuing future expansion and client happiness.",
+   "text": "The International Federation of the Phonographic Industry is currently focused on increasing its members' short-term profits rather than prioritizing long-term growth and meeting customer needs. This strategic misalignment is cited as a primary reason for the intense opposition and the current difficult situation regarding internet piracy and the resulting legal actions against file-sharing platforms.",
+   "text_short": "The IFPI does not prioritize long-term growth or customer needs; instead, it concentrates on boosting short-term profits.",
    "char_start": 1040,
    "char_end": 1280,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0833,
+    "rouge2_precision": 0.2778,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -214,59 +228,21 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "While the decentralized and informal structure of the anonymous collective organizing the attacks makes it hard to confirm if the operation is truly coordinated, the group successfully managed to take down the International Federation of the Phonographic Industry website for several hours, demonstrating a capacity for disruption despite the lack of formal organization.",
-   "text_short": "Decentralized anonymity hinders verification but enables successful website disruptions.",
+   "text": "To achieve lasting change and counter the lobbying efforts of the International Federation of the Phonographic Industry, individuals should support local pirate parties to help elect governments that are more resistant to such trade group influence.",
+   "text_short": "Local pirate parties deliver a permanent benefit: they establish a government that stands firm against IFPI lobbying.",
    "char_start": 1280,
-   "char_end": 2978,
+   "char_end": 1870,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1923,
-    "paraphrased": false,
+    "rouge2_precision": 0.2571,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "16-s6",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The decentralized structure of the anonymous collective and the casual, entertainment-driven motivation of its participants cast significant doubt on the legitimacy and long-term effectiveness of the campaign, as most involvement appears to be for cheap amusement rather than a genuine commitment to the stated cause.",
-   "text_short": "Casual, decentralized participation undermines the campaign's legitimacy and sustainability.",
-   "char_start": 2978,
-   "char_end": 4107,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0652,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "16-s7",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Individuals often participate in a perceived cause unknowingly because they are being manipulated by trolls who exploit their desire to contribute, deriving satisfaction not from the actions themselves but from the deception involved in tricking others into taking part.",
-   "text_short": "Unwitting participants are manipulated by trolls who exploit their desire to help.",
-   "char_start": 4107,
-   "char_end": 4340,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.0526,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "16-s8",
    "actor": "Anonymous",
    "actor_aliases": [
     "Anonymous",
@@ -274,64 +250,161 @@
     "Operation Baylout",
     "the group",
     "Anon",
-    "this group",
     "this assertion",
-    "this moralfag personal army"
+    "this group",
+    "the same group"
    ],
-   "text": "The collective functions as a self-righteous personal army that trolls everyone who takes the group seriously, driven by a dangerous self-seriousness that blinds its members to the fact that they are themselves being deceived by a sophisticated prank.",
-   "text_short": "The group is a self-righteous army unaware it is being manipulated by a prank.",
-   "char_start": 4340,
-   "char_end": 4542,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Between seven hundred and one thousand casual users participated in a coordinated distributed denial of service raid against the International Federation of the Phonographic Industry website, driven primarily by a desire for cheap entertainment rather than a dedicated political cause.",
+   "text_short": "Hundreds of casual users participated in a DDOS raid against the IFPI website, motivated by 'lulz' rather than a dedicated cause.",
+   "char_start": 1870,
+   "char_end": 3514,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1282,
+    "rouge2_precision": 0.2821,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "uncertain"
+    "actor_correct": "no"
    }
   },
   {
-   "id": "16-s9",
+   "id": "16-s7",
+   "actor": "Anonymous",
+   "actor_aliases": [
+    "Anonymous",
+    "the loosely defined online activist group",
+    "Operation Baylout",
+    "the group",
+    "Anon",
+    "this assertion",
+    "this group",
+    "the same group"
+   ],
+   "text": "The decentralized group coordinates its cyber-attacks by proposing targets in open online forums and IRC channels, relying on non-expert participants to execute rudimentary programs downloaded from anonymous file-sharing sites.",
+   "text_short": "The group organizes raids through open forums and IRC channels. They depend on non-experts to run basic software, such as the 'Epic Fail Cannon' and 'Bayloutlazer'.",
+   "char_start": 1870,
+   "char_end": 3514,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.2692,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "16-s8",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "While coordinated attacks against Swedish government and media industry websites have become commonplace in retaliation for legal actions against The Pirate Bay, the specific claim that a single group called 'Operation Baylout' is responsible for these acts may be a bluff. The pattern of these cyber-operations suggests a decentralized network of individuals rather than a unified command structure, casting doubt on the existence of a formal organization behind the raids.",
-   "text_short": "The specific claim that a unified group launched Operation Baylout is likely a bluff given the decentralized nature of the attacks.",
-   "char_start": 4542,
-   "char_end": 4776,
+   "text": "The decentralized and informal structure of the group responsible for the cyber-attacks makes it difficult to verify whether the operations are a legitimate campaign by the group or merely a bluff, especially given that similar coordinated attacks against Swedish government and media industry websites have become commonplace in retaliation for legal actions against The Pirate Bay.",
+   "text_short": "The decentralized and informal nature of the group makes it difficult to verify whether the attacks are a 'legitimate' Anonymous operation.",
+   "char_start": 1870,
+   "char_end": 3514,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.3,
+    "rouge2_precision": 0.15,
     "paraphrased": false,
     "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "16-s9",
+   "actor": "888chan.org",
+   "actor_aliases": [
+    "888chan.org",
+    "a message board",
+    "where the Baylout raids originated"
+   ],
+   "text": "The online collective known as Anonymous has transformed its initial protests against the Church of Scientology into a performative spectacle, where the primary motivation for the thousands of participants is entertainment rather than genuine ideological opposition to the religious group. This dynamic suggests that the campaign's stated goals are largely a facade designed to manipulate public perception, as the underlying intent is to exploit the serious nature of the cause for personal amusement.",
+   "text_short": "Anonymous has repurposed anti-cult protests into a performative spectacle driven by entertainment rather than genuine ideology.",
+   "char_start": 3514,
+   "char_end": 4542,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0625,
+    "paraphrased": false,
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "16-s10",
-   "actor": "Anonymous",
+   "actor": "base_author",
    "actor_aliases": [
-    "Anonymous",
-    "the loosely defined online activist group",
-    "Operation Baylout",
-    "the group",
-    "Anon",
-    "this group",
-    "this assertion",
-    "this moralfag personal army"
+    "base_author"
    ],
-   "text": "The decentralized collective known as Anonymous plans to launch a distributed denial-of-service attack against the International Federation of the Phonographic Industry's Swedish website at 12:00 GMT on April 26. This scheduled raid is part of a broader pattern of retaliatory cyber-operations targeting media and government institutions in response to legal actions taken against file-sharing sites like The Pirate Bay.",
-   "text_short": "The group Anonymous, which operates without a central leader, intends to launch a planned cyber-attack on the IFPI's website in Sweden.",
-   "char_start": 4776,
+   "text": "While the online collective Anonymous claims to have launched coordinated cyberattacks against the International Federation of the Phonographic Industry and the Media Action and Quality Standards group, these assertions are highly questionable given the group's decentralized structure and the informal nature of its operations. The reality is that these digital raids are likely unorganized responses to legal actions against file-sharing sites, rather than the strategic, well-planned campaigns that the group publicly presents them to be.",
+   "text_short": "Claims of organized cyberattacks by Anonymous against music industry groups are likely unverified bluffs rather than strategic operations.",
+   "char_start": 4542,
+   "char_end": 5083,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0649,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "16-s11",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "In response to legal actions taken against the file-sharing website The Pirate Bay, a decentralized online collective has launched a series of coordinated cyberattacks targeting Swedish government and media industry websites. These retaliatory digital raids have become a frequent occurrence, demonstrating a pattern of direct conflict between the group and institutions enforcing intellectual property laws in the region.",
+   "text_short": "After legal steps were taken against The Pirate Bay, a distributed internet group began regularly launching cyberattacks targeting Swedish government and media organizations.",
+   "char_start": 4542,
+   "char_end": 5083,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2727,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "16-s12",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The same decentralized online collective responsible for previous cyberattacks against Swedish institutions has scheduled a new digital raid to commence at 12:00 GMT on April 26, specifically targeting the Swedish branch of the International Federation of the Phonographic Industry. This planned operation represents the continuation of a broader campaign of retaliation against the music industry, following a pattern of escalating digital conflict triggered by legal challenges to file-sharing services.",
+   "text_short": "The decentralized online collective has scheduled a new cyberattack against the Swedish branch of the International Federation of the Phonographic Industry.",
+   "char_start": 4542,
+   "char_end": 5083,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1429,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "16-s13",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "While the decentralized nature of the anonymous collective makes verifying specific operations difficult, historical records confirm that coordinated denial-of-service attacks against the International Federation of the Phonographic Industry and the Media Action and Quality Standards organization have been consistently attributed to this same group in retaliation for legal actions against file-sharing sites. These previous incidents, including a successful 2008 attack on a religious organization's website, establish a pattern of behavior that suggests the group responsible for the recent raids is indeed the same entity planning future assaults on media industry infrastructure.",
+   "text_short": "Historical evidence confirms a consistent pattern of coordinated cyberattacks by the same decentralized group against media industry targets.",
+   "char_start": 4542,
    "char_end": 5083,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1818,
-    "paraphrased": true,
+    "rouge2_precision": 0.1489,
+    "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
    }

@@ -6,7 +6,7 @@ from karaage import llm
 
 verbose = False
 
-# Step-level configuration (the token budget is the profile's context size: llm.context_tokens())
+# Step-level configuration
 BATCH_SIZE = 4                # Statements per batch
 EXCERPT_CONTEXT_OFFSET = 3    # Extra excerpts before/after the batch's excerpt range
 ECHO_PREFIX_LENGTH = 80       # Characters of the original statement echoed back for cross-contamination detection
@@ -14,6 +14,10 @@ RESTATED_LENGTH_TARGET = 400  # Soft character target communicated in the prompt
 SHORT_LENGTH_TARGET = 150     # Soft character target for the single-sentence headline version, communicated in the prompt
 RESTATED_LENGTH_MAX = 800     # Hard character limit enforced via JSON schema
 SHORT_LENGTH_MAX = 300        # Hard character limit for the single-sentence short version
+# Output limit per statement of a batch: the longest answer the schema allows, 1,180 characters
+# of text plus the JSON around them, takes fewer than 512 tokens even at 2.5 characters per token.
+# A model caught in a loop then fails within that, not after the whole context (#49).
+MAX_TOKENS_PER_STATEMENT = 512
 
 
 SYSTEM_PROMPT_REPHRASING = f'''You are a journalist-analyst.
@@ -126,7 +130,7 @@ def rephrase_statements(statements: list, excerpts: list, main_point: str) -> li
         try:
             schema = make_batch_schema(batch)
             result = llm.complete_model(SYSTEM_PROMPT_REPHRASING, user_prompt, schema,
-                                        max_tokens=llm.context_tokens())
+                                        max_tokens=MAX_TOKENS_PER_STATEMENT * len(batch))
             rephrased = result.model_dump()
             for s in batch:
                 s['rephrased_statement'] = rephrased[str(s["id"])]["rephrased"]
@@ -220,7 +224,7 @@ def batch_debug(all_statements, excerpts, main_point, batch_index):
     print("=" * 60)
     debug_response = llm.active().request(
         SYSTEM_PROMPT_REPHRASING, debug_prompt, debug_schema.model_json_schema(),
-        name=debug_schema.__name__, max_tokens=llm.context_tokens(),
+        name=debug_schema.__name__, max_tokens=MAX_TOKENS_PER_STATEMENT * len(debug_batch),
     )
     raw = debug_response.choices[0].message.content
     print(raw)

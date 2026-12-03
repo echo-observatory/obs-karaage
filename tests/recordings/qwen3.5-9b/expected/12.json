@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 4055,
  "text_sha256": "2a0c8d7b1b3f97137b17af1c8a81bb0b3c049a60df6fbe1cce10e2f398b93799",
- "main_point": "Startup web broadcaster Joost has secured a deal with Warner Brothers to host content, positioning itself as a key player in the emerging online TV market by combining consumer demand for flexibility with industry interests in content control.",
+ "main_point": "Startup web broadcaster Joost has signed a deal with Warner Brothers to host content, positioning itself as a key player in the emerging online TV market by combining consumer demand for flexibility with the entertainment industry's need to retain control over its programming.",
  "main_point_method": "single",
  "actors": [
   {
@@ -19,19 +19,12 @@
    "kind": "organisation",
    "spans": [
     [
-     2871,
-     2935
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Warner Brothers",
-   "aliases": [],
-   "kind": "organisation",
-   "spans": [
-    [
      44,
      181
+    ],
+    [
+     2871,
+     2935
     ]
    ]
   },
@@ -75,19 +68,6 @@
    ]
   },
   {
-   "canonical_name": "Fredrik de Wahl",
-   "aliases": [
-    "Joost chief executive officer"
-   ],
-   "kind": "person",
-   "spans": [
-    [
-     2547,
-     2734
-    ]
-   ]
-  },
-  {
    "canonical_name": "media conglomerates",
    "aliases": [],
    "kind": "organisation",
@@ -95,43 +75,6 @@
     [
      2734,
      2871
-    ]
-   ]
-  },
-  {
-   "canonical_name": "established subscription cable and satellite distribution channels",
-   "aliases": [
-    "free airwave TV"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     2939,
-     3124
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Internet peer-to-peer networking",
-   "aliases": [],
-   "kind": null,
-   "spans": [
-    [
-     3253,
-     3348
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Kazaa",
-   "aliases": [
-    "copyright bust"
-   ],
-   "kind": null,
-   "spans": [
-    [
-     1369,
-     1386
     ]
    ]
   },
@@ -164,7 +107,7 @@
    "spans": [
     [
      1767,
-     1828
+     2010
     ]
    ]
   },
@@ -181,10 +124,7 @@
   },
   {
    "canonical_name": "users",
-   "aliases": [
-    "Internet users",
-    "viewers"
-   ],
+   "aliases": [],
    "kind": "person",
    "spans": [
     [
@@ -193,11 +133,15 @@
     ],
     [
      836,
+     885
+    ],
+    [
+     1057,
      1097
     ],
     [
-     1828,
-     2010
+     3301,
+     3348
     ],
     [
      3947,
@@ -206,40 +150,50 @@
    ]
   },
   {
-   "canonical_name": "music file sharing and telephony implementations",
-   "aliases": [
-    "bleeding edge"
-   ],
-   "kind": null,
-   "spans": [
-    [
-     1408,
-     1525
-    ]
-   ]
-  },
-  {
-   "canonical_name": "The 'on-demand' feature",
+   "canonical_name": "viewers",
    "aliases": [],
-   "kind": null,
-   "spans": [
-    [
-     3348,
-     3508
-    ]
-   ]
-  },
-  {
-   "canonical_name": "It",
-   "aliases": [
-    "middle-man",
-    "web broadcaster"
-   ],
    "kind": "person",
    "spans": [
     [
-     3508,
-     3822
+     729,
+     763
+    ],
+    [
+     3669,
+     3783
+    ]
+   ]
+  },
+  {
+   "canonical_name": "consumers",
+   "aliases": [],
+   "kind": "person",
+   "spans": [
+    [
+     2599,
+     2734
+    ]
+   ]
+  },
+  {
+   "canonical_name": "the entertainment industry",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     2388,
+     2547
+    ]
+   ]
+  },
+  {
+   "canonical_name": "established subscription cable and satellite distribution channels",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     2939,
+     3124
     ]
    ]
   }
@@ -251,198 +205,131 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The startup web broadcaster Joost has signed a deal with Warner Brothers to host content, a strategic move that establishes the platform as a primary aggregator in the developing online television sector by aligning viewer demand for flexibility with industry requirements for content control.",
-   "text_short": "Joost's partnership with Warner Brothers establishes it as a key aggregator in online TV.",
+   "text": "The startup web broadcaster Joost has signed a deal with Warner Brothers to host content, a move that positions the service as a critical aggregator in the emerging online television market. This partnership successfully combines the consumer demand for flexible, on-demand viewing with the entertainment industry's necessity to retain control over its programming, addressing the core tension in digital media distribution.",
+   "text_short": "Joost's deal with Warner Brothers blends consumer flexibility with industry control to establish a key role in online TV.",
    "char_start": 0,
-   "char_end": 836,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2558,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "12-s2",
-   "actor": "users",
-   "actor_aliases": [
-    "users",
-    "Internet users",
-    "viewers"
-   ],
-   "text": "Viewers of the online television service can interact with programming through integrated widgets such as clocks, instant messaging, news feeds, and chat rooms, while retaining the ability to disable these features during viewing sessions.",
-   "text_short": "Users can interact with online TV programming via customizable widgets.",
-   "char_start": 836,
    "char_end": 1097,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2424,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "12-s3",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Despite initial controversies regarding copyright infringement, online broadband peer-to-peer connectivity represents an irreversible technological shift that will remain a permanent fixture of the digital landscape.",
-   "text_short": "The move toward online peer-to-peer connectivity cannot be undone.",
-   "char_start": 2010,
-   "char_end": 2547,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.3,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "12-s4",
-   "actor": "Fredrik de Wahl",
-   "actor_aliases": [
-    "Fredrik de Wahl",
-    "Joost chief executive officer"
-   ],
-   "text": "The leadership of the startup web broadcaster Joost asserts that the platform successfully combines consumer demand for flexible viewing with the entertainment industry's need to retain control over their content, effectively resolving a key conflict in the online television market.",
-   "text_short": "Joost's leadership claims to balance consumer flexibility with industry content control.",
-   "char_start": 2547,
-   "char_end": 2871,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.05,
+    "rouge2_precision": 0.2258,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "12-s5",
-   "actor": "established subscription cable and satellite distribution channels",
+   "id": "12-s2",
+   "actor": "base_author",
    "actor_aliases": [
-    "established subscription cable and satellite distribution channels",
-    "free airwave TV"
+    "base_author"
    ],
-   "text": "New online streaming services offer less high-quality content than traditional cable and satellite providers. Consequently, viewers have to choose between greater convenience and lower picture clarity.",
-   "text_short": "New web broadcaster content lacks the quality of established cable and satellite channels.",
-   "char_start": 2871,
-   "char_end": 3124,
+   "text": "The technology-savvy entrepreneurs who founded the startup web broadcaster Joost previously created the peer-to-peer applications Kazaa and Skype, and they are now applying the cutting-edge networking strategies from those earlier ventures to their current approach for delivering online television. This evolution leverages the same innovative spirit that once disrupted music and telephony to now reshape the television landscape.",
+   "text_short": "Joost's founders are applying the cutting-edge peer-to-peer technology from their past ventures to shape the startup's current online TV strategy.",
+   "char_start": 1323,
+   "char_end": 1532,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1667,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "12-s3",
+   "actor": "music record labels",
+   "actor_aliases": [
+    "music record labels"
+   ],
+   "text": "Users of the peer-to-peer software Kazaa shared music files that violated copyright laws. After this peer-to-peer application gained popularity, the music record labels obtained a settlement. This agreement forced the software provider to pay $100 million as reparations for the illegal actions taken by the app's users.",
+   "text_short": "The peer-to-peer software Kazaa paid music record labels $100 million to resolve claims regarding illegal music file sharing.",
+   "char_start": 1767,
+   "char_end": 2010,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1667,
+    "rouge2_precision": 0.2105,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
    }
   },
   {
-   "id": "12-s6",
-   "actor": "The 'on-demand' feature",
+   "id": "12-s4",
+   "actor": "telcom carriers",
    "actor_aliases": [
-    "The 'on-demand' feature"
+    "telcom carriers"
    ],
-   "text": "Unlike traditional models that reserve capacity for all content, Internet TV's on-demand feature saves space in the distribution pipeline by delivering programming only when a user requests it.",
-   "text_short": "On-demand Internet TV frees distribution capacity by delivering content only when requested.",
-   "char_start": 3124,
-   "char_end": 3508,
+   "text": "Traditional telecommunications carriers lost control over voice transmission when the peer-to-peer application Skype became a global hit. This happened because more users gained broadband connectivity and peer-to-peer web awareness. The situation shows that established voice transmission models are vulnerable to decentralized internet technologies.",
+   "text_short": "Traditional telecommunications carriers have lost control over voice transmission because broadband users and peer-to-peer technology have disrupted their management systems.",
+   "char_start": 2010,
+   "char_end": 2267,
    "valid": false,
-   "rejection_reason": "too similar to source",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.3103,
+    "rouge2_precision": 0.2826,
     "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "12-s5",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The shift toward online broadband peer-to-peer technology represents a permanent, irreversible evolution in media consumption, having emerged from a turbulent start to fundamentally alter how audiences access entertainment. This trajectory suggests that the industry must adapt to this new, flexible distribution model rather than attempting to revert to older methods.",
+   "text_short": "The shift to broadband peer-to-peer technology is an irreversible evolution in media consumption.",
+   "char_start": 2267,
+   "char_end": 2599,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2143,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "12-s6",
+   "actor": "established subscription cable and satellite distribution channels",
+   "actor_aliases": [
+    "established subscription cable and satellite distribution channels"
+   ],
+   "text": "While the emerging online TV platform offers a viable alternative for viewers, the programming it currently distributes falls short of the production standards found in established subscription cable and satellite channels, as well as traditional free-to-air television broadcasts. Consequently, the new service faces a significant challenge in competing for audiences who prioritize high-quality content over the convenience of on-demand access.",
+   "text_short": "The emerging online TV platform currently offers lower-quality programming than established channels.",
+   "char_start": 2871,
+   "char_end": 3124,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.0635,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
    }
   },
   {
    "id": "12-s7",
-   "actor": "The 'on-demand' feature",
+   "actor": "base_author",
    "actor_aliases": [
-    "The 'on-demand' feature"
+    "base_author"
    ],
-   "text": "The on-demand feature provides immediate feedback to content aggregators regarding exactly what programming is in demand, allowing for more efficient distribution compared to traditional models that rely on broad, untargeted scheduling.",
-   "text_short": "On-demand Internet TV gives aggregators precise data on viewer demand.",
+   "text": "The peer-to-peer architecture utilized by the new web broadcaster provides a distinct advantage by enabling efficient, on-demand content distribution that conserves network bandwidth and allows users to access programming without cost. However, this efficiency comes with a trade-off, as the service remains dependent on advertising revenue to sustain its operations, distinguishing it from truly free alternatives.",
+   "text_short": "The peer-to-peer model offers efficient, on-demand distribution but relies on advertising.",
    "char_start": 3124,
-   "char_end": 3508,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "char_end": 3947,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2581,
+    "rouge2_precision": 0.2308,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "12-s8",
-   "actor": "It",
-   "actor_aliases": [
-    "It",
-    "middle-man",
-    "web broadcaster"
-   ],
-   "text": "The emerging online TV market gives middle-man web broadcasters the leverage to negotiate directly with media conglomerates, offering a new distribution model that combines consumer flexibility with industry content control.",
-   "text_short": "Online television intermediaries hold more power when talking to media groups.",
-   "char_start": 3508,
-   "char_end": 3822,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.2333,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "12-s9",
-   "actor": "It",
-   "actor_aliases": [
-    "It",
-    "middle-man",
-    "web broadcaster"
-   ],
-   "text": "The emerging online TV model, which relies on peer-to-peer networking to distribute content efficiently, allows the system to manage a pipeline flooded with unviewed content in order to conserve bandwidth for users. This approach contrasts with traditional distribution methods by prioritizing the delivery of only the specific programming that viewers actively request, thereby reducing the overall strain on internet infrastructure while still providing access to a wide range of media.",
-   "text_short": "The online TV model conserves bandwidth by managing unviewed content through efficient, on-demand peer-to-peer distribution.",
-   "char_start": 3508,
-   "char_end": 3822,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.1176,
-    "paraphrased": false,
-    "in_text": "no",
     "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "12-s10",
-   "actor": "It",
-   "actor_aliases": [
-    "It",
-    "middle-man",
-    "web broadcaster"
-   ],
-   "text": "The new web broadcaster model enables viewers to access free online television programming by utilizing content arrangements negotiated with media conglomerates, offering an alternative to paid cable or satellite subscriptions. This service functions as a gateway that leverages the flexibility of internet distribution to provide on-demand access to programs, although it operates within a framework where users must still rely on the availability of content provided by these industry partners rather than accessing a completely ad-free environment.",
-   "text_short": "The web broadcaster model offers free online TV by leveraging content deals with media companies, providing a flexible alternative to traditional paid subscriptions.",
-   "char_start": 3508,
-   "char_end": 3822,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.2273,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
    }
   }
  ],
