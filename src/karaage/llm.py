@@ -25,7 +25,7 @@ import re
 import urllib.request
 from pathlib import Path
 
-from openai import APIStatusError, OpenAI
+from openai import APIStatusError, BadRequestError, OpenAI
 from openai.types.chat import ChatCompletion
 
 from karaage.config import Settings, connection
@@ -265,6 +265,13 @@ def _answer(response, content: str) -> dict:
 def answer_of(error: Exception) -> dict | None:
     """The answer that `error` was raised on; None for other errors, such as an HTTP error from the backend."""
     return getattr(error, "answer", None)
+
+
+def is_bad_request(error: Exception) -> bool:
+    """Whether the backend refused the request as invalid (HTTP 400), e.g. a prompt longer
+    than the context. Replay raises a recorded error under its original class name."""
+    return isinstance(error, BadRequestError) or (
+        isinstance(error, RecordedError) and type(error).__name__ == BadRequestError.__name__)
 
 
 def lmstudio_build(base_url: str, model: str) -> dict | None:
