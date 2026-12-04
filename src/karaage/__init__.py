@@ -11,6 +11,7 @@ except ImportError:
 
 import datetime
 import html as html_lib
+import logging
 import time
 import pathlib
 from collections.abc import Mapping
@@ -20,6 +21,9 @@ from sentence_transformers import SentenceTransformer
 from karaage import llm
 from karaage.config import load_settings
 from karaage.profile import Profile, load_profile
+
+# Debug logs, one logger per module, are silent unless turned on (README, "Debug logs").
+logging.getLogger(__name__).addHandler(logging.NullHandler())
 
 
 @dataclass
@@ -49,7 +53,7 @@ class Resources:
 class RunResult:
     data: dict              # the output (docs/design-1.1.0.md, section 6.3; schemas/output.schema.json)
     html_report: str
-    # intermediate state exposed for batch_debug
+    # intermediate state, for custom code
     all_statements: list
     excerpts: list
 
@@ -58,12 +62,6 @@ def load_embedding_model(model_name: str) -> SentenceTransformer:
     # On the CPU everywhere, so that results don't depend on the machine's GPU (Apple MPS, CUDA).
     # The model only embeds a few sentences per document.
     return SentenceTransformer(model_name, device="cpu")
-
-
-def set_verbose(value: bool) -> None:
-    from karaage import segmentation, attribution, excerpts, extraction, rephrasing, paraphrasing, validation, output
-    for mod in [segmentation, attribution, excerpts, extraction, rephrasing, paraphrasing, validation, output]:
-        mod.verbose = value
 
 
 def setup(*, profile=None, base_url=None, api_key=None) -> Resources:
@@ -210,7 +208,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True) -> RunResult
     actor_styles = build_actor_styles(attribution) if attribution is not None else ""
     html_report = build_html_report(data, actor_styles, sections)
 
-    print_time(step_seconds, chars=len(text), compact=True)
+    print_time(step_seconds, chars=len(text))
 
     return RunResult(
         data=data,
@@ -219,20 +217,11 @@ def run(document, resources: Resources, *, paraphrase: bool = True) -> RunResult
         excerpts=excerpts_list or [],
     )
 
-def print_time(step_seconds, chars, compact=False):
+def print_time(step_seconds, chars):
     total = round(sum(step_seconds.values()), 1)
     per_kchar = total / (max(chars, 1) / 1000)
-    if compact:
-        steps_str = " / ".join(f"{name}: {secs}s" for name, secs in step_seconds.items())
-        print(f'⏳ {total}s --- {per_kchar:.1f} s/kchar --- {steps_str}')
-    else:
-        print('Step timing recap')
-        print('-' * 36)
-        for name, secs in step_seconds.items():
-            print(f'  {name:<30} {secs:>6}s')
-        print('-' * 36)
-        print(f'  {"Total":<30} {total:>6}s')
-        print(f'  {"-> Total per 1000 chars":<30} {per_kchar:.1f} s/kchar')
+    steps_str = " / ".join(f"{name}: {secs}s" for name, secs in step_seconds.items())
+    print(f'⏳ {total}s --- {per_kchar:.1f} s/kchar --- {steps_str}')
 
 
 def save(

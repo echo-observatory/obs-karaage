@@ -1,11 +1,8 @@
 import html as html_lib
 from pydantic import BaseModel
 from typing import Literal
-import time
 from karaage import llm
 from karaage.paraphrasing import ROUGE2_THRESHOLD
-
-verbose = False
 
 # Output limit: the answer is two enum values, under 20 tokens.
 # A model caught in a loop then fails within that, not after the whole context (#49).
@@ -39,13 +36,9 @@ def run_validation(statements: list) -> list[dict]:
         final_summary = s.get("paraphrased_summary") if s.get("summary_paraphrased") else s["summary"]
         user_prompt = f'Excerpt:\n{s["excerpt"]}\n\nStatement: "{final_summary}"\nAttributed to: {s["actor"]}'
         try:
-            t0 = time.perf_counter()
             result = llm.complete_model(SYSTEM_PROMPT_VALIDATION, user_prompt, StatementValidation,
                                         max_tokens=MAX_TOKENS)
-            elapsed = time.perf_counter() - t0
             validated.append({**s, "in_text": result.in_text, "actor_correct": result.actor_correct})
-            if verbose:
-                print(f"[{s['id']:2d}] {s['actor']:<35} in_text={result.in_text:<9} actor={result.actor_correct:<9}  ({elapsed:.1f}s)")
         except Exception as e:
             validated.append({**s, "validation_error": f"{type(e).__name__}: {e}", "validation_answer": llm.answer_of(e),
                               "in_text": None, "actor_correct": None})
@@ -53,18 +46,6 @@ def run_validation(statements: list) -> list[dict]:
             print(f"  ⚠️  Validation failed for statement [{s['id']}]: {e}")
     if failed_ids:
         print(f"  ⚠️  {len(failed_ids)} statement{'s' if len(failed_ids) != 1 else ''} could not be validated (IDs: {failed_ids}) — they will be excluded from results.")
-    if verbose:
-        keep = [s for s in validated if not s.get("validation_error") and s["in_text"] != "no" and s["actor_correct"] != "no"]
-        drop = [s for s in validated if s.get("validation_error") or s["in_text"] == "no" or s["actor_correct"] == "no"]
-        print(f"\nKeep: {len(keep)} / Drop: {len(drop)}")
-        if drop:
-            print("\nDropped statements:")
-            for s in drop:
-                print(f"  [{s['id']:2d}] {s['actor']}: {s['statement'][:80]}...")
-                if s.get("validation_error"):
-                    print(f"        validation_error={s['validation_error']}")
-                else:
-                    print(f"        in_text={s['in_text']}, actor_correct={s['actor_correct']}")
     return validated
 
 
@@ -98,10 +79,6 @@ def apply_validation_filter(validated_statements: list, check_similarity=True) -
     valid_count = sum(1 for s in validated_statements if s["valid"])
     invalid_count = len(validated_statements) - valid_count
     print(f"📦 {valid_count} statement{'s' if valid_count != 1 else ''} retained ({invalid_count} candidate{'s' if invalid_count != 1 else ''} rejected)")
-    if verbose:
-        for s in validated_statements:
-            status = "✓" if s["valid"] else f"✗  {s['invalid_reason']}"
-            print(f"  [{s['id']:2d}] {status:<42}  {s['actor']}: {s['statement'][:60]}...")
     return validated_statements
 
 def step_7_validate(paraphrased_statements, check_similarity=True):

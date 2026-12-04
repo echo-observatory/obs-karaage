@@ -1,6 +1,8 @@
 """Command line: `karaage <command>`."""
 
 import argparse
+import logging
+import sys
 from pathlib import Path
 
 import karaage
@@ -29,6 +31,26 @@ def download_models(embedding_model: str) -> None:
     print("All models are ready.")
 
 
+class ProgressBarSafeHandler(logging.StreamHandler):
+    """Writes log lines above the progress bars, which share stderr, instead of after them."""
+
+    def emit(self, record):
+        from tqdm import tqdm
+        try:
+            tqdm.write(self.format(record), file=self.stream)
+        except Exception:
+            self.handleError(record)
+
+
+def turn_on_debug_logs() -> None:
+    """Every Karaage logger at debug level, on stderr; other libraries' loggers stay as they are."""
+    handler = ProgressBarSafeHandler(sys.stderr)
+    handler.setFormatter(logging.Formatter("%(name)s: %(message)s"))
+    logger = logging.getLogger("karaage")
+    logger.addHandler(handler)
+    logger.setLevel(logging.DEBUG)
+
+
 def run(args, parser) -> int:
     """`karaage run`: one output per document of a JSONL file. Exit code 1 if a document failed."""
     from karaage.batch import InputError, parse_fields, read_documents, run_documents
@@ -36,6 +58,8 @@ def run(args, parser) -> int:
         documents = read_documents(args.input, parse_fields(args.field))
     except (InputError, OSError) as e:
         parser.error(str(e))
+    if args.verbose:
+        turn_on_debug_logs()
     resources = karaage.setup(profile=args.profile)
     statuses = run_documents(documents, args.output, resources, report=args.report,
                              paraphrase=not args.no_paraphrase)
@@ -80,6 +104,10 @@ def main(argv=None) -> int:
         "--no-paraphrase", action="store_true",
         help="don't paraphrase statements too close to the source's wording, nor reject them for it; "
              "only for sources whose wording may be reproduced, e.g. in the public domain, never for Retriever data",
+    )
+    run_parser.add_argument(
+        "--verbose", action="store_true",
+        help="log each LLM call and the steps' internals on stderr; the logs contain the text",
     )
     run_parser.add_argument(
         "--field", action="append", default=[], metavar="FIELD=NAME",

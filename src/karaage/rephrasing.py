@@ -4,8 +4,6 @@ from tqdm import tqdm
 from pydantic import BaseModel, Field, create_model
 from karaage import llm
 
-verbose = False
-
 # Step-level configuration
 BATCH_SIZE = 4                # Statements per batch
 EXCERPT_CONTEXT_OFFSET = 3    # Extra excerpts before/after the batch's excerpt range
@@ -142,95 +140,13 @@ def rephrase_statements(statements: list, excerpts: list, main_point: str) -> li
     n_ok  = sum(1 for s in statements if 'rephrased_statement' in s)
     n_err = sum(1 for s in statements if 'rephrasing_error'    in s)
     print(f"-> Rephrasing for {n_ok} statement{'s' if n_ok != 1 else ''} succeeded, {n_err} failed.")
-    if verbose:
-        print(statements)
     return statements
 
 def step_5_rephrase(all_statements, excerpts, main_point):
     statements = build_statements(all_statements, excerpts)
-
-    if verbose:
-        print('Statements with context:')
-        print(statements)
-        # Make sanity check before hitting the model:
-        # ensure no batch can exceed the token limit given the shared prompt + excerpt context + statement content + expected output length.
-        rephrasing_statements_sanity_check(main_point, excerpts, statements)
-    
     rephrased_statements = rephrase_statements(statements, excerpts, main_point)
     html_rephrasing_content = rephrasing_monitoring_html(rephrased_statements, main_point)
     return rephrased_statements, html_rephrasing_content
-
-def rephrasing_statements_sanity_check(main_point, excerpts, statements):
-    def estimate_tokens(text):
-        return len(text) // 4
-
-    all_excerpts_list = excerpts
-    n_excerpts = len(all_excerpts_list)
-
-    # Base shared context (system prompt + central claim — excerpt window varies per batch)
-    shared_base_tokens = estimate_tokens(SYSTEM_PROMPT_REPHRASING + f"<central_claim>\n{main_point}\n</central_claim>")
-
-    # Check every actual batch and find the worst case
-    all_batches = [statements[i:i+BATCH_SIZE] for i in range(0, len(statements), BATCH_SIZE)]
-    worst_total = 0
-    worst_idx = 0
-
-    for bi, batch in enumerate(all_batches):
-        min_e = min(s['excerpt_index'] for s in batch)
-        max_e = max(s['excerpt_index'] for s in batch)
-        start_e = max(0, min_e - EXCERPT_CONTEXT_OFFSET)
-        end_e = min(n_excerpts - 1, max_e + EXCERPT_CONTEXT_OFFSET)
-        context_excerpts = [{"id": i, "text": all_excerpts_list[i]['text']} for i in range(start_e, end_e + 1)]
-
-        excerpt_tokens   = estimate_tokens(json.dumps(context_excerpts))
-        items            = {str(s["id"]): {"excerpt_id": s["excerpt_index"], "actor": s["actor"], "statement": s["statement"]} for s in batch}
-        statement_tokens = estimate_tokens(json.dumps(items))
-        # Output per statement: echoed prefix + rephrased + short
-        output_tokens    = len(batch) * (ECHO_PREFIX_LENGTH // 4 + RESTATED_LENGTH_MAX // 4 + SHORT_LENGTH_MAX // 4)
-
-        total = shared_base_tokens + excerpt_tokens + statement_tokens + output_tokens
-        if total > worst_total:
-            worst_total = total
-            worst_idx   = bi
-
-    print("Sanity check for token limits:")
-    print(f"Worst batch:            #{worst_idx}  ({len(all_batches[worst_idx])} statements)")
-    budget = llm.context_tokens()
-    print(f"Total:                  ~{worst_total} / {budget}")
-    assert worst_total <= budget, f"Exceeds the profile's context size ({worst_total} > {budget})"
-    print("OK")
-
-def batch_debug(all_statements, excerpts, main_point, batch_index):
-    # Recompute batches (that's fine, it's not too expensive)
-    statements = build_statements(all_statements, excerpts)
-    batches = [statements[i:i+BATCH_SIZE] for i in range(0, len(statements), BATCH_SIZE)]
-
-    debug_batch = batches[batch_index]
-    debug_prompt = make_batch_prompt(debug_batch, excerpts, main_point)
-    debug_schema = make_batch_schema(debug_batch)
-
-    print("=" * 60)
-    print("SYSTEM PROMPT")
-    print("=" * 60)
-    print(SYSTEM_PROMPT_REPHRASING)
-
-    print("=" * 60)
-    print(f"USER PROMPT  (batch {batch_index}, {len(debug_batch)} statements)")
-    print("=" * 60)
-    print(debug_prompt)
-
-    print("=" * 60)
-    print("RAW RESPONSE")
-    print("=" * 60)
-    debug_response = llm.active().request(
-        SYSTEM_PROMPT_REPHRASING, debug_prompt, debug_schema.model_json_schema(),
-        name=debug_schema.__name__, max_tokens=MAX_TOKENS_PER_STATEMENT * len(debug_batch),
-    )
-    raw = debug_response.choices[0].message.content
-    print(raw)
-    print("=" * 60)
-    print(f"Finish reason: {debug_response.choices[0].finish_reason}")
-    print(f"Usage: {debug_response.usage}")
 
 def rephrasing_monitoring_html(statements: list, main_point: str) -> str:
     """Return rephrasing_content for the monitoring report."""

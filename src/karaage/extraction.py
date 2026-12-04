@@ -1,5 +1,5 @@
-import time
 import json
+import logging
 import math
 import re
 import html as html_lib
@@ -9,7 +9,7 @@ from pydantic import BaseModel, Field
 from karaage import llm
 from karaage.attribution import estimate_tokens
 
-verbose = False
+log = logging.getLogger(__name__)
 
 # Step-level configuration
 main_point_length = 300
@@ -135,7 +135,6 @@ def extract_main_point(segments: list, excerpts: list, title=None, published_at=
     boundaries into parts that fit; each part is summarised, and the main point is
     taken from the summaries.
     """
-    t0 = time.perf_counter()
     article_text = with_header(format_segments(segments), title, published_at)
     if estimate_tokens(SYSTEM_PROMPT_MAIN_POINT + article_text) + RESERVED_TOKENS_MAIN_POINT <= llm.context_tokens():
         method, summaries, prompt = "single", [], article_text
@@ -154,25 +153,22 @@ def extract_main_point(segments: list, excerpts: list, title=None, published_at=
             title, published_at,
         )
     result = llm.complete_model(SYSTEM_PROMPT_MAIN_POINT, prompt, MainPoint, max_tokens=RESERVED_TOKENS_MAIN_POINT)
-    elapsed = time.perf_counter() - t0
-    if verbose:
-        print(result.main_point)
-        print(f"  ({len(result.main_point)} chars, {method}, {elapsed:.1f}s)")
     return result.main_point, method, summaries
 
 
 def analyze_excerpt(excerpts, excerpt_index, main_point,
                     actor_contribution_threshold=40.0,
                     min_actor_chars=150,
-                    offset_before=1, offset_after=1,
-                    print_prompt=False):
+                    offset_before=1, offset_after=1):
     excerpt = excerpts[excerpt_index]
 
     # First gate: percentage share. Actors below this threshold are so marginal
     # in the excerpt (e.g. a single attribution tag) that asking about them
     # produces noise rather than signal.
-    retained = [actor for actor, pct in excerpt['actor_pcts'].items()
+    shares = excerpt['actor_pcts']
+    retained = [actor for actor, pct in shares.items()
                 if pct >= actor_contribution_threshold]
+    by_share = [actor for actor in shares if actor not in retained]
 
     # Second gate: absolute character count. An actor can clear the percentage
     # threshold yet still contribute very little text in absolute terms — this
@@ -180,12 +176,16 @@ def analyze_excerpt(excerpts, excerpt_index, main_point,
     # connective phrase. Below min_actor_chars there is simply not enough
     # material for a meaningful statement, so we skip those actors entirely
     # rather than sending thin content to the model.
-    retained = [actor for actor in retained
-                if excerpt['actor_chars'][actor] >= min_actor_chars]
+    by_length = [actor for actor in retained if excerpt['actor_chars'][actor] < min_actor_chars]
+    retained = [actor for actor in retained if actor not in by_length]
+    log.debug("Excerpt %d: queried %s; left out by share (under %s%%) %s; left out by length (under %d characters) %s",
+              excerpt_index + 1, retained, actor_contribution_threshold,
+              [f"{a}: {shares[a]}%" for a in by_share], min_actor_chars,
+              [f"{a}: {excerpt['actor_chars'][a]}" for a in by_length])
 
     # If no actors survive both gates, there is nothing to extract.
     if not retained:
-        return {}, 0.0
+        return {}
 
     key_stmt_schema = {"type": "string", "maxLength": statement_max_length}
 
@@ -233,18 +233,8 @@ def analyze_excerpt(excerpts, excerpt_index, main_point,
 
     prompt = "\n\n".join(prompt_parts)
 
-    if print_prompt:
-        print("# SYSTEM PROMPT #\n")
-        print(SYSTEM_PROMPT_EXCERPT, "\n")
-        print("# USER PROMPT #\n")
-        print(prompt, "\n\n\n")
-
-    t0 = time.perf_counter()
-    result = llm.complete_json(SYSTEM_PROMPT_EXCERPT, prompt, schema, name="ExcerptAnalysis", max_tokens=2000,
-                               parse=json.loads)
-    elapsed = time.perf_counter() - t0
-
-    return result, elapsed
+    return llm.complete_json(SYSTEM_PROMPT_EXCERPT, prompt, schema, name="ExcerptAnalysis", max_tokens=2000,
+                             parse=json.loads)
 
 
 def extract_statements(excerpts: list, main_point: str) -> tuple[list[dict], list[dict]]:
@@ -254,7 +244,7 @@ def extract_statements(excerpts: list, main_point: str) -> tuple[list[dict], lis
     errors = []
     for i in tqdm(range(len(excerpts)), desc="Extracting statements"):
         try:
-            result, elapsed = analyze_excerpt(excerpts, i, main_point)
+            result = analyze_excerpt(excerpts, i, main_point)
             all_statements.append({"excerpt_index": i, "statements": result})
         except Exception as e:
             errors.append({"excerpt_index": i, "error": f"{type(e).__name__}: {e}", "answer": llm.answer_of(e)})

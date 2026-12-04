@@ -17,11 +17,15 @@ because those return nothing when a model mixes reasoning tokens with its JSON
 
 An error raised on an answer that the model returned carries it, for the output to keep
 (`answer_of`). Errors keep their type and message: outputs and evals read them as they are.
+
+Every call is logged at debug level on the `karaage.llm` logger (README, "Debug logs").
 """
 
 import hashlib
 import json
+import logging
 import re
+import time
 import urllib.request
 from pathlib import Path
 
@@ -35,6 +39,8 @@ MAX_RETRIES = 3          # the SDK retries connection errors, timeouts, 429 and 
 TIMEOUT_SECONDS = 600    # a local model can take minutes on a long prompt
 
 _THINK_BLOCK = re.compile(r"<think>.*?</think>", re.DOTALL)
+
+log = logging.getLogger(__name__)
 
 LLM_MODES = ("live", "record", "replay")
 
@@ -166,7 +172,15 @@ class LLMClient:
             kwargs["seed"] = self.profile.seed
         if extra_body:
             kwargs["extra_body"] = extra_body
-        response = self._send(kwargs)
+        t0 = time.perf_counter()
+        try:
+            response = self._send(kwargs)
+        except Exception as e:
+            log.debug("%s failed after %.1f s: %s: %s\n--- user prompt ---\n%s",
+                      name, time.perf_counter() - t0, type(e).__name__, e, user)
+            raise
+        if log.isEnabledFor(logging.DEBUG):
+            _log_call(name, user, response, time.perf_counter() - t0)
         self.model_reported = response.model
         if getattr(response, "provider", None):   # OpenRouter names the provider that served the request
             self.providers.add(response.provider)
@@ -219,8 +233,7 @@ class LLMClient:
         """
         response = self.request(system, user, schema, name=name, strict=strict, max_tokens=max_tokens)
         choice = response.choices[0]
-        # With reasoning on, LM Studio may put the JSON in reasoning_content and leave content empty.
-        raw = choice.message.content or getattr(choice.message, "reasoning_content", None) or ""
+        raw = _raw_content(choice)
         content = _THINK_BLOCK.sub("", raw).strip()
         try:
             if choice.finish_reason == "length":
@@ -250,6 +263,19 @@ class LLMClient:
             "model_build": self.model_build if self.backend != "openrouter"
                            else {"providers": sorted(self.providers)},
         }
+
+
+def _raw_content(choice) -> str:
+    # With reasoning on, LM Studio may put the JSON in reasoning_content and leave content empty.
+    return choice.message.content or getattr(choice.message, "reasoning_content", None) or ""
+
+
+def _log_call(name: str, user: str, response, seconds: float) -> None:
+    """Log a call: its name (system prompts are constants of their modules), its user prompt and the raw answer."""
+    choice = response.choices[0]
+    usage = response.usage.model_dump(mode="json", exclude_none=True) if response.usage else None
+    log.debug("%s: %.1f s, finish_reason %s, usage %s\n--- user prompt ---\n%s\n--- answer ---\n%s",
+              name, seconds, choice.finish_reason, usage, user, _raw_content(choice))
 
 
 def _answer(response, content: str) -> dict:

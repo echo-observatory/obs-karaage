@@ -21,6 +21,7 @@ expected outputs from a replay instead:
 
 import html
 import json
+import logging
 import os
 import re
 
@@ -99,6 +100,26 @@ def compare_with_expected(name: str, data: dict, resources) -> None:
         expected.write_text(json.dumps(comparable(data), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     else:
         assert comparable(data) == json.loads(expected.read_text(encoding="utf-8"))
+
+
+def test_debug_logs(articles, resources, caplog):
+    """With the logs on, each call logs its prompt and answer, and the steps their internals;
+    the output doesn't change. Article 15 is the shortest."""
+    caplog.set_level(logging.DEBUG, logger="karaage")
+    resources.client.use_recording("15")
+    data = karaage.run(as_document(articles[15]), resources).data
+    if resources.client.mode == "replay":
+        compare_with_expected("15", data, resources)
+    calls = [r.getMessage() for r in caplog.records if r.name == "karaage.llm"]
+    attribution_call = next(m for m in calls if m.startswith("AttributionResult: "))
+    assert "finish_reason stop" in attribution_call
+    prompt, answer = attribution_call.split("\n--- user prompt ---\n")[1].split("\n--- answer ---\n")
+    assert "[0] " + articles[15]["text"][:20] in prompt   # the text, as numbered segments
+    assert json.loads(answer)["sources"]
+    assert {"MainPoint: ", "ExcerptAnalysis: ", "StatementValidation: "} <= {m.split(":")[0] + ": " for m in calls}
+    logged = {r.name for r in caplog.records}
+    assert {"karaage.segmentation", "karaage.attribution", "karaage.excerpts", "karaage.extraction"} <= logged
+    assert any(r.getMessage().startswith("Ranges after range resolution:") for r in caplog.records)
 
 
 def test_failed_step_gives_a_failed_output(resources, monkeypatch, tmp_path):

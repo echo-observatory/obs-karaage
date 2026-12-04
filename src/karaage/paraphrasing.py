@@ -1,3 +1,4 @@
+import logging
 import re
 import html as html_lib
 from tqdm import tqdm
@@ -6,7 +7,7 @@ from sentence_transformers import util
 from karaage import llm
 from karaage.rephrasing import SHORT_LENGTH_MAX
 
-verbose = False
+log = logging.getLogger(__name__)
 
 # Step-level configuration
 ROUGE2_THRESHOLD = 0.3
@@ -77,7 +78,8 @@ def get_metrics(source, candidate, excerpt, sim_model):
     return cosine, rouge2
 
 
-def _paraphrase_text(text, initial_rouge2, excerpt, sim_model, schema):
+def _paraphrase_text(text, initial_rouge2, excerpt, sim_model, schema, label="A text"):
+    """Paraphrase `text`; `label` names it in the debug log."""
     best_candidate = text
     best_rouge2 = initial_rouge2
     best_cosine = 1.0
@@ -92,9 +94,9 @@ def _paraphrase_text(text, initial_rouge2, excerpt, sim_model, schema):
         candidate = result.rephrased_statement
         cosine, rouge2 = get_metrics(text, candidate, excerpt, sim_model)
 
-        status = "OK" if cosine >= TARGET_COSINE and rouge2 < ROUGE2_THRESHOLD else "fail"
-        if verbose:
-            print(f"  iter {i+1}: cosine={cosine:.3f}  rouge2={rouge2:.4f}  [{status}]")
+        status = "ok" if cosine >= TARGET_COSINE and rouge2 < ROUGE2_THRESHOLD else "fail"
+        log.debug("%s (ROUGE-2 %.4f), attempt %d: cosine %.3f, ROUGE-2 %.4f, %s",
+                  label, initial_rouge2, i + 1, cosine, rouge2, status)
 
         if rouge2 < best_rouge2:
             best_candidate = candidate
@@ -132,39 +134,33 @@ def paraphrase_statements(statements: list, sim_model) -> list[dict]:
         s for s in statements
         if s.get('rouge2_rephrased', 0) <= ROUGE2_THRESHOLD and s.get('rouge2_summary', 0) <= ROUGE2_THRESHOLD
     ]
-    if verbose:
-        print(f"{len(flagged)} statements flagged (rouge2 > {ROUGE2_THRESHOLD}), {len(not_flagged)} below threshold")
     for s in not_flagged:
         s['paraphrased'] = False
         s['rephrased_paraphrased'] = False
         s['summary_paraphrased'] = False
     for s in tqdm(flagged, desc="Paraphrasing statements"):
-        if verbose:
-            print(f"\nStatement {s['id']} (rouge2_rephrased={s.get('rouge2_rephrased', 0):.4f}, rouge2_summary={s.get('rouge2_summary', 0):.4f})")
         s['rephrased_paraphrased'] = False
         s['summary_paraphrased'] = False
         if s.get('rouge2_rephrased', 0) > ROUGE2_THRESHOLD:
             candidate, cosine, rouge2, iters = _paraphrase_text(
                 s['rephrased_statement'], s['rouge2_rephrased'], s['excerpt'], sim_model, ParaphraseResult,
+                f"Statement {s['id']}, long text",
             )
             s['paraphrased_statement'] = candidate
             s['paraphrased_rouge2_rephrased'] = round(rouge2, 4)
             s['paraphrased_cosine_rephrased'] = round(cosine, 4)
             s['paraphrased_iterations_rephrased'] = iters
             s['rephrased_paraphrased'] = True
-            if verbose:
-                print(f"  rephrased -> rouge2={rouge2:.4f}  cosine={cosine:.3f}  ({iters} iter(s))")
         if s.get('rouge2_summary', 0) > ROUGE2_THRESHOLD:
             candidate, cosine, rouge2, iters = _paraphrase_text(
                 s['summary'], s['rouge2_summary'], s['excerpt'], sim_model, ParaphraseSummaryResult,
+                f"Statement {s['id']}, short text",
             )
             s['paraphrased_summary'] = candidate
             s['paraphrased_rouge2_summary'] = round(rouge2, 4)
             s['paraphrased_cosine_summary'] = round(cosine, 4)
             s['paraphrased_iterations_summary'] = iters
             s['summary_paraphrased'] = True
-            if verbose:
-                print(f"  summary   -> rouge2={rouge2:.4f}  cosine={cosine:.3f}  ({iters} iter(s))")
         s['paraphrased'] = s['rephrased_paraphrased'] or s['summary_paraphrased']
     return statements
 
@@ -175,12 +171,6 @@ def step_6_paraphrase(rephrased_statements, embedding_model, sim_model, enabled=
     computed, for the output's diagnostics, but nothing is paraphrased.
     """
     scored_statements = compute_rouge2_scores(rephrased_statements)
-    
-    if verbose:
-        print(f"{'ID':>3}  {'R2-Long':>8}  {'R2-Summ':>8}  Rephrased (truncated)")
-        print('-' * 80)
-        for s in scored_statements:
-            print(f"{s['id']:>3}  {s.get('rouge2_rephrased', 0):>8.4f}  {s.get('rouge2_summary', 0):>8.4f}  {s.get('rephrased_statement', '')[:55]}...")
 
     if not enabled:
         for s in scored_statements:

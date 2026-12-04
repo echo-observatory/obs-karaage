@@ -1,7 +1,8 @@
 import html as html_lib
+import logging
 from karaage.attribution import ACTOR_COLORS
 
-verbose = False
+log = logging.getLogger(__name__)
 
 # Step-level configuration
 EXCERPT_MAX_CHARS = 2000
@@ -241,8 +242,7 @@ def optimize_excerpts(excerpts, segments, actor_map, min_chars=200, max_chars=30
             seg_lists[b], seg_lists[b + 1] = new_left, new_right
             improved = True
             moves_count += 1
-    if verbose:
-        print(f"Optimization: {moves_count} boundary move(s) applied.")
+    log.debug("Hill-climbing: %d boundary move(s)", moves_count)
     return [make_excerpt(sl) for sl in seg_lists]
 
 
@@ -255,21 +255,10 @@ def weighted_hhi(excerpts):
 def step_3_excerpts(segments: list, attribution) -> list[dict]:
     actor_map = build_actor_map(segments, attribution)
     excerpts = split_into_excerpts(segments, actor_map, max_chars=EXCERPT_MAX_CHARS)
-    if verbose:
-        print(f"Initial weighted HHI: {weighted_hhi(excerpts):.1f}")
+    log.debug("Weighted HHI before hill-climbing: %.1f", weighted_hhi(excerpts))
     excerpts = optimize_excerpts(excerpts, segments, actor_map, max_chars=EXCERPT_MAX_CHARS)
-    if verbose:
-        print(f"Final   weighted HHI: {weighted_hhi(excerpts):.1f}")
+    log.debug("Weighted HHI after hill-climbing: %.1f", weighted_hhi(excerpts))
 
-    if verbose:
-        print()
-        for i, p in enumerate(excerpts):
-            actors_str = ', '.join(f'{actor}: {pct}%' for actor, pct in p['actor_pcts'].items())
-            seg_range = f"segs {p['segments'][0]}–{p['segments'][-1]}"
-            print(f"--- Excerpt {i+1} [{seg_range}] | {len(p['text'])} chars | HHI: {p['hhi']:.1f} | {actors_str} ---")
-            print(p['text'][:120], '...' if len(p['text']) > 120 else '')
-            print()
-    
     html_excerpts_content = excerpts_monitoring_html(excerpts, segments, attribution, EXCERPT_MAX_CHARS)
 
     return excerpts, html_excerpts_content
