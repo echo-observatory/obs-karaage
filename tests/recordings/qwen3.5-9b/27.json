@@ -1,4 +1,45 @@
 {
+ "0467243119b73365421ce9fc59f3601db2edb5c5a87af9087d105310d803c956": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796391073,
+  "id": "chatcmpl-s9z32e341oa0yqj2kpsjh3",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 230,
+   "prompt_tokens_details": null,
+   "total_tokens": 245
+  }
+ },
  "1c96ebbe791ef6634b4225542acebfd00ee32dbcec28241a4ef72a308ab16530": {
   "choices": [
    {
@@ -17,8 +58,8 @@
     }
    }
   ],
-  "created": 1796301588,
-  "id": "chatcmpl-q8drlop6anli3g4jxi4do",
+  "created": 1796391045,
+  "id": "chatcmpl-9bxr1kyecogalhva3feu19",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -58,8 +99,8 @@
     }
    }
   ],
-  "created": 1796301605,
-  "id": "chatcmpl-4itjqn8wp83if7vfse9aw",
+  "created": 1796391063,
+  "id": "chatcmpl-m6wi2aj6a6cgs143fpkps",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -81,47 +122,6 @@
    "total_tokens": 2177
   }
  },
- "2e6a730aeff622b2b2a139ab6f1217b399e40be2405feb2c992c869f1937ef68": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"A copyright infringement suit targeting Delhi University's photocopying service has been reinstated by the Delhi High Court.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796301613,
-  "id": "chatcmpl-tdx197h95z141i6sijmfq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 32,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 227,
-   "prompt_tokens_details": null,
-   "total_tokens": 259
-  }
- },
  "33f3e3adecc5e2c82fc088fb3bd368edfa332c30e1e6ada169631dc13ee4c907": {
   "choices": [
    {
@@ -140,8 +140,8 @@
     }
    }
   ],
-  "created": 1796301595,
-  "id": "chatcmpl-lqm6e0fhnq7smvcowk18n",
+  "created": 1796391052,
+  "id": "chatcmpl-je8b26ls0zch3zb8p9vdd",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -163,7 +163,7 @@
    "total_tokens": 836
   }
  },
- "582ad05d47e6d544a86359ef4c478e51a9d09b7f74760ef41ce8b5fcf05db1e0": {
+ "4fc7ed8a5ee90741ac1df4b913519f8822b195fa48151c6eb1c91f390335df6f": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The Delhi High Court restored a case involving copyright violation filed against the photocopying service of Delhi University.\"}",
+     "content": "{\"rephrased_statement\": \"The Delhi High Court restored a copyright infringement case targeting the photocopying service of Delhi University.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +181,8 @@
     }
    }
   ],
-  "created": 1796301612,
-  "id": "chatcmpl-rzje858vl6hionreafd6zh",
+  "created": 1796391071,
+  "id": "chatcmpl-14ihdoldpv3m72s702o1al",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -191,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 31,
+   "completion_tokens": 29,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,9 +199,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 177,
+   "prompt_tokens": 178,
    "prompt_tokens_details": null,
-   "total_tokens": 208
+   "total_tokens": 207
   }
  },
  "58747538e2263d9b9b8fd6684ed9884e04fc76933487a43a56650292904be059": {
@@ -222,8 +222,8 @@
     }
    }
   ],
-  "created": 1796301616,
-  "id": "chatcmpl-p57hz7flgco5pshx7xuxq",
+  "created": 1796391075,
+  "id": "chatcmpl-ir45mbakqrovbmn1a5a1g",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -263,8 +263,8 @@
     }
    }
   ],
-  "created": 1796301590,
-  "id": "chatcmpl-w23rcv8swekkj6f2e3pg0q",
+  "created": 1796391046,
+  "id": "chatcmpl-89rqasiarqhp7r1mysuuoa",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -304,8 +304,8 @@
     }
    }
   ],
-  "created": 1796301615,
-  "id": "chatcmpl-fj8q78ynuia2xpv2jspyyv",
+  "created": 1796391073,
+  "id": "chatcmpl-p2pt83u9zbm85x98d63xq",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -327,6 +327,47 @@
    "total_tokens": 247
   }
  },
+ "73268990045e51c8568fb55c08afbc283e558c441a7bbc9645eadb6fee55d2ac": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"A copyright infringement suit filed against the photocopying service of Delhi University was reinstated by the Delhi High Court.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796391072,
+  "id": "chatcmpl-6jlk4lsugjupjfd5o7o7ud",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 33,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 226,
+   "prompt_tokens_details": null,
+   "total_tokens": 259
+  }
+ },
  "7c35bdb115d0182e7ca1f68f483e4ea81d25f8d75a224f5adaa6dd00ae41266b": {
   "choices": [
    {
@@ -345,8 +386,8 @@
     }
    }
   ],
-  "created": 1796301615,
-  "id": "chatcmpl-jmvynzslrmjx2v17he2vwp",
+  "created": 1796391074,
+  "id": "chatcmpl-bc327g7l2777nze07tguik",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -386,8 +427,8 @@
     }
    }
   ],
-  "created": 1796301616,
-  "id": "chatcmpl-o1p3s37mgs2jlb5a0hmp",
+  "created": 1796391074,
+  "id": "chatcmpl-rvvnrbzb2pomihi3c17p",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -427,8 +468,8 @@
     }
    }
   ],
-  "created": 1796301592,
-  "id": "chatcmpl-j6do8nvd94j7e7rjcnr9xu",
+  "created": 1796391049,
+  "id": "chatcmpl-5bsrponasfoq756i2jyfrn",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -468,8 +509,8 @@
     }
    }
   ],
-  "created": 1796301593,
-  "id": "chatcmpl-geh8ockuppsihaxugpc9l",
+  "created": 1796391050,
+  "id": "chatcmpl-2c7fljzqlgdqj5tsytbazh",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -509,8 +550,8 @@
     }
    }
   ],
-  "created": 1796301596,
-  "id": "chatcmpl-rvwuqcaff7c2ku5xygj4v",
+  "created": 1796391054,
+  "id": "chatcmpl-3p7pi7fh9uxz3l4xwm0yyh",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -550,8 +591,8 @@
     }
    }
   ],
-  "created": 1796301591,
-  "id": "chatcmpl-97kfhzfagoiqzxqsjyfikl",
+  "created": 1796391048,
+  "id": "chatcmpl-2urk4zmqwwdyqr1pyrippk",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -573,47 +614,6 @@
    "total_tokens": 847
   }
  },
- "c99b4a31d8109a7cb21f39e38b1b8043b378f26d975b538ab4d57bfa13742dba": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796301614,
-  "id": "chatcmpl-2nq8omx2mys7r54nwtcsb",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 229,
-   "prompt_tokens_details": null,
-   "total_tokens": 244
-  }
- },
  "d52fd54a306e8ac41af0c6f1c30a90741ebebb469ff493e8d22c0dcf3dccb99b": {
   "choices": [
    {
@@ -632,8 +632,8 @@
     }
    }
   ],
-  "created": 1796301616,
-  "id": "chatcmpl-kuyghipq7jbx20ulv35shi",
+  "created": 1796391074,
+  "id": "chatcmpl-6j7o9vk1wu3565v600aw3i",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -673,8 +673,8 @@
     }
    }
   ],
-  "created": 1796301581,
-  "id": "chatcmpl-sfu4yp8nnzfo3ibi3b5mxe",
+  "created": 1796391037,
+  "id": "chatcmpl-m3nafwl6eb5k704fkb0v",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -714,8 +714,8 @@
     }
    }
   ],
-  "created": 1796301594,
-  "id": "chatcmpl-khd7id6iw44c987p0xk5a",
+  "created": 1796391051,
+  "id": "chatcmpl-fnwbf1o8gsrsdl73szud3",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
