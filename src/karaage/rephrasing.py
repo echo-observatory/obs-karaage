@@ -8,7 +8,6 @@ from karaage import llm
 BATCH_SIZE = 4                # Statements per batch
 EXCERPT_CONTEXT_OFFSET = 3    # Extra excerpts before/after the batch's excerpt range
 ECHO_PREFIX_LENGTH = 80       # Characters of the original statement echoed back for cross-contamination detection
-RESTATED_LENGTH_TARGET = 400  # Soft character target communicated in the prompt
 SHORT_LENGTH_TARGET = 150     # Soft character target for the single-sentence headline version, communicated in the prompt
 RESTATED_LENGTH_MAX = 800     # Hard character limit enforced via JSON schema
 SHORT_LENGTH_MAX = 300        # Hard character limit for the single-sentence short version
@@ -118,10 +117,6 @@ def build_statements(all_statements: list, excerpts: list) -> list[dict]:
 
 
 def rephrase_statements(statements: list, excerpts: list, main_point: str) -> list[dict]:
-    for s in statements:
-        s.pop('rephrased_statement', None)
-        s.pop('rephrasing_error', None)
-        s.pop('rephrasing_answer', None)
     batches = [statements[i:i+BATCH_SIZE] for i in range(0, len(statements), BATCH_SIZE)]
     for batch in tqdm(batches, desc="Rephrasing batches"):
         user_prompt = make_batch_prompt(batch, excerpts, main_point)

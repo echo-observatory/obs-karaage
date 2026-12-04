@@ -1,6 +1,6 @@
 import html as html_lib
 import logging
-from karaage.attribution import ACTOR_COLORS
+from karaage.attribution import AttributionResult, legend_html, ranked_actors, segment_html, segment_marks
 
 log = logging.getLogger(__name__)
 
@@ -8,7 +8,7 @@ log = logging.getLogger(__name__)
 EXCERPT_MAX_CHARS = 2000
 
 
-def build_actor_map(segments, attribution):
+def build_actor_map(segments, attribution: AttributionResult):
     """
     Return a dict mapping every segment index (int) to its actor's canonical name (str).
 
@@ -18,7 +18,7 @@ def build_actor_map(segments, attribution):
     neutral background text.
     """
     actor_map = {}
-    for actor in getattr(attribution, "actors", attribution):
+    for actor in attribution.actors:
         for start, end in actor.segments:
             for i in range(start, end + 1):
                 actor_map[i] = actor.canonical_name
@@ -26,6 +26,35 @@ def build_actor_map(segments, attribution):
         if seg["id"] not in actor_map:
             actor_map[seg["id"]] = 'base_author'
     return actor_map
+
+
+def hhi(actor_chars):
+    """HHI = 100 × Σ (cᵢ/C)²; ranges from 0 (fragmented) to 100 (single voice)."""
+    total = sum(actor_chars.values())
+    if total == 0:
+        return 0
+    return 100 * sum((c / total) ** 2 for c in actor_chars.values())
+
+
+def make_excerpt(seg_ids, segments, actor_map):
+    """The excerpt made of the segments `seg_ids`, in order; segment ids are their positions in `segments`."""
+    actor_chars = {}
+    for i in seg_ids:
+        actor = actor_map[i]
+        actor_chars[actor] = actor_chars.get(actor, 0) + len(segments[i]["text"])
+    total = sum(actor_chars.values())
+    # Sort actors by share descending so the dominant one appears first everywhere.
+    actor_pcts = {
+        actor: round(chars / total * 100, 1)
+        for actor, chars in sorted(actor_chars.items(), key=lambda x: -x[1])
+    }
+    return {
+        'text': ''.join(segments[i]["text"] for i in seg_ids),
+        'segments': list(seg_ids),
+        'actor_chars': actor_chars,
+        'actor_pcts': actor_pcts,
+        'hhi': hhi(actor_chars),
+    }
 
 
 def split_into_excerpts(segments, actor_map, min_chars=200, max_chars=3000, hhi_threshold=65):
@@ -50,7 +79,7 @@ def split_into_excerpts(segments, actor_map, min_chars=200, max_chars=3000, hhi_
     -------
     list[dict]
         Each excerpt dict contains: 'text', 'segments', 'actor_chars',
-        'actor_pcts', 'dominant_actor', 'dominant_ratio', 'hhi'.
+        'actor_pcts', 'hhi'.
 
     Algorithm
     ---------
@@ -64,77 +93,47 @@ def split_into_excerpts(segments, actor_map, min_chars=200, max_chars=3000, hhi_
          occurrence of the maximum is the smallest excerpt — accepting a compact
          but pure excerpt when no clean cut exists anywhere in the window.
     """
-    def hhi(actor_chars):
-        """HHI = 100 × Σ (cᵢ/C)²; ranges from 0 (fragmented) to 100 (single voice)."""
-        total = sum(actor_chars.values())
-        if total == 0:
-            return 0
-        return 100 * sum((c / total) ** 2 for c in actor_chars.values())
-
-    def make_excerpt(segs, actor_chars):
-        """Build the excerpt dict from an accumulated segment list and char counts."""
-        text = ''.join(t for _, t, _ in segs)
-        total = sum(actor_chars.values())
-        dominant = max(actor_chars, key=actor_chars.get)
-        # Sort actors by share descending so dominant appears first everywhere.
-        actor_pcts = {
-            actor: round(chars / total * 100, 1)
-            for actor, chars in sorted(actor_chars.items(), key=lambda x: -x[1])
-        }
-        return {
-            'text': text,
-            'segments': [i for i, _, _ in segs],
-            'actor_chars': dict(actor_chars),
-            'actor_pcts': actor_pcts,
-            'dominant_actor': dominant,
-            'dominant_ratio': actor_chars[dominant] / total if total else 0,
-            'hhi': hhi(actor_chars),
-        }
+    def excerpt(start_i, end_i):
+        return make_excerpt([seg["id"] for seg in segments[start_i:end_i + 1]], segments, actor_map)
 
     excerpts = []
     start_idx = 0  # index into segments list
 
     while start_idx < len(segments):
-        segs = []
         total_chars = 0
         actor_chars = {}
-        # Each entry: (hhi_score, ordered_index, segs_snapshot, sp_chars_snapshot).
-        # Snapshots are taken only once min_chars is reached so we never cut too early.
+        # Each entry: (hhi_score, index of the cut's last segment).
+        # Cuts are recorded only once min_chars is reached so we never cut too early.
         candidates = []
 
         for i in range(start_idx, len(segments)):
             seg = segments[i]
-            idx = seg["id"]
-            text = seg["text"]
-            actor = actor_map[idx]
-
-            segs.append((idx, text, actor))
-            total_chars += len(text)
-            actor_chars[actor] = actor_chars.get(actor, 0) + len(text)
+            actor = actor_map[seg["id"]]
+            total_chars += len(seg["text"])
+            actor_chars[actor] = actor_chars.get(actor, 0) + len(seg["text"])
 
             if total_chars >= min_chars:
-                candidates.append((hhi(actor_chars), i, list(segs), dict(actor_chars)))
+                candidates.append((hhi(actor_chars), i))
 
             if total_chars >= max_chars:
                 break  # hard ceiling reached; seal with whatever is best among candidates
 
         if not candidates:
             # Tail of the article is shorter than min_chars; flush as a single excerpt.
-            if segs:
-                excerpts.append(make_excerpt(segs, actor_chars))
+            excerpts.append(excerpt(start_idx, len(segments) - 1))
             break
 
-        good = [(score, i, s, c) for score, i, s, c in candidates if score >= hhi_threshold]
+        good = [(score, i) for score, i in candidates if score >= hhi_threshold]
         if good:
             # Primary rule: take the rightmost (largest) excerpt that meets the threshold.
-            _, end_i, best_segs, best_sp = good[-1]
+            _, end_i = good[-1]
         else:
             # Fallback: take the excerpt with the highest HHI regardless of threshold.
             # max() returns the first element that achieves the maximum, so ties resolve
             # to the smallest excerpt — consistent with the fallback rationale above.
-            _, end_i, best_segs, best_sp = max(candidates, key=lambda x: x[0])
+            _, end_i = max(candidates, key=lambda x: x[0])
 
-        excerpts.append(make_excerpt(best_segs, best_sp))
+        excerpts.append(excerpt(start_idx, end_i))
         start_idx = end_i + 1
 
     return excerpts
@@ -171,34 +170,8 @@ def optimize_excerpts(excerpts, segments, actor_map, min_chars=200, max_chars=30
     boundary shifts are not detected. This is an acceptable trade-off for the
     typical excerpt counts and segment lengths seen here.
     """
-    def compute_hhi(actor_chars):
-        total = sum(actor_chars.values())
-        if total == 0:
-            return 0
-        return 100 * sum((c / total) ** 2 for c in actor_chars.values())
-
-    def make_excerpt(seg_indices):
-        """Rebuild a full excerpt dict from a list of segment indices."""
-        text = ''.join(segments[i]["text"] for i in seg_indices)
-        actor_chars = {}
-        for i in seg_indices:
-            actor = actor_map[i]
-            actor_chars[actor] = actor_chars.get(actor, 0) + len(segments[i]["text"])
-        total = sum(actor_chars.values())
-        dominant = max(actor_chars, key=actor_chars.get)
-        actor_pcts = {
-            actor: round(chars / total * 100, 1)
-            for actor, chars in sorted(actor_chars.items(), key=lambda x: -x[1])
-        }
-        return {
-            'text': text,
-            'segments': list(seg_indices),
-            'actor_chars': actor_chars,
-            'actor_pcts': actor_pcts,
-            'dominant_actor': dominant,
-            'dominant_ratio': actor_chars[dominant] / total if total else 0,
-            'hhi': compute_hhi(actor_chars),
-        }
+    def excerpt(seg_ids):
+        return make_excerpt(seg_ids, segments, actor_map)
 
     def weighted_score(p):
         """Contribution of one excerpt to the global objective."""
@@ -216,12 +189,11 @@ def optimize_excerpts(excerpts, segments, actor_map, min_chars=200, max_chars=30
 
         for b in range(len(seg_lists) - 1):
             left, right = seg_lists[b], seg_lists[b + 1]
-            left_p, right_p = make_excerpt(left), make_excerpt(right)
-            current = weighted_score(left_p) + weighted_score(right_p)
+            current = weighted_score(excerpt(left)) + weighted_score(excerpt(right))
 
             # Candidate A: shift last segment of left → beginning of right.
             if len(left) > 1:
-                nl, nr = make_excerpt(left[:-1]), make_excerpt([left[-1]] + right)
+                nl, nr = excerpt(left[:-1]), excerpt([left[-1]] + right)
                 if min_chars <= len(nl['text']) <= max_chars and min_chars <= len(nr['text']) <= max_chars:
                     delta = weighted_score(nl) + weighted_score(nr) - current
                     if delta > best_delta:
@@ -230,7 +202,7 @@ def optimize_excerpts(excerpts, segments, actor_map, min_chars=200, max_chars=30
 
             # Candidate B: shift first segment of right → end of left.
             if len(right) > 1:
-                nl, nr = make_excerpt(left + [right[0]]), make_excerpt(right[1:])
+                nl, nr = excerpt(left + [right[0]]), excerpt(right[1:])
                 if min_chars <= len(nl['text']) <= max_chars and min_chars <= len(nr['text']) <= max_chars:
                     delta = weighted_score(nl) + weighted_score(nr) - current
                     if delta > best_delta:
@@ -243,7 +215,7 @@ def optimize_excerpts(excerpts, segments, actor_map, min_chars=200, max_chars=30
             improved = True
             moves_count += 1
     log.debug("Hill-climbing: %d boundary move(s)", moves_count)
-    return [make_excerpt(sl) for sl in seg_lists]
+    return [excerpt(sl) for sl in seg_lists]
 
 
 def weighted_hhi(excerpts):
@@ -252,7 +224,7 @@ def weighted_hhi(excerpts):
     return sum(len(p['text']) * p['hhi'] for p in excerpts) / total_chars
 
 
-def step_3_excerpts(segments: list, attribution) -> list[dict]:
+def step_3_excerpts(segments: list, attribution: AttributionResult) -> tuple[list[dict], str]:
     actor_map = build_actor_map(segments, attribution)
     excerpts = split_into_excerpts(segments, actor_map, max_chars=EXCERPT_MAX_CHARS)
     log.debug("Weighted HHI before hill-climbing: %.1f", weighted_hhi(excerpts))
@@ -267,7 +239,7 @@ def step_3_excerpts(segments: list, attribution) -> list[dict]:
 def excerpts_monitoring_html(
     excerpts: list,
     segments: list,
-    attribution,
+    attribution: AttributionResult,
     excerpt_max_chars: int,
 ) -> str:
     """Return excerpts_content for the monitoring report."""
@@ -294,19 +266,8 @@ def excerpts_monitoring_html(
         "</ul>"
     )
 
-    ordered_actors = sorted(
-        list(getattr(attribution, "actors", attribution)),
-        key=lambda actor: min((start for start, _ in actor.segments), default=float("inf"))
-    )
-
-    seg_to_class: dict[int, str] = {}
-    seg_to_name: dict[int, str] = {}
-    for rank, actor in enumerate(ordered_actors, start=1):
-        css_class = f"actor{rank:02d}"
-        for start, end in actor.segments:
-            for seg_id in range(start, end + 1):
-                seg_to_class[seg_id] = css_class
-                seg_to_name[seg_id] = actor.canonical_name
+    ranked = ranked_actors(attribution)
+    marks = segment_marks(ranked)
 
     seg_to_excerpt_idx: dict[int, int] = {}
     for i, p in enumerate(excerpts):
@@ -332,35 +293,17 @@ def excerpts_monitoring_html(
             body_parts.append(f"<i>{info}</i>\n")
             body_parts.append("<p>")
             current_excerpt_idx = excerpt_idx
-        text = html_lib.escape(seg["text"])
-        css_class = seg_to_class.get(seg_id)
-        if css_class:
-            title = html_lib.escape(seg_to_name[seg_id])
-            body_parts.append(f'<mark class="{css_class}" title="{title}">{text}</mark>')
-        else:
-            body_parts.append(f"<span>{text}</span>")
+        body_parts.append(segment_html(seg, marks))
     if current_excerpt_idx is not None:
         body_parts.append("</p>\n")
     excerpts_html = "".join(body_parts)
-
-    legend_items = []
-    for rank, actor in enumerate(ordered_actors, start=1):
-        css_class = f"actor{rank:02d}"
-        also_names = " aka ".join(f'"{html_lib.escape(n)}"' for n in actor.aliases)
-        also = f' <span>aka {also_names}</span>' if actor.aliases else ""
-        legend_items.append(
-            f'  <li>'
-            f'<mark class="{css_class}"><strong>{html_lib.escape(actor.canonical_name)}</strong></mark>{also}'
-            f'</li>'
-        )
-    legend_html = "\n".join(legend_items)
 
     excerpts_content = f"""
 <article><h3>Method</h3>{method_description}</article>
 
 <h3>Actors</h3>
 <ul>
-{legend_html}
+{legend_html(ranked, with_kind=False)}
 </ul>
 
 {excerpts_html}"""

@@ -62,7 +62,7 @@ def test_paraphrasing_off():
     from karaage.validation import validate_statement
     close = {"id": 0, "actor": "Ann", "excerpt": "the deal will close by March",
              "rephrased_statement": "The deal will close by March.", "summary": "The deal closes in March."}
-    statements, html = paraphrasing.step_6_paraphrase([dict(close)], "e", sim_model=None, enabled=False)
+    statements, html = paraphrasing.step_6_paraphrase([dict(close)], sim_model=None, enabled=False)
     s = statements[0]   # scored, but nothing paraphrased: the model is never called
     assert s["rouge2_rephrased"] > paraphrasing.ROUGE2_THRESHOLD and s["paraphrased"] is False
     assert "turned off" in html and "1 statement of 1 is above the threshold" in html
@@ -100,7 +100,7 @@ def test_each_statement_of_a_failed_rephrasing_batch_keeps_the_answer(monkeypatc
 def test_a_failed_validation_keeps_its_answer(monkeypatch):
     monkeypatch.setattr(validation.llm, "complete_model", failing_on_an_answer)
     monkeypatch.setattr(validation.llm, "context_tokens", lambda: 8000)
-    statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "summary": "A summary."}]
+    statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "final_text_short": "A summary."}]
     assert run_validation(statements)[0]["validation_answer"] == ANSWER
 
 
@@ -120,7 +120,7 @@ def test_each_step_sends_the_output_limit_of_its_schema(monkeypatch):
     assert sent == [4 * 512, 3 * 512]   # batches of 4 and 3 statements
 
     sent.clear()
-    run_validation([{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "summary": "A summary."}])
+    run_validation([{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "final_text_short": "A summary."}])
     assert sent == [200]
 
     sent.clear()

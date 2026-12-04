@@ -2,8 +2,9 @@
 
 import jsonschema
 
-from karaage.attribution import Actor
+from karaage.attribution import Actor, AttributionResult
 from karaage.output import actor_spans, build_output, output_schema, text_warnings
+from karaage.paraphrasing import record_final_versions
 
 # Invented texts on the same subject, written for these tests.
 ENGLISH = ("The council decided today to build a new school in the north of the town. The mayor said that the "
@@ -51,13 +52,14 @@ def test_warnings():
 TEXT = "The mayor spoke. Jane Doe said the school would open in May."
 SEGMENTS = [{"id": 0, "text": "The mayor spoke. ", "start": 0, "end": 17},
             {"id": 1, "text": "Jane Doe said the school would open in May.", "start": 17, "end": 60}]
-ACTORS = [Actor(canonical_name="Jane Doe", aliases=["Doe", "the mayor"], kind="person", segments=[[1, 1]])]
+ACTORS = AttributionResult(actors=[
+    Actor(canonical_name="Jane Doe", aliases=["Doe", "the mayor"], kind="person", segments=[[1, 1]])])
 
 
 def statement(n, actor="Jane Doe", **fields):
     s = {"id": n, "actor": actor, "statement": "S", "excerpt": TEXT, "segments": [0, 1],
          "rephrased_statement": "The school opens in May.", "summary": "School opens in May.",
-         "rouge2_rephrased": 0.1, "rouge2_summary": 0.2, "paraphrased": False,
+         "rouge2_rephrased": 0.1, "rouge2_summary": 0.2,
          "in_text": "yes", "actor_correct": "yes", "valid": True, "invalid_reason": None}
     return {**s, **fields}
 
@@ -65,7 +67,10 @@ def statement(n, actor="Jane Doe", **fields):
 def output(**overrides):
     args = dict(failure=None, excerpt_errors=[], segments=SEGMENTS, attribution=ACTORS, statements=[],
                 main_point="A school will open.", main_point_method="single", provenance=PROVENANCE)
-    data = build_output("doc-7", TEXT, **{**args, **overrides})
+    args.update(overrides)
+    if args["statements"]:   # their final versions, as step 6 records them
+        args["statements"] = record_final_versions([dict(s) for s in args["statements"]])
+    data = build_output("doc-7", TEXT, **args)
     jsonschema.Draft202012Validator(output_schema()).validate(data)
     return data
 

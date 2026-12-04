@@ -10,7 +10,6 @@ except ImportError:
     __commit_id__ = None
 
 import datetime
-import html as html_lib
 import logging
 import time
 import pathlib
@@ -20,7 +19,7 @@ from dataclasses import dataclass
 from sentence_transformers import SentenceTransformer
 from karaage import llm
 from karaage.config import load_settings
-from karaage.profile import Profile, load_profile
+from karaage.profile import load_profile
 
 # Debug logs, one logger per module, are silent unless turned on (README, "Debug logs").
 logging.getLogger(__name__).addHandler(logging.NullHandler())
@@ -31,22 +30,6 @@ class Resources:
     client: llm.LLMClient   # backend and profile
     nlp: object             # spacy.Language
     sim_model: SentenceTransformer
-
-    @property
-    def profile(self) -> Profile:
-        return self.client.profile
-
-    @property
-    def model(self) -> str:
-        return self.client.model
-
-    @property
-    def embedding_model(self) -> str:
-        return self.client.profile.embedding_model
-
-    @property
-    def max_context_tokens(self) -> int:
-        return self.client.profile.context_tokens
 
 
 @dataclass
@@ -137,36 +120,37 @@ def run(document, resources: Resources, *, paraphrase: bool = True) -> RunResult
     from karaage.rephrasing import step_5_rephrase
     from karaage.paraphrasing import step_6_paraphrase
     from karaage.validation import step_7_validate
-    from karaage.output import STEPS, TOOL, build_output, build_html_report, build_actor_styles, error, timestamp
+    from karaage.output import STEPS, TOOL, build_output, build_report, error, timestamp
 
     document_id, text, title, published_at = read_document(document)
     llm.activate(resources.client)
     resources.client.start_document()
     step_seconds = {}
     failure = None          # the error of the step that failed as a whole
-    model = resources.model
 
-    def _step(name, fn, n_returns=2):
+    def _step(name, fn):
+        """Run a step, which returns its result and its HTML for the report, unless one has failed."""
         nonlocal failure
         if failure:
-            return (None,) * n_returns
+            return None, None
         t0 = time.perf_counter()
         try:
             return fn()
         except Exception as exc:
             failure = error(name, f"{type(exc).__name__}: {exc}", answer=llm.answer_of(exc))
             print(f"  ❌ {STEPS[name]} failed: {exc}")
-            return (None,) * n_returns
+            return None, None
         finally:
             step_seconds[name] = round(time.perf_counter() - t0, 1)
 
-    segments,       html_seg  = _step("segmentation", lambda: step_1_segment(text, resources.nlp))
-    attribution,    html_attr = _step("attribution",  lambda: step_2_attribute_actors(segments, model, resources.max_context_tokens))
-    excerpts_list,  html_exc  = _step("excerpts",     lambda: step_3_excerpts(segments, attribution))
-    all_stmts, main_point, html_extr, excerpt_errors, main_point_method = _step("extraction", lambda: step_4_key_statements(segments, excerpts_list, title, published_at), n_returns=5)
-    rephrased,      html_reph = _step("rephrasing",   lambda: step_5_rephrase(all_stmts, excerpts_list, main_point))
-    paraphrased,    html_para = _step("paraphrasing", lambda: step_6_paraphrase(rephrased, resources.embedding_model, resources.sim_model, paraphrase))
-    validated,      html_val  = _step("validation",   lambda: step_7_validate(paraphrased, check_similarity=paraphrase))
+    step_html = {}
+    segments,       step_html["segmentation"] = _step("segmentation", lambda: step_1_segment(text, resources.nlp))
+    attribution,    step_html["attribution"]  = _step("attribution",  lambda: step_2_attribute_actors(segments))
+    excerpts_list,  step_html["excerpts"]     = _step("excerpts",     lambda: step_3_excerpts(segments, attribution))
+    key_statements, step_html["extraction"]   = _step("extraction",   lambda: step_4_key_statements(segments, excerpts_list, title, published_at))
+    rephrased,      step_html["rephrasing"]   = _step("rephrasing",   lambda: step_5_rephrase(key_statements.statements, excerpts_list, key_statements.main_point))
+    paraphrased,    step_html["paraphrasing"] = _step("paraphrasing", lambda: step_6_paraphrase(rephrased, resources.sim_model, paraphrase))
+    validated,      step_html["validation"]   = _step("validation",   lambda: step_7_validate(paraphrased, check_similarity=paraphrase))
 
     provenance = {
         "tool": TOOL,
@@ -180,40 +164,22 @@ def run(document, resources: Resources, *, paraphrase: bool = True) -> RunResult
     data = build_output(
         document_id, text,
         failure=failure,
-        excerpt_errors=excerpt_errors or [],
+        excerpt_errors=key_statements.errors if key_statements else [],
         segments=segments,
         attribution=attribution,
         statements=validated,
-        main_point=main_point,
-        main_point_method=main_point_method,
+        main_point=key_statements.main_point if key_statements else None,
+        main_point_method=key_statements.main_point_method if key_statements else None,
         provenance=provenance,
     )
-
-    def _section_html(name, html_content):
-        if failure and failure["step"] == name:
-            exc_escaped = html_lib.escape(failure["message"])
-            return (
-                f'<p style="color:#721c24;background:#f8d7da;padding:8px;border-radius:4px">'
-                f'<strong>❌ Step failed:</strong><br><code>{exc_escaped}</code></p>'
-            )
-        if name not in step_seconds:
-            return '<p><em>Step skipped — a prior step failed.</em></p>'
-        return html_content
-
-    step_html = {
-        "segmentation": html_seg, "attribution": html_attr, "excerpts": html_exc, "extraction": html_extr,
-        "rephrasing": html_reph, "paraphrasing": html_para, "validation": html_val,
-    }
-    sections = [{"title": title, "html": _section_html(name, step_html[name])} for name, title in STEPS.items()]
-    actor_styles = build_actor_styles(attribution) if attribution is not None else ""
-    html_report = build_html_report(data, actor_styles, sections)
+    html_report = build_report(data, step_html, failure=failure, steps_run=step_seconds, attribution=attribution)
 
     print_time(step_seconds, chars=len(text))
 
     return RunResult(
         data=data,
         html_report=html_report,
-        all_statements=all_stmts or [],
+        all_statements=key_statements.statements if key_statements else [],
         excerpts=excerpts_list or [],
     )
 

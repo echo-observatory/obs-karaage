@@ -104,7 +104,7 @@ def _paraphrase_text(text, initial_rouge2, excerpt, sim_model, schema, label="A 
             best_cosine = cosine
 
         if cosine >= TARGET_COSINE and rouge2 < ROUGE2_THRESHOLD:
-            return candidate, cosine, rouge2, i + 1
+            return candidate, cosine, rouge2
 
         feedback = []
         if cosine < TARGET_COSINE:
@@ -122,63 +122,69 @@ def _paraphrase_text(text, initial_rouge2, excerpt, sim_model, schema, label="A 
             "Try again with a fresh approach."
         )
 
-    return best_candidate, best_cosine, best_rouge2, MAX_ITERATIONS
+    return best_candidate, best_cosine, best_rouge2
 
 
 def paraphrase_statements(statements: list, sim_model) -> list[dict]:
+    """Paraphrase each version, long or short, whose ROUGE-2 precision is above the threshold."""
     flagged = [
         s for s in statements
         if s.get('rouge2_rephrased', 0) > ROUGE2_THRESHOLD or s.get('rouge2_summary', 0) > ROUGE2_THRESHOLD
     ]
-    not_flagged = [
-        s for s in statements
-        if s.get('rouge2_rephrased', 0) <= ROUGE2_THRESHOLD and s.get('rouge2_summary', 0) <= ROUGE2_THRESHOLD
-    ]
-    for s in not_flagged:
-        s['paraphrased'] = False
-        s['rephrased_paraphrased'] = False
-        s['summary_paraphrased'] = False
     for s in tqdm(flagged, desc="Paraphrasing statements"):
-        s['rephrased_paraphrased'] = False
-        s['summary_paraphrased'] = False
         if s.get('rouge2_rephrased', 0) > ROUGE2_THRESHOLD:
-            candidate, cosine, rouge2, iters = _paraphrase_text(
+            candidate, cosine, rouge2 = _paraphrase_text(
                 s['rephrased_statement'], s['rouge2_rephrased'], s['excerpt'], sim_model, ParaphraseResult,
                 f"Statement {s['id']}, long text",
             )
             s['paraphrased_statement'] = candidate
             s['paraphrased_rouge2_rephrased'] = round(rouge2, 4)
             s['paraphrased_cosine_rephrased'] = round(cosine, 4)
-            s['paraphrased_iterations_rephrased'] = iters
-            s['rephrased_paraphrased'] = True
         if s.get('rouge2_summary', 0) > ROUGE2_THRESHOLD:
-            candidate, cosine, rouge2, iters = _paraphrase_text(
+            candidate, cosine, rouge2 = _paraphrase_text(
                 s['summary'], s['rouge2_summary'], s['excerpt'], sim_model, ParaphraseSummaryResult,
                 f"Statement {s['id']}, short text",
             )
             s['paraphrased_summary'] = candidate
             s['paraphrased_rouge2_summary'] = round(rouge2, 4)
             s['paraphrased_cosine_summary'] = round(cosine, 4)
-            s['paraphrased_iterations_summary'] = iters
-            s['summary_paraphrased'] = True
-        s['paraphrased'] = s['rephrased_paraphrased'] or s['summary_paraphrased']
     return statements
 
-def step_6_paraphrase(rephrased_statements, embedding_model, sim_model, enabled=True):
+
+def record_final_versions(statements: list) -> list[dict]:
+    """Record each statement's paraphrasing flags and its final versions, which validation and
+    the output read: `final_text`, `final_text_short`, and `final_rouge2`, the higher ROUGE-2
+    precision of the two (None for a statement whose rephrasing failed). The versions from
+    before paraphrasing stay, for the report."""
+    for s in statements:
+        s['rephrased_paraphrased'] = 'paraphrased_statement' in s
+        s['summary_paraphrased'] = 'paraphrased_summary' in s
+        s['paraphrased'] = s['rephrased_paraphrased'] or s['summary_paraphrased']
+        if s['rephrased_paraphrased']:
+            s['final_text'], rouge2_long = s['paraphrased_statement'], s['paraphrased_rouge2_rephrased']
+        else:
+            s['final_text'], rouge2_long = s.get('rephrased_statement'), s.get('rouge2_rephrased')
+        if s['summary_paraphrased']:
+            s['final_text_short'], rouge2_short = s['paraphrased_summary'], s['paraphrased_rouge2_summary']
+        else:
+            s['final_text_short'], rouge2_short = s.get('summary'), s.get('rouge2_summary')
+        scores = [score for score in (rouge2_long, rouge2_short) if score is not None]
+        s['final_rouge2'] = max(scores) if scores else None
+    return statements
+
+
+def step_6_paraphrase(rephrased_statements, sim_model, enabled=True):
     """Paraphrase the statements too close to their excerpt's wording.
 
     With `enabled` false (`karaage run --no-paraphrase`), the ROUGE-2 scores are still
     computed, for the output's diagnostics, but nothing is paraphrased.
     """
-    scored_statements = compute_rouge2_scores(rephrased_statements)
-
-    if not enabled:
-        for s in scored_statements:
-            s['paraphrased'] = s['rephrased_paraphrased'] = s['summary_paraphrased'] = False
-        return scored_statements, paraphrasing_off_html(scored_statements)
-    paraphrased_statements = paraphrase_statements(scored_statements, sim_model)
-    html_paraphrasing_content = paraphrasing_monitoring_html(paraphrased_statements, embedding_model)
-    return paraphrased_statements, html_paraphrasing_content
+    statements = compute_rouge2_scores(rephrased_statements)
+    if enabled:
+        paraphrase_statements(statements, sim_model)
+    record_final_versions(statements)
+    html = paraphrasing_monitoring_html(statements) if enabled else paraphrasing_off_html(statements)
+    return statements, html
 
 
 def paraphrasing_off_html(statements: list) -> str:
@@ -192,8 +198,9 @@ def paraphrasing_off_html(statements: list) -> str:
         f"{'are' if above != 1 else 'is'} above the threshold (ROUGE-2 precision &gt; {ROUGE2_THRESHOLD:.2f}).</em></p>"
     )
 
-def paraphrasing_monitoring_html(statements: list, embedding_model_name: str) -> str:
+def paraphrasing_monitoring_html(statements: list) -> str:
     """Return paraphrasing_content for the monitoring report."""
+    embedding_model_name = llm.active().profile.embedding_model
     method_description = (
         "Rephrased statements or summaries that borrow too much wording from the source excerpt are "
         "rewritten a second time through an adversarial paraphrasing loop designed to "
