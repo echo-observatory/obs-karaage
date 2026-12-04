@@ -33,8 +33,7 @@ def run_validation(statements: list) -> list[dict]:
             # and validate_statement rejects it as a rephrasing error.
             validated.append({**s, "in_text": None, "actor_correct": None})
             continue
-        final_summary = s.get("paraphrased_summary") if s.get("summary_paraphrased") else s["summary"]
-        user_prompt = f'Excerpt:\n{s["excerpt"]}\n\nStatement: "{final_summary}"\nAttributed to: {s["actor"]}'
+        user_prompt = f'Excerpt:\n{s["excerpt"]}\n\nStatement: "{s["final_text_short"]}"\nAttributed to: {s["actor"]}'
         try:
             result = llm.complete_model(SYSTEM_PROMPT_VALIDATION, user_prompt, StatementValidation,
                                         max_tokens=MAX_TOKENS)
@@ -45,7 +44,7 @@ def run_validation(statements: list) -> list[dict]:
             failed_ids.append(s["id"])
             print(f"  ⚠️  Validation failed for statement [{s['id']}]: {e}")
     if failed_ids:
-        print(f"  ⚠️  {len(failed_ids)} statement{'s' if len(failed_ids) != 1 else ''} could not be validated (IDs: {failed_ids}) — they will be excluded from results.")
+        print(f"  ⚠️  {len(failed_ids)} statement{'s' if len(failed_ids) != 1 else ''} could not be validated (IDs: {failed_ids}) — they stay in the output, rejected.")
     return validated
 
 
@@ -62,9 +61,7 @@ def validate_statement(s, check_similarity=True):
         return False, "validation error"
     if not s.get("rephrased_statement", "").strip():
         return False, "rephrasing error"
-    rouge2_rephrased = s.get("paraphrased_rouge2_rephrased") if s.get("rephrased_paraphrased") else s.get("rouge2_rephrased", 0)
-    rouge2_summary = s.get("paraphrased_rouge2_summary") if s.get("summary_paraphrased") else s.get("rouge2_summary", 0)
-    if check_similarity and max(rouge2_rephrased or 0, rouge2_summary or 0) > ROUGE2_THRESHOLD:
+    if check_similarity and (s["final_rouge2"] or 0) > ROUGE2_THRESHOLD:
         return False, "too similar to source"
     if s.get("in_text") != "yes":
         return False, "not found in source text"
@@ -117,8 +114,8 @@ def validation_monitoring_html(validated_statements: list, check_similarity=True
             reason = html_lib.escape(entry.get("invalid_reason") or "unknown")
             badge = f'<span style="background:#f8d7da;color:#721c24;padding:2px 6px;border-radius:3px;font-size:0.85em">Invalid: {reason}</span><br>'
             opc_att = "style='opacity: 0.3;'"
-        final_summary = entry.get("paraphrased_summary") if entry.get("summary_paraphrased") else entry.get("summary", "")
-        final_rephrased = entry.get("paraphrased_statement") if entry.get("rephrased_paraphrased") else entry.get("rephrased_statement", "")
+        final_summary = entry["final_text_short"] or ""
+        final_rephrased = entry["final_text"] or ""
         section = f"<p><code>{entry['id']}</code> {badge}<span {opc_att}><em>{html_lib.escape(entry['actor'])}:</em><br><strong>{html_lib.escape(final_summary)}</strong><br>"
         if entry.get('validation_error'):
             err = html_lib.escape(entry['validation_error'])

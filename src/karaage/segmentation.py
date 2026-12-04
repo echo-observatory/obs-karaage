@@ -2,7 +2,7 @@ import logging
 import re
 import html as html_lib
 import spacy
-import benepar
+import benepar   # unused by name, but importing it registers the "benepar" pipe with spaCy
 from transformers import T5Tokenizer, T5TokenizerFast
 
 log = logging.getLogger(__name__)
@@ -349,6 +349,11 @@ def _direct_embedded_clauses(sent):
     return sorted(direct, key=lambda s: s.start_char)
 
 
+def _span(text, base, start, end):
+    """The segment dict for text[start:end], whose offsets in the full text start at `base`."""
+    return {"text": text[start:end], "start": base + start, "end": base + end}
+
+
 def extract_clauses(segment, nlp, failures=None):
     """
     Apply the constituency parser to one coarse segment and return fine-grained
@@ -384,11 +389,7 @@ def extract_clauses(segment, nlp, failures=None):
 
         # Whitespace between consecutive sentences within this segment.
         if sent.start_char > cursor:
-            result.append({
-                "text":  segment["text"][cursor:sent.start_char],
-                "start": base + cursor,
-                "end":   base + sent.start_char,
-            })
+            result.append(_span(segment["text"], base, cursor, sent.start_char))
 
         sent_text = segment["text"][sent.start_char:sent.end_char]
         sent_base = base + sent.start_char
@@ -399,7 +400,7 @@ def extract_clauses(segment, nlp, failures=None):
 
         if not parse_text:
             # A whitespace-only sentence: nothing to parse.
-            result.append({"text": sent_text, "start": sent_base, "end": sent_base + len(sent_text)})
+            result.append(_span(sent_text, sent_base, 0, len(sent_text)))
             cursor = sent.end_char
             continue
 
@@ -414,12 +415,8 @@ def extract_clauses(segment, nlp, failures=None):
             # (no sentence returned). Return this sentence unsplit; any actor
             # change inside it will be missed downstream.
             if failures is not None:
-                failures.append({"text": sent_text, "start": sent_base, "end": sent_base + len(sent_text)})
-            result.append({
-                "text":  sent_text,
-                "start": sent_base,
-                "end":   sent_base + len(sent_text),
-            })
+                failures.append(_span(sent_text, sent_base, 0, len(sent_text)))
+            result.append(_span(sent_text, sent_base, 0, len(sent_text)))
             cursor = sent.end_char
             continue
 
@@ -427,11 +424,7 @@ def extract_clauses(segment, nlp, failures=None):
 
         if not embedded:
             # No embedded clause found: the whole sentence is one segment.
-            result.append({
-                "text":  sent_text[benepar_sent.start_char:benepar_sent.end_char],
-                "start": sent_base + benepar_sent.start_char,
-                "end":   sent_base + benepar_sent.end_char,
-            })
+            result.append(_span(sent_text, sent_base, benepar_sent.start_char, benepar_sent.end_char))
             extend_last_segment(sent.end_char)
             cursor = sent.end_char
             continue
@@ -445,40 +438,24 @@ def extract_clauses(segment, nlp, failures=None):
 
         for clause in embedded:
             if clause.start_char > inner:           # text before this clause
-                result.append({
-                    "text":  sent_text[inner:clause.start_char],
-                    "start": sent_base + inner,
-                    "end":   sent_base + clause.start_char,
-                })
+                result.append(_span(sent_text, sent_base, inner, clause.start_char))
 
             clause_end = _advance_past_trailing_punct(
                 sent_text, clause.end_char, benepar_sent.end_char
             )
 
-            result.append({                         # the clause itself
-                "text":  sent_text[clause.start_char:clause_end],
-                "start": sent_base + clause.start_char,
-                "end":   sent_base + clause_end,
-            })
+            result.append(_span(sent_text, sent_base, clause.start_char, clause_end))   # the clause itself
             inner = clause_end
 
         if inner < benepar_sent.end_char:           # trailing punctuation, etc.
-            result.append({
-                "text":  sent_text[inner:benepar_sent.end_char],
-                "start": sent_base + inner,
-                "end":   sent_base + benepar_sent.end_char,
-            })
+            result.append(_span(sent_text, sent_base, inner, benepar_sent.end_char))
 
         extend_last_segment(sent.end_char)
         cursor = sent.end_char
 
     # Content after the last sentence within this segment (edge case).
     if cursor < len(segment["text"]):
-        result.append({
-            "text":  segment["text"][cursor:],
-            "start": base + cursor,
-            "end":   base + len(segment["text"]),
-        })
+        result.append(_span(segment["text"], base, cursor, len(segment["text"])))
 
     return result
 
@@ -653,19 +630,20 @@ def merge_microsegments(segments, original_text):
 # ORCHESTRATOR
 # ───────────────────────────────────────────────────────────────────────────────
 
-def segment_text(text, nlp, coarse, failures=None):
+def segment_text(text, nlp, failures=None):
     """
-    Run layers 2–3 on pre-computed coarse segments and return fine-grained
-    segment dicts.
-
-    coarse — output of discourse_split() (layers 0+1, computed by the caller)
+    Run the four segmentation layers and return fine-grained segment dicts.
 
     Each returned dict has: {'id': int, 'text': str, 'start': int, 'end': int}
+    Sentences benepar could not parse, which stay unsplit, are added to `failures`.
 
     Guarantee: ''.join(seg['text'] for seg in result) == text
     """
+    forced = find_forced_boundaries(text)          # Layer 0
+    coarse = discourse_split(text, forced)         # Layer 1
+    log.debug("Layer 0: forced boundaries at %s", forced)
+    log.debug("Layer 1: %d coarse segment(s)", len(coarse))
     fine = []
-    # Sentences benepar could not parse, which stay unsplit.
     benepar_failures = failures if failures is not None else []
     for seg in coarse:
         fine.extend(extract_clauses(seg, nlp, failures=benepar_failures))  # Layer 2
@@ -680,23 +658,12 @@ def segment_text(text, nlp, coarse, failures=None):
 
 def step_1_segment(text, nlp):
     """
-    Run the four segmentation layers and return (segments, html_content).
-
-    Layers 0+1 (forced-boundary detection and discourse split) are computed
-    here and passed to segment_text, which handles layers 2+3.
+    Segment the text and return (segments, html_content).
 
     segments     — list of dicts: {'id': int, 'text': str, 'start': int, 'end': int}
     html_content — monitoring HTML string for the report
     """
-    forced = find_forced_boundaries(text)          # Layer 0
-    coarse = discourse_split(text, forced)         # Layer 1
-
-    log.debug("Layer 0: forced boundaries at %s", forced)
-    log.debug("Layer 1: %d coarse segment(s)", len(coarse))
-
-    # Compute layers 2+3
-    segments = segment_text(text, nlp, coarse)
-
+    segments = segment_text(text, nlp)
     html_content = segmentation_monitoring_html(segments)
     return segments, html_content
 

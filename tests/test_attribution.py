@@ -192,9 +192,9 @@ def http_error(cls, status):
     return cls("refused", response=httpx.Response(status, request=request), body=None)
 
 
-def stub(monkeypatch, error, longer_than=None):
+def stub(monkeypatch, error, longer_than=None, context_tokens=8000):
     """The LLM raises `error` on any prompt with more than `longer_than` segments
-    (all of them when None), and answers the others."""
+    (all of them when None), and answers the others. The profile's context is `context_tokens`."""
     calls = []
 
     def complete_json(system, prompt, schema, *, parse, **kwargs):
@@ -204,6 +204,7 @@ def stub(monkeypatch, error, longer_than=None):
             raise error
         return answer_for(prompt, parse)
     monkeypatch.setattr(attribution.llm, "complete_json", complete_json)
+    monkeypatch.setattr(attribution.llm, "context_tokens", lambda: context_tokens)
     return calls
 
 
@@ -215,7 +216,7 @@ def stub(monkeypatch, error, longer_than=None):
 def test_a_range_whose_answer_cant_be_used_is_split(monkeypatch, error):
     calls = stub(monkeypatch, error, longer_than=5)
     splits = []
-    result = attribution.run_attribution(sentences(8), 0, 7, 8000, splits)
+    result = attribution.run_attribution(sentences(8), 0, 7, splits)
     assert calls == [8, 5, 3]   # split after segment 4, the middle
     assert [(a.canonical_name, a.segments) for a in result.actors] == [("Ann", [[0, 4], [5, 7]])]
     assert [(s["start"], s["end"], s["mid"]) for s in splits] == [(0, 7, 4)]
@@ -227,22 +228,22 @@ def test_a_range_whose_answer_cant_be_used_is_split(monkeypatch, error):
 def test_a_range_that_cant_be_split_still_fails(monkeypatch):
     calls = stub(monkeypatch, cut_off())
     with pytest.raises(ValueError, match="cut off"):
-        attribution.run_attribution(sentences(1), 0, 0, 8000)
+        attribution.run_attribution(sentences(1), 0, 0)
     assert calls == [1]
 
 
 def test_splitting_goes_down_to_single_segments(monkeypatch):
     calls = stub(monkeypatch, cut_off())
     with pytest.raises(ValueError, match="cut off"):
-        attribution.run_attribution(sentences(2), 0, 1, 8000)
+        attribution.run_attribution(sentences(2), 0, 1)
     assert calls == [2, 1]   # split once, then the first half fails and can't be split
 
 
 def test_splitting_stops_after_three_levels(monkeypatch):
     # A model that fails at every size costs 1 + 2 + 4 + 8 calls, not two per segment.
-    calls = stub(monkeypatch, cut_off())
+    calls = stub(monkeypatch, cut_off(), context_tokens=100_000)
     with pytest.raises(ValueError, match="cut off"):
-        attribution.run_attribution(sentences(100), 0, 99, 100_000)
+        attribution.run_attribution(sentences(100), 0, 99)
     assert len(calls) == 4 and calls[-1] < 20   # one part per level, failing on the first part of each
 
 
@@ -254,7 +255,7 @@ def test_splitting_stops_after_three_levels(monkeypatch):
 def test_other_errors_are_not_split(monkeypatch, error):
     calls = stub(monkeypatch, error)
     with pytest.raises(type(error)):
-        attribution.run_attribution(sentences(8), 0, 7, 8000)
+        attribution.run_attribution(sentences(8), 0, 7)
     assert calls == [8]
 
 

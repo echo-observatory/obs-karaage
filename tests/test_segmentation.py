@@ -5,7 +5,7 @@ import pytest
 from conftest import ARTICLE_IDS
 from karaage.attribution import Actor, AttributionResult
 from karaage.excerpts import step_3_excerpts
-from karaage.segmentation import discourse_split, find_forced_boundaries, segment_text, step_1_segment
+from karaage.segmentation import segment_text, step_1_segment
 
 
 def assert_lossless(text, segments):
@@ -18,7 +18,7 @@ def assert_lossless(text, segments):
 def test_segmentation_and_excerpts(article_id, articles, nlp):
     text = articles[article_id]["text"]
     failures = []
-    segments = segment_text(text, nlp, discourse_split(text, find_forced_boundaries(text)), failures=failures)
+    segments = segment_text(text, nlp, failures=failures)
     assert_lossless(text, segments)
 
     # benepar used to fail on every sentence ending in whitespace (the last of each paragraph),

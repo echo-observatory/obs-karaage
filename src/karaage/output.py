@@ -13,7 +13,7 @@ import re
 import unicodedata
 from importlib.resources import files
 
-from karaage.attribution import ACTOR_COLORS
+from karaage.attribution import ACTOR_COLORS, AttributionResult, ranked_actors
 
 TOOL = "karaage"
 
@@ -82,33 +82,22 @@ def statement_id(document_id: str, s: dict) -> str:
     return f"{document_id}-s{s['id'] + 1}"
 
 
-def final_rouge2(s: dict) -> float | None:
-    """The higher ROUGE-2 precision of the final long and short versions, as checked by validation."""
-    scores = [
-        s.get("paraphrased_rouge2_rephrased") if s.get("rephrased_paraphrased") else s.get("rouge2_rephrased"),
-        s.get("paraphrased_rouge2_summary") if s.get("summary_paraphrased") else s.get("rouge2_summary"),
-    ]
-    scores = [score for score in scores if score is not None]
-    return max(scores) if scores else None
-
-
 def build_statement(s: dict, document_id: str, segments_by_id: dict, aliases_by_actor: dict) -> dict:
-    text = s.get("paraphrased_statement") if s.get("rephrased_paraphrased") else s.get("rephrased_statement")
-    text_short = s.get("paraphrased_summary") if s.get("summary_paraphrased") else s.get("summary")
+    """A statement of the output, from its final versions (`paraphrasing.record_final_versions`)."""
     return {
         "id": statement_id(document_id, s),
         "actor": s["actor"],
         "actor_aliases": aliases_by_actor.get(s["actor"], [s["actor"]]),
-        "text": text or None,
-        "text_short": text_short or None,
+        "text": s["final_text"] or None,
+        "text_short": s["final_text_short"] or None,
         # The excerpt's offsets (docs/design-1.1.0.md, section 3.2).
         "char_start": segments_by_id[min(s["segments"])]["start"],
         "char_end": segments_by_id[max(s["segments"])]["end"],
         "valid": s["valid"],
         "rejection_reason": s["invalid_reason"],
         "diagnostics": {
-            "rouge2_precision": final_rouge2(s),
-            "paraphrased": bool(s.get("paraphrased")),
+            "rouge2_precision": s["final_rouge2"],
+            "paraphrased": s["paraphrased"],
             "in_text": s.get("in_text"),
             "actor_correct": s.get("actor_correct"),
         },
@@ -151,7 +140,7 @@ def build_output(
     failure: dict | None,
     excerpt_errors: list,
     segments: list | None,
-    attribution,
+    attribution: AttributionResult | None,
     statements: list | None,
     main_point: str | None,
     main_point_method: str | None,
@@ -172,7 +161,7 @@ def build_output(
                   for e in excerpt_errors]
         errors += statement_errors(statements, document_id)
         status = "partial" if errors else "ok"
-        actor_list = list(getattr(attribution, "actors", attribution))
+        actor_list = attribution.actors
         actors = [
             {"canonical_name": actor.canonical_name, "aliases": list(actor.aliases), "kind": snapshot_kind(actor.kind),
              "spans": actor_spans(actor, segments)}
@@ -197,14 +186,11 @@ def build_output(
     }
 
 
-def build_actor_styles(attribution) -> str:
-    ordered_actors = sorted(
-        list(getattr(attribution, "actors", attribution)),
-        key=lambda actor: min((start for start, _ in actor.segments), default=float("inf"))
-    )
+def build_actor_styles(attribution: AttributionResult) -> str:
+    """The colour of each actor's CSS class in the report."""
     style_rules = [
-        f"  .actor{rank:02d} {{ background-color: {ACTOR_COLORS[(rank - 1) % len(ACTOR_COLORS)]}; }}"
-        for rank in range(1, len(ordered_actors) + 1)
+        f"  .{css_class} {{ background-color: {ACTOR_COLORS[rank % len(ACTOR_COLORS)]}; }}"
+        for rank, (css_class, _) in enumerate(ranked_actors(attribution))
     ]
     return "\n".join(style_rules)
 
@@ -238,6 +224,27 @@ def _problems_html(data: dict) -> str:
         parts.append("<p><strong>Warnings</strong></p>\n<ul>"
                      + "".join(f"<li>{html_lib.escape(w['message'])}</li>" for w in data["warnings"]) + "</ul>")
     return "\n".join(parts)
+
+
+def build_report(data: dict, step_html: dict, *, failure: dict | None, steps_run,
+                 attribution: AttributionResult | None) -> str:
+    """The report of one document: a section per step (STEPS), from the step's HTML
+    (`step_html`, by step name). The step that failed shows its error, and the steps
+    after it, which are not in `steps_run`, show that they were skipped."""
+    def section_html(name):
+        if failure and failure["step"] == name:
+            exc_escaped = html_lib.escape(failure["message"])
+            return (
+                f'<p style="color:#721c24;background:#f8d7da;padding:8px;border-radius:4px">'
+                f'<strong>❌ Step failed:</strong><br><code>{exc_escaped}</code></p>'
+            )
+        if name not in steps_run:
+            return '<p><em>Step skipped — a prior step failed.</em></p>'
+        return step_html[name]
+
+    sections = [{"title": title, "html": section_html(name)} for name, title in STEPS.items()]
+    actor_styles = build_actor_styles(attribution) if attribution is not None else ""
+    return build_html_report(data, actor_styles, sections)
 
 
 def build_html_report(data: dict, actor_styles: str, sections: list) -> str:

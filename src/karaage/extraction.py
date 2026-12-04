@@ -3,6 +3,7 @@ import logging
 import math
 import re
 import html as html_lib
+from dataclasses import dataclass
 from html import unescape
 from tqdm.auto import tqdm
 from pydantic import BaseModel, Field
@@ -29,9 +30,8 @@ Rules:
 
 
 class MainPoint(BaseModel):
-    main_point: str = Field(description=f"The central argument of the article. Under {main_point_length} characters.",
-                            #max_length=main_point_length # Note: we intentionally don't enforce the length here as it's not a priority.
-                            )
+    # The length is not enforced: it is not a priority.
+    main_point: str = Field(description=f"The central argument of the article. Under {main_point_length} characters.")
 
 
 # A text longer than the context is summarised part by part, and the main point is
@@ -63,6 +63,23 @@ class PartSummary(BaseModel):
 # Step-level configuration
 statement_target_length = 200
 statement_max_length = 400
+# Which actors of an excerpt are queried: those with at least this share of its characters...
+ACTOR_MIN_SHARE = 40.0
+# ... and at least this many characters.
+ACTOR_MIN_CHARS = 150
+# How many excerpts on each side are given as context.
+CONTEXT_EXCERPTS_BEFORE = 1
+CONTEXT_EXCERPTS_AFTER = 1
+
+
+@dataclass
+class KeyStatements:
+    """What step 4 gives the next steps and the output."""
+    statements: list          # per excerpt: {"excerpt_index", "statements": {actor: [statement, ...]}}
+    main_point: str
+    main_point_method: str    # single, or chunked when it comes from summaries of parts of the text
+    errors: list              # the excerpts whose extraction failed: {"excerpt_index", "error", "answer"}
+
 
 # Strip stray HTML tags and entities that may survive web scraping.
 def clean_text(text):
@@ -156,10 +173,7 @@ def extract_main_point(segments: list, excerpts: list, title=None, published_at=
     return result.main_point, method, summaries
 
 
-def analyze_excerpt(excerpts, excerpt_index, main_point,
-                    actor_contribution_threshold=40.0,
-                    min_actor_chars=150,
-                    offset_before=1, offset_after=1):
+def analyze_excerpt(excerpts, excerpt_index, main_point):
     excerpt = excerpts[excerpt_index]
 
     # First gate: percentage share. Actors below this threshold are so marginal
@@ -167,20 +181,20 @@ def analyze_excerpt(excerpts, excerpt_index, main_point,
     # produces noise rather than signal.
     shares = excerpt['actor_pcts']
     retained = [actor for actor, pct in shares.items()
-                if pct >= actor_contribution_threshold]
+                if pct >= ACTOR_MIN_SHARE]
     by_share = [actor for actor in shares if actor not in retained]
 
     # Second gate: absolute character count. An actor can clear the percentage
     # threshold yet still contribute very little text in absolute terms — this
     # happens in short excerpts where even 40% is only a sentence fragment or a
-    # connective phrase. Below min_actor_chars there is simply not enough
+    # connective phrase. Below ACTOR_MIN_CHARS there is simply not enough
     # material for a meaningful statement, so we skip those actors entirely
     # rather than sending thin content to the model.
-    by_length = [actor for actor in retained if excerpt['actor_chars'][actor] < min_actor_chars]
+    by_length = [actor for actor in retained if excerpt['actor_chars'][actor] < ACTOR_MIN_CHARS]
     retained = [actor for actor in retained if actor not in by_length]
     log.debug("Excerpt %d: queried %s; left out by share (under %s%%) %s; left out by length (under %d characters) %s",
-              excerpt_index + 1, retained, actor_contribution_threshold,
-              [f"{a}: {shares[a]}%" for a in by_share], min_actor_chars,
+              excerpt_index + 1, retained, ACTOR_MIN_SHARE,
+              [f"{a}: {shares[a]}%" for a in by_share], ACTOR_MIN_CHARS,
               [f"{a}: {excerpt['actor_chars'][a]}" for a in by_length])
 
     # If no actors survive both gates, there is nothing to extract.
@@ -211,8 +225,8 @@ def analyze_excerpt(excerpts, excerpt_index, main_point,
         "additionalProperties": False,
     }
 
-    actual_before = min(offset_before, excerpt_index)
-    actual_after  = min(offset_after, len(excerpts) - 1 - excerpt_index)
+    actual_before = min(CONTEXT_EXCERPTS_BEFORE, excerpt_index)
+    actual_after  = min(CONTEXT_EXCERPTS_AFTER, len(excerpts) - 1 - excerpt_index)
 
     before_text = clean_text("".join(p['text'] for p in excerpts[excerpt_index - actual_before : excerpt_index]))
     focus_text  = clean_text(excerpt['text'])
@@ -308,8 +322,8 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
         + "\n"
     )
 
-def step_4_key_statements(segments, excerpts, title=None, published_at=None):
+def step_4_key_statements(segments, excerpts, title=None, published_at=None) -> tuple[KeyStatements, str]:
     main_point, method, part_summaries = extract_main_point(segments, excerpts, title, published_at)
     all_statements, errors = extract_statements(excerpts, main_point)
     html_statements_content = key_statements_monitoring_html(all_statements, excerpts, main_point, method, part_summaries)
-    return all_statements, main_point, html_statements_content, errors, method
+    return KeyStatements(all_statements, main_point, method, errors), html_statements_content

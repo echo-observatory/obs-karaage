@@ -1,6 +1,6 @@
 from __future__ import annotations
+import itertools
 import logging
-import time
 import html as html_lib
 from pydantic import BaseModel, ConfigDict, Field
 from karaage import llm
@@ -140,10 +140,10 @@ def find_split(segments: list, start: int, end: int) -> int:
     return ids[min(mid_pos, len(ids) - 2)]  # fallback: the middle regardless of punctuation, never `end`
 
 
-def merge_results(left: AttributionResult, right: AttributionResult) -> AttributionResult:
-    """Merge two AttributionResult objects by combining actors with the same canonical name."""
+def merge_actors(actors: list[Actor]) -> list[Actor]:
+    """Combine the actors with the same canonical name, in the order they first appear."""
     by_name: dict[str, Actor] = {}
-    for actor in left.actors + right.actors:
+    for actor in actors:
         if actor.canonical_name in by_name:
             existing = by_name[actor.canonical_name]
             by_name[actor.canonical_name] = Actor(
@@ -154,7 +154,12 @@ def merge_results(left: AttributionResult, right: AttributionResult) -> Attribut
             )
         else:
             by_name[actor.canonical_name] = actor
-    return AttributionResult(actors=list(by_name.values()))
+    return list(by_name.values())
+
+
+def merge_results(left: AttributionResult, right: AttributionResult) -> AttributionResult:
+    """Merge the attributions of two parts of the text, combining actors with the same canonical name."""
+    return AttributionResult(actors=merge_actors(left.actors + right.actors))
 
 
 def split_may_help(error: Exception) -> bool:
@@ -171,21 +176,22 @@ def split_may_help(error: Exception) -> bool:
 MAX_SPLIT_DEPTH = 3
 
 
-def run_attribution(segments: list, start: int, end: int, max_context_tokens: int,
+def run_attribution(segments: list, start: int, end: int,
                     splits: list | None = None, depth: int = 0) -> AttributionResult:
     """Attribute segments [start, end], splitting them in two when the prompt is estimated
-    not to fit the context, or when the answer can't be used (`split_may_help`), up to
-    MAX_SPLIT_DEPTH times. Splits made after an unusable answer are added to `splits`,
+    not to fit the active profile's context, or when the answer can't be used (`split_may_help`),
+    up to MAX_SPLIT_DEPTH times. Splits made after an unusable answer are added to `splits`,
     for the report; `depth` counts them on the way to this part."""
     if splits is None:
         splits = []
+    max_context_tokens = llm.context_tokens()
     formatted = format_segments_range(segments, start, end)
     prompt = build_prompt(formatted)
     estimated = estimate_tokens(SYSTEM_PROMPT_ATTRIBUTION + prompt) + RESERVED_TOKENS_ATTRIBUTION
 
     def attribute_halves(mid, depth):
-        left = run_attribution(segments, start, mid, max_context_tokens, splits, depth)
-        right = run_attribution(segments, mid + 1, end, max_context_tokens, splits, depth)
+        left = run_attribution(segments, start, mid, splits, depth)
+        right = run_attribution(segments, mid + 1, end, splits, depth)
         return merge_results(left, right)
 
     if estimated > max_context_tokens and end > start + 1:
@@ -234,7 +240,7 @@ def normalize_answer(result: AttributionResult) -> AttributionResult:
             elif len(r) > 2:
                 ranges.extend([i, i] for i in r)
         actors.append(Actor(canonical_name=actor.canonical_name, aliases=list(dict.fromkeys(actor.aliases)), kind=actor.kind, segments=ranges))
-    return merge_results(AttributionResult(actors=actors), AttributionResult(actors=[]))
+    return AttributionResult(actors=merge_actors(actors))
 
 
 def format_ranges(result: AttributionResult) -> str:
@@ -290,11 +296,11 @@ def resolve_actor_ranges(
         return sum(seg_lengths.get(i, 0) for i in range(start, end + 1))
 
     # ------------------------------------------------------------------
-    # Working copy: sid -> list of mutable [start, end] pairs.
+    # Working copy: actor index -> list of mutable [start, end] pairs.
     # We never mutate the original AttributionResult.
     # ------------------------------------------------------------------
-    actor_ranges: dict[str, list[list[int]]] = {
-        str(i): [list(r) for r in actor.segments]
+    actor_ranges: dict[int, list[list[int]]] = {
+        i: [list(r) for r in actor.segments]
         for i, actor in enumerate(result.actors)
     }
 
@@ -328,8 +334,8 @@ def resolve_actor_ranges(
 
         return merged
 
-    for sid in actor_ranges:
-        actor_ranges[sid] = merge_same_actor(actor_ranges[sid])
+    for i in actor_ranges:
+        actor_ranges[i] = merge_same_actor(actor_ranges[i])
 
     # ==================================================================
     # STAGE 2 — Cross-actor partial-overlap resolution
@@ -382,48 +388,37 @@ def resolve_actor_ranges(
         _, _, _, new_r1, new_r2 = options[0]
         return new_r1, new_r2
 
+    def find_partial_overlap():
+        """The first partial overlap between two actors' ranges, scanning actor pairs
+        (i, j) with i < j, then i's ranges, then j's: (i, ri, j, rj), or None."""
+        for i, j in itertools.combinations(actor_ranges, 2):
+            for ri, (a, b) in enumerate(actor_ranges[i]):
+                for rj, (c, d) in enumerate(actor_ranges[j]):
+                    if a < c <= b < d or c < a <= d < b:
+                        return i, ri, j, rj
+        return None
+
     MAX_ITERS = 10_000
     for _it in range(MAX_ITERS):
-        found_partial = False
-        sids = list(actor_ranges.keys())
-        for i in range(len(sids)):
-            if found_partial:
-                break
-            for j in range(i + 1, len(sids)):
-                if found_partial:
-                    break
-                ranges1 = actor_ranges[sids[i]]
-                ranges2 = actor_ranges[sids[j]]
-                for ri, r1 in enumerate(ranges1):
-                    if found_partial:
-                        break
-                    for rj, r2 in enumerate(ranges2):
-                        a, b = r1
-                        c, d = r2
-                        if a < c <= b < d:
-                            # R1 starts first.
-                            nr1, nr2 = resolve_one_partial_overlap(r1, r2)
-                            ranges1[ri] = nr1
-                            ranges2[rj] = nr2
-                            found_partial = True
-                            break
-                        elif c < a <= d < b:
-                            # R2 starts first — call with args swapped.
-                            nr2, nr1 = resolve_one_partial_overlap(r2, r1)
-                            ranges1[ri] = nr1
-                            ranges2[rj] = nr2
-                            found_partial = True
-                            break
-        if not found_partial:
+        found = find_partial_overlap()
+        if found is None:
             break
+        i, ri, j, rj = found
+        r1, r2 = actor_ranges[i][ri], actor_ranges[j][rj]
+        if r1[0] < r2[0]:
+            # R1 starts first.
+            actor_ranges[i][ri], actor_ranges[j][rj] = resolve_one_partial_overlap(r1, r2)
+        else:
+            # R2 starts first — call with args swapped.
+            actor_ranges[j][rj], actor_ranges[i][ri] = resolve_one_partial_overlap(r2, r1)
     else:
         raise RuntimeError(
             f"Partial-overlap resolution did not converge after {MAX_ITERS} iterations."
         )
 
     # Ranges trimmed to start > end (degenerate) are discarded.
-    for sid in actor_ranges:
-        actor_ranges[sid] = [r for r in actor_ranges[sid] if r[0] <= r[1]]
+    for i in actor_ranges:
+        actor_ranges[i] = [r for r in actor_ranges[i] if r[0] <= r[1]]
 
     # ==================================================================
     # STAGE 3 — Nesting resolution
@@ -440,42 +435,34 @@ def resolve_actor_ranges(
     # We iterate because discarding an outer range can reveal a new
     # nesting pair that was previously hidden beneath it.
 
+    def find_nesting(live):
+        """The first range that contains another actor's range, scanning `live` in
+        order for the outer range, then for the inner one: (outer, inner), or None."""
+        for outer in live:
+            for inner in live:
+                if outer[0] != inner[0] and outer[2] <= inner[2] and inner[3] <= outer[3]:
+                    return outer, inner
+        return None
+
     for _it in range(MAX_ITERS):
-        # Build a flat snapshot of all live ranges with precomputed char counts.
-        live: list[tuple[str, int, int, int, int]] = []
-        for sid, ranges in actor_ranges.items():
-            for ri, r in enumerate(ranges):
-                live.append((sid, ri, r[0], r[1], char_len(r[0], r[1])))
+        # A flat snapshot of all live ranges, (actor index, range index, start, end, chars).
+        live = [(i, ri, r[0], r[1], char_len(r[0], r[1]))
+                for i, ranges in actor_ranges.items() for ri, r in enumerate(ranges)]
+        found = find_nesting(live)
+        if found is not None:
+            (i1, ri1, _, _, cl1), (i2, ri2, _, _, cl2) = found
+            # Keep the smaller; if equal keep lower index.
+            if cl1 < cl2 or (cl1 == cl2 and i1 < i2):
+                actor_ranges[i2][ri2] = [-1, -1]   # tombstone inner
+            else:
+                actor_ranges[i1][ri1] = [-1, -1]   # tombstone outer
 
-        found_nesting = False
-        for ii in range(len(live)):
-            if found_nesting:
-                break
-            sid1, ri1, a1, b1, cl1 = live[ii]
-            for jj in range(len(live)):
-                if ii == jj:
-                    continue
-                sid2, ri2, a2, b2, cl2 = live[jj]
-                if sid1 == sid2:
-                    continue
-                # Check: does range ii (sid1) fully contain range jj (sid2)?
-                if a1 <= a2 and b2 <= b1:
-                    # ii is the outer.  Keep the smaller; if equal keep lower index.
-                    # outer_wins=True  → discard the inner (jj)
-                    # outer_wins=False → discard the outer (ii)
-                    outer_wins = cl1 < cl2 or (cl1 == cl2 and int(sid1) < int(sid2))
-                    if outer_wins:
-                        actor_ranges[sid2][ri2] = [-1, -1]   # tombstone inner
-                    else:
-                        actor_ranges[sid1][ri1] = [-1, -1]   # tombstone outer
-                    found_nesting = True
-                    break
+        # Sweep out tombstones before the next iteration. This also drops any range the
+        # model gave with a negative start.
+        for i in actor_ranges:
+            actor_ranges[i] = [r for r in actor_ranges[i] if r[0] >= 0]
 
-        # Sweep out tombstones before the next iteration.
-        for sid in actor_ranges:
-            actor_ranges[sid] = [r for r in actor_ranges[sid] if r[0] >= 0]
-
-        if not found_nesting:
+        if found is None:
             break
     else:
         raise RuntimeError(
@@ -488,19 +475,19 @@ def resolve_actor_ranges(
     # Confirm that no two ranges from different actors share even a
     # single segment.  Raises AssertionError if any overlap remains.
 
-    all_final: list[tuple[str, int, int]] = [
-        (sid, r[0], r[1])
-        for sid, ranges in actor_ranges.items()
+    all_final: list[tuple[int, int, int]] = [
+        (i, r[0], r[1])
+        for i, ranges in actor_ranges.items()
         for r in ranges
     ]
-    for ii, (sid1, a1, b1) in enumerate(all_final):
-        for sid2, a2, b2 in all_final[ii + 1:]:
-            if sid1 == sid2:
+    for ii, (i1, a1, b1) in enumerate(all_final):
+        for i2, a2, b2 in all_final[ii + 1:]:
+            if i1 == i2:
                 continue
             if max(a1, a2) <= min(b1, b2):
                 raise AssertionError(
                     f"Overlap remains after resolution: "
-                    f"actor {sid1} [{a1},{b1}] overlaps actor {sid2} [{a2},{b2}]"
+                    f"actor {i1} [{a1},{b1}] overlaps actor {i2} [{a2},{b2}]"
                 )
 
     # ==================================================================
@@ -510,7 +497,7 @@ def resolve_actor_ranges(
 
     new_actors: list[Actor] = []
     for i, actor in enumerate(result.actors):
-        remaining = [r for r in actor_ranges.get(str(i), []) if r[0] <= r[1]]
+        remaining = [r for r in actor_ranges[i] if r[0] <= r[1]]
         if remaining:
             new_actors.append(Actor(
                 canonical_name=actor.canonical_name,
@@ -521,28 +508,23 @@ def resolve_actor_ranges(
     return AttributionResult(actors=new_actors)
 
 
-def extract_actor_attribution(segments: list, max_context_tokens: int,
-                              splits: list | None = None) -> AttributionResult:
+def extract_actor_attribution(segments: list, splits: list | None = None) -> AttributionResult:
     seg_ids = [seg["id"] for seg in segments]
-    result = run_attribution(segments, seg_ids[0], seg_ids[-1], max_context_tokens, splits)
+    result = run_attribution(segments, seg_ids[0], seg_ids[-1], splits)
     log.debug("Ranges before range resolution:%s", format_ranges(result))
     resolved = resolve_actor_ranges(result, segments)
     log.debug("Ranges after range resolution:%s", format_ranges(resolved))
     return resolved
 
 
-def step_2_attribute_actors(
-    segments: list,
-    model: str,
-    max_context_tokens: int,
-) -> tuple[AttributionResult, str]:
+def step_2_attribute_actors(segments: list) -> tuple[AttributionResult, str]:
     splits = []   # made after an unusable answer, shown in the report
-    attribution = extract_actor_attribution(segments, max_context_tokens, splits)
+    attribution = extract_actor_attribution(segments, splits)
 
     n = len(attribution.actors)
     print(f"Attribution -> {n} actor{'s' if n != 1 else ''} identified.")
 
-    html_content = attribution_monitoring_html(attribution, segments, model, splits)
+    html_content = attribution_monitoring_html(attribution, segments, llm.active().model, splits)
     return attribution, html_content
 
 
@@ -556,6 +538,50 @@ ACTOR_COLORS = [
     "#fdffb6",  # actor07 — soft yellow
     "#ffadad",  # actor08 — soft red
 ]
+
+
+def ranked_actors(attribution: AttributionResult) -> list[tuple[str, Actor]]:
+    """The actors in the order of their first segment, each with its CSS class in the report:
+    actor01, actor02, ... (their colours: `output.build_actor_styles`)."""
+    ordered = sorted(
+        attribution.actors,
+        key=lambda actor: min((start for start, _ in actor.segments), default=float("inf"))
+    )
+    return [(f"actor{rank:02d}", actor) for rank, actor in enumerate(ordered, start=1)]
+
+
+def segment_marks(ranked: list) -> dict[int, tuple[str, str]]:
+    """The CSS class and actor name of each attributed segment, by segment id."""
+    marks = {}
+    for css_class, actor in ranked:
+        for start, end in actor.segments:
+            for seg_id in range(start, end + 1):
+                marks[seg_id] = (css_class, actor.canonical_name)
+    return marks
+
+
+def segment_html(seg: dict, marks: dict) -> str:
+    """A segment of the report's text, marked with its actor's colour when it has one."""
+    text = html_lib.escape(seg["text"])
+    if seg["id"] in marks:
+        css_class, name = marks[seg["id"]]
+        return f'<mark class="{css_class}" title="{html_lib.escape(name)}">{text}</mark>'
+    return f'<span>{text}</span>'
+
+
+def legend_html(ranked: list, *, with_kind: bool) -> str:
+    """The list items of the actors' legend, with their aliases, and their kinds if `with_kind`."""
+    items = []
+    for css_class, actor in ranked:
+        also_names = " aka ".join(f'"{html_lib.escape(n)}"' for n in actor.aliases)
+        also = f' <span>aka {also_names}</span>' if actor.aliases else ""
+        kind = f' ({html_lib.escape(str(actor.kind))})' if with_kind else ""
+        items.append(
+            f'  <li>'
+            f'<mark class="{css_class}"><strong>{html_lib.escape(actor.canonical_name)}</strong></mark>{kind}{also}'
+            f'</li>'
+        )
+    return "\n".join(items)
 
 
 def attribution_monitoring_html(
@@ -589,43 +615,9 @@ def attribution_monitoring_html(
         "</ul>"
     )
 
-    ordered_actors = sorted(
-        list(getattr(attribution, "actors", attribution)),
-        key=lambda actor: min((start for start, _ in actor.segments), default=float("inf"))
-    )
-
-    seg_to_class: dict[int, str] = {}
-    seg_to_name: dict[int, str] = {}
-    for rank, actor in enumerate(ordered_actors, start=1):
-        css_class = f"actor{rank:02d}"
-        for start, end in actor.segments:
-            for seg_id in range(start, end + 1):
-                seg_to_class[seg_id] = css_class
-                seg_to_name[seg_id] = actor.canonical_name
-
-    parts = []
-    for seg in segments:
-        seg_id = seg["id"]
-        text = html_lib.escape(seg["text"])
-        css_class = seg_to_class.get(seg_id)
-        if css_class:
-            title = html_lib.escape(seg_to_name[seg_id])
-            parts.append(f'<mark class="{css_class}" title="{title}">{text}</mark>')
-        else:
-            parts.append(f'<span>{text}</span>')
-    marked_text = "".join(parts)
-
-    legend_items = []
-    for rank, actor in enumerate(ordered_actors, start=1):
-        css_class = f"actor{rank:02d}"
-        also_names = " aka ".join(f'"{html_lib.escape(n)}"' for n in actor.aliases)
-        also = f' <span>aka {also_names}</span>' if actor.aliases else ""
-        legend_items.append(
-            f'  <li>'
-            f'<mark class="{css_class}"><strong>{html_lib.escape(actor.canonical_name)}</strong></mark> ({html_lib.escape(str(actor.kind))}){also}'
-            f'</li>'
-        )
-    legend_html = "\n".join(legend_items)
+    ranked = ranked_actors(attribution)
+    marks = segment_marks(ranked)
+    marked_text = "".join(segment_html(seg, marks) for seg in segments)
 
     splits_html = ""
     if splits:
@@ -642,7 +634,7 @@ def attribution_monitoring_html(
 {splits_html}
 <h3>Actors</h3>
 <ul>
-{legend_html}
+{legend_html(ranked, with_kind=True)}
 </ul>
 
 <p>{marked_text}</p>"""
