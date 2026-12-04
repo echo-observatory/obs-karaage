@@ -150,13 +150,14 @@ Documents, in English. Karaage does not translate: sources in other languages mu
 `karaage run` reads a JSONL file, one document per line:
 
 ```bash
-karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-paraphrase] [--field FIELD=NAME]...
+karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-paraphrase] [--verbose] [--field FIELD=NAME]...
 ```
 
 - **Output:** `out/<id>.json` for each document, and `out/<id>.html` with `--report`. Characters unsafe in file names are percent-encoded, e.g. id `a/b` gives `a%2Fb.json`.
 - **Field names:** `--field FIELD=NAME` reads a field under another name, e.g. `--field published_at=date`.
 - **Input check:** every line is checked before anything runs: valid JSON, an id and a text, and unique ids. Ids that differ only by case are refused, since some file systems ignore case.
 - **Paraphrasing:** `--no-paraphrase` turns it off; see [Paraphrasing](#paraphrasing).
+- **Debug logs:** `--verbose` writes them on stderr; see [Debug logs](#debug-logs).
 - **Resume:** running the same command again skips the documents whose output is `ok` and was made from the same text. Documents that failed or are partial are run again, so the same command also retries them.
 - **Summary:** at the end, the number of documents per status, and the time per 1,000 characters.
 - **Exit code:** 0 when no document failed, 1 when one did, 2 when the input can't be run.
@@ -179,6 +180,27 @@ karaage.save(result, data_path="out/doc-1.json", html_path="out/doc-1.html")
 `karaage.batch.read_documents()` and `karaage.batch.run_documents()` do what `karaage run` does.
 
 [`examples/using-karaage-from-python.ipynb`](examples/using-karaage-from-python.ipynb) walks through these on the test dataset. To open it: `uv run --with jupyter jupyter lab examples/using-karaage-from-python.ipynb`.
+
+### Debug logs
+
+Karaage logs what happens inside a run with Python's `logging` module, one logger per module (`karaage.<module>`), at debug level. The logs are silent unless turned on:
+
+- **LLM calls** (`karaage.llm`): each call's name, user prompt, raw answer, finish reason, token usage and duration. In the test suite's replay mode, this shows a recorded article's prompts and answers without an LLM backend.
+- **Segmentation:** the forced boundaries, the number of coarse segments, and the sentences benepar failed on, which stay unsplit.
+- **Attribution:** the estimated size of each part of the text, where it is split to fit the context, and the actors' ranges before and after range resolution.
+- **Excerpts:** the weighted HHI before and after hill-climbing, and the number of moves.
+- **Extraction:** for each excerpt, the actors queried, and those left out by the share and length thresholds.
+- **Paraphrasing:** the cosine and ROUGE-2 of each attempt.
+
+`karaage run --verbose` turns on every Karaage logger, on stderr. In Python:
+
+```python
+import logging
+logging.basicConfig(format="%(name)s: %(message)s")
+logging.getLogger("karaage").setLevel(logging.DEBUG)   # or "karaage.attribution" for one step
+```
+
+Debug logs contain the text. Keep logs of runs on other corpora out of the repo (`AGENTS.md`, Data).
 
 ### Paraphrasing
 

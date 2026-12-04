@@ -1,10 +1,11 @@
+import logging
 import re
 import html as html_lib
 import spacy
 import benepar
 from transformers import T5Tokenizer, T5TokenizerFast
 
-verbose = False
+log = logging.getLogger(__name__)
 
 
 def load_nlp_pipeline() -> spacy.Language:
@@ -668,8 +669,8 @@ def segment_text(text, nlp, coarse, failures=None):
     benepar_failures = failures if failures is not None else []
     for seg in coarse:
         fine.extend(extract_clauses(seg, nlp, failures=benepar_failures))  # Layer 2
-    if verbose and benepar_failures:
-        print(f"benepar failed on {len(benepar_failures)} sentence(s) — those were left as single-sentence segments")
+    for f in benepar_failures:
+        log.debug("benepar failed on characters %d–%d, left unsplit: %r", f["start"], f["end"], f["text"])
     raw = merge_microsegments(fine, text)          # Layer 3
     return [
         {"id": i, "text": seg["text"], "start": seg["start"], "end": seg["end"]}
@@ -690,14 +691,8 @@ def step_1_segment(text, nlp):
     forced = find_forced_boundaries(text)          # Layer 0
     coarse = discourse_split(text, forced)         # Layer 1
 
-    if verbose:
-        # Give a sense of what is going on at this stage
-        print(f"Forced boundaries from Layer 0: {forced}\n")
-        print(f"Coarse segments from Layer 1: {len(coarse)}\n")
-        for i, seg in enumerate(coarse):
-            preview = seg["text"][:80].replace("\n", "↵")
-            ellipsis = "…" if len(seg["text"]) > 80 else ""
-            print(f"[{i:3d}] ({seg['start']:5d}–{seg['end']:5d})  {repr(preview + ellipsis)}")
+    log.debug("Layer 0: forced boundaries at %s", forced)
+    log.debug("Layer 1: %d coarse segment(s)", len(coarse))
 
     # Compute layers 2+3
     segments = segment_text(text, nlp, coarse)

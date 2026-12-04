@@ -1,10 +1,11 @@
 from __future__ import annotations
+import logging
 import time
 import html as html_lib
 from pydantic import BaseModel, ConfigDict, Field
 from karaage import llm
 
-verbose = False
+log = logging.getLogger(__name__)
 
 
 # What the model sees calls actors "sources": the system prompt, and the answer format with
@@ -182,9 +183,6 @@ def run_attribution(segments: list, start: int, end: int, max_context_tokens: in
     prompt = build_prompt(formatted)
     estimated = estimate_tokens(SYSTEM_PROMPT_ATTRIBUTION + prompt) + RESERVED_TOKENS_ATTRIBUTION
 
-    if verbose:
-        print(f"  Segments [{start}–{end}]: ~{estimated:,} tokens estimated", end="")
-
     def attribute_halves(mid, depth):
         left = run_attribution(segments, start, mid, max_context_tokens, splits, depth)
         right = run_attribution(segments, mid + 1, end, max_context_tokens, splits, depth)
@@ -192,12 +190,11 @@ def run_attribution(segments: list, start: int, end: int, max_context_tokens: in
 
     if estimated > max_context_tokens and end > start + 1:
         mid = find_split(segments, start, end)
-        if verbose:
-            print(f"  → splitting at segment {mid}")
+        log.debug("Segments [%d–%d]: ~%s tokens estimated, over the context of %s: splitting at segment %d",
+                  start, end, f"{estimated:,}", f"{max_context_tokens:,}", mid)
         return attribute_halves(mid, depth)
 
-    if verbose:
-        print("  → calling LLM", end="")
+    log.debug("Segments [%d–%d]: ~%s tokens estimated, attributed in one call", start, end, f"{estimated:,}")
 
     # Cap the answer at what fits in the context: with no limit, a model caught in a
     # repetition loop keeps generating until the request times out.
@@ -240,17 +237,11 @@ def normalize_answer(result: AttributionResult) -> AttributionResult:
     return merge_results(AttributionResult(actors=actors), AttributionResult(actors=[]))
 
 
-def display_result(result: AttributionResult, segments: list) -> None:
-    for actor in result.actors:
-        aliases = f"  (also: {', '.join(actor.aliases)})" if actor.aliases else ""
-        ranges = ", ".join(f"[{s},{e}]" for s, e in actor.segments)
-        print(f"Actor: {actor.canonical_name}{aliases}")
-        print(f"  Segments: {ranges}")
-        if actor.segments:
-            first_start = actor.segments[0][0]
-            preview = segments[first_start]["text"][:70].strip() if first_start < len(segments) else ""
-            print(f"  Preview:  \"{preview}…\"")
-        print()
+def format_ranges(result: AttributionResult) -> str:
+    """The actors' ranges, one actor per line, for the debug log."""
+    return "".join(f"\n  {actor.canonical_name} ({actor.kind}): "
+                   + (", ".join(f"[{s}, {e}]" for s, e in actor.segments) or "no ranges")
+                   for actor in result.actors) or "\n  no actors"
 
 
 # ============================================================
@@ -534,7 +525,10 @@ def extract_actor_attribution(segments: list, max_context_tokens: int,
                               splits: list | None = None) -> AttributionResult:
     seg_ids = [seg["id"] for seg in segments]
     result = run_attribution(segments, seg_ids[0], seg_ids[-1], max_context_tokens, splits)
-    return resolve_actor_ranges(result, segments)
+    log.debug("Ranges before range resolution:%s", format_ranges(result))
+    resolved = resolve_actor_ranges(result, segments)
+    log.debug("Ranges after range resolution:%s", format_ranges(resolved))
+    return resolved
 
 
 def step_2_attribute_actors(
@@ -542,19 +536,11 @@ def step_2_attribute_actors(
     model: str,
     max_context_tokens: int,
 ) -> tuple[AttributionResult, str]:
-    if verbose:
-        print("\nAttributionResult schema:\n")
-        print(AttributionResult.model_json_schema())
-
     splits = []   # made after an unusable answer, shown in the report
     attribution = extract_actor_attribution(segments, max_context_tokens, splits)
 
     n = len(attribution.actors)
-    if verbose:
-        print(f"Results ({n} actors):\n")
-        display_result(attribution, segments)
-    else:
-        print(f"Attribution -> {n} actor{'s' if n != 1 else ''} identified.")
+    print(f"Attribution -> {n} actor{'s' if n != 1 else ''} identified.")
 
     html_content = attribution_monitoring_html(attribution, segments, model, splits)
     return attribution, html_content

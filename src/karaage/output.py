@@ -15,8 +15,6 @@ from importlib.resources import files
 
 from karaage.attribution import ACTOR_COLORS
 
-verbose = False
-
 TOOL = "karaage"
 
 # The steps, as named in the output, with their titles in the HTML report.
@@ -226,8 +224,6 @@ def write_file(dest, text: str) -> None:
 
 def save_results(dest: pathlib.Path, result: dict) -> None:
     write_file(dest, json.dumps(result, indent=2, ensure_ascii=False))
-    if verbose:
-        print(f"Saved {len(result['statements'])} statements to {dest.resolve()}")
 
 
 def _problems_html(data: dict) -> str:
