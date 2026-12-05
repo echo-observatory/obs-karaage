@@ -384,15 +384,15 @@
     "Wikinews"
    ],
    "text": "The Electronic Frontier Foundation has publicly criticized Google's privacy policy, arguing that it fails to adequately protect user data. This stance reflects a broader concern that major technology companies are not living up to their own stated commitments regarding privacy, thereby undermining public trust and the future of a secure online environment.",
-   "text_short": "The EFF has publicly stated that Google's privacy policy does not sufficiently safeguard user information.",
+   "text_short": "Google's privacy policy is being criticized by the EFF because it does not properly secure user data.",
    "char_start": 3497,
    "char_end": 3840,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2667,
+    "rouge2_precision": 0.2941,
     "paraphrased": true,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
@@ -562,14 +562,14 @@
    "actor_aliases": [
     "Wikinews"
    ],
-   "text": "The Sony BMG legal settlement clearly includes the XCP and SunComm software found on CDs. However, it is not yet known if the agreement covers the OpenMG XCP technology inside Sony BMG's SonicStage software, and more checks are needed to confirm this.",
+   "text": "The Sony BMG legal settlement clearly includes the XCP and SunComm software found on CDs. However, it is not yet confirmed whether the agreement covers the OpenMG XCP technology inside Sony BMG's SonicStage software, and more checks are needed.",
    "text_short": "The settlement covers specific CD-based DRM software but leaves the status of SonicStage's OpenMG XCP unclear.",
    "char_start": 5254,
    "char_end": 5649,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.2857,
+    "rouge2_precision": 0.3077,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -619,14 +619,14 @@
    "actor_aliases": [
     "Wikinews"
    ],
-   "text": "The XCP software used in the Sony BMG lawsuit contained code from the VLC media player. This VLC code is released under the GNU General Public License. The Electronic Frontier Foundation says this creates a separate copyright problem, different from the main DRM enforcement issue.",
+   "text": "The XCP program, which was part of the Sony BMG legal case, contained code borrowed from the VLC media player. This VLC software operates under the GNU General Public License. The Electronic Frontier Foundation points out that this situation creates a separate problem regarding copyright laws, different from the main issue about DRM enforcement.",
    "text_short": "The XCP software contains GPL-licensed code from VLC, introducing a copyright infringement angle separate from the DRM dispute.",
    "char_start": 6365,
    "char_end": 6712,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.25,
+    "rouge2_precision": 0.2222,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -861,7 +861,7 @@
    "actor_aliases": [
     "Wikinews"
    ],
-   "text": "The French Parliament is currently reviewing the DADVSI law. This legislation puts into effect the 2001 European Directive on Copyright. That directive requires tighter copyright enforcement rules across the European Union.",
+   "text": "The French Parliament is actively reviewing the DADVSI law. This legislation puts into effect the 2001 European Directive on Copyright. That directive requires the European Union to enforce copyright rules more strictly.",
    "text_short": "The 2001 European Directive on Copyright was implemented in France through the DADVSI law passed by the French Parliament.",
    "char_start": 12526,
    "char_end": 12926,

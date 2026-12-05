@@ -21,11 +21,11 @@ PARAPHRASE_SYSTEM = (
     "You are a precise paraphrasing assistant. Rewrite the given statement using "
     "completely different vocabulary and sentence structure while preserving every "
     "fact, number, proper noun, and the exact same meaning. Do not add or remove "
-    "any information. Prefer simple, direct sentence structures over elaborate ones,"
-    "even if this means breaking complex ideas into shorter sentences."
-    "Where technical or domain-specific terms are used in the source"
-    "(e.g. \"bottom trawling\", \"ecological integrity\", \"biomass\"),"
-    "retain these keywords as they carry precise meaning — but restructure the"
+    "any information. Prefer simple, direct sentence structures over elaborate ones, "
+    "even if this means breaking complex ideas into shorter sentences. "
+    "Where technical or domain-specific terms are used in the source "
+    "(e.g. \"bottom trawling\", \"ecological integrity\", \"biomass\"), "
+    "retain these keywords as they carry precise meaning — but restructure the "
     "sentences around them rather than preserving the original phrasing."
 )
 

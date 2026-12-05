@@ -529,14 +529,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Any program that executes JavaScript can locate and retrieve a video stream's URL, even if the software lacks YouTube's official approval. This proves the platform's access restrictions are random and can be overcome by code. This situation exposes a conflict within the Digital Millennium Copyright Act. The law makes it a crime to build tools that bypass technological protection measures, even when those tools serve legal ends. Consequently, the law favors corporate control instead of user freedom and innovation.",
+   "text": "Any program that executes JavaScript can locate and retrieve a video stream URL, even if the software lacks YouTube's official approval. This proves that the platform's access restrictions are arbitrary and can be bypassed through technical means. This situation exposes a fundamental conflict within the Digital Millennium Copyright Act. The law makes it a crime to build tools that break technological protection measures, even when those tools serve legitimate ends. Consequently, the law favors corporate control instead of user freedom and innovation.",
    "text_short": "The ability to access video streams via JavaScript proves that YouTube's access controls are arbitrary, exposing the contradiction in laws that criminalize such legitimate circumvention.",
    "char_start": 2205,
    "char_end": 2577,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0247,
+    "rouge2_precision": 0.0241,
     "paraphrased": true,
     "in_text": "no",
     "actor_correct": "yes"
@@ -590,7 +590,7 @@
     "EFF's attorney Stoltz"
    ],
    "text": "The creator of the youtube-dl tool views the software as a modern successor to the videocassette recorder, arguing that it empowers individuals to control their personal use of free-to-air video, a function that was previously threatened by restrictive copyright enforcement before being restored by the platform hosting the code.",
-   "text_short": "The developer of youtube-dl sees the program as a necessary replacement for the VCR, giving users control over their own media.",
+   "text_short": "The developer of youtube-dl sees the software as a necessary replacement for the VCR, giving users full control over their own media.",
    "char_start": 3705,
    "char_end": 3970,
    "valid": true,
@@ -742,14 +742,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Digital Millennium Copyright Act (DMCA) functions as an oppressive framework built to suppress individuals and simplify corporate efforts to block content sharing. This approach aims to fracture society and curtail liberty.",
-   "text_short": "The DMCA functions as a harsh framework built to suppress individuals and limit content distribution.",
+   "text": "The Digital Millennium Copyright Act (DMCA) functions as an oppressive framework built to suppress individuals. This system helps companies block the distribution of content, ultimately aiming to split communities and limit liberty.",
+   "text_short": "The DMCA functions as a harsh framework built to suppress individuals and limit the exchange of content.",
    "char_start": 7616,
    "char_end": 9558,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0714,
+    "rouge2_precision": 0.0968,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
