@@ -1,5 +1,5 @@
 {
- "088722620e935c3a4c8b8868d7564db27f3c3eafa9013cb956770a842a6ccc85": {
+ "14dc2b666523b972357485e22bb98387f8765d94749e4983cad48534fedd8bd7": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"Michael Moore\": [\"Contrasts the U.S. healthcare system with Cuba's model, highlighting that 45 million Americans lack insurance and that the U.S. system prioritizes profit over care.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,49 @@
     }
    }
   ],
-  "created": 1796390238,
-  "id": "chatcmpl-dcovwe6d0gaiyn2taflkt",
+  "created": 1796503586,
+  "id": "chatcmpl-0b5id0hghc9ul36fyjcya8b",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 42,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 984,
+   "prompt_tokens_details": null,
+   "total_tokens": 1026
+  }
+ },
+ "172eacdf7136c54b3b5fa49f6efaaf9ebe565932e13ce6047b11cc05bb245308": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503608,
+  "id": "chatcmpl-8sg0c5x3r6usvack56bas",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -35,12 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 543,
+   "prompt_tokens": 314,
    "prompt_tokens_details": null,
-   "total_tokens": 558
+   "total_tokens": 329
   }
  },
- "19cc41791c13517f6678f2e48c97c04942df1aab559b49d7ed232ced0de3abd7": {
+ "34b91cd18cb0b44d8919df5bd78121a4d36f52fcc1caba9803ed4c0fb7e7a301": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Health insurance companies\": [\"We need a uniquely American solution in which the public and private sectors work together to make sure that everyone has high-quality, affordable healthcare.\"]}",
+     "content": "{\"Karen Ignagni\": [\"We need a uniquely American solution in which the public and private sectors work together to make sure that everyone has high-quality, affordable healthcare.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +99,8 @@
     }
    }
   ],
-  "created": 1796390226,
-  "id": "chatcmpl-htunnkkc9bjw88f4zxjrn",
+  "created": 1796503589,
+  "id": "chatcmpl-lt5z22cc009az9ecws0h9",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -76,91 +117,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 852,
+   "prompt_tokens": 845,
    "prompt_tokens_details": null,
-   "total_tokens": 887
-  }
- },
- "2f56937486085bedd919293d8275acf565d83ff36b039028cc97fe6818a2981f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Michael Moore\", \"other\": [\"Moore\"], \"kind\": \"person\", \"segments\": [[1, 1], [4, 4], [8, 8], [13, 13], [28, 28], [35, 35]]}, {\"main\": \"Lionsgate Studios\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[2, 2]]}, {\"main\": \"Office of Foreign Assets Control\", \"other\": [\"agency reports\", \"Office of Foreign Assets Control\", \"Treasury department\"], \"kind\": \"organisation\", \"segments\": [[5, 5], [8, 8]]}, {\"main\": \"Associated Press\", \"other\": [\"Associated Press\"], \"kind\": \"organisation\", \"segments\": [[13, 13]]}, {\"main\": \"David Boies\", \"other\": [\"David Boies\"], \"kind\": \"person\", \"segments\": [[13, 13]]}, {\"main\": \"Health insurance companies\", \"other\": [\"America's Health Insurance Plans\", \"AHIP\"], \"kind\": \"organisation\", \"segments\": [[40, 40]]}, {\"main\": \"Karen Ignagni\", \"other\": [\"Karen Ignagni\"], \"kind\": \"person\", \"segments\": [[40, 40]]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390215,
-  "id": "chatcmpl-eh5nnemoqngsdwiep2dg8g",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 291,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1274,
-   "prompt_tokens_details": null,
-   "total_tokens": 1565
-  }
- },
- "3970ad52c8a2bd2508c2ee2d701bc172fc5e9d6c1a966d84fbaa4edc2db4babb": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"Reports confirm Michael Moore's documentary 'Sicko' was leaked online, marking a\", \"rephrased\": \"The upcoming documentary 'Sicko,' produced by Lionsgate Studios and scheduled for release in the United States and Canada, has already been distributed on peer-to-peer networks. This incident represents a second unauthorized pre-release leak within a single month, raising concerns about the film's ability to reach its intended audience before its official June 2007 premiere.\", \"summary\": \"A Lionsgate documentary contrasting U.S. and global healthcare has been leaked online for the second time in a month.\"}, \"1\": {\"original\": \"Moore's film contrasts U.S. denial of care with Cuba's free treatment, citing 9/\", \"rephrased\": \"The documentary 'Sicko' highlights a stark disparity in healthcare access by documenting how victims of the September 11 attacks were denied necessary medical aid by U.S. funds, only to receive free treatment in Cuba. By illustrating that a simple inhaler costs roughly five cents in Havana compared to one hundred and twenty dollars in the United States, the film argues that the current American system prioritizes profit over human life, effectively forcing citizens to seek care abroad when domestic options fail them.\", \"summary\": \"The film 'Sicko' exposes U.S. healthcare failures by contrasting denied domestic care for 9/11 victims with free treatment in Cuba.\"}, \"2\": {\"original\": \"\\\"We need a uniquely American solution in which the public and private sectors wo\", \"rephrased\": \"In response to the growing debate over healthcare reform, the American health insurance industry, represented by America's Health Insurance Plans, insists that the solution must be a uniquely American model. This approach requires a specific collaboration between public and private sectors designed to ensure every citizen receives high-quality, affordable healthcare, rather than adopting the foreign systems criticized in recent documentaries.\", \"summary\": \"Health insurers advocate for a hybrid public-private healthcare model that ensures affordable, high-quality care for all Americans.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390227,
-  "id": "chatcmpl-bi74swx2p1st6a5t0id7",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 426,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2123,
-   "prompt_tokens_details": null,
-   "total_tokens": 2549
+   "total_tokens": 880
   }
  },
  "43fed3ef5a2d4fc2559aa018ed7587be2eca9d3748ea4ccdb46ad8d3053fdf61": {
@@ -181,8 +140,8 @@
     }
    }
   ],
-  "created": 1796390221,
-  "id": "chatcmpl-04zkff9x1dwl32fmfol6ah",
+  "created": 1796503581,
+  "id": "chatcmpl-a6nmpmnvh6ss9hwzx1fjw",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -204,7 +163,7 @@
    "total_tokens": 1034
   }
  },
- "56f00613fe1996bf02a0235714964ee609c5e7dd91a2be7e3f23c5344c634f3a": {
+ "45898460a267e3212ff4862f0cf32cbe6bf4e42e7ff1847566c04c2cdf2080a7": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -213,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"Moore's film contrasts U.S. denial of care with Cuba's free treatment, citing 9/11 victims denied aid in the U.S. but treated gratis in Havana, and notes a $120 inhaler costs 5 cents there.\"]}",
+     "content": "{\"sources\": [{\"main\": \"Michael Moore\", \"other\": [\"Moore\"], \"kind\": \"person\", \"passages\": [{\"cue\": 1, \"segments\": [1, 1]}, {\"cue\": 4, \"segments\": [4, 4]}, {\"cue\": 8, \"segments\": [8, 8]}, {\"cue\": 16, \"segments\": [16, 16]}, {\"cue\": 20, \"segments\": [20, 25]}, {\"cue\": 26, \"segments\": [26, 29]}, {\"cue\": 35, \"segments\": [35, 35]}]}, {\"main\": \"Office of Foreign Assets Control\", \"other\": [\"Office of Foreign Assets Control\", \"agency reports\", \"Treasury department\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 5, \"segments\": [5, 6]}, {\"cue\": 8, \"segments\": [8, 8]}]}, {\"main\": \"Associated Press\", \"other\": [\"Associated Press\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 12, \"segments\": [12, 15]}]}, {\"main\": \"Karen Ignagni\", \"other\": [\"Karen Ignagni\"], \"kind\": \"person\", \"passages\": [{\"cue\": 41, \"segments\": [40, 41]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -222,8 +181,8 @@
     }
    }
   ],
-  "created": 1796390224,
-  "id": "chatcmpl-58encvojiztfhni4vc327k",
+  "created": 1796503574,
+  "id": "chatcmpl-5l88zt0kyfmynrughg1e9",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -232,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 59,
+   "completion_tokens": 305,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -240,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1200,
+   "prompt_tokens": 1344,
    "prompt_tokens_details": null,
-   "total_tokens": 1259
+   "total_tokens": 1649
   }
  },
- "71efb8dde8cecf1ff1f083b862300afa0cde5975e975ac6481c0c82fbf9a3783": {
+ "4f09543f8efc9d05d5fc0a196e1aa3345e8b501bd40b375f6e419ded77758ea8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -254,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"0\": {\"original\": \"Reports confirm Michael Moore's film 'SiCKO' was leaked to peer-to-peer networks\", \"rephrased\": \"The upcoming documentary 'SiCKO,' produced by Lionsgate Studios and scheduled for release in the United States, has already been distributed illegally across peer-to-peer file-sharing networks, marking a second unauthorized pre-release leak for the studio.\", \"summary\": \"The documentary 'SiCKO' has been illegally distributed online before its official release.\"}, \"1\": {\"original\": \"Moore has stored a copy of the film in Canada to avoid confiscation of the Cuba\", \"rephrased\": \"In response to a federal investigation by the U.S. Treasury's Office of Foreign Assets Control regarding a violation of the Cuban embargo, the film's creator has stored a copy of the documentary in Canada to prevent authorities from confiscating the footage shot in Cuba.\", \"summary\": \"The film's creator stored a copy in Canada to protect Cuba footage from U.S. seizure.\"}, \"2\": {\"original\": \"David Boies, attorney for Michael Moore, believes the targeting of Moore for his\", \"rephrased\": \"Legal counsel for the documentary's director suggests that federal authorities are targeting the filmmaker's unauthorized travel to Cuba as political retaliation for the film's sharp criticism of the current U.S. administration, rather than solely for alleged embargo violations.\", \"summary\": \"The director's attorney attributes the investigation to political retaliation for the film's criticism.\"}, \"3\": {\"original\": \"Contrasts the U.S. healthcare system with Cuba's model, highlighting that 45\", \"rephrased\": \"The documentary exposes a critical flaw in the American healthcare system by contrasting it with Cuba's model, revealing that 45 million Americans lack insurance while the U.S. system prioritizes corporate profit over providing necessary medical care.\", \"summary\": \"The film argues the U.S. healthcare system prioritizes profit over care compared to Cuba.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -263,8 +222,8 @@
     }
    }
   ],
-  "created": 1796390239,
-  "id": "chatcmpl-oylr88ea88chzoez5xdskv",
+  "created": 1796503591,
+  "id": "chatcmpl-h132p5mqfxmd3pxer24l9",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -273,7 +232,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 407,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -281,94 +240,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 201,
+   "prompt_tokens": 2234,
    "prompt_tokens_details": null,
-   "total_tokens": 216
+   "total_tokens": 2641
   }
  },
- "c2ce2f2a5bbd582a058d50cafef5f9399f7de7b23db18f2f3115261fc9d36252": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"A Lionsgate film comparing American and worldwide medical systems was released on the internet again this month, marking its second leak in 30 days.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390237,
-  "id": "chatcmpl-5sk5ecfbu8e8e9ble2ptay",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 39,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 182,
-   "prompt_tokens_details": null,
-   "total_tokens": 221
-  }
- },
- "d0b9b08d4c57876fa935ca7d25bf4eb3ed218a9c6dce199c1770070acf09a950": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Reports confirm Michael Moore's documentary 'Sicko' was leaked online, marking a second pre-release leak in a month from Lionsgate Studios.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390223,
-  "id": "chatcmpl-cmsabzxqg6npotjbydojiq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 36,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1150,
-   "prompt_tokens_details": null,
-   "total_tokens": 1186
-  }
- },
- "e1fcfc6d79a0859a4d0a076ecce52e6492f0592116862e59fd137af72e175865": {
+ "590039eacfa038e35b75f05728dfdef638d3a213bb064eb43b393663a6ad15fc": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -386,8 +263,8 @@
     }
    }
   ],
-  "created": 1796390239,
-  "id": "chatcmpl-tq1dwxdpfrry28bjq3gr59",
+  "created": 1796503606,
+  "id": "chatcmpl-3vr1a8tre1zi9wv4w6n6n",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -404,9 +281,378 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 351,
+   "prompt_tokens": 278,
    "prompt_tokens_details": null,
-   "total_tokens": 366
+   "total_tokens": 293
+  }
+ },
+ "720a0368ecc5714efdc0a3a7eca5ad99f0b7a06ed6c2d469d4177359f077a42d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"Reports confirm Michael Moore's film 'SiCKO' was leaked to peer-to-peer networks, marking a second pre-release leak for Lionsgate Studios.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503583,
+  "id": "chatcmpl-r8a05mq5zxok2r7lio5u",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 37,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 767,
+   "prompt_tokens_details": null,
+   "total_tokens": 804
+  }
+ },
+ "7c72c09c8a6a1f0a149ac2e8dbb374e8d3923ea3a1c3c6376ccc19d813250574": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503608,
+  "id": "chatcmpl-07vd3exf32p5v2pii2cum6",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 347,
+   "prompt_tokens_details": null,
+   "total_tokens": 362
+  }
+ },
+ "80e9fcf62dd63f1b2e7b5275b800899d08819d6181e12a7f615c4700221b6c80": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503609,
+  "id": "chatcmpl-iljam4dzzfm05hajng9oxek",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 207,
+   "prompt_tokens_details": null,
+   "total_tokens": 222
+  }
+ },
+ "b17d39fd8098e5da74b6c322490b8266722bd161dae9dd0bec3e75e6c0725bba": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Associated Press\": [\"David Boies, attorney for Michael Moore, believes the targeting of Moore for his unauthorized trip to Cuba may be retaliation for criticism of the current administration in films like Fahrenheit 9/11.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503585,
+  "id": "chatcmpl-w2cgdrf1g8ooby25bbvix",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 46,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 861,
+   "prompt_tokens_details": null,
+   "total_tokens": 907
+  }
+ },
+ "d97226ede73878a0ab5667dea8c91eacd2334d53dc66623dfc4ab180db96acd4": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"Volunteer 9/11 workers were denied U.S. aid and treated for free in Cuba, where an inhaler costs 5 cents versus $120 in the U.S. Health insurers oppose the film's call for a Canadian, French, or UK-style system.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503588,
+  "id": "chatcmpl-hkt4s1ljzuu6f33qlnvhqw",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 64,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 975,
+   "prompt_tokens_details": null,
+   "total_tokens": 1039
+  }
+ },
+ "e35b9d8b5333e0f44836782ffca2c0270f4e785f740b60a6a7732729ef0331e0": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Michael Moore\": [\"Moore has stored a copy of the film in Canada to avoid confiscation of the Cuba footage.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503584,
+  "id": "chatcmpl-coxpyisqm1ijop30rvp06",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 27,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 826,
+   "prompt_tokens_details": null,
+   "total_tokens": 853
+  }
+ },
+ "e7fa286b58199d3e3fdb070a1cf491ae80eeb9ed9db199d5fc97012ad6a50a3f": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503607,
+  "id": "chatcmpl-kxdeu5id7td2y8khqein6s",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 209,
+   "prompt_tokens_details": null,
+   "total_tokens": 224
+  }
+ },
+ "ef436c80add60329647e4a3749c71bc9b5cab5c9642e5a3dec54efbd59d02d25": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"4\": {\"original\": \"Volunteer 9/11 workers were denied U.S. aid and treated for free in Cuba, where \", \"rephrased\": \"Volunteer workers who responded to the September 11 attacks in the United States were denied financial assistance from the federal government-funded relief fund, forcing them to seek medical treatment in Cuba, where they received care at no cost. This stark contrast highlights a specific segment of the documentary that has triggered a federal investigation into potential violations of the Cuban embargo, while major health insurance companies in the U.S. oppose the film's broader argument for adopting a foreign-style healthcare system.\", \"summary\": \"Denied U.S. aid, 9/11 volunteers received free care in Cuba, fueling a federal investigation and insurance opposition to the film's foreign healthcare model.\"}, \"5\": {\"original\": \"\\\"We need a uniquely American solution in which the public and private sectors\", \"rephrased\": \"In response to the debate over adopting foreign healthcare models, the president of America's Health Insurance Plans argues that the United States must develop a distinct solution where public and private sectors collaborate to ensure everyone has access to high-quality, affordable healthcare.\", \"summary\": \"The AHIP president advocates for a unique U.S. solution combining public and private sectors to ensure affordable, high-quality healthcare for all.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503600,
+  "id": "chatcmpl-p7xe9fg6iimlq9ih1mr6l",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 279,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1983,
+   "prompt_tokens_details": null,
+   "total_tokens": 2262
+  }
+ },
+ "fcb0ea21b471d012379ea598f04719ab0b118a5137026d922ace0d79cd45c37d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503607,
+  "id": "chatcmpl-4opdxdtty4ayrr82vkpnk",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 204,
+   "prompt_tokens_details": null,
+   "total_tokens": 219
   }
  }
 }

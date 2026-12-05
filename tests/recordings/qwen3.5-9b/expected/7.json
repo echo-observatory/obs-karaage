@@ -13,6 +13,7 @@
    "aliases": [
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
     "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF",
     "Danny O'Brien"
    ],
    "kind": "person",
@@ -42,12 +43,20 @@
      5197
     ],
     [
+     5649,
+     6158
+    ],
+    [
      6349,
      6478
     ],
     [
+     6757,
+     7265
+    ],
+    [
      7809,
-     8797
+     8756
     ],
     [
      8927,
@@ -55,7 +64,7 @@
     ],
     [
      9356,
-     10093
+     10090
     ],
     [
      10715,
@@ -99,62 +108,6 @@
    "kind": "organisation",
    "spans": [
     [
-     593,
-     752
-    ],
-    [
-     1223,
-     1331
-    ],
-    [
-     2494,
-     2526
-    ],
-    [
-     2992,
-     3094
-    ],
-    [
-     3497,
-     3840
-    ],
-    [
-     4263,
-     4317
-    ],
-    [
-     5254,
-     5649
-    ],
-    [
-     5804,
-     5892
-    ],
-    [
-     6161,
-     6349
-    ],
-    [
-     6478,
-     6712
-    ],
-    [
-     6907,
-     6965
-    ],
-    [
-     7463,
-     7751
-    ],
-    [
-     8797,
-     8927
-    ],
-    [
-     9253,
-     9356
-    ],
-    [
      10458,
      10523
     ],
@@ -189,6 +142,18 @@
     [
      15220,
      15303
+    ],
+    [
+     15701,
+     15769
+    ],
+    [
+     18517,
+     18808
+    ],
+    [
+     18973,
+     19635
     ]
    ]
   },
@@ -207,30 +172,20 @@
   },
   {
    "canonical_name": "Question",
-   "aliases": [
-    "Question"
-   ],
+   "aliases": [],
    "kind": null,
    "spans": [
     [
-     15701,
-     15769
-    ],
-    [
-     16096,
+     16037,
      16204
     ],
     [
-     16446,
+     16587,
      16647
     ],
     [
      18126,
      18304
-    ],
-    [
-     18517,
-     18808
     ]
    ]
   }
@@ -242,54 +197,55 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Electronic Frontier Foundation has gained significant public and legal traction by successfully challenging government overreach in the digital sector, securing a settlement with Sony/BMG, influencing the Supreme Court's ruling in MGM v Grokster, and intervening in cases involving voting machine security. These victories demonstrate the organization's capacity to defend online rights against legislative and judicial encroachments that threaten privacy and free expression.",
-   "text_short": "The EFF leverages past legal victories to defend digital rights against government overreach.",
-   "char_start": 206,
+   "text": "The Electronic Frontier Foundation (EFF) has won major legal cases, including a deal with Sony/BMG and a positive Supreme Court decision in MGM v Grokster. These wins help defend digital rights and privacy from too much control by companies and the government.",
+   "text_short": "The EFF secured key legal victories to protect digital rights.",
+   "char_start": 0,
    "char_end": 1770,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1667,
-    "paraphrased": false,
+    "rouge2_precision": 0.2857,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "7-s2",
-   "actor": "Danny O'Brien",
-   "actor_aliases": [
-    "Danny O'Brien",
-    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
-   ],
-   "text": "The Electronic Frontier Foundation argues that applying traditional wiretapping laws to the Internet is fundamentally flawed because physically monitoring individual telephone lines is technologically impossible in a networked environment, thereby violating Fourth Amendment protections. Consequently, the organization actively campaigns to prevent the extension of such surveillance statutes to digital communications, asserting that the technology itself renders these legal frameworks obsolete and dangerous for online privacy.",
-   "text_short": "The EFF argues that traditional wiretapping laws are technologically incompatible with the Internet and violate privacy rights.",
-   "char_start": 1770,
-   "char_end": 2247,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.125,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "7-s3",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Simple, government-mandated approaches to digital surveillance often fail to meet Fourth Amendment standards because they lack the nuance required for a networked society, where data is aggregated and shared across countless nodes rather than confined to a single physical line. This reality suggests that broad, blunt instruments of state monitoring are inherently unreasonable and pose a significant threat to the privacy of individuals in the digital age.",
-   "text_short": "Simple government surveillance approaches are often unreasonable and violate Fourth Amendment standards.",
-   "char_start": 2247,
+   "text": "The Electronic Frontier Foundation (EFF) contends that government-mandated digital restrictions, such as the FCC's proposed Broadcast Flag and anti-circumvention laws, constitute dangerous overreach that threatens online privacy, free expression, and the future of the open internet.",
+   "text_short": "The EFF argues that digital restrictions like the Broadcast Flag threaten online freedoms.",
+   "char_start": 1770,
+   "char_end": 2762,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1579,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "7-s3",
+   "actor": "Danny O'Brien",
+   "actor_aliases": [
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
+   ],
+   "text": "The Electronic Frontier Foundation (EFF) argues that applying traditional wiretapping laws to the Internet is both legally inconsistent with strong Fourth Amendment rights and technologically impractical, which is why the organization fought against extending the CALEA act to the Net.",
+   "text_short": "The EFF argues that wiretapping laws are impractical and legally inconsistent for the Internet.",
+   "char_start": 1770,
    "char_end": 2762,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0149,
+    "rouge2_precision": 0.1538,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -301,12 +257,13 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The Electronic Frontier Foundation is currently examining every possible legal avenue to challenge the National Security Agency's government surveillance program, driven by the urgent need to ascertain the specific scope of data collection and to prevent the Internet from becoming a tool for the mass invasion of customer privacy. This proactive legal strategy underscores the organization's commitment to holding the government accountable for programs that risk eroding fundamental online rights.",
-   "text_short": "The EFF is investigating all legal avenues to challenge government surveillance programs.",
+   "text": "The Electronic Frontier Foundation (EFF) is currently examining every possible legal avenue to investigate the specific details of a government surveillance program, acknowledging the difficulty in ascertaining exactly what the program involves while warning that logging all internet data risks becoming a tool for invading customer privacy.",
+   "text_short": "The EFF is investigating a government surveillance program to protect customer privacy.",
    "char_start": 2762,
-   "char_end": 3497,
+   "char_end": 3494,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
@@ -322,17 +279,18 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "While the current legal challenges regarding government surveillance differ from recent demands for search engine data, the underlying risk remains the same: the internet is increasingly being treated as a resource for state monitoring and research. This shift creates a significant threat where internet companies, in an effort to comply with government requests, risk becoming instruments for the invasion of their own customers' private communications.",
-   "text_short": "User privacy faces a growing threat as governments rely more on the internet for surveillance.",
+   "text": "The Electronic Frontier Foundation warns that the current trend of treating the internet as a resource for government surveillance creates a significant risk to online privacy and civil liberties. This concern stems from the reality that digital platforms are increasingly being utilized by authorities to monitor private communications, a shift that fundamentally alters the relationship between citizens and the digital public sphere.",
+   "text_short": "The EFF warns that treating the internet as a government surveillance resource threatens online privacy.",
    "char_start": 2762,
-   "char_end": 3497,
+   "char_end": 3494,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1719,
-    "paraphrased": true,
+    "rouge2_precision": 0.2857,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -343,16 +301,17 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The practice of indiscriminately logging all user data creates a dangerous precedent where internet service providers are forced to store vast amounts of information. This approach not only fails to protect user privacy but also transforms these companies into tools that facilitate the invasion of their own customers' private lives, a risk that must be avoided by implementing better data anonymization and aggregation practices.",
-   "text_short": "Indiscriminate logging of user data risks turning internet companies into tools for invading customer privacy.",
+   "text": "The Electronic Frontier Foundation argues that the practice of indiscriminately logging all user data transforms internet service providers into instruments for privacy invasion. By failing to anonymize or aggregate information, companies inadvertently enable the government to access private details, turning the very infrastructure meant to protect users into a mechanism for their own surveillance.",
+   "text_short": "The EFF argues that indiscriminate data logging by companies enables government surveillance and violates customer privacy.",
    "char_start": 2762,
-   "char_end": 3497,
+   "char_end": 3494,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0317,
+    "rouge2_precision": 0.2,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -360,58 +319,64 @@
   },
   {
    "id": "7-s7",
-   "actor": "Wikinews",
+   "actor": "base_author",
    "actor_aliases": [
-    "Wikinews"
+    "base_author"
    ],
-   "text": "In a significant instance of corporate resistance to state overreach, Google alone among the largest search engines refused the Justice Department's demands to surrender user data. This refusal highlights a growing tension between government surveillance mandates and the privacy rights of individuals, challenging the extent to which private companies should be compelled to hand over personal information.",
-   "text_short": "The Justice Department asked Google to provide user data, but Google said no. This disagreement shows the conflict between government monitoring and personal privacy.",
-   "char_start": 3497,
-   "char_end": 3840,
+   "text": "While the Electronic Frontier Foundation notes that Google refused a Justice Department order to surrender user data, the organization highlights a troubling inconsistency in the industry. Unlike Google, other major search engines complied with similar demands, revealing a critical weakness in corporate privacy policies and demonstrating how easily user trust can be betrayed when legal pressure is applied.",
+   "text_short": "The EFF highlights the inconsistency of search engines complying with government data demands as a failure of corporate privacy policies.",
+   "char_start": 3494,
+   "char_end": 3930,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2105,
-    "paraphrased": true,
+    "rouge2_precision": 0.2632,
+    "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "7-s8",
-   "actor": "Wikinews",
+   "actor": "Danny O'Brien",
    "actor_aliases": [
-    "Wikinews"
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The Electronic Frontier Foundation has publicly criticized Google's privacy policy, arguing that it fails to adequately protect user data. This stance reflects a broader concern that major technology companies are not living up to their own stated commitments regarding privacy, thereby undermining public trust and the future of a secure online environment.",
-   "text_short": "Google's privacy policy is being criticized by the EFF because it does not properly secure user data.",
-   "char_start": 3497,
-   "char_end": 3840,
+   "text": "The Electronic Frontier Foundation asserts that current corporate privacy policies are dangerously misleading because they merely describe what data is stored while ignoring the massive, un-anonymized collection of personal information. This discrepancy means that while companies claim to respect user privacy, their actual logging practices create a hidden reservoir of sensitive data that poses a severe threat to individual security.",
+   "text_short": "The EFF asserts that current privacy policies are misleading as they ignore the dangerous reality of un-anonymized data collection.",
+   "char_start": 3930,
+   "char_end": 5197,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2941,
-    "paraphrased": true,
+    "rouge2_precision": 0.1053,
+    "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "7-s9",
-   "actor": "Wikinews",
+   "actor": "Danny O'Brien",
    "actor_aliases": [
-    "Wikinews"
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "While the Electronic Frontier Foundation has criticized Google for refusing to hand over user data, the organization acknowledges that other search engines complied with their own privacy policies by turning over the information they had collected, even if that data was not what users expected to be kept private.",
-   "text_short": "The Electronic Frontier Foundation distinguishes between Google's refusal to comply and other search engines that followed their own privacy policies.",
-   "char_start": 3497,
-   "char_end": 3840,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "The Electronic Frontier Foundation warns that when internet service providers and software developers hoard vast amounts of raw customer data without implementing proper anonymization or aggregation techniques, they inevitably create significant legal and reputational liabilities for their own organizations. This risk stems from the current industry assumption that logging every detail is beneficial, a mindset that the EFF argues is fundamentally flawed and dangerous for the long-term viability of online services.",
+   "text_short": "The EFF warns that hoarding raw customer data without anonymization creates future legal and reputational risks for internet companies.",
+   "char_start": 3930,
+   "char_end": 5197,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.3,
+    "rouge2_precision": 0.0563,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -421,18 +386,19 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "Current privacy policies provided by online companies merely describe what information is stored, failing to address the reality that these entities often collect vast amounts of raw data without anonymizing it, a practice that creates significant legal and reputational risks for the businesses involved.",
-   "text_short": "Current corporate privacy policies are misleading because they describe stored data rather than the actual, un-anonymized data collection practices.",
-   "char_start": 3840,
-   "char_end": 5254,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "To mitigate the dangers of excessive data collection, the Electronic Frontier Foundation has developed specific resources for online service providers, including a comprehensive guide detailing best practices for logging user data and a presentation at the MySQL conference outlining what information should be excluded from software schemas. These educational tools are designed to empower technical developers with the knowledge necessary to build systems that respect user privacy by default, rather than relying on invasive logging habits.",
+   "text_short": "The EFF provides educational guides and resources to help online service providers adopt best practices for logging user data.",
+   "char_start": 3930,
+   "char_end": 5197,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1395,
+    "rouge2_precision": 0.2222,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -442,37 +408,36 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "Technology companies that accumulate large volumes of un-anonymized customer data are storing up significant trouble for themselves, as this practice exposes them to future legal liabilities and erodes user trust, regardless of what their current privacy policies state.",
-   "text_short": "Companies risk severe future consequences by collecting excessive, un-anonymized customer data despite what their privacy policies claim.",
-   "char_start": 3840,
-   "char_end": 5254,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "The Electronic Frontier Foundation actively promotes the dissemination of expert knowledge regarding data aggregation and anonymization techniques to the broader technology community, arguing that widespread adoption of these methods is essential for protecting individual privacy. This advocacy includes recommending specific literature on database transparency and urging open-source software projects to establish reasonable default settings for data logging, thereby challenging the prevailing industry trap of assuming that more data collection equates to better service.",
+   "text_short": "The EFF advocates spreading expert knowledge on data aggregation and anonymization to the technology community to protect privacy.",
+   "char_start": 3930,
+   "char_end": 5197,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1579,
+    "rouge2_precision": 0.0588,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "7-s12",
-   "actor": "Danny O'Brien",
+   "actor": "base_author",
    "actor_aliases": [
-    "Danny O'Brien",
-    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "base_author"
    ],
-   "text": "To mitigate the risks associated with poor data management, the Electronic Frontier Foundation actively develops and distributes educational guides for online service providers, offering specific best practices on how to log data responsibly and avoid unnecessary surveillance.",
-   "text_short": "The Electronic Frontier Foundation provides practical guides to help online service providers implement responsible data logging practices.",
-   "char_start": 3840,
-   "char_end": 5254,
+   "text": "While the Electronic Frontier Foundation acknowledges its recent successes in the Sony BMG case regarding the removal of problematic digital rights management software, the organization notes that the current settlement agreement appears to cover only specific software components delivered on CDs. Consequently, there is a recognized need for further clarification regarding the scope of the deal, specifically concerning other DRM technologies used by the company and whether the agreement includes binding promises to refrain from altering user machines in the future.",
+   "text_short": "The EFF notes its Sony BMG victory but highlights the need for clarification on the settlement's scope regarding other DRM technologies.",
+   "char_start": 5197,
+   "char_end": 5649,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.125,
+    "rouge2_precision": 0.15,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -484,130 +449,146 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The Electronic Frontier Foundation argues that the current industry practice of collecting vast amounts of customer data without proper anonymization or aggregation creates significant risks for both companies and users. Consequently, the organization advocates for a proactive approach where technical communities and software developers are educated on best practices for data handling, such as using open-source defaults to limit logging and adopting specific techniques to protect privacy. This educational push is intended to counter the widespread assumption that extensive data logging is inherently beneficial, thereby reducing the potential for privacy invasions and future legal liabilities for service providers.",
-   "text_short": "The Electronic Frontier Foundation advocates educating developers on data anonymization to mitigate privacy risks caused by excessive corporate data logging.",
-   "char_start": 3840,
-   "char_end": 5254,
+   "text": "The Electronic Frontier Foundation (EFF) explicitly represented users of the XCP and SunComm software in the Sony BMG settlement, but does not currently have information regarding whether the OpenMG XCP software was included in that specific agreement, as the organization's legal standing was limited to those two specific products at the time.",
+   "text_short": "The EFF does not have data regarding OpenMG XCP software coverage. This is because the EFF only represented XCP and SunComm users during the Sony BMG case.",
+   "char_start": 5649,
+   "char_end": 6158,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0306,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "7-s14",
-   "actor": "Wikinews",
-   "actor_aliases": [
-    "Wikinews"
-   ],
-   "text": "The discussion shifts focus to the legal dispute involving Sony BMG and the inclusion of controversial digital rights management software on music CDs, a case that highlights the broader conflict between proprietary technology restrictions and consumer rights. This specific incident serves as a critical example of how anti-circumvention laws and mandatory digital restrictions can infringe upon user freedoms and threaten the integrity of the open internet ecosystem.",
-   "text_short": "The discussion highlights the Sony BMG case as a critical example of how digital rights management restrictions infringe upon consumer rights and threaten the open internet.",
-   "char_start": 5254,
-   "char_end": 5649,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.12,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "7-s15",
-   "actor": "Wikinews",
-   "actor_aliases": [
-    "Wikinews"
-   ],
-   "text": "While acknowledging that the Electronic Frontier Foundation achieved significant victories in the Sony BMG lawsuit regarding the removal of certain digital rights management software, the situation remains complex. These successes represent a partial defense of consumer rights against corporate overreach, yet they do not fully resolve the underlying concerns about the dangers of government-mandated digital restrictions and the potential for future technological measures to compromise user privacy and free expression.",
-   "text_short": "While acknowledging the Electronic Frontier Foundation's partial victories in the Sony BMG lawsuit, the situation remains complex regarding the broader dangers of digital restrictions.",
-   "char_start": 5254,
-   "char_end": 5649,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.125,
-    "paraphrased": false,
-    "in_text": "uncertain",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "7-s16",
-   "actor": "Wikinews",
-   "actor_aliases": [
-    "Wikinews"
-   ],
-   "text": "Significant uncertainties persist regarding the full scope of the legal settlement reached in the Sony BMG case, specifically concerning whether the agreement covers all proprietary digital rights management technologies or only specific software components. These unresolved questions highlight the ongoing tension between legal resolutions and the comprehensive protection of consumer rights, raising concerns about whether the settlement adequately addresses the risks of future alterations to user devices and the broader implications for digital freedom.",
-   "text_short": "Significant uncertainties persist regarding the full scope of the Sony BMG settlement, raising concerns about the adequacy of protections for consumer rights and digital freedom.",
-   "char_start": 5254,
-   "char_end": 5649,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.1667,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "7-s17",
-   "actor": "Wikinews",
-   "actor_aliases": [
-    "Wikinews"
-   ],
-   "text": "The Sony BMG legal settlement clearly includes the XCP and SunComm software found on CDs. However, it is not yet confirmed whether the agreement covers the OpenMG XCP technology inside Sony BMG's SonicStage software, and more checks are needed.",
-   "text_short": "The settlement covers specific CD-based DRM software but leaves the status of SonicStage's OpenMG XCP unclear.",
-   "char_start": 5254,
-   "char_end": 5649,
-   "valid": false,
-   "rejection_reason": "too similar to source",
-   "diagnostics": {
-    "rouge2_precision": 0.3077,
+    "rouge2_precision": 0.2308,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "7-s18",
+   "id": "7-s14",
+   "actor": "Danny O'Brien",
+   "actor_aliases": [
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
+   ],
+   "text": "While the Electronic Frontier Foundation (EFF) cannot provide direct legal interpretations of settlement terms, the organization is willing to seek official clarification from legal documents and can share the results of those inquiries with the public once they are obtained.",
+   "text_short": "The EFF cannot answer legal questions directly but offers to seek and share official clarifications later.",
+   "char_start": 5649,
+   "char_end": 6158,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0256,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "7-s15",
+   "actor": "Danny O'Brien",
+   "actor_aliases": [
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
+   ],
+   "text": "The Electronic Frontier Foundation (EFF) does not possess the legal standing to initiate a lawsuit regarding copyright infringement in the XCP case unless the organization is representing a copyright holder, a prerequisite that limits its ability to act as a plaintiff in such disputes.",
+   "text_short": "The EFF lacks the legal standing to litigate the XCP copyright case without representing a copyright holder.",
+   "char_start": 6757,
+   "char_end": 7265,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1875,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "7-s16",
+   "actor": "Danny O'Brien",
+   "actor_aliases": [
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
+   ],
+   "text": "The Electronic Frontier Foundation (EFF) directs copyright-related legal issues to specialized organizations such as the Free Software Foundation (FSF) and the Software Freedom Law Center, recognizing that these groups possess the specific expertise required to investigate and litigate cases involving software copyright infringement more effectively than the EFF itself.",
+   "text_short": "Specialized groups, such as the FSF and Software Freedom Law Center, receive copyright expertise from the EFF.",
+   "char_start": 6757,
+   "char_end": 7265,
+   "valid": false,
+   "rejection_reason": "too similar to source",
+   "diagnostics": {
+    "rouge2_precision": 0.3125,
+    "paraphrased": true,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "7-s17",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Danny O'Brien, representing the Electronic Frontier Foundation, acknowledges that he cannot currently provide specific details about the OpenMG XCP software because the organization only joined the lawsuit to represent users of the XCP and SunComm software, not the OpenMG product.",
-   "text_short": "The EFF representative clarifies his limited knowledge of the OpenMG XCP case due to the organization's specific role in the lawsuit.",
-   "char_start": 5649,
-   "char_end": 6161,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "text": "The Electronic Frontier Foundation acknowledges the critical importance of collaborating with a broad coalition of digital rights groups, including the Free Software Foundation and the Berkman Center, to effectively challenge government overreach and protect online freedoms. This strategic partnership allows the organization to pool expertise and amplify its advocacy efforts against restrictive technologies that threaten user privacy and the open internet.",
+   "text_short": "The EFF highlights the strategic value of collaborating with diverse digital rights organizations to amplify advocacy against restrictive technologies.",
+   "char_start": 7265,
+   "char_end": 7905,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.225,
+    "rouge2_precision": 0.0556,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "7-s18",
+   "actor": "Danny O'Brien",
+   "actor_aliases": [
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
+   ],
+   "text": "Government-mandated digital restrictions like the Broadcast Flag create isolated hardware environments that prevent content from being distributed over the internet, effectively curtailing the utility of the open web. These measures also encourage the passage of even more draconian anti-circumvention laws, which ultimately fail to stop users from bypassing the restrictions and undermine the future of free expression online.",
+   "text_short": "Government-mandated digital restrictions create isolated hardware environments that prevent internet distribution and encourage draconian laws that fail to stop users.",
+   "char_start": 7905,
+   "char_end": 9940,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1017,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
    "id": "7-s19",
-   "actor": "Wikinews",
+   "actor": "Danny O'Brien",
    "actor_aliases": [
-    "Wikinews"
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The Electronic Frontier Foundation is urged to publicly disclose the specific terms of the Sony BMG settlement, particularly regarding whether the agreement legally prevents the company from altering users' machines in the future through future Digital Rights Management measures.",
-   "text_short": "The EFF is asked to reveal if the settlement terms prevent future machine alterations by the company's DRM software.",
-   "char_start": 6161,
-   "char_end": 6365,
+   "text": "When governments mandate specific technologies for use in consumer devices, they cross a critical threshold by imposing control over user technology rather than managing public airwaves. This initial overreach sets a dangerous precedent, as it inevitably leads to a cycle where authorities demand increasingly extensive control over personal devices, regardless of whether the initial mandates actually achieve their stated goals of preventing interference.",
+   "text_short": "Government mandates of specific technologies for consumer devices set a dangerous precedent that leads to a cycle of increasing control over personal technology.",
+   "char_start": 7905,
+   "char_end": 9940,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1842,
+    "rouge2_precision": 0.0645,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -615,40 +596,46 @@
   },
   {
    "id": "7-s20",
-   "actor": "Wikinews",
+   "actor": "Danny O'Brien",
    "actor_aliases": [
-    "Wikinews"
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The XCP program, which was part of the Sony BMG legal case, contained code borrowed from the VLC media player. This VLC software operates under the GNU General Public License. The Electronic Frontier Foundation points out that this situation creates a separate problem regarding copyright laws, different from the main issue about DRM enforcement.",
-   "text_short": "The XCP software contains GPL-licensed code from VLC, introducing a copyright infringement angle separate from the DRM dispute.",
-   "char_start": 6365,
-   "char_end": 6712,
+   "text": "While regulatory bodies have a legitimate role in establishing technical standards for broadcast transmission and reception to prevent signal interference, they must strictly avoid regulating what users do with the content after it has been received. Extending authority to control post-reception usage represents a massive overreach that infringes upon individual privacy and the fundamental right to manage one's own digital devices and information.",
+   "text_short": "Regulatory bodies must strictly avoid regulating post-reception content usage, as extending authority to control what users do with received information represents a massive overreach.",
+   "char_start": 7905,
+   "char_end": 9940,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2222,
-    "paraphrased": true,
+    "rouge2_precision": 0.1094,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "7-s21",
-   "actor": "base_author",
+   "actor": "Danny O'Brien",
    "actor_aliases": [
-    "base_author"
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The Electronic Frontier Foundation acknowledges it cannot directly sue regarding copyright infringement because it lacks the legal standing to represent copyright holders. Consequently, the organization relies on a network of specialized partners, including the Free Software Foundation and the Software Freedom Law Center, to investigate and litigate these specific technical and legal matters when they arise.",
-   "text_short": "The EFF lacks standing to sue for copyright infringement and relies on specialized partners for such cases.",
-   "char_start": 6712,
-   "char_end": 7809,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "text": "The Electronic Frontier Foundation (EFF) successfully argued that the Federal Communications Commission's initial Broadcast Flag rule constituted illegal agency overreach, a victory that was later confirmed by federal courts. However, the organization now faces a new challenge as the Motion Picture Association and Recording Industry Association attempt to achieve the same restrictive goals by embedding the technology mandates directly into federal legislation, bypassing the regulatory process that previously blocked them.",
+   "text_short": "The EFF won a court case against the FCC's initial Broadcast Flag rule but now fights to stop industry groups from passing similar restrictions as federal law.",
+   "char_start": 7905,
+   "char_end": 9940,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1455,
+    "rouge2_precision": 0.1111,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -657,40 +644,39 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "Government-mandated digital restrictions like the Broadcast Flag create a segregated environment for content by forcing hardware manufacturers to fence off devices from the open internet and user modification. This approach effectively curtails the utility of the internet by preventing the legal distribution of audio and visual material, thereby threatening free expression and online privacy.",
-   "text_short": "Government-mandated digital restrictions create a segregated environment that curtails internet utility and threatens free expression.",
-   "char_start": 7809,
-   "char_end": 8797,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "When the entertainment industry attempts to sneak restrictive digital copyright laws through Congress by attaching them to unrelated bills, the Electronic Frontier Foundation (EFF) mobilizes a rapid response campaign that organizes thousands of phone calls and letters from constituents. This grassroots pressure is highly effective because, unlike the regulatory process, most elected officials in the US Congress actively oppose these stealthy legislative maneuvers when they are presented openly.",
+   "text_short": "The EFF mobilizes rapid constituent opposition to effectively block entertainment industry lobbyists from sneaking restrictive digital laws through Congress.",
+   "char_start": 9940,
+   "char_end": 10143,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0926,
+    "rouge2_precision": 0.0597,
     "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
    "id": "7-s23",
-   "actor": "Danny O'Brien",
+   "actor": "base_author",
    "actor_aliases": [
-    "Danny O'Brien",
-    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "base_author"
    ],
-   "text": "Implementing government-mandated digital restrictions in user technology represents a dangerous point of no return that establishes unprecedented state control over personal devices. Once this precedent is set, the path inevitably leads to increasingly draconian laws and expanded government authority, even when the initial technological mandates fail to achieve their intended goals.",
-   "text_short": "Government-mandated digital restrictions represent a dangerous point of no return leading to expanded state control.",
-   "char_start": 7809,
-   "char_end": 8797,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Following a period of stealth lobbying, the Hollywood industry is now openly presenting its case to the US Senate to mandate the Broadcast Flag technology, a move that the Electronic Frontier Foundation (EFF) warns will fundamentally alter the internet by creating a walled garden that prevents users from legally sharing content and modifying their own devices.",
+   "text_short": "Hollywood is now openly lobbying the US Senate to mandate the Broadcast Flag, a move the EFF warns will severely restrict internet freedom and user rights.",
+   "char_start": 10143,
+   "char_end": 10715,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0667,
+    "rouge2_precision": 0.0,
     "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
@@ -699,16 +685,17 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The initial government regulation imposing digital restrictions was ruled by courts to be an overreach of agency authority, yet industry groups have since attempted to extend these powers through legislation. This shift involves embedding restrictive language into other bills, a strategy that industry lobbyists use to bypass public scrutiny and secure legal mandates that the executive branch could not enforce alone.",
-   "text_short": "Industry groups attempt to extend government digital restriction powers through legislation after courts ruled the initial regulation as overreach.",
-   "char_start": 7809,
-   "char_end": 8797,
+   "text": "If the proposed federal legislation mandating the Broadcast Flag is enacted, the Electronic Frontier Foundation (EFF) warns that the future of user-generated news sites like Wikinews will be effectively destroyed. Under such a law, the legal right to use short audio and visual clips for reporting news and public affairs would vanish in practice, as the technology would automatically block the distribution of these fair use samples before they could ever reach an online audience.",
+   "text_short": "The EFF warns that passing the Broadcast Flag law would effectively destroy the ability of news sites to legally share short audio and video clips online.",
+   "char_start": 10715,
+   "char_end": 11084,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0167,
+    "rouge2_precision": 0.1067,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
@@ -716,20 +703,18 @@
   },
   {
    "id": "7-s25",
-   "actor": "Danny O'Brien",
+   "actor": "base_author",
    "actor_aliases": [
-    "Danny O'Brien",
-    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "base_author"
    ],
-   "text": "The Federal Communications Commission (FCC) is authorized to set technical standards for the transmission and reception of broadcast signals to prevent interference, but it lacks the legal authority to mandate rules governing how users handle content after they have received it. Allowing the agency to regulate post-reception usage represents a significant overreach of its statutory mandate to manage the public airwaves.",
-   "text_short": "The FCC lacks authority to regulate how users handle content after receiving broadcast signals.",
-   "char_start": 8797,
-   "char_end": 10093,
+   "text": "Government-mandated digital restrictions like the Broadcast Flag threaten to freeze technological advancement and drive open-source development away from areas connected to digital television and radio. This regression occurs because the entertainment industry leverages these rules to exert control over the technology sector, using the flag as a tool to force compliance rather than fostering innovation.",
+   "text_short": "Government-mandated digital restrictions threaten to freeze tech advancement and drive open-source retreat.",
+   "char_start": 11084,
+   "char_end": 11654,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1311,
+    "rouge2_precision": 0.1786,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -741,52 +726,13 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "Although the courts previously ruled that the initial FCC regulation on broadcast flags was an illegal overreach of the agency's power, the entertainment industry has now shifted its strategy. Industry groups are attempting to achieve the same restrictive goals by lobbying Congress to pass these controls as permanent laws, often by attaching them as small, unnoticed amendments to unrelated legislation.",
-   "text_short": "Industry groups are bypassing court rulings by lobbying for restrictive digital controls as permanent laws.",
-   "char_start": 8797,
-   "char_end": 10093,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.05,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "7-s27",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "While most politicians generally resist having legislation passed without their knowledge, the entertainment industry is now openly lobbying Congress to adopt restrictive digital flags. This shift is expected to occur during upcoming Senate hearings, where the industry will present its case directly to lawmakers rather than relying on stealth tactics.",
-   "text_short": "The entertainment industry is shifting to openly lobbying Congress for digital restrictions ahead of Senate hearings.",
-   "char_start": 10093,
-   "char_end": 10715,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.0667,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "7-s28",
-   "actor": "Danny O'Brien",
-   "actor_aliases": [
-    "Danny O'Brien",
-    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
-   ],
-   "text": "If Congress passes legislation mandating digital flags, the future of user-generated content platforms like Wikinews would be severely compromised. Such laws would effectively eliminate or drastically hinder the ability of news organizations and contributors to legally share fair use samples of audio and visual material, thereby threatening the viability of open journalism and collaborative news reporting.",
-   "text_short": "Mandatory digital flags would effectively eliminate fair use sharing of audio and visual content online.",
-   "char_start": 10715,
-   "char_end": 11084,
+   "text": "The Electronic Frontier Foundation identifies a mechanism known as policy laundering, where harmful legal provisions such as the DMCA and the Broadcast Flag are introduced into foreign nations through bilateral free trade agreements. This process forces countries like Australia and European nations to adopt restrictive copyright terms and digital control mandates that mirror US standards, effectively exporting overreach under the guise of international commerce.",
+   "text_short": "Policy laundering spreads harmful laws like the DMCA and broadcast flag globally via trade deals.",
+   "char_start": 11654,
+   "char_end": 12526,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
@@ -797,53 +743,13 @@
    }
   },
   {
-   "id": "7-s29",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Government-mandated digital restrictions like the Broadcast Flag threaten to freeze technological advancement and drive open-source development away from areas connected to digital television and radio. This stagnation occurs because the entertainment industry leverages these rules to exert control over the technology sector, using the flag as a tool to restrict innovation rather than protect consumer rights.",
-   "text_short": "Government-mandated digital restrictions threaten to freeze tech advancement and drive open-source development.",
-   "char_start": 11084,
-   "char_end": 11654,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.1754,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "7-s30",
-   "actor": "Danny O'Brien",
-   "actor_aliases": [
-    "Danny O'Brien",
-    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
-   ],
-   "text": "Harmful legal provisions, such as the DMCA's anti-circumvention laws and the Broadcast Flag, are being spread globally through a process known as policy laundering. This mechanism involves embedding these restrictive measures into bilateral free trade agreements or encouraging other nations to match US copyright standards, thereby forcing countries to adopt regulations that may not align with their local legal traditions or public interest.",
-   "text_short": "Harmful digital laws are spread globally via trade deals, forcing countries to match US copyright terms.",
-   "char_start": 11654,
-   "char_end": 12526,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.1406,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "7-s31",
+   "id": "7-s27",
    "actor": "Wikinews",
    "actor_aliases": [
     "Wikinews"
    ],
-   "text": "The Broadcast Flag functions as a specific form of Digital Rights Management technology that was implemented by the United States Federal Communications Commission to control how digital content is processed after it is received over public airwaves.",
-   "text_short": "The US FCC put in place the Broadcast Flag, which is a type of Digital Rights Management.",
+   "text": "The Broadcast Flag functions as a specific form of Digital Rights Management technology that was implemented by the United States Federal Communications Commission to control digital content on television sets. This regulatory approach represents a significant intervention in how digital media is managed and accessed by consumers within the US jurisdiction.",
+   "text_short": "The US FCC put in place the Broadcast flag, which is a type of Digital Rights Management.",
    "char_start": 12526,
    "char_end": 12926,
    "valid": false,
@@ -856,12 +762,12 @@
    }
   },
   {
-   "id": "7-s32",
+   "id": "7-s28",
    "actor": "Wikinews",
    "actor_aliases": [
     "Wikinews"
    ],
-   "text": "The French Parliament is actively reviewing the DADVSI law. This legislation puts into effect the 2001 European Directive on Copyright. That directive requires the European Union to enforce copyright rules more strictly.",
+   "text": "The DADVSI law currently under active consideration in the French Parliament implements the 2001 European Directive on Copyright. This legislation represents a national effort to enforce stricter copyright rules within France, aligning with broader European Union directives that aim to harmonize intellectual property laws across member states.",
    "text_short": "The 2001 European Directive on Copyright was implemented in France through the DADVSI law passed by the French Parliament.",
    "char_start": 12526,
    "char_end": 12926,
@@ -875,92 +781,94 @@
    }
   },
   {
-   "id": "7-s33",
+   "id": "7-s29",
    "actor": "Danny O'Brien",
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The Electronic Frontier Foundation is actively monitoring the French Parliament's consideration of the DADVSI law, which implements the European Union's Copyright Directive, to ensure that the implementation of these digital restrictions does not further entrench the 'ratchet problem' where copyright laws are incrementally strengthened without adequate safeguards for user rights.",
-   "text_short": "The EFF monitors the French DADVSI law to prevent the incremental strengthening of restrictive copyright laws.",
+   "text": "The Electronic Frontier Foundation is actively monitoring the European Union's consideration of the EUCD, a copyright directive that mandates digital restrictions on devices, recognizing that such measures could further entrench harmful control mechanisms across the continent.",
+   "text_short": "The EFF monitors the EU's EUCD directive as a potential step toward expanding restrictive digital controls.",
    "char_start": 12926,
    "char_end": 13157,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0784,
+    "rouge2_precision": 0.0556,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "7-s34",
+   "id": "7-s30",
    "actor": "Danny O'Brien",
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The Electronic Frontier Foundation identifies the implementation of the European Union's Copyright Directive as a dangerous 'ratchet problem' that allows governments to progressively adopt stricter digital restrictions, thereby locking in harmful measures that undermine fair use and online freedoms across member states.",
-   "text_short": "The EFF characterizes the EU Copyright Directive as a 'ratchet problem' that locks in harmful digital restrictions.",
+   "text": "The implementation of the European Union's EUCD copyright directive serves as a clear example of the ratchet problem, where initial digital restrictions in one region are used as a template to justify and accelerate the adoption of increasingly stringent, user-unfriendly laws in other jurisdictions, thereby locking in harmful policies globally.",
+   "text_short": "The EUCD implementation exemplifies the ratchet problem, accelerating the global spread of restrictive digital laws.",
    "char_start": 12926,
    "char_end": 13157,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0714,
+    "rouge2_precision": 0.2143,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
-   "id": "7-s35",
+   "id": "7-s31",
    "actor": "Wikinews",
    "actor_aliases": [
     "Wikinews"
    ],
-   "text": "While nations like Canada and Belgium utilize heavy taxes on copying media to support artists as an alternative to Digital Rights Management, the Electronic Frontier Foundation views this approach with skepticism, arguing that such systems often fail to adequately protect consumer rights and fair use compared to voluntary licensing models.",
-   "text_short": "The EFF views tax-based alternatives to DRM as insufficient for protecting consumer rights compared to voluntary licensing.",
+   "text": "While nations like Canada and Belgium utilize heavy taxes on copying media to support artists and developers as an alternative to Digital Rights Management, this approach remains a distinct policy choice that prioritizes funding creators through levies rather than relying on restrictive technological controls that limit consumer freedom.",
+   "text_short": "Canada and Belgium use media taxes to fund creators, offering an alternative to restrictive DRM.",
    "char_start": 13157,
    "char_end": 13421,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2041,
+    "rouge2_precision": 0.2857,
     "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
-   "id": "7-s36",
+   "id": "7-s32",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Electronic Frontier Foundation advocates for voluntary licensing schemes as the superior method for managing media rights, arguing that they better balance creator compensation with user freedoms, whereas government-mandated restrictions and anti-circumvention laws unnecessarily block fair use and stifle innovation.",
-   "text_short": "The EFF advocates for voluntary licensing over government-mandated restrictions to protect fair use and innovation.",
+   "text": "The Electronic Frontier Foundation advocates for voluntary licensing schemes as the superior method for managing media rights, arguing that this approach better protects fair use rights and avoids the dangers of government-mandated restrictions and anti-circumvention laws that stifle innovation and user freedom.",
+   "text_short": "The EFF advocates for voluntary licensing over government mandates to protect fair use and innovation.",
    "char_start": 13421,
    "char_end": 14229,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1333,
+    "rouge2_precision": 0.1429,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
    }
   },
   {
-   "id": "7-s37",
+   "id": "7-s33",
    "actor": "Wikinews",
    "actor_aliases": [
     "Wikinews"
    ],
-   "text": "The Electronic Frontier Foundation, a US-based digital rights organization, is being asked whether it intends to establish local chapters in European countries to support activists and advocates who already exist there.",
+   "text": "The Electronic Frontier Foundation, a US-based digital rights organization, is being asked whether it intends to establish local chapters in European countries to support activists and advocates who are already present in regions like France.",
    "text_short": "The EFF is being asked about plans to establish local chapters in Europe.",
    "char_start": 14229,
    "char_end": 14648,
@@ -974,12 +882,12 @@
    }
   },
   {
-   "id": "7-s38",
+   "id": "7-s34",
    "actor": "Wikinews",
    "actor_aliases": [
     "Wikinews"
    ],
-   "text": "The Electronic Frontier Foundation is being asked to provide a response to a critical article published by The Register regarding the organization's involvement in the Sony BMG case, which alleges the group failed to defend users' rights against the company's digital rights management technology.",
+   "text": "The Electronic Frontier Foundation is being asked to provide a specific response to a critical article published by The Register, which argues that the organization's legal strategy regarding the Sony BMG copy protection case was ineffective and warrants criticism.",
    "text_short": "The EFF is being asked to respond to a critical article about the Sony BMG case.",
    "char_start": 14229,
    "char_end": 14648,
@@ -993,100 +901,186 @@
    }
   },
   {
-   "id": "7-s39",
+   "id": "7-s35",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The article cited by the Electronic Frontier Foundation is considered misleading because it selectively includes legal victories while omitting cases the organization did not win, thereby distorting the overall record of the group's legal successes.",
-   "text_short": "A cited article is criticized for misleadingly omitting cases the EFF did not win.",
+   "text": "The Electronic Frontier Foundation asserts that a specific article misrepresents its legal record by including cases the organization did not lose, arguing that the facts of their actual victories should be allowed to speak for themselves without such distortion.",
+   "text_short": "The EFF asserts that a specific article misrepresents its legal record.",
    "char_start": 14648,
-   "char_end": 15303,
+   "char_end": 15220,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0857,
+    "rouge2_precision": 0.1053,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "no"
    }
   },
   {
-   "id": "7-s40",
+   "id": "7-s36",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Due to limited financial resources, the Electronic Frontier Foundation cannot address every important digital rights issue, a constraint that explains why the emergence of other advocacy organizations is a necessary and positive development for the movement.",
-   "text_short": "Limited resources force the EFF to rely on other organizations to address all digital rights issues.",
-   "char_start": 15303,
+   "text": "The Electronic Frontier Foundation clarifies that while it currently hosts the website for the Tor network, it has ceased providing direct financial support, noting that the organization's limited resources are better spent on other priorities and that users should consult Tor's own FAQ for current information.",
+   "text_short": "The EFF clarifies that it no longer provides direct funding to the Tor network.",
+   "char_start": 15220,
    "char_end": 16204,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0667,
+    "rouge2_precision": 0.2308,
     "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
-   "id": "7-s41",
+   "id": "7-s37",
    "actor": "Danny O'Brien",
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The Electronic Frontier Foundation expresses disappointment regarding the inability to prevent a specific content-blocking measure by a major online encyclopedia, yet maintains that a technical workaround preserving user anonymity remains a viable path forward. The organization offers to facilitate dialogue between the affected parties to help develop such a solution that balances the needs of both the platform and privacy advocates.",
-   "text_short": "The Electronic Frontier Foundation advocates for a technical solution to preserve user anonymity while balancing platform needs.",
+   "text": "The Electronic Frontier Foundation is disappointed that no practical technical solution currently exists to support the Tor network on Wikipedia, yet the organization remains committed to acting as a neutral intermediary to facilitate a resolution between the parties involved.",
+   "text_short": "The EFF seeks to mediate the development of a technical solution for Tor on Wikipedia.",
    "char_start": 16204,
    "char_end": 17964,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.125,
+    "rouge2_precision": 0.2143,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "7-s42",
-   "actor": "Question",
+   "id": "7-s38",
+   "actor": "Danny O'Brien",
    "actor_aliases": [
-    "Question"
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The inquiry seeks to understand the position of the Electronic Frontier Foundation regarding a proposal to legally mandate absolute factual accuracy on a user-generated content platform, specifically questioning whether the organization supports imposing such rigid legal standards on a community-driven resource.",
-   "text_short": "The inquiry seeks the Electronic Frontier Foundation's position on legally mandating absolute factual accuracy for a user-generated content platform.",
-   "char_start": 18517,
-   "char_end": 18973,
+   "text": "The Electronic Frontier Foundation argues that sustained advocacy requires dedicated financial resources, noting that US groups often succeed because they maintain permanent, paid staff structures unlike many volunteer-based organizations.",
+   "text_short": "The EFF contends that permanent, funded staff are essential for effective advocacy.",
+   "char_start": 16204,
+   "char_end": 17964,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0238,
+    "rouge2_precision": 0.0909,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "7-s43",
+   "id": "7-s39",
+   "actor": "Danny O'Brien",
+   "actor_aliases": [
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
+   ],
+   "text": "Volunteer digital rights organizations must transition toward gaining financial flexibility to effectively undertake complex projects, such as submitting formal inquiries to national parliamentary bodies.",
+   "text_short": "Volunteer groups must secure funding to handle complex advocacy projects.",
+   "char_start": 16204,
+   "char_end": 17964,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "7-s40",
+   "actor": "Danny O'Brien",
+   "actor_aliases": [
+    "Danny O'Brien",
+    "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
+   ],
+   "text": "European digital rights groups such as EDRI and FFII require increased financial support from the public to match the capacity of US organizations and effectively campaign for digital freedoms.",
+   "text_short": "European digital rights groups need more funding to be effective.",
+   "char_start": 16204,
+   "char_end": 17964,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1111,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "7-s41",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Electronic Frontier Foundation opposes the extraterritorial application of local legal injunctions that restrict access to online resources outside the issuing court's jurisdiction, arguing that an individual's real name does not warrant special privacy protection when that information has already been publicly disclosed within the community.",
-   "text_short": "The Electronic Frontier Foundation opposes extraterritorial legal injunctions restricting access to online resources when the individual's real name is already public.",
-   "char_start": 18973,
-   "char_end": 19635,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Richard Stallman, a prominent figure in the free software movement, successfully encouraged a London pub to participate in a folk dance demonstration, illustrating the community-building power of open culture, even though his recent leg injury now limits his ability to lead such activities.",
+   "text_short": "Richard Stallman successfully mobilized a London pub for a folk dance, highlighting the community spirit of the free software movement.",
+   "char_start": 17964,
+   "char_end": 18517,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1429,
+    "rouge2_precision": 0.2632,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "7-s42",
+   "actor": "Wikinews",
+   "actor_aliases": [
+    "Wikinews"
+   ],
+   "text": "The Electronic Frontier Foundation maintains that Wikipedia's editorial process is fundamentally sound and free from inherent flaws, arguing that the platform's current mechanisms for handling content are robust enough to ensure reliability without requiring external legal mandates to enforce absolute factuality.",
+   "text_short": "The Electronic Frontier Foundation asserts that Wikipedia's editorial process is robust and requires no legal mandates to ensure reliability.",
+   "char_start": 18517,
+   "char_end": 19635,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1053,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "7-s43",
+   "actor": "Wikinews",
+   "actor_aliases": [
+    "Wikinews"
+   ],
+   "text": "The Electronic Frontier Foundation firmly opposes legislative proposals that would legally mandate 100% factuality for Wikipedia, arguing that such rigid requirements would undermine the platform's core value of open collaboration and the public's right to access diverse perspectives, regardless of whether every detail is verifiable by a single authority.",
+   "text_short": "The Electronic Frontier Foundation opposes laws mandating 100% factuality for Wikipedia, citing threats to open collaboration and diverse perspectives.",
+   "char_start": 18517,
+   "char_end": 19635,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0556,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
@@ -1095,18 +1089,19 @@
    "actor_aliases": [
     "Danny O'Brien",
     "Danny O'Brien of the Electronic Frontier Foundation (EFF)",
-    "Danny O'Brien of EFF"
+    "Danny O'Brien of EFF",
+    "Danny O'Brien of the EFF"
    ],
-   "text": "The Electronic Frontier Foundation asserts that the validity of legal restrictions on linking to online resources depends on the specific law's practicality and fairness rather than its geographic scope, emphasizing that no one should be forbidden from accessing information simply because a local law prohibits the link.",
-   "text_short": "The Electronic Frontier Foundation asserts that legal restrictions on linking to online resources depend on the law's practicality rather than its geographic scope.",
+   "text": "Danny O'Brien, representing the Electronic Frontier Foundation, argues that the primary concern regarding cross-border legal injunctions is not the geographical scope of the law but rather whether individuals should be legally prohibited from linking to online resources, emphasizing that practicality and the specific legal framework must be evaluated on a case-by-case basis to protect the open internet.",
+   "text_short": "Danny O'Brien argues that cross-border legal injunctions should be judged by practicality and legal framework, not geography, to protect the open internet.",
    "char_start": 19635,
    "char_end": 19964,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1304,
+    "rouge2_precision": 0.15,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "uncertain",
     "actor_correct": "yes"
    }
   }

@@ -17,20 +17,16 @@
    "spans": [
     [
      0,
-     212
+     365
     ],
     [
      3848,
      4016
-    ],
-    [
-     4505,
-     4631
     ]
    ]
   },
   {
-   "canonical_name": "Renaud Donnedieu de Vabres",
+   "canonical_name": "Minister of Culture Renaud Donnedieu de Vabres",
    "aliases": [
     "Minister of Culture"
    ],
@@ -43,24 +39,17 @@
     [
      3157,
      3264
-    ],
-    [
-     3637,
-     3848
     ]
    ]
   },
   {
-   "canonical_name": "European directive on copyright",
-   "aliases": [
-    "2001 European directive on copyright",
-    "directive"
-   ],
-   "kind": null,
+   "canonical_name": "US news sources",
+   "aliases": [],
+   "kind": "organisation",
    "spans": [
     [
-     309,
-     473
+     2486,
+     2607
     ]
    ]
   },
@@ -68,12 +57,9 @@
    "canonical_name": "Lawmakers",
    "aliases": [
     "lawmakers",
-    "UMPs",
     "UMP lawmakers",
     "opposition lawmakers",
-    "some lawmakers",
-    "some UMP and opposition lawmakers",
-    "some UMP, UDF and opposition lawmakers"
+    "some lawmakers"
    ],
    "kind": "organisation",
    "spans": [
@@ -94,55 +80,68 @@
      4224
     ],
     [
-     4920,
-     5057
-    ]
-   ]
-  },
-  {
-   "canonical_name": "US news sources",
-   "aliases": [
-    "US news sources"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     2486,
-     2607
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Vivendi Universal",
-   "aliases": [
-    "Vivendi Universal amendment",
-    "major entertainment company"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     4255,
-     4399
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Bernard Carayon",
-   "aliases": [
-    "UMP lawmakers"
-   ],
-   "kind": "person",
-   "spans": [
-    [
      4399,
      4505
     ]
    ]
   },
   {
+   "canonical_name": "bipartisan coalition of majority UMP and opposition lawmakers",
+   "aliases": [
+    "bipartisan coalition"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     3264,
+     3568
+    ]
+   ]
+  },
+  {
+   "canonical_name": "government",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     4715,
+     4783
+    ]
+   ]
+  },
+  {
+   "canonical_name": "some UMP, UDF and opposition lawmakers",
+   "aliases": [
+    "UMP lawmakers",
+    "UDF lawmakers",
+    "opposition lawmakers"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     4505,
+     4631
+    ]
+   ]
+  },
+  {
+   "canonical_name": "some UMP and opposition lawmakers",
+   "aliases": [
+    "UMP lawmakers",
+    "opposition lawmakers"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     4920,
+     5057
+    ]
+   ]
+  },
+  {
    "canonical_name": "Jacques Chirac",
    "aliases": [
-    "president"
+    "president Jacques Chirac"
    ],
    "kind": "person",
    "spans": [
@@ -161,17 +160,17 @@
     "French National Assembly",
     "Assembly"
    ],
-   "text": "The French National Assembly is scheduled to approve the DADVSI bill, a legislative measure designed to implement European Union copyright directives by enforcing strict digital locks and imposing penalties on file sharing, a move that faces significant internal resistance due to fears of stifling competition and criminalizing ordinary citizens.",
-   "text_short": "France's National Assembly plans to adopt a controversial copyright bill implementing EU DRM mandates despite opposition.",
+   "text": "The French National Assembly is scheduled to approve the DADVSI bill, a legislative measure designed to implement European copyright directives by mandating digital rights management protections and establishing penalties for file sharing, a move that faces significant internal opposition regarding its potential to stifle competition and criminalize ordinary citizens.",
+   "text_short": "France's National Assembly plans to adopt a controversial copyright bill implementing EU directives despite opposition.",
    "char_start": 0,
-   "char_end": 212,
+   "char_end": 365,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1875,
+    "rouge2_precision": 0.2,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -180,41 +179,34 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "New laws change French copyright laws to match a 2001 European rule. These laws force the legal use of Digital Rights Management systems. These systems work as digital locks that stop users from copying or playing protected material. This choice puts the rights of creators and producers above consumer freedom.",
-   "text_short": "The bill reforms French copyright law to implement a 2001 EU directive, mandating Digital Rights Management (DRMs) as 'digital locks' that restrict user copying to protect creators.",
-   "char_start": 212,
+   "text": "The proposed legislation mandates digital rights management protections that function as restrictive digital locks to enforce copyright, a mechanism that critics argue could stifle competition by preventing the development of compatible free software and potentially criminalize ordinary users who share files for personal use.",
+   "text_short": "The bill mandates restrictive DRM protections that could stifle competition and criminalize users.",
+   "char_start": 365,
    "char_end": 1843,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2692,
-    "paraphrased": true,
+    "rouge2_precision": 0.1163,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "9-s3",
-   "actor": "Lawmakers",
+   "actor": "base_author",
    "actor_aliases": [
-    "Lawmakers",
-    "lawmakers",
-    "UMPs",
-    "UMP lawmakers",
-    "opposition lawmakers",
-    "some lawmakers",
-    "some UMP and opposition lawmakers",
-    "some UMP, UDF and opposition lawmakers"
+    "base_author"
    ],
-   "text": "Lawmakers from both the governing majority and the opposition parties argue that the initial proposal to criminalize the downloading of a single copyrighted file is unwise and excessively repressive, as it would unfairly turn millions of ordinary citizens into potential felons given the widespread availability of high-speed internet and peer-to-peer sharing software.",
-   "text_short": "Representatives from the ruling party and the opposition agreed that converting millions of people into criminals was a foolish choice.",
+   "text": "Lawmakers from both the governing majority and the opposition parties concluded that turning millions of French citizens into potential felons was unwise, leading them to adopt a compromise amendment that reduces the penalty for downloading a single copyrighted file to a €38 fine, although the practical enforcement of this leniency remains uncertain.",
+   "text_short": "Lawmakers compromised on a lower fine for file sharing to avoid criminalizing millions of users.",
    "char_start": 1843,
-   "char_end": 2486,
+   "char_end": 2192,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2105,
-    "paraphrased": true,
+    "rouge2_precision": 0.2157,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -225,21 +217,18 @@
    "actor_aliases": [
     "Lawmakers",
     "lawmakers",
-    "UMPs",
     "UMP lawmakers",
     "opposition lawmakers",
-    "some lawmakers",
-    "some UMP and opposition lawmakers",
-    "some UMP, UDF and opposition lawmakers"
+    "some lawmakers"
    ],
-   "text": "In response to concerns that the original draft would criminalize everyday internet usage, lawmakers successfully adopted an amendment that drastically reduces the penalty for downloading a single file from a potential prison sentence to a modest €38 fine, while simultaneously pushing for a new 'global license' system to compensate creators through a flat fee paid by users.",
-   "text_short": "Lawmakers adopted an amendment reducing the penalty for downloading one file to a €38 fine.",
-   "char_start": 1843,
+   "text": "Lawmakers adopted amendments requiring publishers of content protected by digital rights management to provide technical specifications to anyone wishing to create compatible players, a move intended to ensure market competition and prevent the creation of a closed ecosystem, though the legal status of this requirement for companies that do not claim special protection remains unclear.",
+   "text_short": "Lawmakers require DRM publishers to provide specs for compatible players to ensure competition.",
+   "char_start": 2192,
    "char_end": 2486,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2857,
+    "rouge2_precision": 0.0556,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -247,25 +236,18 @@
   },
   {
    "id": "9-s5",
-   "actor": "Lawmakers",
+   "actor": "base_author",
    "actor_aliases": [
-    "Lawmakers",
-    "lawmakers",
-    "UMPs",
-    "UMP lawmakers",
-    "opposition lawmakers",
-    "some lawmakers",
-    "some UMP and opposition lawmakers",
-    "some UMP, UDF and opposition lawmakers"
+    "base_author"
    ],
-   "text": "French lawmakers from the governing majority, centrist groups, and opposition parties jointly adopted amendments requiring publishers of digital content to provide technical specifications for Digital Rights Management (DRM) systems to any developer wishing to create compatible media players, a move intended to preserve consumer choice and foster competition in the face of the National Assembly's push to implement strict EU copyright directives.",
-   "text_short": "French lawmakers from all political factions amended the copyright bill to force publishers to share DRM specifications, ensuring users can build compatible players.",
-   "char_start": 1843,
-   "char_end": 2486,
+   "text": "Some international media outlets criticized the French copyright bill for appearing to specifically target Apple's iTunes and iPod ecosystem, raising fears that the Digital Rights Management protections would disadvantage free software developers and compatible players. However, it remains uncertain whether these specific restrictions will apply to technology companies that choose not to utilize the new special legal protections granted to DRM systems under the legislation.",
+   "text_short": "International media criticized the French copyright bill for potentially targeting Apple's ecosystem, though the legal scope for non-compliant companies remains unclear.",
+   "char_start": 2486,
+   "char_end": 2853,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0806,
+    "rouge2_precision": 0.1231,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -273,18 +255,22 @@
   },
   {
    "id": "9-s6",
-   "actor": "base_author",
+   "actor": "Lawmakers",
    "actor_aliases": [
-    "base_author"
+    "Lawmakers",
+    "lawmakers",
+    "UMP lawmakers",
+    "opposition lawmakers",
+    "some lawmakers"
    ],
-   "text": "While some US media outlets have criticized the French copyright bill as a direct attack on Apple's iTunes and iPod ecosystem, it remains legally uncertain whether the new DRM protection rules will apply to technology companies that do not voluntarily register for the special legal safeguards granted to DRM holders under the legislation.",
-   "text_short": "Critics claim the French copyright bill targets Apple's technology, but it is unclear if the strict DRM rules apply to companies that do not opt into the new legal protections.",
-   "char_start": 2486,
-   "char_end": 2853,
+   "text": "French lawmakers expressed significant concern that the proposed copyright legislation would erode established legal exceptions, particularly the right for individuals to make private copies of copyrighted files for personal use without compensation to rights holders.",
+   "text_short": "French lawmakers fear the new copyright law will undermine existing private copying rights.",
+   "char_start": 2853,
+   "char_end": 3057,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
+    "rouge2_precision": 0.2941,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -292,26 +278,20 @@
   },
   {
    "id": "9-s7",
-   "actor": "Lawmakers",
+   "actor": "bipartisan coalition of majority UMP and opposition lawmakers",
    "actor_aliases": [
-    "Lawmakers",
-    "lawmakers",
-    "UMPs",
-    "UMP lawmakers",
-    "opposition lawmakers",
-    "some lawmakers",
-    "some UMP and opposition lawmakers",
-    "some UMP, UDF and opposition lawmakers"
+    "bipartisan coalition of majority UMP and opposition lawmakers",
+    "bipartisan coalition"
    ],
-   "text": "Legislators have raised significant concerns that the proposed French copyright law undermines established legal exceptions, particularly the fundamental right for individuals to make private copies of copyrighted material for personal use, a core principle of the existing intellectual property code that the new EU-mandated measures threaten to erode.",
-   "text_short": "Lawmakers warn that the new copyright law erodes existing legal rights, specifically the ability of individuals to make private copies of files.",
-   "char_start": 2853,
-   "char_end": 3057,
+   "text": "French legislators from both the ruling party and the opposition formed a cross-party group. They introduced an unexpected change to the law. This change would make peer-to-peer file sharing legal for personal copying. Their reason is that this method creates a fair global license. Under this system, users pay one fixed fee. This fee grants them wide permission to use these services.",
+   "text_short": "French legislators from both major political parties suggested creating a worldwide license with a single fixed cost to allow peer-to-peer sharing.",
+   "char_start": 3057,
+   "char_end": 3568,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1905,
-    "paraphrased": false,
+    "rouge2_precision": 0.1364,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -322,14 +302,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "In a surprising reversal, a bipartisan coalition of French lawmakers successfully adopted an amendment that reclassified peer-to-peer file sharing as a legal 'private copy' protected by a flat-fee 'global license' system, a decision that directly contradicted the initial proposal by the Minister of Culture and sparked intense debate over the balance between copyright enforcement and user freedoms.",
-   "text_short": "A bipartisan group of lawmakers passed a surprise amendment legalizing peer-to-peer sharing through a global licensing fee, angering the culture minister.",
-   "char_start": 3057,
-   "char_end": 3637,
+   "text": "Under the proposed French copyright bill, the flat fees collected from users would be redistributed to authors and performers, yet the Minister of Culture was ultimately forced to reintroduce the controversial article after an initial attempt to withdraw it was ruled potentially unconstitutional by the legal framework governing the Assembly.",
+   "text_short": "The French copyright bill's fee redistribution mechanism survived a constitutional crisis after the Minister failed to withdraw the controversial article.",
+   "char_start": 3568,
+   "char_end": 3848,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2727,
+    "rouge2_precision": 0.2041,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -337,19 +317,19 @@
   },
   {
    "id": "9-s9",
-   "actor": "Renaud Donnedieu de Vabres",
+   "actor": "French National Assembly",
    "actor_aliases": [
-    "Renaud Donnedieu de Vabres",
-    "Minister of Culture"
+    "French National Assembly",
+    "Assembly"
    ],
-   "text": "The French Minister of Culture tried to remove Article 1 of the copyright bill because of strong resistance from lawmakers, but had to reinstate it the following day since the withdrawal would likely have violated the French Constitution. This legal constraint forced the government to keep the controversial provisions in place despite the political pressure to abandon them.",
-   "text_short": "Constitutional constraints forced the French Minister of Culture to reinstate a withdrawn copyright bill article despite political opposition.",
-   "char_start": 3637,
-   "char_end": 3848,
+   "text": "The French National Assembly rejected the initial draft of the copyright legislation and instead approved a modified version that excludes the controversial provision legalizing peer-to-peer file sharing, ensuring the law does not criminalize ordinary users while still attempting to implement EU directives.",
+   "text_short": "The French National Assembly rejected the initial draft of the copyright legislation and instead approved a modified version that excludes the controversial provision legalizing peer-to-peer file sharing.",
+   "char_start": 3848,
+   "char_end": 4109,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0877,
+    "rouge2_precision": 0.0714,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -357,19 +337,18 @@
   },
   {
    "id": "9-s10",
-   "actor": "French National Assembly",
+   "actor": "base_author",
    "actor_aliases": [
-    "French National Assembly",
-    "Assembly"
+    "base_author"
    ],
-   "text": "The French National Assembly rejected the initial version of the copyright bill's first article and instead passed an amended text that removed the clause legalizing peer-to-peer file sharing. This legislative decision modified the law to address concerns that the original text would have criminalized ordinary users and undermined private copying rights.",
-   "text_short": "The French National Assembly amended the copyright bill to remove the legalization of peer-to-peer sharing after lawmakers opposed the original text.",
-   "char_start": 3848,
-   "char_end": 4109,
+   "text": "Legislators from both the governing majority and the opposition condemned aggressive lobbying efforts by the entertainment industry, noting that specific amendments appeared to be directly inspired by major corporations like Vivendi Universal, raising concerns that the proposed copyright bill prioritizes corporate interests over public rights and competition.",
+   "text_short": "Legislators from both the governing majority and the opposition condemned aggressive lobbying efforts by the entertainment industry, noting that specific amendments appeared to be directly inspired by major corporations.",
+   "char_start": 4109,
+   "char_end": 4399,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2727,
+    "rouge2_precision": 0.1786,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -381,15 +360,15 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "After passing the National Assembly, the controversial copyright bill is scheduled to move to the French Senate for further amendment and approval, where it will likely undergo harmonization in a joint commission before a final vote. This procedural step is part of the standard legislative process for urgent bills in France, even as the text remains a source of significant debate regarding its impact on competition and user rights.",
-   "text_short": "The French copyright bill moves to the Senate for additional changes and final approval, following the normal legislative steps.",
+   "text": "After the National Assembly's vote, the controversial copyright bill will be transmitted to the French Senate for further review, where it faces a high probability of additional amendments and a final harmonization vote before potentially being signed into law by the President.",
+   "text_short": "After the National Assembly's vote, the controversial copyright bill will be transmitted to the French Senate for further review, where it faces a high probability of additional amendments and a final harmonization vote.",
    "char_start": 4631,
    "char_end": 4920,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2222,
-    "paraphrased": true,
+    "rouge2_precision": 0.2121,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }

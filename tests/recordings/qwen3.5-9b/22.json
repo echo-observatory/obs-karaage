@@ -1,5 +1,5 @@
 {
- "15aee4a8e769e86b87eaabda9297c105b479bed57dc8f1a9d2d6ab58cff8fede": {
+ "0adebeac7a30bd8fd496c2d8f7cf1f88c6b8422566dc203d1e852591fed855ca": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"Swartz was released on a $100,000 unsecured bond after pleading not guilty to all charges.\"]}",
+     "content": "{\"4\": {\"original\": \"Downloaded 20% of the U.S. Government's PACER database\", \"rephrased\": \"The individual previously accessed approximately 20% of the U.S. Government's publicly funded PACER database of court decisions, an action that triggered a federal investigation by the FBI and established a pattern of challenging digital access restrictions before the current legal troubles began.\", \"summary\": \"The individual's prior access to government court records triggered a federal investigation, highlighting a pattern of challenging digital access restrictions.\"}, \"5\": {\"original\": \"Ran for the Wikimedia Foundation's Board of Trustees in 2006\", \"rephrased\": \"In 2006, the individual actively campaigned for a seat on the Wikimedia Foundation's Board of Trustees, demonstrating a long-standing commitment to open culture principles that now stands in stark contrast to the severe legal consequences faced for similar digital access activities.\", \"summary\": \"The individual's past advocacy for open culture through a Wikimedia board candidacy now contrasts sharply with the severe legal consequences faced for similar digital access activities.\"}, \"6\": {\"original\": \"Wrote an influential essay on 'Who Writes Wikipedia?'\", \"rephrased\": \"The individual authored a widely cited essay titled 'Who Writes Wikipedia?', which serves as a foundational text for understanding the collaborative nature of open-source knowledge production, a value system that underpins the current debate over copyright enforcement and digital access rights.\", \"summary\": \"The individual's authorship of a foundational essay on open-source knowledge production underscores the value system currently at odds with strict copyright enforcement.\"}, \"7\": {\"original\": \"Published a torrent on The Pirate Bay containing 33Gb of papers from the Royal\", \"rephrased\": \"Following the arrest of the individual, a contributor to the Wikimedia Commons has released a torrent on The Pirate Bay containing 33 gigabytes of papers from the Philosophical Transactions of the Royal Society, an act intended to bypass paywalls for works that are already public domain in the United States.\", \"summary\": \"A contributor to the Wikimedia Commons has released a torrent of public domain papers to bypass paywalls, highlighting the tension between copyright enforcement and public access.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796390808,
-  "id": "chatcmpl-4z58jzicd2vh539omejeo",
+  "created": 1796504116,
+  "id": "chatcmpl-hq5ouc682btrrh6bhbc4t",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 32,
+   "completion_tokens": 454,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 772,
+   "prompt_tokens": 1852,
    "prompt_tokens_details": null,
-   "total_tokens": 804
+   "total_tokens": 2306
   }
  },
- "22568bb819969bd6e7e85ec72c32147f0920b306d61e86ae13ee67c78d663144": {
+ "12ccfe22eeb97a6e93d5adcfa6b71ee724e2f35b9a2a87c91681332fd7f2167f": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"JSTOR\": [\"intend not to pursue civil litigation against Swartz\"]}",
+     "content": "{\"rephrased_statement\": \"A person who helps run Wikimedia Commons put up a torrent on The Pirate Bay after someone was arrested. This file holds 33 gigabytes of documents from the Philosophical Transactions of the Royal Society. The goal was to get around paywalls for items that are public domain in the United States.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796390807,
-  "id": "chatcmpl-cyim2tmgqud16u2yz76je1",
+  "created": 1796504125,
+  "id": "chatcmpl-ta8gw0rrfe0p2uh0glgfbi",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -68,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 18,
+   "completion_tokens": 69,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -76,217 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 869,
+   "prompt_tokens": 217,
    "prompt_tokens_details": null,
-   "total_tokens": 887
+   "total_tokens": 286
   }
  },
- "59f3c3747214eab242f420a4ba634adbbf3437c550df371e4bb3f14264cfdc31": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Aaron Swartz, a Harvard fellow and open source programmer, was arrested and charged with multiple computer crimes after downloading millions of copyrighted academic articles from JSTOR.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390806,
-  "id": "chatcmpl-18yd6bnpuliim7senue63rh",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 39,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 769,
-   "prompt_tokens_details": null,
-   "total_tokens": 808
-  }
- },
- "5a9f2f00b8c9dd84d92ea04e77da9a220bca74d395a311a22d1b251362a0d20e": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"In reaction to Swartz's prosecution, Greg Maxwell released a large collection of public domain academic papers on The Pirate Bay.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390824,
-  "id": "chatcmpl-wmns89ac12b0mz8frt5gt",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 34,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 181,
-   "prompt_tokens_details": null,
-   "total_tokens": 215
-  }
- },
- "63d09858886f92dfb8d521cd67ade26b7092a901fe0a1da0d53f7278b7c8df9f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390826,
-  "id": "chatcmpl-lt6a38j7hr865s8fx91jh",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 256,
-   "prompt_tokens_details": null,
-   "total_tokens": 271
-  }
- },
- "8ab2ae7515e6c90e4927ff181401a026b78ad84a6de80d32e5b99d5808a3118f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Aaron Swartz entered a not guilty plea regarding several computer fraud accusations and was freed on a $100,000 bond.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390821,
-  "id": "chatcmpl-uvahie0chstazmruo8bl",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 38,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 185,
-   "prompt_tokens_details": null,
-   "total_tokens": 223
-  }
- },
- "957652541dfd5b8f16ef3e9c5a9a64681fe501cf880cf008ec4d7aa9abd4200c": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390827,
-  "id": "chatcmpl-oxblgc8r5qolbycehnnmm",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 204,
-   "prompt_tokens_details": null,
-   "total_tokens": 219
-  }
- },
- "95fc0a174e50b88cc0867379154f86a1432e8d0ab2bb23f526cd8d9dd803719a": {
+ "20ba925d53226c6cd11e4dd6d66255be2761aee3f25c0b46e2aa656457b9f345": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -304,8 +99,8 @@
     }
    }
   ],
-  "created": 1796390825,
-  "id": "chatcmpl-fonx56bryt6leb74pkgspq",
+  "created": 1796504131,
+  "id": "chatcmpl-4sbdo3ej8kb4yzm1d2qkr2",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -322,12 +117,299 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 300,
+   "prompt_tokens": 209,
    "prompt_tokens_details": null,
-   "total_tokens": 315
+   "total_tokens": 224
   }
  },
- "9eed03f044940d500827a1757b012e38b2235e944316f49c31149904157d5b6f": {
+ "267c8ef2256dff0092decdbe653e67e6c11ceb2c0114e677122abbab61153b85": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"The indictment\": [\"Swartz is accused of sneaking a laptop into MIT, hooking it up as a guest on the MIT network, and running a script to download files from JSTOR.\"], \"JSTOR\": [\"Swartz returned the hard drive containing the downloaded documents to JSTOR who intend not to pursue civil litigation against him.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504098,
+  "id": "chatcmpl-ps9wyx07p8sqzuqlw74plq",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 74,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 873,
+   "prompt_tokens_details": null,
+   "total_tokens": 947
+  }
+ },
+ "3a6c3d2e82740f0b6719f5d7ed0985294fc48c4a89e43824ef1e3dd9573eaa93": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504128,
+  "id": "chatcmpl-854d1bbluu73g0rvqo507t",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 236,
+   "prompt_tokens_details": null,
+   "total_tokens": 251
+  }
+ },
+ "4572f0e9b25b7c704f90a279f2a994fb17598cb532a9eda8722cd647e1655326": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504129,
+  "id": "chatcmpl-sq3rxz88sodxukobs9s7p9",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 267,
+   "prompt_tokens_details": null,
+   "total_tokens": 282
+  }
+ },
+ "4a2d46e7f3253be0e075cec68c1bc2e65d1b731067b26c880d0fec9a2e054300": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504129,
+  "id": "chatcmpl-nv1eljlpo68f79h4u9m49",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 272,
+   "prompt_tokens_details": null,
+   "total_tokens": 287
+  }
+ },
+ "64428c050242001191799c85a4db008fe0de89d8a39a927b1be1103af5f7012c": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504128,
+  "id": "chatcmpl-9r47il3da5rlumgjo3fhs",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 241,
+   "prompt_tokens_details": null,
+   "total_tokens": 256
+  }
+ },
+ "6e8ad873d4c6cda6bcd9fa6ee2b36583a7a3a29f4b75b3653c1eefbb1e16a99e": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"Aaron Swartz, an open source programmer and advocate for open culture, has been\\n\", \"rephrased\": \"Aaron Swartz, a Harvard fellow and open source programmer, faces multiple computer fraud charges for downloading millions of copyrighted academic articles from JSTOR, an act that has ignited a fierce debate over the balance between strict copyright enforcement and public access to knowledge. This legal action against Swartz, who is a prominent advocate for open culture, highlights the severe consequences that current digital rights management systems can impose on individuals who attempt to share information freely.\", \"summary\": \"Aaron Swartz faces severe computer fraud charges for downloading millions of copyrighted academic articles, sparking a debate over copyright enforcement versus open access.\"}, \"1\": {\"original\": \".\\n\\nAccording to the indictment, Swartz is accused of sneaking a laptop into MIT,\", \"rephrased\": \"The federal indictment details how Swartz allegedly bypassed security measures at MIT by connecting a personal laptop as a guest to the university's network, then used a computer script to systematically download millions of restricted academic papers from the JSTOR repository. These specific allegations of unauthorized access and data exfiltration form the basis for the criminal charges brought against him, framing his actions as a deliberate violation of computer security laws rather than a simple case of accessing public information.\", \"summary\": \"The indictment alleges Swartz used a laptop to access the MIT network and download millions of restricted academic papers from JSTOR.\"}, \"2\": {\"original\": \"but he has been indicted by the U.S. District Court in Massachusetts. He has\", \"rephrased\": \"Despite the fact that JSTOR, the academic repository from which the data was stolen, has chosen not to pursue civil litigation against Swartz and has accepted the return of the stolen hard drive, the U.S. District Court in Massachusetts has proceeded to indict him with serious criminal charges. This situation underscores a critical legal and ethical conflict where the victim of the data theft has opted for a non-prosecution strategy, while the state maintains that the act of unauthorized digital access constitutes a severe crime warranting criminal prosecution.\", \"summary\": \"While JSTOR forgave Swartz and accepted the returned data, the U.S. District Court in Massachusetts indicted him with serious criminal charges.\"}, \"3\": {\"original\": \"Pled not guilty to all charges\", \"rephrased\": \"Aaron Swartz has entered a plea of not guilty to all criminal charges brought against him, a legal stance that reflects his deep commitment to the principles of open culture and his belief that the current legal framework is unjustly criminalizing the sharing of information. By refusing to admit guilt, Swartz challenges the prevailing judicial approach to digital rights, arguing that his actions were an attempt to democratize access to knowledge rather than a malicious act of theft.\", \"summary\": \"Aaron Swartz pleaded not guilty to all charges, asserting that the legal framework unjustly criminalizes the sharing of information.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504103,
+  "id": "chatcmpl-5dof4b5lt0nhmlg7n025zc",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 617,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1885,
+   "prompt_tokens_details": null,
+   "total_tokens": 2502
+  }
+ },
+ "a48f20c990bcfa82cb9a64583f700b4d876092005905b681d0cc7848378ec584": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Aaron Swartz\": [\"Pled not guilty to all charges\", \"Downloaded 20% of the U.S. Government's PACER database\", \"Ran for the Wikimedia Foundation's Board of Trustees in 2006\", \"Wrote an influential essay on 'Who Writes Wikipedia?'\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504100,
+  "id": "chatcmpl-ntoru08zwmq9iskc5d0qip",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 64,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 817,
+   "prompt_tokens_details": null,
+   "total_tokens": 881
+  }
+ },
+ "a556a13d47a9fd4844c2846ba524fc9429648cd9f0dc85fb01334e390b84c270": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -345,8 +427,8 @@
     }
    }
   ],
-  "created": 1796390810,
-  "id": "chatcmpl-l6bxvq6x1uoxrbiw4mr7sb",
+  "created": 1796504102,
+  "id": "chatcmpl-es2amvsxmed7extjpvka",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -363,9 +445,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 760,
+   "prompt_tokens": 775,
    "prompt_tokens_details": null,
-   "total_tokens": 791
+   "total_tokens": 806
+  }
+ },
+ "a6b4697d865b92c9ad3203542de8ead32a6efbde5a9174e245211f3b54320a20": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504130,
+  "id": "chatcmpl-tyo3kselag0ld60imd9nza",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 270,
+   "prompt_tokens_details": null,
+   "total_tokens": 285
   }
  },
  "b836556bf50c7715bd4f9fe1b03ce81db18792307ff39aa0b21ec1b7e704042c": {
@@ -386,8 +509,8 @@
     }
    }
   ],
-  "created": 1796390805,
-  "id": "chatcmpl-8wakqbj54jea7mcetpk0k",
+  "created": 1796504096,
+  "id": "chatcmpl-e2l3l0zdil6anyugdpia2l",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -409,48 +532,7 @@
    "total_tokens": 633
   }
  },
- "c3638317eb184bf0d8488a697703f2e2c2e66f80ab28698d25395575790e1ad1": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Aaron Swartz faced legal charges for downloading academic papers. Greg Maxwell, who works with the Wikimedia Foundation, released a torrent on The Pirate Bay. This file holds 33 gigabytes of public domain papers from the Philosophical Transactions of the Royal Society. The action supports a movement against limiting access to old scholarly works.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390822,
-  "id": "chatcmpl-zs95o46i72ixjprwiix5uf",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 74,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 224,
-   "prompt_tokens_details": null,
-   "total_tokens": 298
-  }
- },
- "dbfb94f97cec8bc064339a7efbe7c54ac462c262eb8e0655b3fdf36938838534": {
+ "cdf5f1edf91c7e1dcded3c43cbde7b2f59386a04e640f540e226630921aea82a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -468,8 +550,8 @@
     }
    }
   ],
-  "created": 1796390826,
-  "id": "chatcmpl-6gvsdqq2w9irot0jrw4p3",
+  "created": 1796504127,
+  "id": "chatcmpl-8z2cf0myd48uuk6ih8xmq",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -486,12 +568,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 205,
+   "prompt_tokens": 259,
    "prompt_tokens_details": null,
-   "total_tokens": 220
+   "total_tokens": 274
   }
  },
- "e4a52c5bfe8e146de690a6454338d3e24897e7c984905f03dfd317e133d39338": {
+ "cfc93e6b418adcb534c66ab128f007738fdc392e1707edc54fb3a42acc12b051": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -500,7 +582,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Aaron Swartz\", \"other\": [\"fellow at Harvard University's Center for Ethics\", \"open source programmer\", \"Swartz\"], \"kind\": \"person\", \"segments\": [[0, 2], [3, 3], [13, 13], [15, 15]]}, {\"main\": \"JSTOR\", \"other\": [\"academic journal repository\", \"JSTOR\"], \"kind\": \"organisation\", \"segments\": [[3, 3], [7, 7]]}, {\"main\": \"U.S. District Court in Massachusetts\", \"other\": [\"U.S. District Court in Massachusetts\"], \"kind\": \"organisation\", \"segments\": [[9, 9]]}, {\"main\": \"FBI\", \"other\": [\"FBI\"], \"kind\": \"organisation\", \"segments\": [[14, 14]]}, {\"main\": \"Greg Maxwell\", \"other\": [\"contributor to Wikipedia and Wikimedia Commons\", \"Greg Maxwell\"], \"kind\": \"person\", \"segments\": [[18, 18]]}, {\"main\": \"The Pirate Bay\", \"other\": [\"The Pirate Bay\"], \"kind\": \"organisation\", \"segments\": [[18, 18]]}, {\"main\": \"Philosophical Transactions of the Royal Society\", \"other\": [\"Philosophical Transactions of the Royal Society\"], \"kind\": \"document\", \"segments\": [[18, 18]]}, {\"main\": \"Wikimedia Foundation's Board of Trustees\", \"other\": [\"Wikimedia Foundation's Board of Trustees\"], \"kind\": \"organisation\", \"segments\": [[15, 15]]}]}",
+     "content": "{\"sources\": [{\"main\": \"Aaron Swartz\", \"other\": [\"Swartz\"], \"kind\": \"person\", \"passages\": [{\"cue\": null, \"segments\": [0, 2]}, {\"cue\": null, \"segments\": [3, 3]}, {\"cue\": null, \"segments\": [13, 13]}, {\"cue\": null, \"segments\": [15, 16]}]}, {\"main\": \"The indictment\", \"other\": [], \"kind\": \"document\", \"passages\": [{\"cue\": 5, \"segments\": [5, 6]}]}, {\"main\": \"JSTOR\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 7, \"segments\": [7, 7]}]}, {\"main\": \"The U.S. District Court in Massachusetts\", \"other\": [\"the U.S. District Court in Massachusetts\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 9, \"segments\": [9, 9]}]}, {\"main\": \"Greg Maxwell\", \"other\": [\"Maxwell\"], \"kind\": \"person\", \"passages\": [{\"cue\": 18, \"segments\": [18, 18]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -509,8 +591,8 @@
     }
    }
   ],
-  "created": 1796390798,
-  "id": "chatcmpl-bppt8k5xp1etk5i4mu0wk",
+  "created": 1796504090,
+  "id": "chatcmpl-r3nfzwwi0pstl2pd3wypq",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -519,7 +601,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 350,
+   "completion_tokens": 261,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -527,12 +609,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 881,
+   "prompt_tokens": 951,
    "prompt_tokens_details": null,
-   "total_tokens": 1231
+   "total_tokens": 1212
   }
  },
- "f1f645369e81d026f10b0963200ecce73b77733b1280dda3a48cbffadafff062": {
+ "d416e7d529a48fb3fad9059b92fdfcc3c6454103624e8c53c86dbbd350383635": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -541,7 +623,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Aaron Swartz, a Harvard fellow and open source programmer, was arrested and char\", \"rephrased\": \"The arrest and subsequent criminal charges against Aaron Swartz, a Harvard University fellow and open source programmer, stem from his unauthorized downloading of millions of copyrighted academic articles from the JSTOR repository, an act that has ignited a broader debate regarding the enforcement of digital copyright laws and public access to scholarly information.\", \"summary\": \"Aaron Swartz faces criminal charges for downloading millions of copyrighted academic articles from JSTOR, sparking debate over digital access.\"}, \"1\": {\"original\": \"intend not to pursue civil litigation against Swartz\", \"rephrased\": \"While the JSTOR repository has decided against pursuing civil litigation against Aaron Swartz regarding the unauthorized downloading of its academic articles, the institution maintains that the individual remains legally liable for the violation of its copyright protections and the unauthorized access to its digital database.\", \"summary\": \"JSTOR has chosen not to pursue civil litigation against Swartz but maintains his actions violated its copyright protections.\"}, \"2\": {\"original\": \"Swartz was released on a $100,000 unsecured bond after pleading not guilty to\", \"rephrased\": \"Following his arrest for computer fraud and unauthorized access to a protected computer, Aaron Swartz was released on a $100,000 unsecured bond after entering a not guilty plea to all charges, a legal outcome that reflects the ongoing judicial process concerning the severity of the alleged digital crimes.\", \"summary\": \"Aaron Swartz was released on a $100,000 bond after pleading not guilty to multiple computer fraud charges.\"}, \"3\": {\"original\": \"Published a torrent on The Pirate Bay containing 33Gb of papers from the Philo\", \"rephrased\": \"In response to the legal prosecution of Aaron Swartz for downloading academic papers, Greg Maxwell, a contributor to the Wikimedia Foundation, published a torrent on The Pirate Bay containing 33 gigabytes of public domain papers from the Philosophical Transactions of the Royal Society, highlighting a counter-movement to restrict access to historical scholarly works.\", \"summary\": \"Greg Maxwell published a torrent of public domain academic papers on The Pirate Bay in response to Swartz's prosecution.\"}}",
+     "content": "{\"Aaron Swartz\": [\"Aaron Swartz, an open source programmer and advocate for open culture, has been arrested and charged with multiple computer crimes after downloading millions of copyrighted academic articles from JSTOR.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -550,8 +632,8 @@
     }
    }
   ],
-  "created": 1796390811,
-  "id": "chatcmpl-0q1hccg5a09fch6jx1dh2kb",
+  "created": 1796504097,
+  "id": "chatcmpl-vxpqxj3pxws2plso2yh04g",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -560,7 +642,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 477,
+   "completion_tokens": 43,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -568,9 +650,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1872,
+   "prompt_tokens": 755,
    "prompt_tokens_details": null,
-   "total_tokens": 2349
+   "total_tokens": 798
+  }
+ },
+ "dfa2ddd09bb5b2974d5ae1576564662c63b25c51a8ee561e6030fca93271a0f7": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504128,
+  "id": "chatcmpl-mvymu4dd1iqy1a3j5hf2",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 268,
+   "prompt_tokens_details": null,
+   "total_tokens": 283
   }
  }
 }

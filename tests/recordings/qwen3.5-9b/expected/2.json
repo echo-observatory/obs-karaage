@@ -10,28 +10,12 @@
  "actors": [
   {
    "canonical_name": "Pew Internet & American Life Project",
-   "aliases": [
-    "Pew Internet & American Life Project"
-   ],
+   "aliases": [],
    "kind": "organisation",
    "spans": [
     [
-     2132,
+     1945,
      2340
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Sony Corp. v. Universal City Studios",
-   "aliases": [
-    "Betamax decision",
-    "Betamax case"
-   ],
-   "kind": null,
-   "spans": [
-    [
-     2340,
-     2413
     ]
    ]
   }
@@ -43,14 +27,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "On March 29, the U.S. Supreme Court listened to oral arguments in the MGM v. Grokster case. In this landmark lawsuit, 28 entertainment companies brought action against P2P software developers StreamCast and Grokster. The companies sought a decision that might reverse the 1984 Betamax precedent and establish whether peer-to-peer technology remains legal in the United States.",
+   "text": "The U.S. Supreme Court heard oral arguments on March 29 in the landmark MGM v. Grokster case, where 28 entertainment companies sued P2P software makers to overturn the 1984 Betamax precedent and determine the future legality of peer-to-peer technology in the United States. This ruling is expected within months and will decide whether software companies can legally produce tools that facilitate the unauthorized distribution of copyrighted music and movies, a decision that could fundamentally reshape the digital media landscape while billions of dollars in future revenues remain at stake.",
    "text_short": "The U.S. Supreme Court is currently reviewing a pivotal legal matter. In this dispute, entertainment firms are attempting to hold creators of P2P software accountable for copyright infringement. The outcome of this case has the potential to reverse the 1984 Betamax precedent. Furthermore, the ruling",
    "char_start": 0,
-   "char_end": 2132,
+   "char_end": 1945,
    "valid": false,
-   "rejection_reason": "too similar to source",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.3276,
+    "rouge2_precision": 0.2418,
     "paraphrased": true,
     "in_text": "no",
     "actor_correct": "yes"
@@ -58,18 +42,18 @@
   },
   {
    "id": "2-s2",
-   "actor": "base_author",
+   "actor": "Pew Internet & American Life Project",
    "actor_aliases": [
-    "base_author"
+    "Pew Internet & American Life Project"
    ],
-   "text": "Millions of people use peer-to-peer software to share digital files like music and movies directly. However, most of this material is distributed without copyright holder consent. This situation creates a major clash between technological progress and intellectual property rights.",
-   "text_short": "Peer-to-peer software enables widespread distribution of digital content, yet the majority of such sharing occurs without copyright holder permission, highlighting a conflict between technology and intellectual property rights.",
-   "char_start": 0,
-   "char_end": 2132,
+   "text": "According to the Pew Internet & American Life Project, a significant majority of the American public—49% of all adults and 53% of internet users—believe that companies owning and operating file-sharing networks should be held legally responsible for the music and movie piracy facilitated by their technology. This public sentiment suggests a strong demand for shifting liability from individual users to the software developers, contrasting with the legal protections previously granted to technology creators under the 1984 Betamax precedent.",
+   "text_short": "Data from the Pew Internet & American Life Project shows that most Americans feel file-sharing network owners are to blame for music and movie piracy.",
+   "char_start": 1945,
+   "char_end": 2340,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2414,
+    "rouge2_precision": 0.2917,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -81,71 +65,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The MGM v. Grokster decision may seal the destiny of peer-to-peer software across the United States. It could impose legal liability on technological innovators for profits gained through the illegal trade in copyrighted materials, regardless of whether the software itself is unlawful.",
-   "text_short": "The MGM v. Grokster decision may seal the destiny of peer-to-peer software within the United States. Furthermore, this ruling could impose legal liability on technological innovators for unlawful conduct committed by third parties.",
-   "char_start": 0,
-   "char_end": 2132,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2558,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "2-s4",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "A study from the Pew Internet & American Life Project shows that 49% of the total U.S. population and 53% of online users think companies running file-sharing services should be held accountable for stealing music and movie files. This data indicates widespread public backing for making tech firms legally responsible when their users commit copyright violations.",
-   "text_short": "A survey by the Pew Internet & American Life Project indicates that a majority of Americans believe file-sharing network operators should be held responsible for music and movie piracy.",
-   "char_start": 0,
-   "char_end": 2132,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2143,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "2-s5",
-   "actor": "Pew Internet & American Life Project",
-   "actor_aliases": [
-    "Pew Internet & American Life Project"
-   ],
-   "text": "The Pew Internet & American Life Project reports that nearly half of the U.S. population and a majority of internet users believe that companies owning peer-to-peer file-sharing networks should be held legally responsible for the copyright infringement committed by their users. This public sentiment suggests a strong demand for shifting liability away from individual downloaders and onto the technology providers, a stance that contrasts with the legal protections previously granted to such innovators.",
-   "text_short": "Public opinion data indicates broad support for holding file-sharing network owners liable for user piracy.",
-   "char_start": 2132,
-   "char_end": 2413,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0667,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "2-s6",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The upcoming Supreme Court decision in the MGM v. Grokster case holds the power to either uphold or overturn the 1984 Betamax precedent, a landmark ruling that previously established the legality of home video recording technology. Because this modern case involves billions of dollars in potential future revenues for the entertainment industry, the court's determination will fundamentally reshape the legal landscape for peer-to-peer software distribution in the United States.",
-   "text_short": "The MGM v. Grokster case presents a pivotal opportunity to overturn the 1984 Betamax precedent, potentially altering the legality of peer-to-peer technology.",
-   "char_start": 2413,
+   "text": "The 1984 Betamax precedent, which established that technology creators are not liable for infringing uses of their products, currently supports the legality of peer-to-peer networks in the United States. However, the upcoming ruling in the MGM v. Grokster case presents a critical juncture where the court could either affirm this historical protection or overturn it, a decision that would determine the future viability of the technology and place billions of dollars in potential future revenues at risk.",
+   "text_short": "While the 1984 Betamax precedent supports P2P legality, the current MGM v. Grokster ruling could overturn it, determining the future of the technology and billions in potential revenue.",
+   "char_start": 2340,
    "char_end": 2715,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1831,
+    "rouge2_precision": 0.2308,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

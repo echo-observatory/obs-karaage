@@ -1,5 +1,5 @@
 {
- "07d9aa9bc91607e128ee8b826e6428ef2990e86801811b6d2e50c30ad9569ff2": {
+ "00f261bd29f51014fbb2d4a686ccc0d998e2a811b6f174687e6433bc625ec913": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Wikipedia will go offline for 24 hours to protest anti-piracy laws like SOPA and\", \"rephrased\": \"The online encyclopedia Wikipedia plans to shut down its global servers for 24 hours to demonstrate against proposed American anti-piracy legislation, specifically the Stop Online Piracy Act and the PROTECT IP Act, arguing that these laws threaten the future of the internet.\", \"summary\": \"Wikipedia plans a global 24-hour shutdown to protest anti-piracy laws threatening the internet.\"}, \"1\": {\"original\": \"Supporters claim the laws pose an \\\"existential threat\\\" and a shutdown is a \\\"\", \"rephrased\": \"Proponents of the proposed anti-piracy laws argue that the legislation is dangerously overbroad and poorly written, while critics of the draft bills contend that a coordinated internet blackout is a necessary, albeit dramatic, tactic to highlight an existential threat to free information sharing and digital rights.\", \"summary\": \"Critics of anti-piracy laws argue a coordinated internet blackout is necessary to protest overbroad legislation.\"}, \"2\": {\"original\": \"Told students to 'do homework early' to avoid access issues, and urged supporte\", \"rephrased\": \"Jimmy Wales, the co-founder of Wikipedia, advised students to complete their assignments before the scheduled protest to ensure access, while simultaneously urging the public to support the demonstration by overwhelming the phone systems of Washington lawmakers with calls and emails.\", \"summary\": \"Wikipedia co-founder Wales advised students to finish homework early and urged public pressure on lawmakers.\"}, \"3\": {\"original\": \"accusing technology business interests of pulling stunts that punish users or t\", \"rephrased\": \"Chris Dodd, representing the Motion Picture Association of America, condemned the technology sector for orchestrating disruptive internet blackouts that punish ordinary users, arguing these actions are irresponsible stunts that ignore the real and damaging problem of online piracy.\", \"summary\": \"The Motion Picture Association condemns tech companies for disruptive blackouts that harm users.\"}}",
+     "content": "{\"Motion Picture Association of America\": [\"accusing some technology business interests of attempting to pull stunts that punish their users or turn them into their corporate pawns\", \"claiming the blackout actions are irresponsible, dangerous and a disservice to people who rely on them for information\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796390839,
-  "id": "chatcmpl-rzp1jle0ezpf9a3kowhs2i",
+  "created": 1796504148,
+  "id": "chatcmpl-rc4cn5czx90caab0g48li",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 428,
+   "completion_tokens": 57,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 2169,
+   "prompt_tokens": 844,
    "prompt_tokens_details": null,
-   "total_tokens": 2597
+   "total_tokens": 901
   }
  },
- "1bdfd557e89ab8da983be3c69e6439db9f7c9fd68afee8d3a320a5f3f88ae4f2": {
+ "0f20b1408c02a87b2b59effcb23d2209c759ed6d26b904cf49e3277935b355af": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"Wikipedia\": [\"Supporters claim proposed laws pose an \"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796390857,
-  "id": "chatcmpl-9n9wv9k0zu630d7prqkxgs",
+  "created": 1796504144,
+  "id": "chatcmpl-k5nyw7som9h1onx9i2q9on",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -68,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 16,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -76,50 +76,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 301,
+   "prompt_tokens": 877,
    "prompt_tokens_details": null,
-   "total_tokens": 316
-  }
- },
- "1c5057da0a4e94ffbbc5fa7cc5195983cd2a1b19f9f1d81e40a48e8e09bfda9f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Supporters claim the laws pose an \\\"existential threat\\\" and a shutdown is a \\\"graphic method\\\" to make a point, while opponents argue the action undermines Wikipedia's neutrality and risks political involvement.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390834,
-  "id": "chatcmpl-fxwezwxg0mlbvt158x3zzi",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 47,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1121,
-   "prompt_tokens_details": null,
-   "total_tokens": 1168
+   "total_tokens": 893
   }
  },
  "1d2f0275274a1c2835d6544d11d941a55bee75aaa2f18c483eced0cd1a1c8a21": {
@@ -140,8 +99,8 @@
     }
    }
   ],
-  "created": 1796390831,
-  "id": "chatcmpl-7m46d6yfqvmva60qa8k3jb",
+  "created": 1796504140,
+  "id": "chatcmpl-vk20f6z7szhzlupge8ihc",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -163,7 +122,7 @@
    "total_tokens": 1095
   }
  },
- "3db0af0ef336af43d8ed91858f4d2fcff0b0a323b278f6246630adb370aa95ca": {
+ "2ad075c573c74ea55c1ec6e0ca6265992be8d56352463e96af57732f9aa5fcf6": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -181,8 +140,8 @@
     }
    }
   ],
-  "created": 1796390858,
-  "id": "chatcmpl-0js9y9b4zk36vkun5ezweq",
+  "created": 1796504174,
+  "id": "chatcmpl-3jbd4i0abc58z1hz9hcth2",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -199,12 +158,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 273,
+   "prompt_tokens": 271,
    "prompt_tokens_details": null,
-   "total_tokens": 288
+   "total_tokens": 286
   }
  },
- "4486b48ea7243b7f23895cfa6294fa43caf841009e5542c3e274d77a53d7796c": {
+ "4f8410df91e0dcfac53d625d878a26ca13ae2140302c0161565e7649d3655fec": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -213,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Chris Dodd\": [\"accusing technology business interests of pulling stunts that punish users or turn them into corporate pawns\", \"claiming the blackout actions are irresponsible, dangerous, and a disservice to people who rely on them for information\"]}",
+     "content": "{\"Sue Gardner\": [\"Acknowledges critics' valid point that the blackout appears to abandon neutrality, while arguing the site's existence itself is not neutral.\"], \"base_author\": [\"Reports that Sue Gardner admitted the protest risks damaging Wikipedia's reputation for political neutrality, despite her defense of the action.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -222,8 +181,8 @@
     }
    }
   ],
-  "created": 1796390837,
-  "id": "chatcmpl-uhbla42928qsh03ivxnub9",
+  "created": 1796504145,
+  "id": "chatcmpl-0huolmoit162or58zebgny",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -232,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 50,
+   "completion_tokens": 62,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -240,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 841,
+   "prompt_tokens": 917,
    "prompt_tokens_details": null,
-   "total_tokens": 891
+   "total_tokens": 979
   }
  },
- "5b68c88a6ee6ea2e5c25c6d980e166f6dcc4a7ae9778e2d5ca8cb17aca922a01": {
+ "72c874c59fd5b1462f3e6847b7bc6218798658ca3d888dc47593ffd684eaeaf2": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -254,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Wikipedia\": [\"Wikipedia will go offline for 24 hours to protest anti-piracy laws like SOPA and PIPA.\"]}",
+     "content": "{\"base_author\": [\"479 users supported a US-only blackout, while 591 backed a global one. Participants will urge lawmakers to act, and major sites like Reddit, Cheezburger, and Google are joining the protest.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -263,8 +222,8 @@
     }
    }
   ],
-  "created": 1796390833,
-  "id": "chatcmpl-tip5me8ckke6k7hapn9vgy",
+  "created": 1796504143,
+  "id": "chatcmpl-6ekkmzv1njtggq3mm9x7n",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -273,7 +232,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 31,
+   "completion_tokens": 51,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -281,176 +240,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 966,
+   "prompt_tokens": 902,
    "prompt_tokens_details": null,
-   "total_tokens": 997
+   "total_tokens": 953
   }
  },
- "7e81656691f8f2d1a723f211c2e4baeada44063827431bfdad084687eb9dc022": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Wikipedia intends to take its worldwide servers offline for a full day. This action is a protest against two specific U.S. bills: the Stop Online Piracy Act and the PROTECT IP Act. The organization claims these laws endanger the internet's future.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390852,
-  "id": "chatcmpl-ujsqn3dpkktuxc660enqg",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 61,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 211,
-   "prompt_tokens_details": null,
-   "total_tokens": 272
-  }
- },
- "7fe2c554c72d62a28e2556998f9cd1ad99c806f7460fa28b93f5ee1ab7ee5f54": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Wikipedia\", \"other\": [\"online encyclopedia\", \"page\"], \"kind\": \"organisation\", \"segments\": [[0, 1], [3, 5]]}, {\"main\": \"Sue Gardner\", \"other\": [\"Executive Director of the Wikimedia Foundation\"], \"kind\": \"person\", \"segments\": [[27, 34]]}, {\"main\": \"Jimmy Wales\", \"other\": [\"co-founder of Wikipedia\"], \"kind\": \"person\", \"segments\": [[35, 47]]}, {\"main\": \"Chris Dodd\", \"other\": [\"from the Motion Picture Association of America\"], \"kind\": \"person\", \"segments\": [[48, 53]]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390828,
-  "id": "chatcmpl-beeb5g025nf1wrjwlpx7wj",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 152,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1340,
-   "prompt_tokens_details": null,
-   "total_tokens": 1492
-  }
- },
- "814e64f25f9062971b05182d90e2229ea9a09c3c5e32ba6fb99302595742acb5": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Jimmy Wales\": [\"Told students to 'do homework early' to avoid access issues, and urged supporters to 'melt phone systems in Washington'.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390836,
-  "id": "chatcmpl-jpocabd99c692hzc8ryf8",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 34,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1139,
-   "prompt_tokens_details": null,
-   "total_tokens": 1173
-  }
- },
- "81854f2fffb8c6c8af2d250ec8cac2ada066299afee079898366b0a989108acc": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"original\": \"claiming the blackout actions are irresponsible, dangerous, and a disservice to\\n\", \"rephrased\": \"Representatives of the Motion Picture Association of America characterize the coordinated online shutdowns opposing anti-piracy legislation as irresponsible and dangerous actions that harm the public. These industry leaders argue that such protests punish ordinary users and serve as a disservice to people who rely on the internet for information, rather than offering constructive solutions to the real problem of copyright infringement.\", \"summary\": \"Industry representatives condemn the anti-piracy protest as a dangerous stunt that harms users and ignores the real problem of copyright infringement.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390849,
-  "id": "chatcmpl-6npwphz6f9urefft7dwol",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 132,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1982,
-   "prompt_tokens_details": null,
-   "total_tokens": 2114
-  }
- },
- "82a2749bff3a15c55c59116d4891b219e1a8c118ea913c3169111ec09a8626a1": {
+ "7b4c5eefeee8e48f1a27ee60e36af9d761551c41dbc9e7c3c4f30d4860e696d3": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -468,8 +263,500 @@
     }
    }
   ],
-  "created": 1796390856,
-  "id": "chatcmpl-3dr7fg832csz9l71h0qygi",
+  "created": 1796504171,
+  "id": "chatcmpl-f9hjofajnf5eohluuol55c",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 265,
+   "prompt_tokens_details": null,
+   "total_tokens": 280
+  }
+ },
+ "7ecb370f6a859fe1bf4835055e8056c84435b3d708f0e13a9ed258e9d57f505e": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"sources\": [{\"main\": \"Wikipedia\", \"other\": [\"Wikipedia page\", \"Wikipedians\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": null, \"segments\": [0, 3]}, {\"cue\": 4, \"segments\": [5, 6]}, {\"cue\": 20, \"segments\": [20, 21]}, {\"cue\": 22, \"segments\": [22, 23]}, {\"cue\": 24, \"segments\": [24, 25]}, {\"cue\": 28, \"segments\": [28, 34]}, {\"cue\": 35, \"segments\": [35, 37]}, {\"cue\": 38, \"segments\": [38, 45]}, {\"cue\": 46, \"segments\": [46, 47]}]}, {\"main\": \"Google\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 17, \"segments\": [17, 18]}]}, {\"main\": \"Sue Gardner\", \"other\": [\"Executive Director of the Wikimedia Foundation\"], \"kind\": \"person\", \"passages\": [{\"cue\": 27, \"segments\": [27, 34]}]}, {\"main\": \"Jimmy Wales\", \"other\": [\"Wales\", \"co-founder of Wikipedia\"], \"kind\": \"person\", \"passages\": [{\"cue\": 35, \"segments\": [35, 37]}, {\"cue\": 38, \"segments\": [38, 45]}, {\"cue\": 46, \"segments\": [46, 47]}]}, {\"main\": \"Motion Picture Association of America\", \"other\": [\"MPAA\", \"Chris Dodd\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 48, \"segments\": [48, 53]}]}]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504131,
+  "id": "chatcmpl-9nif0ssmo4uoy2wx1uf96",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 414,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1410,
+   "prompt_tokens_details": null,
+   "total_tokens": 1824
+  }
+ },
+ "819f5dd982521ef401dbfcc667d49fab562420e26a43d566b2d80062d679d8e1": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504171,
+  "id": "chatcmpl-pj4ue958byqe8nmq01e6",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 256,
+   "prompt_tokens_details": null,
+   "total_tokens": 271
+  }
+ },
+ "8917f710112203abc8e2617a313d193a7e605cea9b2bb98b655a0aaf5dff2e40": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504173,
+  "id": "chatcmpl-i5nutccs40rsaabpguj03",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 230,
+   "prompt_tokens_details": null,
+   "total_tokens": 245
+  }
+ },
+ "89cf8a9a57ead25a2e4c5953e895e3786d3c6e5f91a7624bd8c6756ba6af85ce": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504173,
+  "id": "chatcmpl-s3vlao9njxr09njxegfaf",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 308,
+   "prompt_tokens_details": null,
+   "total_tokens": 323
+  }
+ },
+ "8b6d4902ecb4a0d4fc540354f10a1745cd99c57e33943869bb4385d78d63404e": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"Wikipedia will go offline for 24 hours to protest anti-piracy laws.\", \"rephrased\": \"The English version of the online encyclopedia Wikipedia will temporarily cease operations for 24 hours to demonstrate against specific American anti-piracy legislation, framing the shutdown as a necessary response to laws that threaten the future of the internet.\", \"summary\": \"Wikipedia plans a 24-hour global shutdown to protest anti-piracy laws threatening the internet.\"}, \"1\": {\"original\": \"479 users supported a US-only blackout, while 591 backed a global one. Users who\", \"rephrased\": \"While a significant portion of the online community supports a limited protest affecting only the United States, a larger group advocates for a worldwide shutdown, with major platforms like Reddit and Google joining the coordinated effort to pressure lawmakers.\", \"summary\": \"A majority of participants support a global blackout, with major tech sites joining the protest.\"}, \"2\": {\"original\": \"Supporters claim proposed laws pose an\", \"rephrased\": \"Proponents of the online encyclopedia argue that the proposed anti-piracy legislation represents an existential threat to the platform's viability, asserting that a temporary shutdown is a graphic but necessary method to highlight this danger to the public.\", \"summary\": \"Proponents argue the laws pose an existential threat to the encyclopedia's viability.\"}, \"3\": {\"original\": \"Acknowledges critics' valid point that the blackout appears to abandon\", \"rephrased\": \"The Executive Director of the Wikimedia Foundation acknowledges that the planned shutdown risks damaging the public's perception of the site's political neutrality, yet argues that the organization's very existence is inherently non-neutral given its role in the current political climate.\", \"summary\": \"The foundation leader admits the protest risks undermining perceived neutrality.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504150,
+  "id": "chatcmpl-r89v3fy0g8ld96b2idpfh",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 381,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 2194,
+   "prompt_tokens_details": null,
+   "total_tokens": 2575
+  }
+ },
+ "935b4104039d93b40a898e30e26317f12567a754138d67bbd9506bc778f7852e": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Wikipedia, the English-language online encyclopedia, will stop working for 24 hours. This pause is a protest against particular American anti-piracy laws. The group argues these laws endanger the internet's future, making the shutdown a required reaction.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504167,
+  "id": "chatcmpl-lyajmuw5ammdvzjknlkbhw",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 60,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 204,
+   "prompt_tokens_details": null,
+   "total_tokens": 264
+  }
+ },
+ "9447bcd4acd3d513c9c1cca5e471b30987fdbcf856d491a96d274f23082f4c19": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Tech companies are being criticized by the Motion Picture Association of America for staging disruptive protests against copyright laws.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504170,
+  "id": "chatcmpl-tfftj0riad8sal2or3z0a",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 30,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 178,
+   "prompt_tokens_details": null,
+   "total_tokens": 208
+  }
+ },
+ "9ee869349a016fcde6c5f14e8132825e4963ce6edfb0a37283e17096053de1fa": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504174,
+  "id": "chatcmpl-u704w44ju8e4221vyaxy7p",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 272,
+   "prompt_tokens_details": null,
+   "total_tokens": 287
+  }
+ },
+ "b13885375684e8ab1be408e42159ddad16f3c2c65d88816b64b6ed48fd9e50b4": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504172,
+  "id": "chatcmpl-lbkob8zhy3ngwy03209if",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 223,
+   "prompt_tokens_details": null,
+   "total_tokens": 238
+  }
+ },
+ "b5c92c651e2c712e62f673f181e8298599ca108a6487b5217b390a45e352a336": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Wikipedia\": [\"Wikipedia will go offline for 24 hours to protest anti-piracy laws.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504142,
+  "id": "chatcmpl-bo22o7esdmfh0i0oe2nawo",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 25,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 793,
+   "prompt_tokens_details": null,
+   "total_tokens": 818
+  }
+ },
+ "c362574f59872b11cefb5142aec9f61a65965114bf7c99b3740f8fc907a21781": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"4\": {\"original\": \"Reports that Sue Gardner admitted the protest risks damaging Wikipedia's reputa\", \"rephrased\": \"The Wikimedia Foundation's Executive Director acknowledges that while Wikipedia's articles maintain political neutrality, the decision to stage a global blackout in protest of anti-piracy legislation risks damaging the public's perception of the organization as a politically neutral entity, validating concerns that the action itself may undermine its core editorial standards.\", \"summary\": \"The Wikimedia Foundation admits the anti-piracy protest risks damaging its reputation for political neutrality.\"}, \"5\": {\"original\": \"Told students to 'do homework early' to avoid access issues, and urged supporte\", \"rephrased\": \"The co-founder of Wikipedia advises students to complete their research assignments before the scheduled global blackout begins, anticipating that the massive traffic generated by the protest could overwhelm Washington's phone systems and cause widespread access failures for users during the demonstration against anti-piracy laws.\", \"summary\": \"The co-founder of Wikipedia advises students to finish homework early due to anticipated internet outages during the anti-piracy protest.\"}, \"6\": {\"original\": \"accusing some technology business interests of attempting to pull stunts that p\", \"rephrased\": \"The Motion Picture Association of America condemns certain technology companies for orchestrating disruptive online protests against copyright legislation, arguing that these actions punish ordinary users and serve as corporate stunts rather than constructive efforts to solve the genuine problem of digital piracy.\", \"summary\": \"The Motion Picture Association of America condemns tech companies for using disruptive protests to oppose copyright laws.\"}, \"7\": {\"original\": \"claiming the blackout actions are irresponsible, dangerous and a disservice to p\", \"rephrased\": \"The Motion Picture Association of America characterizes the coordinated global internet blackout as an irresponsible and dangerous act that constitutes a disservice to the public, asserting that such disruptive measures harm the very people who rely on these digital services for information and daily use.\", \"summary\": \"The Motion Picture Association of America labels the internet blackout as an irresponsible and dangerous act that harms the public.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504158,
+  "id": "chatcmpl-ykpgjuyfegrd3pp604om9",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 432,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 2208,
+   "prompt_tokens_details": null,
+   "total_tokens": 2640
+  }
+ },
+ "d0c801eec92113b2fafda3e580bb7353cc395f440e373f087841e2d4b870dadf": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504172,
+  "id": "chatcmpl-tb9120tn3jw7sd61a80fb",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -491,7 +778,7 @@
    "total_tokens": 265
   }
  },
- "c6ad5e57ca341ece986dd3e56ea89270a7a4d0351ebf361cbc60ed50e7483127": {
+ "f4b870967e23ec7229d9f3c3303a7290318628ceb69afce59948d2f1f7a7a7ec": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -500,7 +787,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "content": "{\"Jimmy Wales\": [\"Told students to 'do homework early' to avoid access issues, and urged supporters to spread the word that the blackout could 'melt phone systems' in Washington.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -509,8 +796,8 @@
     }
    }
   ],
-  "created": 1796390856,
-  "id": "chatcmpl-qrsav6azfpbr99gn6omsna",
+  "created": 1796504147,
+  "id": "chatcmpl-49xmtl0xkghjn5s2o417k",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -519,7 +806,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 41,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -527,12 +814,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 449,
+   "prompt_tokens": 924,
    "prompt_tokens_details": null,
-   "total_tokens": 464
+   "total_tokens": 965
   }
  },
- "e9c1edf57e7d3496cf6512c4d66522fe1d901f8fdc85b4b3feb1ff6b6642c13f": {
+ "f6849fcb0bafe1caf905b0e9b71bafe94aef222e1b4411aec996d03f3643dcbc": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -541,7 +828,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"rephrased_statement\": \"Supporters claim the regulations could destroy the encyclopedia's ability to survive.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -550,8 +837,8 @@
     }
    }
   ],
-  "created": 1796390858,
-  "id": "chatcmpl-6imkuztz2vg1hgzeeetirb",
+  "created": 1796504169,
+  "id": "chatcmpl-3xqgcui7imndbmu4jbsxw",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -560,7 +847,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 24,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -568,50 +855,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 264,
+   "prompt_tokens": 174,
    "prompt_tokens_details": null,
-   "total_tokens": 279
-  }
- },
- "f2c90557a26fc240a22dddda0a3f015217b7ec6a8e442d3241ee804ac6d5ba0d": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Chris Dodd, who speaks for the Motion Picture Association of America, criticized the technology industry. He stated that these companies planned internet shutdowns that hurt regular people. He called these moves foolish tricks. He also said they fail to address the actual issue of online piracy, which causes serious harm.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390854,
-  "id": "chatcmpl-i11yn6682avc5pkcrq2ue",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 68,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 204,
-   "prompt_tokens_details": null,
-   "total_tokens": 272
+   "total_tokens": 198
   }
  }
 }

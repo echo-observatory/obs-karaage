@@ -1,5 +1,5 @@
 {
- "06049b51abc2ef9cd717a989b3a63cd3da7f9a7a12f4940e914279a111b96a15": {
+ "0554cd2a7de811327dfcebe90a6612e643b98a6730cc2d33c438d83f4174f577": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Pew Internet & American Life Project\", \"other\": [\"Pew Internet & American Life Project\"], \"kind\": \"organisation\", \"segments\": [[30, 30]]}, {\"main\": \"Sony Corp. v. Universal City Studios\", \"other\": [\"Betamax decision\", \"Betamax case\"], \"kind\": \"document\", \"segments\": [[31, 31]]}]}",
+     "content": "{\"sources\": [{\"main\": \"Pew Internet & American Life Project\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 30, \"segments\": [29, 30]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796389333,
-  "id": "chatcmpl-h9589x1aahllg3xf6g4wc",
+  "created": 1796502800,
+  "id": "chatcmpl-9ieoui7riuinxjdzitx0t",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 91,
+   "completion_tokens": 50,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1192,
+   "prompt_tokens": 1262,
    "prompt_tokens_details": null,
-   "total_tokens": 1283
+   "total_tokens": 1312
   }
  },
- "0a1917b430952225bc2172a62db4b7bf54892aa33a1a7a7cbe45c27892b1dec9": {
+ "2acd683c0c90abec60fbdeab1a344031f0aadb08c73162f0ff668023ecdc9f8d": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The MGM v. Grokster ruling might decide the future of peer-to-peer software in the United States. This decision could make technological innovators legally liable for profits earned from the illegal trade in copyrighted materials, even when the software itself is not illegal.\"}",
+     "content": "{\"rephrased_statement\": \"According to a study from the Pew Internet & American Life Project, most Americans think owners of file-sharing networks must take responsibility for music and movie piracy.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796389372,
-  "id": "chatcmpl-yhoq540sx8m3vfpjkp2dm5",
+  "created": 1796502823,
+  "id": "chatcmpl-uy4h9xdc0vcqq4zjxp9de",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -68,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 61,
+   "completion_tokens": 40,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -76,12 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 213,
+   "prompt_tokens": 190,
    "prompt_tokens_details": null,
-   "total_tokens": 274
+   "total_tokens": 230
   }
  },
- "13cca541865b7b0172e9b75c68edfba54cc8ecbafcf7d27f986d3c243be96185": {
+ "39554aa0e873c9f9d57057f7f29e135fb104a1551ffcc6d014f06fb06ddf15d6": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -99,8 +99,8 @@
     }
    }
   ],
-  "created": 1796389381,
-  "id": "chatcmpl-p5iiuwncmud2u9cbkapmjp",
+  "created": 1796502826,
+  "id": "chatcmpl-mmpvbgqcdhkvm0gnkkvuk",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -117,214 +117,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 614,
+   "prompt_tokens": 261,
    "prompt_tokens_details": null,
-   "total_tokens": 629
-  }
- },
- "1c1459354ff4cef1720e52d7da33a304f32e2c1e2929f20e4b43b6ea0f61ad7d": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389381,
-  "id": "chatcmpl-spm9ybjk31yyyyarm5mgn",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 623,
-   "prompt_tokens_details": null,
-   "total_tokens": 638
-  }
- },
- "1e029184b0379a32412728b44cdb5e51e27f9b120118be47669f691afe83aaac": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"A study from the Pew Internet & American Life Project shows that 49% of the total U.S. population and 53% of online users think companies running file-sharing services should be held accountable for stealing music and movie files. This data indicates widespread public backing for making tech firms legally responsible when their users commit copyright violations.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389378,
-  "id": "chatcmpl-chigy1cyz1dlbjka6eehxo",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 77,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 222,
-   "prompt_tokens_details": null,
-   "total_tokens": 299
-  }
- },
- "31bb2a81ec455b07c6df03fc74cb1b6fa13bc4036bf385b37b60528f5b5add67": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"The Supreme Court heard oral arguments on March 29 in MGM v. Grokster, where 28 \", \"rephrased\": \"The U.S. Supreme Court heard oral arguments on March 29 in the landmark MGM v. Grokster case, where 28 entertainment companies sued P2P software makers StreamCast and Grokster, seeking a ruling that could overturn the 1984 Betamax precedent and determine the future legality of peer-to-peer technology in the United States.\", \"summary\": \"The U.S. Supreme Court is hearing a landmark case where entertainment companies seek to hold P2P software makers liable for copyright infringement, a ruling that could overturn the 1984 Betamax precedent and determine the future legality of peer-to-peer technology in the U.S.\"}, \"1\": {\"original\": \"P2P software allows users to distribute digital content directly, yet the  \", \"rephrased\": \"Peer-to-peer software enables millions of users to distribute digital content such as music and movies directly, yet by far the majority of this content is shared without the permission of copyright holders, creating a significant conflict between technological innovation and intellectual property rights.\", \"summary\": \"Peer-to-peer software enables widespread distribution of digital content, yet the majority of such sharing occurs without copyright holder permission, highlighting a conflict between technology and intellectual property rights.\"}, \"2\": {\"original\": \"The case outcome could determine the legality of P2P software in the U.S.,  \", \"rephrased\": \"The outcome of the MGM v. Grokster case could determine the ultimate fate of peer-to-peer software in the United States, potentially holding technological innovators legally responsible for profit derived from the illegal trade in copyrighted materials, even if the software itself is not inherently illegal.\", \"summary\": \"The outcome of the MGM v. Grokster case could determine the ultimate fate of peer-to-peer software in the U.S., potentially holding technological innovators legally responsible for illegal uses by others.\"}, \"3\": {\"original\": \"Citing a survey, the author notes that 49% of Americans believe file-sharing  \", \"rephrased\": \"According to a survey by the Pew Internet & American Life Project, 49% of all Americans and 53% of internet users believe that firms owning and operating file-sharing networks should be deemed responsible for the piracy of music and movie files, reflecting strong public support for holding technology companies liable for user infringement.\", \"summary\": \"A survey by the Pew Internet & American Life Project indicates that a majority of Americans believe file-sharing network operators should be held responsible for music and movie piracy.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389343,
-  "id": "chatcmpl-5rw3tsqd6ytp7jn4gj792",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 555,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2110,
-   "prompt_tokens_details": null,
-   "total_tokens": 2665
-  }
- },
- "34b36eaa6169b0bddbaf52c3d224d711b807b12310d2931643b0c19dae303ce1": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"MGM v. Grokster could affirm or overturn the 1984 Betamax precedent, a ruling that essentially created the VCR market and now puts billions in future revenues at stake.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389342,
-  "id": "chatcmpl-q2t8q3wfb7a62ij1r75gi5",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 47,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 727,
-   "prompt_tokens_details": null,
-   "total_tokens": 774
-  }
- },
- "3f4a0fe1f623f293b8e46ae98959837117967c6641ac4794382061a2e69005c2": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"On March 29, the U.S. Supreme Court listened to oral arguments in the MGM v. Grokster case. In this landmark lawsuit, 28 entertainment companies brought action against P2P software developers StreamCast and Grokster. The companies sought a decision that might reverse the 1984 Betamax precedent and establish whether peer-to-peer technology remains legal in the United States.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389362,
-  "id": "chatcmpl-hcb0k44qv9rgj18ajqs8hk",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 92,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 233,
-   "prompt_tokens_details": null,
-   "total_tokens": 325
+   "total_tokens": 276
   }
  },
  "47e31568a7797bddbbc07226c1e6d7b2adf4ffae79c4563f63a2de89011f076a": {
@@ -345,8 +140,8 @@
     }
    }
   ],
-  "created": 1796389367,
-  "id": "chatcmpl-n1zp5we39vnd724qu0hbq7",
+  "created": 1796502819,
+  "id": "chatcmpl-dc7dus08qepwtll9wrwv6l",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -386,8 +181,8 @@
     }
    }
   ],
-  "created": 1796389369,
-  "id": "chatcmpl-ben16i90l4rxp0sopor22",
+  "created": 1796502821,
+  "id": "chatcmpl-syhl4pbap3hpji6kvsp6z",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -409,7 +204,7 @@
    "total_tokens": 371
   }
  },
- "64f3153bac6ef9893f59dc794b4a1577591662f014657ecc55e944a14021c8fd": {
+ "8a7e0bba8e58d1c51a96d34cee12b9c3fe8e5ad814fc92b51392c62cd10cd94b": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -418,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"The Supreme Court heard oral arguments on March 29 in MGM v. Grokster, where 28 entertainment companies sued P2P makers StreamCast and Grokster, seeking to overturn the 1984 Betamax precedent.\", \"P2P software allows users to distribute digital content directly, yet the majority of such content is shared without copyright holder permission.\", \"The case outcome could determine the legality of P2P software in the U.S., potentially holding innovators responsible for illegal uses by others.\", \"Citing a survey, the author notes that 49% of Americans believe file-sharing network operators should be held responsible for music and movie piracy.\"]}",
+     "content": "{\"base_author\": [\"The 1984 Betamax precedent supports P2P legality, but the current MGM v. Grokster ruling could overturn it, determining the future of the technology and billions in potential revenue.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -427,8 +222,8 @@
     }
    }
   ],
-  "created": 1796389337,
-  "id": "chatcmpl-l31hj7vdz6o6nlzizr7g",
+  "created": 1796502807,
+  "id": "chatcmpl-jgoeb3tjdfkyvvgfpvcmkj",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -437,7 +232,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 143,
+   "completion_tokens": 48,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -445,173 +240,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1107,
+   "prompt_tokens": 767,
    "prompt_tokens_details": null,
-   "total_tokens": 1250
-  }
- },
- "775155f4f73e64b90d8dbf9530184b6ef619dc2a09d28c686a9c4bc9dd2a8f95": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"The MGM v. Grokster decision may seal the destiny of peer-to-peer software across the United States. It could impose legal liability on technological innovators for profits gained through the illegal trade in copyrighted materials, regardless of whether the software itself is unlawful.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389374,
-  "id": "chatcmpl-uc9u91ztmnaolihea1hj6",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 61,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 293,
-   "prompt_tokens_details": null,
-   "total_tokens": 354
-  }
- },
- "8037a99908093b7b3bd3966de3b8814024911b6e752e260eb43c9511eacd9780": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389380,
-  "id": "chatcmpl-3fkvep38uxm1c726vrzeh",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 641,
-   "prompt_tokens_details": null,
-   "total_tokens": 656
-  }
- },
- "80c00b526a20a3afe7a620d2189ab8baf98cbf718cdf06d34dd4007ae8f1dabc": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"On March 29, the U.S. Supreme Court heard oral arguments in the MGM v. Grokster case. This landmark lawsuit involved 28 entertainment companies suing P2P software makers StreamCast and Grokster. The companies wanted a ruling that could change the 1984 Betamax precedent and decide the future legality of peer-to-peer technology in the United States.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389364,
-  "id": "chatcmpl-cgd925hwopqb0btlo9x0q",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 89,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 344,
-   "prompt_tokens_details": null,
-   "total_tokens": 433
-  }
- },
- "89ea45494678314815cc228ec6fb51276dc383929d7c691f0c22112fe0242db6": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"The MGM v. Grokster decision may seal the destiny of peer-to-peer software within the United States. Furthermore, this ruling could impose legal liability on technological innovators for unlawful conduct committed by third parties.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389377,
-  "id": "chatcmpl-9msi1653tfvh5cub3jd2x",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 52,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 266,
-   "prompt_tokens_details": null,
-   "total_tokens": 318
+   "total_tokens": 815
   }
  },
  "9c01847516068c71fe11aca3d5a03fed5009707ca25ab832c4adb6b45d56deeb": {
@@ -632,8 +263,8 @@
     }
    }
   ],
-  "created": 1796389335,
-  "id": "chatcmpl-6m7syvbatcvmolqvczai3",
+  "created": 1796502801,
+  "id": "chatcmpl-7xih3uc9jdwyng5ic75rri",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -655,7 +286,7 @@
    "total_tokens": 952
   }
  },
- "9cfd434be2ad63cbeb11b8aa619b106efaef3c500e7a4d44e392da010c9c3c60": {
+ "a0efd4ac36b58ed1083b9c7eb697d514ee605617cd63a952e5788f74084ab362": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -664,7 +295,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Pew Internet & American Life Project\": [\"According to their most recent survey, 49% of all Americans and 53% of internet users believe file-sharing network owners should be responsible for music and movie piracy.\"]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -673,8 +304,8 @@
     }
    }
   ],
-  "created": 1796389341,
-  "id": "chatcmpl-7svps1q38dkmmfrc0tiq4",
+  "created": 1796502826,
+  "id": "chatcmpl-idjnu2qbzvl822xwjw2rg6",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -683,7 +314,48 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 48,
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 259,
+   "prompt_tokens_details": null,
+   "total_tokens": 274
+  }
+ },
+ "a18362ee56f6419ce592a67d0ffa34ad7410a64cbba1005c0a2cca34c428bbe9": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Pew Internet & American Life Project\": [\"49% of all Americans and 53% of internet users believe file-sharing network owners should be held responsible for music and movie piracy.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796502805,
+  "id": "chatcmpl-08jeh5a8qord09xpb9prwk3v",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 41,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -693,10 +365,10 @@
    },
    "prompt_tokens": 1183,
    "prompt_tokens_details": null,
-   "total_tokens": 1231
+   "total_tokens": 1224
   }
  },
- "a26be86837cb16ae54093579f845f48208ac269af1f51b3e78277dcf1300330c": {
+ "abadecc20a6e1a90ddd8245bfe70c94f990996dba8df33556e33f486a2bd939d": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -714,8 +386,8 @@
     }
    }
   ],
-  "created": 1796389382,
-  "id": "chatcmpl-06x5f7pfo6j5lvfkcrnylmh",
+  "created": 1796502825,
+  "id": "chatcmpl-hzoevtt98fjtefh8jplb59",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -732,12 +404,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 228,
+   "prompt_tokens": 601,
    "prompt_tokens_details": null,
-   "total_tokens": 243
+   "total_tokens": 616
   }
  },
- "c5fd4f2c06f98ee5b5301cdb650898c8b4188f6581ef695ee61d662f83013b43": {
+ "af4ea86c14b2233710ef603ec1b56931a8c7c34c59a26b3acbbef7f4ffa148ce": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -746,7 +418,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"0\": {\"original\": \"The Supreme Court heard oral arguments on March 29 in MGM v. Grokster, a case wh\", \"rephrased\": \"The U.S. Supreme Court heard oral arguments on March 29 in the landmark MGM v. Grokster case, where 28 entertainment companies sued P2P software makers to overturn the 1984 Betamax precedent and determine the future legality of peer-to-peer technology in the United States. This ruling is expected within months and will decide whether software companies can legally produce tools that facilitate the unauthorized distribution of copyrighted music and movies, a decision that could fundamentally reshape the digital media landscape while billions of dollars in future revenues remain at stake.\", \"summary\": \"The U.S. Supreme Court is hearing a landmark case where entertainment companies seek to hold P2P software makers liable for copyright infringement, a ruling that could overturn the 1984 Betamax precedent and determine the future legality of peer-to-peer technology in the U.S.\"}, \"1\": {\"original\": \"49% of all Americans and 53% of internet users believe that the firms that own\", \"rephrased\": \"According to the Pew Internet & American Life Project, a significant majority of the American public—49% of all adults and 53% of internet users—believe that companies owning and operating file-sharing networks should be held legally responsible for the music and movie piracy facilitated by their technology. This public sentiment suggests a strong demand for shifting liability from individual users to the software developers, contrasting with the legal protections previously granted to technology creators under the 1984 Betamax precedent.\", \"summary\": \"A survey by the Pew Internet & American Life Project indicates that a majority of Americans believe file-sharing network owners should be held responsible for music and movie piracy.\"}, \"2\": {\"original\": \"note: the precedent Betamax case supports the legality of P2P netowrks). A dec\", \"rephrased\": \"The 1984 Betamax precedent, which established that technology creators are not liable for infringing uses of their products, currently supports the legality of peer-to-peer networks in the United States. However, the upcoming ruling in the MGM v. Grokster case presents a critical juncture where the court could either affirm this historical protection or overturn it, a decision that would determine the future viability of the technology and place billions of dollars in potential future revenues at risk.\", \"summary\": \"While the 1984 Betamax precedent supports P2P legality, the current MGM v. Grokster ruling could overturn it, determining the future of the technology and billions in potential revenue.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -755,8 +427,8 @@
     }
    }
   ],
-  "created": 1796389383,
-  "id": "chatcmpl-wntdev9o8n2s5l9pkkt5m",
+  "created": 1796502808,
+  "id": "chatcmpl-xv5xl8hxgfsk89a77es1m",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -765,7 +437,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 559,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -773,12 +445,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 235,
+   "prompt_tokens": 2076,
    "prompt_tokens_details": null,
-   "total_tokens": 250
+   "total_tokens": 2635
   }
  },
- "d6ceb16170701d27a8eee784c7ada945840d833e32e9f43f4d1f196ed5b3b92e": {
+ "d31db6b211701cfe1a179c91425098d0c7e1b8a92d1946ea19227acbe3076217": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -787,7 +459,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Millions of people use peer-to-peer software to share digital files like music and movies directly. However, most of this material is distributed without copyright holder consent. This situation creates a major clash between technological progress and intellectual property rights.\"}",
+     "content": "{\"rephrased_statement\": \"Data from the Pew Internet & American Life Project shows that most Americans feel file-sharing network owners are to blame for music and movie piracy.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -796,8 +468,8 @@
     }
    }
   ],
-  "created": 1796389370,
-  "id": "chatcmpl-2e4k8bdkyemazhcmi5ui8",
+  "created": 1796502824,
+  "id": "chatcmpl-kwmwcbjy7bp6jzijus1maw",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -806,7 +478,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 56,
+   "completion_tokens": 37,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -814,12 +486,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 207,
+   "prompt_tokens": 249,
    "prompt_tokens_details": null,
-   "total_tokens": 263
+   "total_tokens": 286
   }
  },
- "efc25a75d5bdbc035b82aeecec14fd95de8867f115beba1bd8e8f730e80ffec8": {
+ "f8d8d974c4eaf26231d2d510f66015405005b4d3f8387bcae2cf9db8068726c2": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -828,7 +500,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"base_author\": [\"The Supreme Court heard oral arguments on March 29 in MGM v. Grokster, a case where 28 entertainment companies sued P2P software makers to overturn the 1984 Betamax precedent and determine the future legality of peer-to-peer technology in the U.S.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -837,8 +509,8 @@
     }
    }
   ],
-  "created": 1796389382,
-  "id": "chatcmpl-nxo7nl72lb69tx7a5kasu",
+  "created": 1796502803,
+  "id": "chatcmpl-1afxubmfxhvxzhalvkvcqq",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -847,7 +519,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 66,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -855,91 +527,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 612,
+   "prompt_tokens": 1088,
    "prompt_tokens_details": null,
-   "total_tokens": 627
-  }
- },
- "fb5194177411c81d6a95b61e55262c34ee95a5af0e4c6337b657faee19d8d9ec": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"original\": \"According to their most recent survey, 49% of all Americans and 53% of internet \", \"rephrased\": \"The Pew Internet & American Life Project reports that nearly half of the U.S. population and a majority of internet users believe that companies owning peer-to-peer file-sharing networks should be held legally responsible for the copyright infringement committed by their users. This public sentiment suggests a strong demand for shifting liability away from individual downloaders and onto the technology providers, a stance that contrasts with the legal protections previously granted to such innovators.\", \"summary\": \"Public opinion data indicates broad support for holding file-sharing network owners liable for user piracy.\"}, \"5\": {\"original\": \"MGM v. Grokster could affirm or overturn the 1984 Betamax precedent, a ruling \", \"rephrased\": \"The upcoming Supreme Court decision in the MGM v. Grokster case holds the power to either uphold or overturn the 1984 Betamax precedent, a landmark ruling that previously established the legality of home video recording technology. Because this modern case involves billions of dollars in potential future revenues for the entertainment industry, the court's determination will fundamentally reshape the legal landscape for peer-to-peer software distribution in the United States.\", \"summary\": \"The MGM v. Grokster case presents a pivotal opportunity to overturn the 1984 Betamax precedent, potentially altering the legality of peer-to-peer technology.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389355,
-  "id": "chatcmpl-2hky1xgtvcklyatnjornqq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 304,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1992,
-   "prompt_tokens_details": null,
-   "total_tokens": 2296
-  }
- },
- "fbcc67d91078e224208859b8880535316e021c4bb985a93e36d12249dbea1909": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"The MGM v. Grokster ruling might decide the future of peer-to-peer software in the U.S. It could also make technological innovators legally liable for illegal actions taken by other users.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389375,
-  "id": "chatcmpl-fnztsq3g67iqptmn6hjqgj",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 49,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 198,
-   "prompt_tokens_details": null,
-   "total_tokens": 247
+   "total_tokens": 1154
   }
  }
 }

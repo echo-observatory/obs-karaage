@@ -17,11 +17,7 @@
    "spans": [
     [
      0,
-     531
-    ],
-    [
-     978,
-     1009
+     673
     ]
    ]
   },
@@ -40,11 +36,18 @@
   },
   {
    "canonical_name": "Binnews",
-   "aliases": [],
+   "aliases": [
+    "Binnews.com",
+    "BinNews.com"
+   ],
    "kind": "organisation",
    "spans": [
     [
-     2034,
+     682,
+     1013
+    ],
+    [
+     2021,
      2157
     ],
     [
@@ -56,26 +59,48 @@
      3703
     ],
     [
-     4104,
-     4226
-    ],
-    [
      5392,
      5706
+    ],
+    [
+     6906,
+     7372
     ]
    ]
   },
   {
-   "canonical_name": "dvdrs.net",
+   "canonical_name": "Descds",
    "aliases": [
-    "Dvdrs"
+    "administrator of dvdrs.net"
    ],
-   "kind": "organisation",
+   "kind": "person",
    "spans": [
     [
      1013,
-     1836
+     1747
     ],
+    [
+     4789,
+     5392
+    ],
+    [
+     5760,
+     6906
+    ],
+    [
+     7819,
+     7995
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Dvdrs",
+   "aliases": [
+    "dvdrs.net",
+    "Dvdrs.net"
+   ],
+   "kind": "organisation",
+   "spans": [
     [
      2157,
      2655
@@ -89,39 +114,8 @@
      3969
     ],
     [
-     4226,
-     4803
-    ],
-    [
-     6217,
-     6906
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Wikinews",
-   "aliases": [],
-   "kind": "organisation",
-   "spans": [
-    [
-     682,
-     704
-    ],
-    [
-     1850,
-     2021
-    ],
-    [
-     2905,
-     2960
-    ],
-    [
-     3969,
-     4104
-    ],
-    [
      8039,
-     8060
+     8466
     ]
    ]
   }
@@ -134,53 +128,55 @@
     "MPAA",
     "Motion Picture Association of America"
    ],
-   "text": "The Motion Picture Association of America (MPAA) has publicly announced the initiation of legal action against seven specific website operators, asserting that these entities are facilitating the unauthorized distribution of copyrighted material. This coordinated legal campaign targets various BitTorrent tracking and Usenet search engines without prior direct communication from the association to the site administrators.",
-   "text_short": "The MPAA announced lawsuits against seven websites for alleged copyright infringement without prior notice to the operators.",
+   "text": "Seven BitTorrent and Usenet search sites are being sued by the Motion Picture Association of America (MPAA) for allegedly helping with copyright infringement. However, the MPAA did not inform the site administrators before announcing the lawsuits.",
+   "text_short": "The MPAA sued seven file-sharing sites for copyright infringement without first notifying the site administrators.",
    "char_start": 0,
-   "char_end": 531,
+   "char_end": 673,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2593,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
+    "rouge2_precision": 0.2857,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "no"
    }
   },
   {
    "id": "8-s2",
-   "actor": "base_author",
+   "actor": "Binnews",
    "actor_aliases": [
-    "base_author"
+    "Binnews",
+    "Binnews.com",
+    "BinNews.com"
    ],
-   "text": "The Motion Picture Association of America (MPAA) failed to directly notify the administrators of the targeted websites before launching public lawsuits, a procedural omission that has caused significant distress among the operators. These administrators, who maintain that their sites operate within legal boundaries and possess proper copyright compliance procedures, express shock at discovering the legal action only through media reports rather than direct contact from the association.",
-   "text_short": "The MPAA's failure to notify website administrators before suing them has caused distress among operators who claim they would have complied if contacted directly.",
-   "char_start": 531,
+   "text": "Administrators of the Usenet search site Binnews discovered the Motion Picture Association of America's (MPAA) lawsuits only after reading public news reports, expressing shock that they were not contacted privately to resolve the alleged copyright issues before the legal action was announced.",
+   "text_short": "Binnews administrators learned of the MPAA lawsuits only through public news reports, not direct contact.",
+   "char_start": 673,
    "char_end": 1013,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.125,
+    "rouge2_precision": 0.0714,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "8-s3",
-   "actor": "dvdrs.net",
+   "actor": "Descds",
    "actor_aliases": [
-    "dvdrs.net",
-    "Dvdrs"
+    "Descds",
+    "administrator of dvdrs.net"
    ],
-   "text": "The administrators of the Usenet search engine dvdrs.net state that they have not been informed by the Motion Picture Association of America (MPAA) regarding the lawsuits filed against their site, a situation they describe as deeply outrageous. They emphasize that their organization operates strictly within international copyright laws and would have immediately resolved any legitimate concerns had the MPAA chosen to contact them privately before making the legal action public.",
-   "text_short": "The dvdrs.net administrators express outrage that the MPAA filed lawsuits without prior notification, asserting they would have resolved issues if contacted directly.",
+   "text": "An administrator of the Usenet search site dvdrs.net, known as Descds, expressed outrage that the Motion Picture Association of America (MPAA) filed lawsuits against his site without prior notification, stating that the organization would have been willing to cooperate and resolve the issues had they been contacted directly.",
+   "text_short": "The dvdrs.net administrator is outraged that the MPAA sued without prior notification, noting they would have cooperated.",
    "char_start": 1013,
-   "char_end": 2655,
+   "char_end": 1747,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2273,
+    "rouge2_precision": 0.2353,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -188,77 +184,78 @@
   },
   {
    "id": "8-s4",
-   "actor": "dvdrs.net",
+   "actor": "Descds",
    "actor_aliases": [
-    "dvdrs.net",
-    "Dvdrs"
+    "Descds",
+    "administrator of dvdrs.net"
    ],
-   "text": "The administrators of the Usenet search engine dvdrs.net assert that they would have willingly cooperated with the Motion Picture Association of America (MPAA) to resolve any copyright concerns had the association contacted them directly. They maintain that their website adheres to all legal requirements and would have promptly deleted any infringing files upon receiving a formal complaint, arguing that the public nature of the lawsuit unfairly damages their reputation and operations.",
-   "text_short": "The dvdrs.net administrators state they would have cooperated with the MPAA to resolve copyright issues if contacted directly, rather than being sued publicly.",
+   "text": "The administrator of dvdrs.net confirmed that despite attempts to reach the Motion Picture Association of America (MPAA) regarding their concerns, no response was ever received, reinforcing the view that the organization should have notified the site privately before initiating public legal action.",
+   "text_short": "The dvdrs.net administrator received no response from the MPAA despite attempts to contact them.",
    "char_start": 1013,
-   "char_end": 2655,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.1739,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "8-s5",
-   "actor": "dvdrs.net",
-   "actor_aliases": [
-    "dvdrs.net",
-    "Dvdrs"
-   ],
-   "text": "The administrators of the Usenet search engine dvdrs.net assert that their platform operates fully within legal boundaries and does not host illegal files, arguing that the public accusation of facilitating copyright infringement is unjustified. They maintain that the site merely indexes files hosted by legitimate, tax-paying companies and that the lack of prior notification from the Motion Picture Association of America has led to a damaging public perception that misrepresents their actual, compliant operations.",
-   "text_short": "The dvdrs.net administrators claim their site is legally compliant and wrongly accused of piracy due to a lack of prior notification.",
-   "char_start": 1013,
-   "char_end": 2655,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.08,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "8-s6",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "An analysis of the situation reveals that both the Binnews and dvdrs.net Usenet search engines have established internal procedures to comply with the US Digital Millennium Copyright Act, yet they simultaneously deny ever having received any formal takedown notices from the Motion Picture Association of America. This discrepancy highlights a conflict where the sites claim readiness to act upon proper legal requests while asserting they were never contacted to initiate such a process.",
-   "text_short": "Both Usenet sites claim to have DMCA compliance procedures but deny receiving any takedown notices from the MPAA.",
-   "char_start": 2655,
-   "char_end": 2905,
+   "char_end": 1747,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.137,
+    "rouge2_precision": 0.1429,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "8-s7",
-   "actor": "Binnews",
+   "id": "8-s5",
+   "actor": "base_author",
    "actor_aliases": [
-    "Binnews"
+    "base_author"
    ],
-   "text": "The administrators of the BitTorrent tracking site Binnews state that they have never received a copyright takedown notice from any organization, despite having proper guidelines in place to handle such requests. They emphasize that their system is designed to act quickly upon receiving an email or phone call, linking alerts to all staff members, and they attribute the current legal action to a failure by the Motion Picture Association of America to follow standard notification protocols.",
-   "text_short": "Binnews administrators claim they have never received a takedown notice and have systems ready to comply with copyright laws.",
-   "char_start": 2905,
-   "char_end": 3168,
+   "text": "The administrators of the targeted Usenet search sites assert that they possess the legal capacity and willingness to resolve copyright concerns immediately, provided the Motion Picture Association of America had engaged them directly before launching public lawsuits.",
+   "text_short": "Site administrators assert they would resolve copyright issues if contacted directly by the MPAA.",
+   "char_start": 1747,
+   "char_end": 2157,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1538,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "8-s6",
+   "actor": "Dvdrs",
+   "actor_aliases": [
+    "Dvdrs",
+    "dvdrs.net",
+    "Dvdrs.net"
+   ],
+   "text": "The operator of dvdrs.net maintains that the site operates fully within international copyright laws and would have cooperated with the Motion Picture Association of America to address any concerns, arguing that the public announcement of lawsuits without prior contact unfairly portrays the organization as a piracy ring.",
+   "text_short": "The dvdrs.net operator argues the site is legal and would have cooperated with the MPAA if contacted privately.",
+   "char_start": 2157,
+   "char_end": 2655,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2778,
+    "rouge2_precision": 0.1111,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "8-s7",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "While the operators of Binnews and dvdrs.net confirm they have established internal procedures to handle Digital Millennium Copyright Act takedown notices, both explicitly deny having ever received such notices from the Motion Picture Association of America or any other organization.",
+   "text_short": "Usenet site operators confirm they have DMCA procedures but deny ever receiving takedown notices.",
+   "char_start": 2655,
+   "char_end": 2960,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.175,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -266,19 +263,20 @@
   },
   {
    "id": "8-s8",
-   "actor": "dvdrs.net",
+   "actor": "Dvdrs",
    "actor_aliases": [
+    "Dvdrs",
     "dvdrs.net",
-    "Dvdrs"
+    "Dvdrs.net"
    ],
-   "text": "The operators of the dvdrs.net Usenet search engine affirm that they would actively and immediately respond to any Digital Millennium Copyright Act request, promising to delete offending files and conduct thorough research into related content. They express full support for copyright laws and argue that their service, which indexes files on legitimate servers, is fundamentally different from piracy rings, asserting that they would have resolved any issues had the Motion Picture Association of America contacted them directly.",
-   "text_short": "Dvdrs.net operators pledge full compliance with DMCA requests and argue their service is distinct from illegal piracy.",
-   "char_start": 3168,
+   "text": "The administrator of dvdrs.net states that the organization would actively and efficiently respond to any Digital Millennium Copyright Act request by immediately deleting offending files, conducting thorough research into related content, and sending personal follow-up emails to demonstrate compliance.",
+   "text_short": "The dvdrs.net administrator states they would immediately delete files and respond personally to any DMCA request.",
+   "char_start": 2960,
    "char_end": 3503,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0779,
+    "rouge2_precision": 0.25,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -286,58 +284,60 @@
   },
   {
    "id": "8-s9",
-   "actor": "dvdrs.net",
+   "actor": "Binnews",
    "actor_aliases": [
-    "dvdrs.net",
-    "Dvdrs"
+    "Binnews",
+    "Binnews.com",
+    "BinNews.com"
    ],
-   "text": "The administrators of the Usenet indexing site Dvdrs.net assert that they are fully compliant with copyright laws and would immediately remove any infringing files from their servers upon receiving a formal DMCA takedown notice, while also conducting a thorough investigation into related files to ensure no further violations remain online.",
-   "text_short": "Dvdrs.net administrators pledge immediate removal of infringing files upon receiving formal copyright notices.",
+   "text": "The administrators of Binnews assert that their search platform operates within international laws and would respond immediately to any copyright infringement notices. They emphasize that their internal alert system, which connects emails to all staff members, a dedicated cell phone, and personal inboxes, ensures that any takedown request from the Motion Picture Association of America (MPAA) would be processed with speed and efficiency. This rapid response capability is presented as proof that the site is not an uncooperative piracy ring, but rather a legitimate service capable of complying with legal demands if properly contacted.",
+   "text_short": "Binnews administrators claim their alert system ensures rapid compliance with copyright takedown notices, arguing this proves their site is legitimate.",
    "char_start": 3503,
-   "char_end": 3969,
-   "valid": true,
-   "rejection_reason": null,
+   "char_end": 3703,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.04,
+    "rouge2_precision": 0.0538,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "8-s10",
-   "actor": "Binnews",
+   "actor": "Dvdrs",
    "actor_aliases": [
-    "Binnews"
+    "Dvdrs",
+    "dvdrs.net",
+    "Dvdrs.net"
    ],
-   "text": "The operators of the Usenet indexing service Binnews maintain that they possess robust internal procedures, including an alert system connected to all staff members and personal communication channels, which would allow them to respond to and resolve Digital Millennium Copyright Act (DMCA) takedown requests with significant speed and efficiency.",
-   "text_short": "Binnews operators emphasize their rapid response capabilities to copyright infringement notices through integrated alert systems.",
-   "char_start": 3503,
+   "text": "The operators of Dvdrs.net state that they would immediately remove any offending files from their servers and conduct a thorough investigation into related content upon receiving a Digital Millennium Copyright Act (DMCA) notice. They further commit to sending a personal follow-up email to the requesting organization to document their actions, demonstrating a willingness to cooperate with copyright holders and legal frameworks. This approach is framed as evidence that the site functions like a conventional search engine, indexing only files already hosted by third parties, rather than hosting illegal material itself.",
+   "text_short": "Dvdrs.net operators pledge immediate file deletion and personal communication upon receiving copyright notices, framing their service as a legitimate search tool.",
+   "char_start": 3703,
    "char_end": 3969,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0833,
+    "rouge2_precision": 0.0769,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "8-s11",
-   "actor": "dvdrs.net",
+   "actor": "base_author",
    "actor_aliases": [
-    "dvdrs.net",
-    "Dvdrs"
+    "base_author"
    ],
-   "text": "The management of the Dvdrs.net website argues that their service functions merely as a search engine that indexes files already hosted on the hard drives of legitimate, tax-paying US-based commercial companies, explicitly stating that they do not host any illegal content themselves and that their role is limited to providing links to existing material.",
-   "text_short": "Dvdrs.net management contends their service only indexes files from legitimate US commercial sources and does not host illegal content.",
-   "char_start": 4226,
-   "char_end": 4803,
+   "text": "The administrators of Usenet search sites argue that their platforms are fundamentally identical to conventional search engines like Google and Yahoo, as they merely index files already available on commercial hard drives without hosting them. They contend that because these sites do not store the actual media files, they should not be held liable for copyright infringement, and that legal action should instead be directed at the premium paid Usenet providers who act as the transit for the content. This argument highlights a perceived injustice in targeting indexing services while ignoring the actual carriers of the files.",
+   "text_short": "Usenet site administrators equate their indexing services to conventional search engines, arguing they should not be targeted for copyright infringement.",
+   "char_start": 3969,
+   "char_end": 4945,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1071,
+    "rouge2_precision": 0.25,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -345,18 +345,19 @@
   },
   {
    "id": "8-s12",
-   "actor": "base_author",
+   "actor": "Descds",
    "actor_aliases": [
-    "base_author"
+    "Descds",
+    "administrator of dvdrs.net"
    ],
-   "text": "The Motion Picture Association of America (MPAA) initiated legal action against Usenet search sites without first notifying them of alleged copyright violations, a strategy that has provoked strong outrage among the site administrators who maintain their operations are legal and express a strong willingness to cooperate and comply with copyright laws if given the opportunity to communicate properly.",
-   "text_short": "The MPAA's lawsuit against Usenet sites without prior notification has caused outrage among administrators who claim legitimacy and offer to comply.",
-   "char_start": 4803,
-   "char_end": 6217,
+   "text": "The administrators of Descds express a strong willingness to resolve the dispute with the Motion Picture Association of America by immediately removing any sections deemed illegal upon receiving a formal legal judgment. They state that they would actively seek assistance from legal bodies like the Electronic Frontier Foundation if the MPAA refuses to communicate or continues its legal actions without prior contact. This stance underscores their belief that the lawsuit is unjust because it bypasses necessary communication, while simultaneously affirming their commitment to adhering to the law if given a proper opportunity to comply.",
+   "text_short": "Descds administrators offer to remove illegal content immediately upon receiving a legal judgment, while reserving the right to seek legal help if the MPAA refuses to communicate.",
+   "char_start": 4945,
+   "char_end": 6906,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0476,
+    "rouge2_precision": 0.1154,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -364,39 +365,40 @@
   },
   {
    "id": "8-s13",
-   "actor": "dvdrs.net",
+   "actor": "Binnews",
    "actor_aliases": [
-    "dvdrs.net",
-    "Dvdrs"
+    "Binnews",
+    "Binnews.com",
+    "BinNews.com"
    ],
-   "text": "The DVDRS network, which operates as a community discussion site for home cinema enthusiasts and has evolved to include file indexing, firmly rejects the label of being a pirate network. The organization asserts that this accusation is deeply offensive to its user base and insists that its operations are not designed to facilitate copyright infringement, despite the lack of prior legal contact from authorities.",
-   "text_short": "The DVDRS network rejects the pirate label as an insult to its community and insists its operations are legitimate.",
-   "char_start": 6217,
-   "char_end": 6906,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The search engine operator Binnews asserts that the accusation of hosting over 3,000 movies is entirely false, maintaining that the service is designed to monitor Usenet content rather than facilitate copyright infringement. The operator argues that by providing guides to help companies eliminate piracy, the platform offers a legitimate utility to rights holders instead of distributing illegal material.",
+   "text_short": "Binnews claims its service monitors Usenet to help eliminate piracy rather than hosting illegal files.",
+   "char_start": 6906,
+   "char_end": 7372,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0317,
+    "rouge2_precision": 0.0862,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "8-s14",
-   "actor": "dvdrs.net",
+   "actor": "Joe",
    "actor_aliases": [
-    "dvdrs.net",
-    "Dvdrs"
+    "Joe",
+    "Joe from Binnews"
    ],
-   "text": "The DVDRS network states that it is willing to immediately comply with copyright laws and remove specific files, provided that the Motion Picture Association of America (MPAA) first engages in direct communication to clarify which content is deemed illegal. This stance highlights a belief that the current legal actions are premature and that a proper dialogue would resolve the dispute without the need for immediate litigation.",
-   "text_short": "The DVDRS network pledges to comply with copyright laws if the MPAA first engages in direct communication.",
-   "char_start": 6217,
-   "char_end": 6906,
+   "text": "The site administrator states that the platform's intent is strictly to monitor Usenet activity, explicitly rejecting the notion that it facilitates piracy. The administrator emphasizes that the service provides practical guides to assist companies in removing pirated content, framing the operation as a tool for combating illegal distribution.",
+   "text_short": "The administrator claims the site monitors Usenet to help companies remove pirated content.",
+   "char_start": 7372,
+   "char_end": 7612,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0625,
+    "rouge2_precision": 0.0417,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -404,19 +406,18 @@
   },
   {
    "id": "8-s15",
-   "actor": "dvdrs.net",
+   "actor": "base_author",
    "actor_aliases": [
-    "dvdrs.net",
-    "Dvdrs"
+    "base_author"
    ],
-   "text": "The DVDRS network urges the Motion Picture Association of America (MPAA) to retract its public declaration that the site is an organized pirate network, arguing that such a statement is factually incorrect and damaging to the organization's reputation. This request for retraction is based on the assertion that the site's primary function is community discussion and that it has never been contacted by legal representatives to remove files prior to the lawsuit.",
-   "text_short": "The DVDRS network demands the MPAA retract its false accusation of being an organized pirate network.",
-   "char_start": 6217,
-   "char_end": 6906,
+   "text": "The Usenet indexing site Dvdrs.net originated in March 2004 as a community forum for discussing movies and games, evolving into an indexing service only after user requests. The operator maintains that the site has consistently adhered to local and international laws throughout its development, distinguishing its current function from its initial community-focused purpose.",
+   "text_short": "Dvdrs.net evolved from a community forum into an indexing service while maintaining legal compliance.",
+   "char_start": 7612,
+   "char_end": 8039,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
+    "rouge2_precision": 0.1481,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -424,19 +425,18 @@
   },
   {
    "id": "8-s16",
-   "actor": "dvdrs.net",
+   "actor": "base_author",
    "actor_aliases": [
-    "dvdrs.net",
-    "Dvdrs"
+    "base_author"
    ],
-   "text": "The DVDRS network warns that if the Motion Picture Association of America (MPAA) refuses to engage in direct communication and proceeds with legal actions without first clarifying the specific illegal content, the organization will be forced to hire attorneys and seek assistance from legal advocacy groups. This conditional threat underscores the belief that the MPAA's current approach is procedurally flawed and that the dispute should be resolved through dialogue rather than immediate litigation.",
-   "text_short": "The DVDRS network threatens to seek legal representation if the MPAA refuses to communicate before filing lawsuits.",
-   "char_start": 6217,
-   "char_end": 6906,
+   "text": "The operator of the Usenet indexing site asserts that the platform has evolved over time while maintaining strict adherence to both local and international laws. This commitment to legal compliance is presented as a core principle, ensuring the service operates within the boundaries of the law regardless of its changing features.",
+   "text_short": "The operator emphasizes the site's evolution while maintaining strict legal compliance.",
+   "char_start": 7612,
+   "char_end": 8039,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0685,
+    "rouge2_precision": 0.0909,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -444,57 +444,124 @@
   },
   {
    "id": "8-s17",
-   "actor": "base_author",
+   "actor": "Descds",
    "actor_aliases": [
-    "base_author"
+    "Descds",
+    "administrator of dvdrs.net"
    ],
-   "text": "The operators of Binnews assert that the Motion Picture Association of America's accusation of hosting over 3,000 movies is entirely false, maintaining that the site merely indexes files available on commercial servers rather than storing them illegally. They argue that their service provides a legitimate tool for copyright holders to monitor and eliminate piracy, explicitly stating they would immediately remove any specific sections if legally required to do so by the MPAA.",
-   "text_short": "Binnews operators deny hosting illegal files, framing their service as a legitimate anti-piracy tool for copyright holders.",
-   "char_start": 6906,
-   "char_end": 8482,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.1765,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "8-s18",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The administrators behind Binnews and Dvdrs.net maintain that their original intent was never to facilitate copyright infringement, with Dvdrs.net specifically evolving from a community forum into a resource designed to help companies identify and remove pirated content. They contend that their actions are a response to user demand and a proactive effort to assist rights holders, directly challenging the narrative that they are an organized pirate network.",
-   "text_short": "Binnews and Dvdrs.net administrators claim their sites were never intended for piracy but evolved to help copyright holders fight it.",
-   "char_start": 6906,
-   "char_end": 8482,
+   "text": "The website has evolved significantly since its launch, yet the operator maintains that the platform has always been designed to strictly adhere to both local and international legal standards. This evolution, which included adding new features based on user requests, was driven by a commitment to ensuring the service remains lawful rather than facilitating copyright infringement.",
+   "text_short": "The site operator asserts that the platform evolved to remain compliant with global laws.",
+   "char_start": 7612,
+   "char_end": 8039,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
+    "rouge2_precision": 0.0769,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "8-s19",
-   "actor": "base_author",
+   "id": "8-s18",
+   "actor": "Descds",
    "actor_aliases": [
-    "base_author"
+    "Descds",
+    "administrator of dvdrs.net"
    ],
-   "text": "The report highlights that Dvdrs.net was never approached by legal representatives to remove Newzbin files prior to the lawsuit, noting the absence of any existing laws prohibiting the hosting of such files. This lack of prior engagement suggests the legal action was taken without giving the site operators a chance to comply voluntarily, raising questions about the necessity and fairness of the immediate litigation.",
-   "text_short": "The report notes Dvdrs.net was never contacted to remove files and no laws exist banning NZB hosting, questioning the lawsuit's fairness.",
-   "char_start": 6906,
+   "text": "The new indexing feature was introduced to the website only after existing users specifically requested the addition, rather than being implemented by the administrators as a proactive measure to distribute copyrighted material. This timing suggests the service was created to meet community needs for organizing files, not to actively promote piracy from the outset.",
+   "text_short": "The indexing feature was added only after users requested it, not as a tool for piracy.",
+   "char_start": 7612,
+   "char_end": 8039,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0667,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "8-s19",
+   "actor": "Dvdrs",
+   "actor_aliases": [
+    "Dvdrs",
+    "dvdrs.net",
+    "Dvdrs.net"
+   ],
+   "text": "The website administrators state that they have never received any formal requests from legal representatives or copyright holders to remove specific files from their service. They argue that the absence of such direct communication implies that the current legal framework does not explicitly prohibit hosting these specific files, challenging the premise that they are being unfairly targeted without prior notice.",
+   "text_short": "The site claims it was never contacted by legal representatives to remove files.",
+   "char_start": 8039,
    "char_end": 8482,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0469,
+    "rouge2_precision": 0.1667,
     "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "8-s20",
+   "actor": "Dvdrs",
+   "actor_aliases": [
+    "Dvdrs",
+    "dvdrs.net",
+    "Dvdrs.net"
+   ],
+   "text": "The website operator asserts that no current legislation in any jurisdiction explicitly makes it illegal to host the specific files in question. Consequently, they argue that the site's actions are legally permissible and that the copyright holders' complaints rely on an assumption of illegality that does not exist in the written law.",
+   "text_short": "The operator claims no law exists making the files illegal to host.",
+   "char_start": 8039,
+   "char_end": 8482,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1818,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "8-s21",
+   "actor": "Dvdrs",
+   "actor_aliases": [
+    "Dvdrs",
+    "dvdrs.net",
+    "Dvdrs.net"
+   ],
+   "text": "The site would have removed the files if legally required, a position that directly challenges the Motion Picture Association of America's lawsuit against Usenet search sites for allegedly facilitating piracy without prior notification. This stance asserts that the operators are not willful infringers but rather compliant entities who would immediately cease hosting specific content if a clear legal mandate existed, contrasting sharply with the lawsuit's implication of intentional wrongdoing.",
+   "text_short": "The site would remove files if legally required, challenging the lawsuit's implication of intentional piracy.",
+   "char_start": 8039,
+   "char_end": 8482,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0667,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "8-s22",
+   "actor": "Dvdrs",
+   "actor_aliases": [
+    "Dvdrs",
+    "dvdrs.net",
+    "Dvdrs.net"
+   ],
+   "text": "The site is not solely about indexing Usenet and includes a healthy community discussion group, a fact that underscores the operators' argument that they provide a legitimate service to copyright holders rather than functioning as piracy hubs. This framing suggests that the legal action against the platform is disproportionate because the primary purpose of the website is community interaction, not the distribution of unauthorized media, thereby questioning the necessity of the lawsuit's broad scope.",
+   "text_short": "The site does more than just index Usenet; it also features an active community discussion group.",
+   "char_start": 8039,
+   "char_end": 8482,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }

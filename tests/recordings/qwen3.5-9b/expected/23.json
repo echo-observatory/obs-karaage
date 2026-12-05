@@ -11,14 +11,29 @@
   {
    "canonical_name": "Wikipedia",
    "aliases": [
-    "online encyclopedia",
-    "page"
+    "Wikipedia page",
+    "Wikipedians"
    ],
    "kind": "organisation",
    "spans": [
     [
      0,
-     450
+     479
+    ],
+    [
+     1005,
+     1541
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Google",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     912,
+     1002
     ]
    ]
   },
@@ -30,7 +45,7 @@
    "kind": "person",
    "spans": [
     [
-     1545,
+     1692,
      1915
     ]
    ]
@@ -38,6 +53,7 @@
   {
    "canonical_name": "Jimmy Wales",
    "aliases": [
+    "Wales",
     "co-founder of Wikipedia"
    ],
    "kind": "person",
@@ -49,11 +65,12 @@
    ]
   },
   {
-   "canonical_name": "Chris Dodd",
+   "canonical_name": "Motion Picture Association of America",
    "aliases": [
-    "from the Motion Picture Association of America"
+    "MPAA",
+    "Chris Dodd"
    ],
-   "kind": "person",
+   "kind": "organisation",
    "spans": [
     [
      2612,
@@ -68,17 +85,17 @@
    "actor": "Wikipedia",
    "actor_aliases": [
     "Wikipedia",
-    "online encyclopedia",
-    "page"
+    "Wikipedia page",
+    "Wikipedians"
    ],
-   "text": "Wikipedia intends to take its worldwide servers offline for a full day. This action is a protest against two specific U.S. bills: the Stop Online Piracy Act and the PROTECT IP Act. The organization claims these laws endanger the internet's future.",
-   "text_short": "Wikipedia plans a global 24-hour shutdown to protest anti-piracy laws threatening the internet.",
+   "text": "Wikipedia, the English-language online encyclopedia, will stop working for 24 hours. This pause is a protest against particular American anti-piracy laws. The group argues these laws endanger the internet's future, making the shutdown a required reaction.",
+   "text_short": "Wikipedia plans a 24-hour global shutdown to protest anti-piracy laws threatening the internet.",
    "char_start": 0,
-   "char_end": 450,
+   "char_end": 479,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2619,
+    "rouge2_precision": 0.2368,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -90,74 +107,137 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Proponents of the proposed anti-piracy laws argue that the legislation is dangerously overbroad and poorly written, while critics of the draft bills contend that a coordinated internet blackout is a necessary, albeit dramatic, tactic to highlight an existential threat to free information sharing and digital rights.",
-   "text_short": "Critics of anti-piracy laws argue a coordinated internet blackout is necessary to protest overbroad legislation.",
-   "char_start": 450,
-   "char_end": 1915,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.1957,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "23-s3",
-   "actor": "Jimmy Wales",
-   "actor_aliases": [
-    "Jimmy Wales",
-    "co-founder of Wikipedia"
-   ],
-   "text": "Jimmy Wales, the co-founder of Wikipedia, advised students to complete their assignments before the scheduled protest to ensure access, while simultaneously urging the public to support the demonstration by overwhelming the phone systems of Washington lawmakers with calls and emails.",
-   "text_short": "Wikipedia co-founder Wales advised students to finish homework early and urged public pressure on lawmakers.",
-   "char_start": 1915,
-   "char_end": 2612,
+   "text": "While a significant portion of the online community supports a limited protest affecting only the United States, a larger group advocates for a worldwide shutdown, with major platforms like Reddit and Google joining the coordinated effort to pressure lawmakers.",
+   "text_short": "A majority of participants support a global blackout, with major tech sites joining the protest.",
+   "char_start": 479,
+   "char_end": 1005,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
+    "rouge2_precision": 0.1429,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "23-s4",
-   "actor": "Chris Dodd",
+   "id": "23-s3",
+   "actor": "Wikipedia",
    "actor_aliases": [
-    "Chris Dodd",
-    "from the Motion Picture Association of America"
+    "Wikipedia",
+    "Wikipedia page",
+    "Wikipedians"
    ],
-   "text": "Chris Dodd, who speaks for the Motion Picture Association of America, criticized the technology industry. He stated that these companies planned internet shutdowns that hurt regular people. He called these moves foolish tricks. He also said they fail to address the actual issue of online piracy, which causes serious harm.",
-   "text_short": "The Motion Picture Association condemns tech companies for disruptive blackouts that harm users.",
-   "char_start": 2612,
-   "char_end": 3143,
+   "text": "Proponents of the online encyclopedia argue that the proposed anti-piracy legislation represents an existential threat to the platform's viability, asserting that a temporary shutdown is a graphic but necessary method to highlight this danger to the public.",
+   "text_short": "Supporters claim the regulations could destroy the encyclopedia's ability to survive.",
+   "char_start": 1005,
+   "char_end": 1541,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.2632,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "23-s4",
+   "actor": "Sue Gardner",
+   "actor_aliases": [
+    "Sue Gardner",
+    "Executive Director of the Wikimedia Foundation"
+   ],
+   "text": "The Executive Director of the Wikimedia Foundation acknowledges that the planned shutdown risks damaging the public's perception of the site's political neutrality, yet argues that the organization's very existence is inherently non-neutral given its role in the current political climate.",
+   "text_short": "The foundation leader admits the protest risks undermining perceived neutrality.",
+   "char_start": 1541,
+   "char_end": 1915,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.25,
-    "paraphrased": true,
+    "rouge2_precision": 0.186,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "23-s5",
-   "actor": "Chris Dodd",
+   "actor": "base_author",
    "actor_aliases": [
-    "Chris Dodd",
-    "from the Motion Picture Association of America"
+    "base_author"
    ],
-   "text": "Representatives of the Motion Picture Association of America characterize the coordinated online shutdowns opposing anti-piracy legislation as irresponsible and dangerous actions that harm the public. These industry leaders argue that such protests punish ordinary users and serve as a disservice to people who rely on the internet for information, rather than offering constructive solutions to the real problem of copyright infringement.",
-   "text_short": "Industry representatives condemn the anti-piracy protest as a dangerous stunt that harms users and ignores the real problem of copyright infringement.",
+   "text": "The Wikimedia Foundation's Executive Director acknowledges that while Wikipedia's articles maintain political neutrality, the decision to stage a global blackout in protest of anti-piracy legislation risks damaging the public's perception of the organization as a politically neutral entity, validating concerns that the action itself may undermine its core editorial standards.",
+   "text_short": "The Wikimedia Foundation admits the anti-piracy protest risks damaging its reputation for political neutrality.",
+   "char_start": 1541,
+   "char_end": 1915,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1429,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "23-s6",
+   "actor": "Jimmy Wales",
+   "actor_aliases": [
+    "Jimmy Wales",
+    "Wales",
+    "co-founder of Wikipedia"
+   ],
+   "text": "The co-founder of Wikipedia advises students to complete their research assignments before the scheduled global blackout begins, anticipating that the massive traffic generated by the protest could overwhelm Washington's phone systems and cause widespread access failures for users during the demonstration against anti-piracy laws.",
+   "text_short": "The co-founder of Wikipedia advises students to finish homework early due to anticipated internet outages during the anti-piracy protest.",
+   "char_start": 1915,
+   "char_end": 2612,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.3,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "23-s7",
+   "actor": "Motion Picture Association of America",
+   "actor_aliases": [
+    "Motion Picture Association of America",
+    "MPAA",
+    "Chris Dodd"
+   ],
+   "text": "The Motion Picture Association of America condemns certain technology companies for orchestrating disruptive online protests against copyright legislation, arguing that these actions punish ordinary users and serve as corporate stunts rather than constructive efforts to solve the genuine problem of digital piracy.",
+   "text_short": "Tech companies are being criticized by the Motion Picture Association of America for staging disruptive protests against copyright laws.",
    "char_start": 2612,
    "char_end": 3143,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2459,
+    "rouge2_precision": 0.2778,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "23-s8",
+   "actor": "Motion Picture Association of America",
+   "actor_aliases": [
+    "Motion Picture Association of America",
+    "MPAA",
+    "Chris Dodd"
+   ],
+   "text": "The Motion Picture Association of America characterizes the coordinated global internet blackout as an irresponsible and dangerous act that constitutes a disservice to the public, asserting that such disruptive measures harm the very people who rely on these digital services for information and daily use.",
+   "text_short": "The Motion Picture Association of America labels the internet blackout as an irresponsible and dangerous act that harms the public.",
+   "char_start": 2612,
+   "char_end": 3143,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2955,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

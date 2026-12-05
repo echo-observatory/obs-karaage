@@ -1,46 +1,5 @@
 {
- "0045f2603ccd733d8dd78dcdbd4d02d5ee4baf10a4ff19696abcc1fbd5895d25": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390149,
-  "id": "chatcmpl-1a45ufzqk1da9uhnyyfg1p",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 281,
-   "prompt_tokens_details": null,
-   "total_tokens": 296
-  }
- },
- "042bb6fc58c82a8a96fa54634fa571ad240965fcfc558963627c72f4b96003e5": {
+ "05bc4e242727bbd48cd985a4f28445001d04caadd320c70c527ac058587f099f": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -58,8 +17,8 @@
     }
    }
   ],
-  "created": 1796390149,
-  "id": "chatcmpl-j7l19jku10gbrscdjha88j",
+  "created": 1796503536,
+  "id": "chatcmpl-uyb4fxmtljcc5cjlhqqlc",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -76,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 585,
+   "prompt_tokens": 414,
    "prompt_tokens_details": null,
-   "total_tokens": 600
+   "total_tokens": 429
   }
  },
- "0ab485770dafed67733ca4ab0564813e39f658a64cc10f558509d3097c7e3619": {
+ "0682d38292abe0d0b50b2ddbf6cf078bb593ac9180dc97e9cbd20ebbb10880c9": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"base_author\": [\"The name 'Pirate Party' identifies the group with a crime, which risks antagonizing voters and alienating potential allies like the Electronic Frontier Foundation.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +58,90 @@
     }
    }
   ],
-  "created": 1796390150,
-  "id": "chatcmpl-nb758wtxhl1wqiwgxub2e",
+  "created": 1796503433,
+  "id": "chatcmpl-2cmzbqjmei5rg94yplwe8d",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 37,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1345,
+   "prompt_tokens_details": null,
+   "total_tokens": 1382
+  }
+ },
+ "0a6732583372f1a242bcc025b865ff95e098e916e8b05738500a32e4b7f6894c": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"16\": {\"original\": \"Prioritizes avoiding the criminalization of 1.2 million Swedes over paying the $\", \"rephrased\": \"The Swedish Pirate Party argues that it is far more critical to prevent 1.2 million citizens from facing criminal charges for file-sharing than to comply with international treaties that would require such prohibitions. Consequently, the party asserts that if enforcing these treaties results in penalties lower than the broader societal cost of criminalization, the state should accept the fines rather than restrict digital rights.\", \"summary\": \"The party prioritizes avoiding mass criminalization over complying with international treaties.\"}, \"17\": {\"original\": \"Argues that fines are acceptable if they are less than the cost to society, su\", \"rephrased\": \"The Swedish Pirate Party contends that nations should view regulatory fines as a cost of doing business rather than a deterrent, provided the financial penalty is less than the damage caused to society by the law itself. Under this framework, the party suggests that governments ought to accept these penalties politely, treating them as a necessary expense for maintaining a legal system that no longer aligns with economic reality.\", \"summary\": \"The party suggests nations should accept fines if they are cheaper than the societal cost of the law.\"}, \"18\": {\"original\": \"Claims the goal is to change laws to reflect reality rather than trying to chan\", \"rephrased\": \"The Swedish Pirate Party maintains that the objective of their movement is to reform legislation so it accurately mirrors current technological and social realities, rather than attempting to force a change in human behavior through restrictive rules. This approach assumes that laws must evolve to accommodate the natural flow of digital information and private communication, ensuring the legal framework supports how people actually interact online.\", \"summary\": \"The party aims to reform laws to match reality instead of trying to change human behavior.\"}, \"19\": {\"original\": \"Asserts that foreign companies will continue releasing products in Sweden as lon\", \"rephrased\": \"The Swedish Pirate Party asserts that foreign content producers, such as Hollywood studios, will continue to distribute their products in Sweden as long as the potential revenue from the local market exceeds the operational costs of doing business there. The party argues that these corporations are driven by profit motives and will naturally adapt their distribution strategies to remain viable, regardless of whether the local intellectual property laws are strict or relaxed.\", \"summary\": \"The party asserts foreign companies will keep operating in Sweden if profits exceed costs.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503506,
+  "id": "chatcmpl-kcdj6zfntae46q7m71w7sr",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 511,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 2857,
+   "prompt_tokens_details": null,
+   "total_tokens": 3368
+  }
+ },
+ "14300749e8b99e555748ba3756a2aff8131c7d7ff75901e2a195aed21a5abcfd": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503542,
+  "id": "chatcmpl-wxkil8hnq9thw9l0pri6",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -117,12 +158,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 585,
+   "prompt_tokens": 240,
    "prompt_tokens_details": null,
-   "total_tokens": 600
+   "total_tokens": 255
   }
  },
- "0f3ad7dc7dbff443e165a169933ae5b1967c801f614cd0645b0614f950294066": {
+ "1e2bc4d0ec87113f0dcba982cc88ffdfdad3b4c4c86990c9d8668071526ecad3": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -131,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Media\": []}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"uncertain\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +181,8 @@
     }
    }
   ],
-  "created": 1796390027,
-  "id": "chatcmpl-bhcdwfzchw5fgo9062w4sm",
+  "created": 1796503545,
+  "id": "chatcmpl-js65jsdwirjgitqrahub1q",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -150,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 6,
+   "completion_tokens": 16,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -158,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 731,
+   "prompt_tokens": 483,
    "prompt_tokens_details": null,
-   "total_tokens": 737
+   "total_tokens": 499
   }
  },
- "17d8bc9ec925d3f16cd2653cbf8f45ad9f24c36699bf9ab67611c418182b0565": {
+ "20ed7b45f9e4c6a76e84ab6dc745a079e637aef203854659a346c1844ee14f01": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Media\": [\"Either society values copyright enough to abandon private communications entirely, or it must accept that copyright yields to the right to unmonitored private communication.\"]}",
+     "content": "{\"Rickard Falkvinge\": [\"We are taken seriously by most youth leagues and at least one represented party, and now by national media.\", \"We cannot yet commit to specific cooperation partners because our strategy relies on holding the balance of power, requiring us to avoid expressing a preference for any single party to maintain a strong bargaining position.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +222,8 @@
     }
    }
   ],
-  "created": 1796390048,
-  "id": "chatcmpl-g0eukf20pena6nitf8e8vt",
+  "created": 1796503436,
+  "id": "chatcmpl-mi2yjynrsfahmnm0ucl1s",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -191,7 +232,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 34,
+   "completion_tokens": 69,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,12 +240,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 925,
+   "prompt_tokens": 1155,
    "prompt_tokens_details": null,
-   "total_tokens": 959
+   "total_tokens": 1224
   }
  },
- "1a06f52fe6fffd39d22fc8a4dfe255a459c2e3ef3211bfbbf4223e160cfcfc7a": {
+ "2132f09d7481cd0049954fb0242d0fccda9d797c903c3e7361f34d968030bd31": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -213,7 +254,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"24\": {\"original\": \"Countries need to think more like corporations, accepting fines when they are to\", \"rephrased\": \"The Swedish Pirate Party asserts that the state must adopt a pragmatic, cost-benefit approach to intellectual property enforcement, arguing that nations should accept unavoidable penalties rather than attempting to impose fines that exceed the actual societal cost of infringement. This stance challenges the current legal framework by suggesting that governments are currently overreacting to digital realities, and it frames the conflict as a choice between maintaining an unenforceable regulatory regime or accepting the financial consequences of a more flexible system.\", \"summary\": \"The Swedish Pirate Party argues that states should accept fines rather than enforce unenforceable intellectual property laws.\"}, \"25\": {\"original\": \"We must change the law to reflect reality, not try to force people to change\", \"rephrased\": \"The Swedish Pirate Party contends that legal systems must be reformed to align with the actual technological and social reality of digital communication, rather than attempting to force individuals to alter their natural behavior through restrictive laws. This position posits that the current copyright regime is fundamentally misaligned with how people share information in the digital age, creating a false dichotomy between legal compliance and human action that the law must resolve by adapting to the status quo.\", \"summary\": \"The Swedish Pirate Party argues that laws must adapt to digital reality instead of forcing people to change their behavior.\"}, \"26\": {\"original\": \"The music industry will lose its control over distribution and survive only as\", \"rephrased\": \"The Swedish Pirate Party predicts that the traditional music industry will inevitably lose its monopoly over distribution channels as non-commercial copying becomes legally permissible, forcing these entities to evolve into value-adding service bureaus or face extinction. This forecast is based on the premise that the industry's current business model relies on controlling access to content rather than providing essential services, a strategy that will become unsustainable once legal barriers to sharing are removed.\", \"summary\": \"The Swedish Pirate Party predicts the music industry will lose distribution control and survive only as a service provider.\"}, \"27\": {\"original\": \"Current copyright laws force people to buy services that add no value, a mod\", \"rephrased\": \"The Swedish Pirate Party criticizes the current copyright framework for compelling consumers to purchase services that no longer add value to the final product, characterizing this requirement as an unsustainable economic model that cannot endure in the long term. This argument highlights a fundamental disconnect between the legal obligation to buy and the actual utility provided by the industry, suggesting that the law is currently protecting a business structure that has already lost its functional relevance in the digital marketplace.\", \"summary\": \"The Swedish Pirate Party argues that current copyright laws force people to buy services that add no value.\"}}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"uncertain\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -222,8 +263,8 @@
     }
    }
   ],
-  "created": 1796390117,
-  "id": "chatcmpl-vmhjbbsjsh9bm0o3uoz985",
+  "created": 1796503541,
+  "id": "chatcmpl-8ja3ywavknv6l8iu21ug8",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -232,253 +273,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 572,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2808,
-   "prompt_tokens_details": null,
-   "total_tokens": 3380
-  }
- },
- "1a9c4349503ad735e937664e2ab2c0a228ca0b09f4b2443a2a958f25714348e6": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Swedish authorities likely acted on U.S. MPAA orders to shut down the Pirate Bay, a site legal under Swedish law.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390024,
-  "id": "chatcmpl-4dm2ej2gr55elw6a4az6n",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 33,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1091,
-   "prompt_tokens_details": null,
-   "total_tokens": 1124
-  }
- },
- "1ab35b876f942a003472df6ca7255f2d9bfc7a56776135ef484aa2d4fd3d8f07": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"The head of the Swedish Pirate Party claims that existing copyright rules cannot be maintained.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390140,
-  "id": "chatcmpl-7wzvfm5q6m4n8hzl0qspu",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 26,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 174,
-   "prompt_tokens_details": null,
-   "total_tokens": 200
-  }
- },
- "1cbf9cbadbb9488cf12583b6082415fa58c88390a6781651736368856c55bacb": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390147,
-  "id": "chatcmpl-x4ja9ctdmqk865kk9sxpbg",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 204,
-   "prompt_tokens_details": null,
-   "total_tokens": 219
-  }
- },
- "1d2ec8d4511556c52161a1beca892bb4a8b0eb3e7119b4ddd41171684b8347e0": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390148,
-  "id": "chatcmpl-5f6lvdjufi003vafe5l49xl",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 259,
-   "prompt_tokens_details": null,
-   "total_tokens": 274
-  }
- },
- "20dd12bf9d138ed029d9eb1357b91ca293b623f717f6ba3e1c17aa9cfcf704a7": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390145,
-  "id": "chatcmpl-kwd5mtpjbiak36nu72v5c",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 239,
-   "prompt_tokens_details": null,
-   "total_tokens": 254
-  }
- },
- "237a87db3f29a7c2d5bd6c2af0ed2528c48a9330ab633606de96e127f275172a": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390158,
-  "id": "chatcmpl-hvf46mojd6nwmi8yt9tdq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 16,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -488,51 +283,10 @@
    },
    "prompt_tokens": 323,
    "prompt_tokens_details": null,
-   "total_tokens": 338
+   "total_tokens": 339
   }
  },
- "2a42dbb6e26c7350dfe9f3f98d0e4b1b1edc9bf4c4f72b6e192c68fde76f5322": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"The Pirate Party is attracting significant media attention following a recent police raid on The Pirate Bay, a popular BitTorrent tracker used to download copyrighted content.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390020,
-  "id": "chatcmpl-3kv2bjllmp4hw2h4kzw1",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 36,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 759,
-   "prompt_tokens_details": null,
-   "total_tokens": 795
-  }
- },
- "2b9e85df6d2e2ce358784bbe33e6c5dfda909a3a74d809a0666b29eb7fc1c27e": {
+ "22671a471881d88e97424d1ecc363156d36450572c148a190fe923e0ce64548f": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -550,8 +304,8 @@
     }
    }
   ],
-  "created": 1796390154,
-  "id": "chatcmpl-uznlixb75o14321d97eoh",
+  "created": 1796503539,
+  "id": "chatcmpl-ddxnm1curttesg4ku7teie",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -568,12 +322,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 235,
+   "prompt_tokens": 558,
    "prompt_tokens_details": null,
-   "total_tokens": 250
+   "total_tokens": 573
   }
  },
- "2cc40a530710467cdd49b94d11cae1ff44ca5f39b34f9c03ae8436bd6845fc9a": {
+ "2cd91beef687c36f4cac93dfd28e0a007644b13f3713a71ba958ae6e10faff47": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -582,7 +336,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"rephrased_statement\": \"The Swedish Pirate Party argues that the raid on the Pirate Bay has provided it with a distinct advantage compared to comparable groups in other nations.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -591,8 +345,8 @@
     }
    }
   ],
-  "created": 1796390157,
-  "id": "chatcmpl-h5h7lhp2znrr0qa9pj8a2",
+  "created": 1796503530,
+  "id": "chatcmpl-fjdya7g440msxcx20wxkpp",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -601,7 +355,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 37,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -609,12 +363,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 552,
+   "prompt_tokens": 183,
    "prompt_tokens_details": null,
-   "total_tokens": 567
+   "total_tokens": 220
   }
  },
- "2f6b330618221c70928c9dea549486c0c9d7d509dbac040cd757d9dc4c04e28f": {
+ "2e745225035acb037ece424a3796b3905653194c1b2bfd49d93a00a7b451252c": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -623,7 +377,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"We must change the law to reflect reality, not try to force people to change their behavior.\", \"The music industry will lose its control over distribution and survive only as a service bureau if they provide value.\", \"Current copyright laws force people to buy services that add no value, a model that cannot hold long-term.\", \"We have achieved the technical possibility of sending copyrighted works in digital, private communications.\"]}",
+     "content": "{\"Rickard Falkvinge\": [\"Member count is 6543, funded by 108,000 SEK plus 50K post-raid donations, enough for 3 million ballots.\", \"Post-raid media coverage and established parties echoing our stance mean we don't need ads.\", \"We will teach voters and politicians the meaning behind our arguments about copyright reform.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -632,8 +386,8 @@
     }
    }
   ],
-  "created": 1796390044,
-  "id": "chatcmpl-ft8ygz8lbbjtg17pnqru",
+  "created": 1796503428,
+  "id": "chatcmpl-cfc53x86k7sbbjxdeo75g",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -642,7 +396,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 87,
+   "completion_tokens": 82,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -650,12 +404,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1269,
+   "prompt_tokens": 1654,
    "prompt_tokens_details": null,
-   "total_tokens": 1356
+   "total_tokens": 1736
   }
  },
- "317b36c6b7eb6b342bcaff3e9e730d79d8645ab25b0429bac6f24b381e105282": {
+ "30e1874d447ed160fc7a6fd2f401e2e5fecf0974659a3cee5168827237f09420": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -664,7 +418,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"0\": {\"original\": \"The Swedish Pirate Party's push to legalize file-sharing is gaining traction\", \"rephrased\": \"The Swedish Pirate Party argues that current copyright laws are unsustainable and criminalize ordinary citizens, proposing to reform them to legalize file-sharing and protect privacy, a stance that has gained significant political traction following the shutdown of the Pirate Bay.\", \"summary\": \"The Swedish Pirate Party argues that current copyright laws are unsustainable and criminalize ordinary citizens, proposing to reform them to legalize file-sharing and protect privacy, a stance that has gained significant political traction following the shutdown of the Pirate Bay.\"}, \"1\": {\"original\": \"Member count is 6543, funded by 108,000 SEK plus 50K post-raid donations, enough\", \"rephrased\": \"The Swedish Pirate Party currently has over 6,500 members and has raised approximately 15,000 USD in donations, a surge in support directly attributed to the recent police raid on The Pirate Bay, which has provided sufficient funds to purchase millions of ballots for the upcoming election.\", \"summary\": \"The Swedish Pirate Party's membership and funding have surged following the police raid on The Pirate Bay, providing enough resources to purchase millions of ballots for the upcoming election.\"}, \"2\": {\"original\": \"Post-raid media coverage and established parties echoing our stance mean we don\", \"rephrased\": \"The recent police raid on The Pirate Bay has generated extensive media coverage across all national television channels, causing established political parties to begin echoing the Pirate Party's arguments against the current copyright regime, thereby eliminating the need for expensive advertising campaigns to raise public awareness.\", \"summary\": \"The recent police raid on The Pirate Bay has generated extensive media coverage, causing established political parties to begin echoing the Pirate Party's arguments against the current copyright regime.\"}, \"3\": {\"original\": \"We will teach voters and politicians the meaning behind our arguments about\", \"rephrased\": \"The Swedish Pirate Party asserts that it will educate both the electorate and established politicians regarding the fundamental flaws in the current copyright system, aiming to shift the political consensus by demonstrating that the existing laws are broken rather than the citizens who follow them.\", \"summary\": \"The Swedish Pirate Party asserts that it will educate both the electorate and established politicians regarding the fundamental flaws in the current copyright system.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -673,8 +427,8 @@
     }
    }
   ],
-  "created": 1796390155,
-  "id": "chatcmpl-qi1ldkk54okypgsf9agswc",
+  "created": 1796503450,
+  "id": "chatcmpl-8xgnwrur3o9qvp8idif9o",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -683,7 +437,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 488,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -691,12 +445,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 236,
+   "prompt_tokens": 3145,
    "prompt_tokens_details": null,
-   "total_tokens": 251
+   "total_tokens": 3633
   }
  },
- "415ab59748ca044b7fff229a62a991febf36fe3c7016fee5f7901fb49e284f9f": {
+ "3419adfecccee7d30455bc01319a27000b2112c3d19743385c89471b0e2ca87a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -705,7 +459,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -714,8 +468,8 @@
     }
    }
   ],
-  "created": 1796390157,
-  "id": "chatcmpl-9u2ejo8dhgdgsi05co31v",
+  "created": 1796503535,
+  "id": "chatcmpl-4l6ueszxevvv2ni3frdah",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -737,7 +491,7 @@
    "total_tokens": 561
   }
  },
- "47691569ff0dda08068f508344476600c50f68cf1ef658989f91563fa9ae2c93": {
+ "3846856c7c3ab456418433d5701f9436e1fcd9b5669e771bc2fc4d2870406bae": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -746,7 +500,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Swedish authorities\": [\"Minister of Justice is open to changes to copyright laws that would make file-sharing legal.\"]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -755,8 +509,8 @@
     }
    }
   ],
-  "created": 1796390028,
-  "id": "chatcmpl-ph3i3n1ldyirgpta82fbbf",
+  "created": 1796503542,
+  "id": "chatcmpl-kxcxxz7cxlf0l771f3qmsz",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -765,7 +519,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 26,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -773,12 +527,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 742,
+   "prompt_tokens": 544,
    "prompt_tokens_details": null,
-   "total_tokens": 768
+   "total_tokens": 559
   }
  },
- "47d678bb7768861b38f9efbba72d98a73f3f8f770fc0895326571564eea8f364": {
+ "3b1ed688434e9d40836d2a64182e768bd57e2fb88fb40fe5367f5c0002b57ffa": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -787,7 +541,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The Swedish Pirate Party asserts that the raid on the Pirate Bay was an illegal act under Swedish law, backed by foreign entities.\"}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -796,8 +550,8 @@
     }
    }
   ],
-  "created": 1796390141,
-  "id": "chatcmpl-c61q4niklqivm0v7ga9jxp",
+  "created": 1796503538,
+  "id": "chatcmpl-r24dcxegn7cog3mqccvuu",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -806,7 +560,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 35,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -814,12 +568,53 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 232,
+   "prompt_tokens": 558,
    "prompt_tokens_details": null,
-   "total_tokens": 267
+   "total_tokens": 573
   }
  },
- "4bf06123c01f266a6811b535de4b5108212ad0f8f1002a5d97cf2f1325ceaae8": {
+ "3d90237a0a3650111163d1ea627c95078e6691de08011996a5f766af5a4cb0a0": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"Rock covers in the 50s and 60s violated original artists' integrity yet created great new culture, suggesting current laws may stifle innovation.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503441,
+  "id": "chatcmpl-bofkj9m4mlakoqre1v23mt",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 39,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1233,
+   "prompt_tokens_details": null,
+   "total_tokens": 1272
+  }
+ },
+ "4092f15ce6518caaa6a84a0e1c93218665f8e31b2cae906320cabea7f246b168": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -837,8 +632,8 @@
     }
    }
   ],
-  "created": 1796390154,
-  "id": "chatcmpl-uzjqmuo75imhope7xoia6m",
+  "created": 1796503540,
+  "id": "chatcmpl-hck674ipqzowgdiu7ekxda",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -855,12 +650,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 242,
+   "prompt_tokens": 286,
    "prompt_tokens_details": null,
-   "total_tokens": 258
+   "total_tokens": 302
   }
  },
- "4f16014b9e59bbe5362ae457faff707a1ef90c47dcda19bab54df3e2176ef488": {
+ "4adbe51b2e63f3df6565887b22a3608607d83551e7e934d0dbc33fb4053428b4": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -869,7 +664,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"4\": {\"original\": \"argues for drastically limiting copyright scope and enforcement, abolishing专利法，并\", \"rephrased\": \"The Swedish Pirate Party asserts that the current framework of copyright laws is fundamentally broken and must be drastically reformed to limit their scope and enforcement. Furthermore, the party advocates for the complete abolition of patent law and the implementation of robust privacy protections to shield citizens from what they describe as a pervasive control and surveillance society. These measures are proposed as necessary steps to create a sustainable digital environment that respects individual freedoms.\", \"summary\": \"The Swedish Pirate Party demands drastic copyright reform, patent abolition, and privacy protection to counteract a surveillance state.\"}, \"5\": {\"original\": \"Swedish authorities likely acted on U.S. MPAA orders to shut down the Pirate Bay\", \"rephrased\": \"The Swedish Pirate Party contends that the recent police raid on the Pirate Bay, a popular file-sharing site legal under Swedish law, was not an independent judicial decision but rather the result of the Swedish government acting on direct orders from the U.S. Motion Picture Association. This accusation highlights a perceived lack of sovereignty and suggests that foreign corporate interests are overriding local legal standards to suppress digital sharing.\", \"summary\": \"The Swedish Pirate Party claims the Pirate Bay raid was a foreign-backed violation of Swedish law.\"}, \"6\": {\"original\": \"Following the raid on the Pirate Bay and our tripling of members, we no longer\", \"rephrased\": \"The leadership of the Swedish Pirate Party states that the police raid on the Pirate Bay has successfully transformed the party's political standing, leading to a tripling of its membership base. Consequently, the party concludes that it no longer requires traditional advertising to gain public attention, as the controversy has already secured them extensive media coverage across national television channels.\", \"summary\": \"The Swedish Pirate Party claims the Pirate Bay raid boosted their membership and eliminated the need for advertising.\"}, \"7\": {\"original\": \"Established parties are now echoing the Pirate Party's view that current\", \"rephrased\": \"The author of the report observes that established political parties in Sweden are increasingly adopting the Swedish Pirate Party's critical stance on copyright laws, describing the current system as non-functional. However, the report notes that these mainstream parties appear to be merely echoing the Pirate Party's conclusions without fully grasping the underlying reasoning or the specific arguments regarding the unsustainability of the existing legal framework.\", \"summary\": \"Swedish mainstream parties are adopting the Pirate Party's critique of copyright laws without fully understanding the reasoning.\"}}",
+     "content": "{\"base_author\": [\"The Swedish Pirate Party's push to legalize file-sharing is gaining traction after a police raid on The Pirate Bay, which appears to be an indirect action by the U.S. MPAA against a site operating in a legal gray area under Swedish law.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -878,8 +673,8 @@
     }
    }
   ],
-  "created": 1796390058,
-  "id": "chatcmpl-p4yekmoc2uk8bwsd4x5oah",
+  "created": 1796503426,
+  "id": "chatcmpl-3ysi3y6g7pycl5r518ug4u",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -888,7 +683,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 521,
+   "completion_tokens": 56,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -896,12 +691,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 2632,
+   "prompt_tokens": 1393,
    "prompt_tokens_details": null,
-   "total_tokens": 3153
+   "total_tokens": 1449
   }
  },
- "52e017e61c0add0e568ea003057b72296a4d8d6026a6fe3ada47738e977fc57e": {
+ "4b18f0e9a0658082f996028839e81e29a6dc78254b4650073be50635bc0da5d1": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -910,7 +705,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
+     "content": "{\"Rickard Falkvinge\": [\"Prioritizes avoiding the criminalization of 1.2 million Swedes over paying penalty fees for violating international treaties.\", \"Argues that fines are acceptable if they are less than the cost to society, suggesting countries should accept them politely.\", \"Claims the goal is to change laws to reflect reality rather than trying to change people's behavior.\", \"Asserts that foreign companies will continue releasing products in Sweden as long as revenue exceeds operational costs under new laws.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -919,8 +714,8 @@
     }
    }
   ],
-  "created": 1796390153,
-  "id": "chatcmpl-ju4zamtmwyavvxj8pyfhvp",
+  "created": 1796503443,
+  "id": "chatcmpl-poxm3ejwkyj19tt65t3w",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -929,7 +724,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 101,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -937,791 +732,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 269,
+   "prompt_tokens": 1396,
    "prompt_tokens_details": null,
-   "total_tokens": 284
+   "total_tokens": 1497
   }
  },
- "57d6b63b8db5827952f6a0a2e531e2330b410bbd766017b7838c7a3b6c9a0119": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"16\": {\"original\": \"The author notes the party is taken seriously by youth leagues and one establis\", \"rephrased\": \"While the Swedish Pirate Party is gaining recognition among youth leagues and at least one established political party, it refuses to commit to specific cooperation partners at this time. This restraint is a strategic necessity to maintain a balance of power within the parliament, ensuring the party does not alienate potential allies before securing the votes required to influence government policy.\", \"summary\": \"The Swedish Pirate Party delays committing to specific political allies to preserve its leverage for future legislative influence.\"}, \"17\": {\"original\": \"the right of attribution, the right to have a work published anonymously or\", \"rephrased\": \"The right to attribution must be strictly preserved, as the core objective of copyright law is to promote culture by ensuring artists receive recognition for their work. Furthermore, the right to publish anonymously or pseudonymously should remain intact, since anonymous publishing is a common and legitimate practice on the modern internet that facilitates the free flow of information.\", \"summary\": \"The Swedish Pirate Party advocates for preserving the right to attribution and anonymous publishing to support cultural promotion and digital freedom.\"}, \"18\": {\"original\": \"The right to integrity, however, is an interesting issue. We state that we ar\", \"rephrased\": \"Regarding the right to integrity, the party argues that the law should be reformed to prioritize the creation of new culture over rigid limitations on how existing works are used. They contend that allowing free sampling and the creation of derivative works, provided the new work adds significant creative value, fosters a vibrant cultural landscape similar to the historical evolution of rock and roll from classical music.\", \"summary\": \"The Swedish Pirate Party proposes reforming copyright to allow free sampling and derivative works to encourage the creation of new culture.\"}, \"19\": {\"original\": \"So I don't have a definite answer on the integrity issue. While I am leani\", \"rephrased\": \"While the party leans toward prioritizing the promotion of new culture over strict integrity rights, they acknowledge that unconsidered cases may complicate this approach. On the issue of trademark law, however, they assert that the current framework is adequate and necessary for reducing transaction costs in markets where buyers and sellers are not personally acquainted.\", \"summary\": \"The Swedish Pirate Party tentatively supports reforming integrity rights to favor new culture while maintaining the current adequacy of trademark laws.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390096,
-  "id": "chatcmpl-184snxd37y6kfidaeuqxp",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 511,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2899,
-   "prompt_tokens_details": null,
-   "total_tokens": 3410
-  }
- },
- "592a7c925e091682e61ee72da342a7a3f1103ef7bbdc9ea5cdec081e42626411": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390146,
-  "id": "chatcmpl-1x6vhh426shkb95n03ev1i",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 203,
-   "prompt_tokens_details": null,
-   "total_tokens": 218
-  }
- },
- "5e384dab5dc6962811eca20d37a2db4a1c1b00f5b89daaca0601ef9f384d5202": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"28\": {\"original\": \"We have achieved the technical possibility of sending copyrighted works in digit\", \"rephrased\": \"Modern technology now makes it possible to transmit copyrighted material through secure, private digital channels, a reality that existing copyright laws have failed to accommodate. This shift forces a choice between maintaining restrictive legal frameworks or adapting the law to reflect how people actually share information today.\", \"summary\": \"Digital technology enables private sharing of copyrighted works, challenging outdated laws.\"}, \"29\": {\"original\": \"Enforcing copyright on private digital communications requires constant monitori\", \"rephrased\": \"Enforcing current copyright rules on private digital messages would require authorities to constantly monitor all private communications, a surveillance approach that is both impractical and a regression to the invasive methods used for physical mail in the past.\", \"summary\": \"Enforcing copyright on digital messages demands invasive, constant surveillance.\"}, \"30\": {\"original\": \"Either society values copyright enough to abandon private communications ent\", \"rephrased\": \"Society faces a fundamental choice: either value copyright so highly that it justifies abandoning the concept of private communication entirely, or accept that the right to unmonitored private communication must take precedence over copyright enforcement.\", \"summary\": \"Society must choose between sacrificing privacy or limiting copyright.\"}, \"31\": {\"original\": \"The authorities realize they can't enforce laws that require monitoring all \", \"rephrased\": \"Government officials face a stark decision: either recognize that their laws requiring the monitoring of all private communications are unenforceable due to technical limitations and public opposition, or they must commit to implementing a total surveillance system to enforce them.\", \"summary\": \"Authorities must choose between unenforceable laws or total surveillance.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390131,
-  "id": "chatcmpl-mjs90tszhyemyzkp1tp4we",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 362,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2603,
-   "prompt_tokens_details": null,
-   "total_tokens": 2965
-  }
- },
- "650c00dca4f04a1f2597249da128709eb24032d40293d109a993f83efb923141": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"12\": {\"original\": \"Current copyright laws criminalize ordinary citizens, making 20% of voters face \", \"rephrased\": \"The Swedish Pirate Party asserts that existing copyright legislation in Sweden unjustly criminalizes a significant portion of the population, specifically noting that approximately 20% of voters engage in file-sharing activities that carry the threat of imprisonment. They argue that while established political parties incorrectly frame these citizens as broken, the actual fault lies with the laws themselves, which must be reformed to decriminalize such behavior and align legal standards with public reality.\", \"summary\": \"The Swedish Pirate Party argues that current copyright laws criminalize ordinary citizens and must be reformed.\"}, \"13\": {\"original\": \"Media conglomerates shame us by calling us 'pirates,' but we reclaim the term  \", \"rephrased\": \"The Swedish Pirate Party rejects the stigma imposed by media conglomerates who label them as criminals, instead embracing the term 'pirate' with pride and wearing it in bright colors to reclaim the word. This defiant stance is supported by the Pirate Bureau's long-standing public education efforts since 2003, which have successfully normalized the concept of piracy in Sweden, thereby reducing the negative impact of the label on their political image.\", \"summary\": \"The Swedish Pirate Party reclaims the term 'pirate' with pride, aided by public education efforts that have normalized the label in Sweden.\"}, \"14\": {\"original\": \"We will not join the government but support it from parliament to maintain  \", \"rephrased\": \"The Swedish Pirate Party plans to remain outside the formal government structure while supporting it from parliament, a strategy designed to maintain leverage by preventing a vested interest in the administration's survival. By aiming to hold the balance of power, they intend to sell their votes to whichever political bloc offers the strongest commitment to their core issues, ensuring their agenda is prioritized without compromising their independence.\", \"summary\": \"The Swedish Pirate Party plans to support the government from parliament to maintain leverage and prioritize their issues.\"}, \"15\": {\"original\": \"We have shaken hands with established politicians in youth leagues, but we can  \", \"rephrased\": \"Although the Swedish Pirate Party has made initial contacts with established politicians, particularly within youth leagues, they explicitly state that they cannot yet commit to specific modes of cooperation. This hesitation is a strategic necessity to preserve their bargaining position, as they must not express a preference for any specific party until they have secured the balance of power in parliament.\", \"summary\": \"The Swedish Pirate Party has made initial contacts but cannot commit to specific cooperation modes to preserve their bargaining position.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390084,
-  "id": "chatcmpl-j8puvk2xnmc9n057jlrtlg",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 549,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2563,
-   "prompt_tokens_details": null,
-   "total_tokens": 3112
-  }
- },
- "68513e90ac51f07cb095e7c38a21f3754715db69d5948ee049093a7da0eb5f35": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Rickard Falkvinge\": [\"We will never be able to pay for television ads unless a very wealthy donor comes on stage.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390030,
-  "id": "chatcmpl-dq17ogsx3ino66j9w2q209",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 29,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 875,
-   "prompt_tokens_details": null,
-   "total_tokens": 904
-  }
- },
- "69f6f8f765591f43c0dfcd2318e1ee479b309e318791dc6712f81e97cfe5b82e": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Rickard Falkvinge\": [\"Leaning towards new culture over limiting rights, but acknowledging unconsidered cases.\", \"Trademark law is adequate as it reduces transaction costs without hidden drawbacks.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390042,
-  "id": "chatcmpl-g4ajocu1gjv9exf7w1pfa",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 40,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 806,
-   "prompt_tokens_details": null,
-   "total_tokens": 846
-  }
- },
- "72328378e5b87b0c0ae1d2e72a1bd353f498b133c07f61d201e4ead7bf5c393b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390148,
-  "id": "chatcmpl-hmv44u0r8fjk4kkvt1et0e",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 217,
-   "prompt_tokens_details": null,
-   "total_tokens": 232
-  }
- },
- "72b2f47d62aafc0ce47efa4dd34ff41e579e9b23c67140666e43f6ab2670f7a5": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Rickard Falkvinge\": [\"argues that current copyright law is not sustainable\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390023,
-  "id": "chatcmpl-7z7mgthb3ba1orqqsa5u8k",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 19,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 780,
-   "prompt_tokens_details": null,
-   "total_tokens": 799
-  }
- },
- "7b4c97012199b268f73a70d8ca6e633acb3ee9c721fe35740a5085660c0490f8": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Current copyright laws criminalize ordinary citizens, making 20% of voters face jail time, whereas established parties wrongly blame the voters; we must change the law instead.\", \"Media conglomerates shame us by calling us 'pirates,' but we reclaim the term proudly in bright colors, aided by the Pirate Bureau's public education since 2003.\", \"We will not join the government but support it from parliament to maintain leverage, selling our votes to whichever bloc drives our issues strongest to achieve a balance of power.\", \"We have shaken hands with established politicians in youth leagues, but we cannot yet commit to specific cooperation modes to preserve our bargaining position.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390032,
-  "id": "chatcmpl-btgb0wspty63otf6214p8s",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 139,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1262,
-   "prompt_tokens_details": null,
-   "total_tokens": 1401
-  }
- },
- "7c4df5b56605bc18b396a27462d8dad0ce8c6e0ae7c719de14e2025ab422fa51": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390158,
-  "id": "chatcmpl-abgpr4unnjccqhyeb5efng",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 214,
-   "prompt_tokens_details": null,
-   "total_tokens": 229
-  }
- },
- "811a0387a20ea547e9bfc0727a4f756d346b98b6bf246e8989661255d1455317": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390155,
-  "id": "chatcmpl-1i19fnawln7j370nwqc7qk7",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 202,
-   "prompt_tokens_details": null,
-   "total_tokens": 217
-  }
- },
- "84088e29c3a5e33b0d91a90ed2304ea3dc501c16a273835e36c907550f9fbcd4": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"The Pirate Bay\": [\"Publishing anonymously or pseudonymously happens every day on the Internet, so no big deal there either.\", \"We state that we are for free sampling, meaning you can take a sound that I made for my tune and use it in your own tunes, or for that matter, a whole phrase.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390039,
-  "id": "chatcmpl-b564bityzvv3pbvh001skd",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 68,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 854,
-   "prompt_tokens_details": null,
-   "total_tokens": 922
-  }
- },
- "845b4088204d0d325b7c14eb82775b09f520a4b78ade88962e090c3cb9687228": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390151,
-  "id": "chatcmpl-3lfvyxhapjw0qvuekt3mpr",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 274,
-   "prompt_tokens_details": null,
-   "total_tokens": 289
-  }
- },
- "88652492768e06ee69bced2713ad3c064d68e0438ae181fa250d282b0ad7c8e4": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Swedish authorities\": [\"The authorities realize they can't enforce laws that require monitoring all private communications, especially given the large international level of grassroots support, or [they] actually start monitoring all private communications.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390049,
-  "id": "chatcmpl-u48mnfw7vv84foipmie5py",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 44,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 757,
-   "prompt_tokens_details": null,
-   "total_tokens": 801
-  }
- },
- "8b0d6a94bca95ea3a0094592e252c2e21883cb59c20e35583a0652adcbc862af": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"The Pirate Party\": [\"argues for drastically limiting copyright scope and enforcement, abolishing patent law, and protecting privacy against a 'control and surveillance society'\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390023,
-  "id": "chatcmpl-n7kwpezlhlolcaxo9yrh",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 34,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1103,
-   "prompt_tokens_details": null,
-   "total_tokens": 1137
-  }
- },
- "8db673c190bbfa1cfc02ce3ed6d18fe714735236d96f09d9091fc84670a3bc1f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390145,
-  "id": "chatcmpl-asrirno2qfrqu3v6twjxb",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 211,
-   "prompt_tokens_details": null,
-   "total_tokens": 226
-  }
- },
- "8e2d951f8ce5208494fb052948be7beef45f157fc9392bad84baf4fed5880d2b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390150,
-  "id": "chatcmpl-yyvv6c12yrsjl99ipu8tel",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 594,
-   "prompt_tokens_details": null,
-   "total_tokens": 609
-  }
- },
- "901a354348127527eb5f66ef7259a7dde501c2549f3cdafd5fe6c06abb0b03b2": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Established parties are now echoing the Pirate Party's view that current copyright laws fail, despite not understanding the reasoning behind it.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390027,
-  "id": "chatcmpl-8fqbdm6uevoanxkff1063",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 32,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 735,
-   "prompt_tokens_details": null,
-   "total_tokens": 767
-  }
- },
- "97958a1245003da086bfd494cb7d544f5bf4ba14e3edb072b329a3e29207faf0": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390152,
-  "id": "chatcmpl-izv0y98m5rix8p2brqsc3q",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 204,
-   "prompt_tokens_details": null,
-   "total_tokens": 219
-  }
- },
- "9c81d1dcc76a2d783ef419cdba22f3d5d6c72334aac7eaee5dc6a1220bd2e7b3": {
+ "53dec4ab41f663d5db99f418ebe0f2c2c3c826f4ef35f89c44448b826a6dc8a6": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -1739,8 +755,8 @@
     }
    }
   ],
-  "created": 1796390144,
-  "id": "chatcmpl-jddjws45pv2oxf44gicn3",
+  "created": 1796503537,
+  "id": "chatcmpl-elocdvwymsuebr82cq9gu",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -1757,176 +773,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 217,
+   "prompt_tokens": 282,
    "prompt_tokens_details": null,
-   "total_tokens": 232
+   "total_tokens": 297
   }
  },
- "a091e436b345cee498103768aeb487175d17bfa320984facce968a081ca397db": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390153,
-  "id": "chatcmpl-mb4buc59lw1o1bdp0k6d5",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 280,
-   "prompt_tokens_details": null,
-   "total_tokens": 295
-  }
- },
- "a0b8866191e82d711ff238442e79d5110c31a9912aadc3bb8c0127d7943fbbd8": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"The author notes the party is taken seriously by youth leagues and one established party, but states they cannot yet commit to specific cooperation partners to maintain their 'balance of power' strategy and avoid a weaker bargaining position.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390035,
-  "id": "chatcmpl-ogiwv7jb16bj1jhih5ehv",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 49,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1182,
-   "prompt_tokens_details": null,
-   "total_tokens": 1231
-  }
- },
- "a1a7aa9bfdaf98ad797cf5c0990375df0ee89d50d95aad5a568b5a3546bd5118": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Media now publishes Pirate Party comments directly next to government statements on file sharing, highlighting the party's significant growth since the Pirate Bay raid.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390029,
-  "id": "chatcmpl-ic18s5cl1k8auty3kyj57",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 34,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 794,
-   "prompt_tokens_details": null,
-   "total_tokens": 828
-  }
- },
- "a52a7ca3e177e3a55cea4b33a824f61c8570eb1a56adf91d3dd9cd42481d57e2": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390151,
-  "id": "chatcmpl-9awiiqr3r9ku1jxiig3hb",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 587,
-   "prompt_tokens_details": null,
-   "total_tokens": 602
-  }
- },
- "a56aaf54719b102254a7afb33cb5f01a34e776749c81935015f213bdaa2c6faf": {
+ "6279848d5931d25939ee5fa3ea1c7246e763cea36705eee7c5f0f2cc138ca591": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -1944,8 +796,8 @@
     }
    }
   ],
-  "created": 1796390144,
-  "id": "chatcmpl-8l6924n4elqy0jgiqlo5h",
+  "created": 1796503546,
+  "id": "chatcmpl-etgk342l8nhj57fjqjns4s",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -1962,12 +814,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 204,
+   "prompt_tokens": 401,
    "prompt_tokens_details": null,
-   "total_tokens": 219
+   "total_tokens": 416
   }
  },
- "a59d5e663b05450154c142e580feee6c536327e3a42be1cd07feb1566a755437": {
+ "6538ae696dbee6eae3efe4e75693e9364816de5b0d6bb1d8b52aa80ea57575ce": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -1976,7 +828,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"Rickard Falkvinge\": [\"We strongly safeguard the right to attribution to promote culture, see anonymous publishing as harmless, and support free sampling by strengthening derivative works rights.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -1985,8 +837,49 @@
     }
    }
   ],
-  "created": 1796390159,
-  "id": "chatcmpl-f21472qr1qqch8iytwya",
+  "created": 1796503440,
+  "id": "chatcmpl-kjwphb71614zx0ukaryj2",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 37,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 903,
+   "prompt_tokens_details": null,
+   "total_tokens": 940
+  }
+ },
+ "6ef4216b8e34cc7598d2a3b97b591d48a14a9d2a30a536e5feecadcaa5c65b34": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503543,
+  "id": "chatcmpl-feqoog1fncdj8272pj1c",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2003,12 +896,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 245,
+   "prompt_tokens": 549,
    "prompt_tokens_details": null,
-   "total_tokens": 260
+   "total_tokens": 564
   }
  },
- "b48a8958a99eec0ecd180b7bbf3b399ce7679fa7b212f6d6e47465c96aec258b": {
+ "7c302fd1e8d74bcc7f150d3138e4f89c56cb612d3f0226661370e03239ffb294": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2017,7 +910,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"wants to legalize sharing music, movies, and other copyrighted content using the\", \"rephrased\": \"The Swedish Pirate Party asserts that the current framework for intellectual property rights is fundamentally flawed and must be reformed to permit the legal distribution of music, films, and software over the internet, thereby removing criminal penalties for ordinary citizens who share digital files.\", \"summary\": \"The Swedish Pirate Party demands legalizing digital file-sharing to fix unsustainable copyright laws.\"}, \"1\": {\"original\": \"The Pirate Party is attracting significant media attention following a recent\", \"rephrased\": \"The recent police raid on The Pirate Bay, a popular Swedish BitTorrent tracker facilitating the download of copyrighted material, has generated substantial media coverage that has significantly increased public awareness of the group's cause.\", \"summary\": \"A police raid on a file-sharing site has boosted media attention for the Swedish Pirate Party.\"}, \"2\": {\"original\": \"The site has gained international cult status, in part for its public and irreve\", \"rephrased\": \"The Pirate Bay has achieved international cult status, driven largely by its defiant and irreverent public responses to aggressive legal threats issued by major multinational corporations protecting their intellectual property.\", \"summary\": \"The Pirate Bay gained international fame for its defiant responses to corporate legal threats.\"}, \"3\": {\"original\": \"argues that current copyright law is not sustainable\", \"rephrased\": \"Rickard Falkvinge, the leader of the Swedish Pirate Party, contends that existing copyright legislation is unsustainable and effectively criminalizes the public, necessitating a complete overhaul of the legal system to align with modern digital realities.\", \"summary\": \"The leader of the Swedish Pirate Party argues that current copyright laws are unsustainable.\"}}",
+     "content": "{\"rephrased_statement\": \"The Swedish Pirate Party has gained more attention because of the raid on The Pirate Bay. This situation has made the Minister of Justice respond to the group's requests for changes in copyright law.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2026,8 +919,8 @@
     }
    }
   ],
-  "created": 1796390050,
-  "id": "chatcmpl-111vbkqe1y1f54f40onf0p",
+  "created": 1796503529,
+  "id": "chatcmpl-m12yqln896zv45jckx5z",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2036,7 +929,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 364,
+   "completion_tokens": 47,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -2044,12 +937,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 2282,
+   "prompt_tokens": 184,
    "prompt_tokens_details": null,
-   "total_tokens": 2646
+   "total_tokens": 231
   }
  },
- "bd47e964a9ac584e581f470239e4ad481e0d92145882a6cb70404522ac8bd097": {
+ "7f19e936bca55e74eaa6671523f536c4ada9d86fd8b9b0432786b08a40b08732": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2058,7 +951,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Media\": [\"The site has gained international cult status, in part for its public and irreverent responses to legal threats from major corporations.\"]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2067,8 +960,8 @@
     }
    }
   ],
-  "created": 1796390021,
-  "id": "chatcmpl-nriphyjn06rn9t9qt943l8",
+  "created": 1796503544,
+  "id": "chatcmpl-gipkz39o96lnub3q4gvrg",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2077,7 +970,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 31,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -2085,12 +978,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 759,
+   "prompt_tokens": 486,
    "prompt_tokens_details": null,
-   "total_tokens": 790
+   "total_tokens": 501
   }
  },
- "c0b4f5ac0e171c120f8866414dfccd74c084f59f86b29df43941dc492ad3bcc4": {
+ "848cd6f3255f4f8517301815373e7c6bb135a1eb1814a53d96dc78ce73ba3b0d": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2099,7 +992,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Rickard Falkvinge\", \"other\": [\"leader of the Pirate Party\"], \"kind\": \"person\", \"segments\": [[11, 12], [19, 20], [27, 29], [42, 47], [50, 59], [64, 65], [92, 99], [116, 123], [125, 137], [146, 156], [158, 161], [163, 172], [178, 186], [187, 198], [207, 209], [213, 216], [235, 237], [241, 257], [261, 278], [280, 313], [314, 318]], \"id\": 0}, {\"main\": \"The Pirate Party\", \"other\": [\"a new Swedish political party\", \"the party\", \"Pirate Party\"], \"kind\": \"organisation\", \"segments\": [[1, 2], [14, 16], [17, 18], [83, 88], [110, 111], [139, 140], [146, 156], [165, 172], [178, 186], [187, 198], [207, 209], [213, 216], [235, 237], [241, 257], [261, 278], [280, 313], [314, 318]], \"id\": 1}, {\"main\": \"Wikinews\", \"other\": [\"Wikinews coverage\"], \"kind\": \"document\", \"segments\": [[5, 5]], \"id\": 2}, {\"main\": \"The Pirate Bay\", \"other\": [\"an extremely popular BitTorrent tracker\", \"the site\", \"Pirate Bay\"], \"kind\": \"organisation\", \"segments\": [[4, 4], [7, 8], [55, 56], [64, 65], [87, 87], [110, 111], [139, 140], [155, 156], [164, 164], [171, 172], [187, 198], [207, 209], [213, 216], [235, 237], [241, 257], [261, 278], [280, 313], [314, 318]], \"id\": 3}, {\"main\": \"Swedish government\", \"other\": [\"the Swedish government\"], \"kind\": \"organisation\", \"segments\": [[22, 23]], \"id\": 4}, {\"main\": \"U.S. MPAA\", \"other\": [\"the U.S. MPAA\"], \"kind\": \"organisation\", \"segments\": [[22, 23], [28, 29]], \"id\": 5}, {\"main\": \"Swedish authorities\", \"other\": [\"Swedish authorities\"], \"kind\": \"organisation\", \"segments\": [[22, 23], [34, 35], [55, 56], [81, 82], [89, 91], [296, 297], [303, 304], [317, 318]], \"id\": 6}, {\"main\": \"Minister of Justice\", \"other\": [\"Bodström\"], \"kind\": \"person\", \"segments\": [[81, 82], [89, 91]], \"id\": 7}, {\"main\": \"Media\", \"other\": [\"media\", \"national media\", \"established parties\", \"the established parties\", \"media conglomerates\", \"the media\", \"national television\", \"channels on national television\"], \"kind\": \"organisation\", \"segments\": [[9, 9], [66, 68], [69, 72], [78, 80], [81, 82], [85, 85], [87, 87], [121, 123], [127, 129], [168, 168], [224, 232], [233, 234], [290, 297], [306, 309], [311, 312]], \"id\": 8}, {\"main\": \"European Union\", \"other\": [\"EU\"], \"kind\": \"organisation\", \"segments\": [[174, 174]], \"id\": 9}, {\"main\": \"United States\", \"other\": [\"a foreign power\", \"countries\"], \"kind\": \"organisation\", \"segments\": [[34, 35], [225, 232]], \"id\": 10}, {\"main\": \"Department of Justice\", \"other\": [\"the Department of Justice\"], \"kind\": \"organisation\", \"segments\": [[233, 234]], \"id\": 11}, {\"main\": \"Hollywood studios\", \"other\": [\"foreign companies\", \"Hollywood\"], \"kind\": \"organisation\", \"segments\": [[239, 240], [241, 245]], \"id\": 12}, {\"main\": \"Electronic Frontier Foundation\", \"other\": [\"the Electronic Frontier Foundation\"], \"kind\": \"organisation\", \"segments\": [[114, 114]], \"id\": 13}, {\"main\": \"Creative Commons\", \"other\": [\"Creative Commons\"], \"kind\": \"organisation\", \"segments\": [[114, 114], [279, 279]], \"id\": 14}, {\"main\": \"Pirate Bureau\", \"other\": [\"Piratbyrån\"], \"kind\": \"organisation\", \"segments\": [[139, 140]], \"id\": 15}, {\"main\": \"Xerox copier\", \"other\": [\"the Xerox copier\"], \"kind\": \"document\", \"segments\": [[299, 299]], \"id\": 16}, {\"main\": \"US constitution\", \"other\": [\"the US constitution\"], \"kind\": \"document\", \"segments\": [[182, 182]], \"id\": 17}]}",
+     "content": "{\"sources\": [{\"main\": \"Rickard Falkvinge\", \"other\": [\"leader of the Pirate Party\", \"our Minister of Justice\", \"Bodström\"], \"kind\": \"person\", \"passages\": [{\"cue\": 11, \"segments\": [11, 12]}, {\"cue\": 19, \"segments\": [19, 20]}, {\"cue\": 28, \"segments\": [28, 29]}, {\"cue\": 42, \"segments\": [42, 47]}, {\"cue\": 50, \"segments\": [50, 59]}, {\"cue\": 64, \"segments\": [64, 65]}, {\"cue\": 69, \"segments\": [69, 72]}, {\"cue\": 75, \"segments\": [75, 76]}, {\"cue\": 81, \"segments\": [81, 82]}, {\"cue\": 85, \"segments\": [85, 87]}, {\"cue\": 92, \"segments\": [92, 93]}, {\"cue\": 95, \"segments\": [95, 99]}, {\"cue\": 104, \"segments\": [104, 105]}, {\"cue\": 116, \"segments\": [116, 120]}, {\"cue\": 122, \"segments\": [122, 123]}, {\"cue\": 127, \"segments\": [127, 128]}, {\"cue\": 131, \"segments\": [131, 137]}, {\"cue\": 146, \"segments\": [146, 151]}, {\"cue\": 152, \"segments\": [152, 155]}, {\"cue\": 158, \"segments\": [158, 161]}, {\"cue\": 165, \"segments\": [165, 168]}, {\"cue\": 169, \"segments\": [169, 171]}, {\"cue\": 178, \"segments\": [178, 181]}, {\"cue\": 184, \"segments\": [184, 185]}, {\"cue\": 187, \"segments\": [187, 189]}, {\"cue\": 192, \"segments\": [192, 195]}, {\"cue\": 196, \"segments\": [196, 197]}, {\"cue\": 207, \"segments\": [207, 209]}, {\"cue\": 213, \"segments\": [213, 215]}, {\"cue\": 224, \"segments\": [224, 231]}, {\"cue\": 233, \"segments\": [233, 236]}, {\"cue\": 241, \"segments\": [241, 244]}, {\"cue\": 246, \"segments\": [246, 251]}, {\"cue\": 253, \"segments\": [253, 256]}, {\"cue\": 261, \"segments\": [261, 262]}, {\"cue\": 264, \"segments\": [264, 268]}, {\"cue\": 270, \"segments\": [270, 277]}, {\"cue\": 280, \"segments\": [280, 280]}, {\"cue\": 281, \"segments\": [281, 287]}, {\"cue\": 289, \"segments\": [289, 296]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2108,8 +1001,8 @@
     }
    }
   ],
-  "created": 1796389982,
-  "id": "chatcmpl-f8glsbigaycmqxf3325coe",
+  "created": 1796503403,
+  "id": "chatcmpl-38xdkhq6pys7jzv3mc796t",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2118,7 +1011,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 1531,
+   "completion_tokens": 852,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -2126,12 +1019,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 5159,
+   "prompt_tokens": 5229,
    "prompt_tokens_details": null,
-   "total_tokens": 6690
+   "total_tokens": 6081
   }
  },
- "c40913ff57f8066b4b75a58f3d35b9a57167a5ca0bb8c9b71fdb77239f09af1a": {
+ "85eabba61e5cbee441982400ba87f284643c42ba95fee3cab4b8248b5a10c7f8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2140,7 +1033,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"20\": {\"original\": \"We state that we are for free sampling, meaning you can take a sound that I made\", \"rephrased\": \"The organization advocates for a legal framework that permits individuals to freely sample audio elements, such as sounds or phrases, from existing musical works to create new compositions, arguing that this practice aligns with the goal of fostering cultural evolution rather than restricting creative reuse.\", \"summary\": \"The organization advocates for legalizing free audio sampling to foster cultural evolution.\"}, \"21\": {\"original\": \"Uses 1950s-60s rock covers of classical music as historical proof that violating\", \"rephrased\": \"Historical precedents from the 1950s and 1960s, where rock bands covered classical music despite legal objections regarding artist integrity, demonstrate that challenging traditional copyright norms can successfully generate new and valuable cultural forms, suggesting that current laws may stifle necessary artistic innovation.\", \"summary\": \"Historical precedents show that challenging copyright integrity can generate new culture.\"}, \"22\": {\"original\": \"Leaning towards new culture over limiting rights, but acknowledging unconsidered\", \"rephrased\": \"While prioritizing the promotion of new culture over strict limitations on rights, the position acknowledges that specific edge cases remain unexamined, yet maintains that the primary objective is to shift legal frameworks to reflect the reality of digital information exchange rather than to enforce outdated restrictions that criminalize ordinary citizens.\", \"summary\": \"The position prioritizes new culture over strict rights while acknowledging unexamined edge cases.\"}, \"23\": {\"original\": \"Trademark law is adequate as it reduces transaction costs without hidden\", \"rephrased\": \"Current trademark laws are deemed sufficient because they effectively reduce transaction costs in markets where buyers and sellers are not personally acquainted, with no observed hidden costs that outweigh the benefits of the existing system.\", \"summary\": \"Current trademark laws are deemed sufficient for reducing transaction costs.\"}}",
+     "content": "{\"Rickard Falkvinge\": [\"Media publishes our comments next to the Minister's statement, showing our growth since the raid.\", \"We will never pay for TV ads unless a wealthy donor appears.\", \"Other countries lack the momentum we have; we expect to prove it works once in Parliament.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2149,8 +1042,8 @@
     }
    }
   ],
-  "created": 1796390108,
-  "id": "chatcmpl-ypqenoj0datgcup33q9wg",
+  "created": 1796503431,
+  "id": "chatcmpl-sxmm9052antw53zms6zy",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2159,7 +1052,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 410,
+   "completion_tokens": 61,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -2167,12 +1060,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 2706,
+   "prompt_tokens": 1341,
    "prompt_tokens_details": null,
-   "total_tokens": 3116
+   "total_tokens": 1402
   }
  },
- "c4bd1d750e1788463a6827a9c903b1f8087bb87a395e13c9b0d219bb48e405c1": {
+ "8a632657694ef2a5f064747d10a11814cf4046a4666dc291e5a50d75625e3f98": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2181,7 +1074,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"The Pirate Party\": [\"wants to legalize sharing music, movies, and other copyrighted content using the Internet\"]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2190,8 +1083,8 @@
     }
    }
   ],
-  "created": 1796390019,
-  "id": "chatcmpl-x1xs1qdl3o7w19gk7imgu",
+  "created": 1796503543,
+  "id": "chatcmpl-i8uh1gm4xa153019nuba9",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2200,7 +1093,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 24,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -2208,12 +1101,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 699,
+   "prompt_tokens": 547,
    "prompt_tokens_details": null,
-   "total_tokens": 723
+   "total_tokens": 562
   }
  },
- "c85e3529d7cb2db954c46bb31be96108941bc367d8f18819f8200e64b04826be": {
+ "953a14d7e5af6c038621f5fb406052ca648ec5ae4967dd5241076b036b74ca76": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2222,7 +1115,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"The author asserts that the right to attribution must be preserved, arguing it aligns with the US Constitution's goal of promoting culture and that recognition drives artists to create.\"]}",
+     "content": "{\"rephrased_statement\": \"The plan is to keep control of parliament by exchanging votes on different matters. This pressure will make the government pass changes to intellectual property and privacy laws.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2231,8 +1124,8 @@
     }
    }
   ],
-  "created": 1796390038,
-  "id": "chatcmpl-f37uatr0nfnpa1vezuwbel",
+  "created": 1796503531,
+  "id": "chatcmpl-327wnisrd820fkvjmakeijk",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2249,12 +1142,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 814,
+   "prompt_tokens": 187,
    "prompt_tokens_details": null,
-   "total_tokens": 854
+   "total_tokens": 227
   }
  },
- "ca8f6c43f0a2c9201fdedfb3d8a0e5cd3c1fae308cd0fcd745bf9044bd1c2a33": {
+ "973b4b4075ae4aea423b576fe9e26522bf9a6251ba45ef206cf89a151f861105": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2263,7 +1156,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"Enforcing copyright on private digital communications requires constant monitoring of all private messages, a surveillance state we've already faced with physical mail.\"]}",
+     "content": "{\"Rickard Falkvinge\": [\"Current copyright laws criminalize 20% of voters, making the law broken rather than the people.\", \"We reclaim the 'pirate' label by wearing it proudly to counter media shame tactics.\", \"Our strategy is to hold the balance of power, selling votes on other issues to force our agenda.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2272,8 +1165,8 @@
     }
    }
   ],
-  "created": 1796390047,
-  "id": "chatcmpl-3pce14xevomdlfa4hzgxzq",
+  "created": 1796503434,
+  "id": "chatcmpl-gy6ugruf678y8l5rjz0kn",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2282,7 +1175,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 33,
+   "completion_tokens": 71,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -2290,9 +1183,419 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1227,
+   "prompt_tokens": 1215,
    "prompt_tokens_details": null,
-   "total_tokens": 1260
+   "total_tokens": 1286
+  }
+ },
+ "9df13767fc7b76ee486a0343e54596683b6a16d8184a7f5020bbc1a392357110": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503534,
+  "id": "chatcmpl-rt1esqf144mch5x6ij1apu",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 553,
+   "prompt_tokens_details": null,
+   "total_tokens": 568
+  }
+ },
+ "9ede7c60ec8537d5a053189ac14c57ea84498cdb40590b4c424ca90222f89d96": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"4\": {\"original\": \"Media publishes our comments next to the Minister's statement, showing our growt\", \"rephrased\": \"The recent police raid on the Pirate Bay has significantly elevated the profile of the Swedish Pirate Party, a new political faction advocating for the reform of copyright laws. This surge in public attention is now forcing the Swedish Minister of Justice to publicly address the party's arguments regarding illegal file-sharing, with national media outlets publishing the party's rebuttals alongside the minister's initial comments. This media dynamic demonstrates that the party's stance against the current legal framework has gained substantial traction, compelling established political figures to engage with the issue of whether existing copyright laws are broken.\", \"summary\": \"The Pirate Bay raid has elevated the Swedish Pirate Party's profile, forcing the Minister of Justice to address their copyright reform demands.\"}, \"5\": {\"original\": \"We will never pay for TV ads unless a wealthy donor appears.\", \"rephrased\": \"The Swedish Pirate Party, which has seen its membership triple following the police raid on the Pirate Bay, currently relies on electronic donations to fund its election campaign. While the party acknowledges that its recent media exposure has reduced the need for traditional advertising, it maintains that purchasing television and radio ads remains financially impossible without the intervention of a single, extremely wealthy donor. Consequently, the party's strategy focuses on leveraging its growing political influence rather than spending limited funds on mass media campaigns.\", \"summary\": \"The Swedish Pirate Party relies on donations and media exposure, deeming television advertising financially unviable without a wealthy donor.\"}, \"6\": {\"original\": \"Other countries lack the momentum we have; we expect to prove it works once in\", \"rephrased\": \"While similar initiatives to reform copyright laws exist in other nations, the Swedish Pirate Party asserts that no other country currently possesses the necessary political momentum and critical mass to achieve such changes. The party argues that its unique position, bolstered by the recent shutdown of the Pirate Bay and a rapidly growing membership, provides a distinct advantage. They expect to demonstrate the viability of their proposed legal reforms once they secure a seat in the Swedish Parliament, where they aim to influence legislation from within.\", \"summary\": \"The Swedish Pirate Party claims its unique momentum following the Pirate Bay raid gives it an advantage over similar initiatives in other countries.\"}, \"7\": {\"original\": \"The name 'Pirate Party' identifies the group with a crime, which risks antagoniz\", \"rephrased\": \"Although the name 'Pirate Party' technically identifies the group with the crime of copyright infringement, the party argues that this label is a strategic tool used by media conglomerates to induce shame. By reclaiming the term and embracing the identity of 'pirates' with pride, the party aims to reframe the public discourse. Furthermore, the party notes that the term is not inherently negative in the Swedish cultural context, thanks to years of public education efforts by the Pirate Bureau, which helps mitigate the risk of alienating voters and potential allies.\", \"summary\": \"The party reframes the negative 'pirate' label as a reclaimed identity, arguing that public education has mitigated the stigma in Sweden.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503462,
+  "id": "chatcmpl-96ox4sf5jhkrvpp78ie9b",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 648,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 3322,
+   "prompt_tokens_details": null,
+   "total_tokens": 3970
+  }
+ },
+ "a10a9d855fb01b701fc2777b4e934f864670ae916079bd0b68859ea82592b24b": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"12\": {\"original\": \"We cannot yet commit to specific cooperation partners because our strategy lies\", \"rephrased\": \"The Swedish Pirate Party maintains that it cannot currently pledge support to any specific political party. This refusal to choose a partner stems from a strategic necessity to hold the balance of power within the Swedish Parliament, ensuring that both the left and right blocs require their votes to form a majority. By withholding early allegiance, the party preserves its leverage to negotiate the strongest possible outcomes for its core issues, such as intellectual property reform and privacy, rather than becoming dependent on a single government coalition.\", \"summary\": \"The Swedish Pirate Party refuses to pick a political partner to maintain leverage for its reform agenda.\"}, \"13\": {\"original\": \"The author frames the Pirate Party's stance on moral rights as nuanced\", \"rephrased\": \"The author notes that the Swedish Pirate Party holds a nuanced position regarding moral rights under European Union copyright laws. While the party strongly defends the right to attribution as essential for promoting culture, it views the right to anonymity as a non-issue given its prevalence on the internet. Furthermore, the party proposes strengthening the right to integrity by expanding the legal framework for free sampling and derivative works, arguing that this approach better aligns with the intent of copyright to foster cultural creation.\", \"summary\": \"The author describes the Swedish Pirate Party's nuanced support for attribution and free sampling while dismissing anonymity.\"}, \"14\": {\"original\": \"We strongly safeguard the right to attribution to promote culture\", \"rephrased\": \"The Swedish Pirate Party asserts that it strongly safeguards the right to attribution, viewing it as fundamental to the promotion of culture. Simultaneously, the party regards publishing anonymously or pseudonymously as a harmless and common practice in the digital age. Regarding the right to integrity, the party supports the concept of free sampling, arguing that laws should be strengthened to allow individuals to use existing works to create new, derivative creations, thereby balancing the interests of artists with the public's need for cultural evolution.\", \"summary\": \"The Swedish Pirate Party prioritizes attribution and free sampling while viewing anonymity as harmless.\"}, \"15\": {\"original\": \"Rock covers in the 50s and 60s violated original artists' integrity yet created\", \"rephrased\": \"The author points out that rock and roll covers from the 1950s and 1960s technically violated the integrity rights of original classical composers, yet they resulted in a vibrant new cultural movement. This historical precedent suggests that current strict copyright laws regarding the integrity of a work may inadvertently stifle innovation and the creation of new cultural forms, challenging the notion that such protections are always beneficial for society.\", \"summary\": \"The author argues that historical precedents show strict integrity laws can stifle cultural innovation.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503492,
+  "id": "chatcmpl-4o8e5a48ipnz7jodwbr1o",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 580,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 3866,
+   "prompt_tokens_details": null,
+   "total_tokens": 4446
+  }
+ },
+ "b8cfcb2b4d5ea788a0f422000767f7b8ab46426ada4d104489d510e40075a7ff": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503533,
+  "id": "chatcmpl-izy15kdkmoibtqxmq1rqf",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 553,
+   "prompt_tokens_details": null,
+   "total_tokens": 568
+  }
+ },
+ "bf4056b95d9a2c8a991f95d667b30fde8b50d9c22e5829737486da4b867ba4e2": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503535,
+  "id": "chatcmpl-sh7ttyolawr7mc7muhv89",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 427,
+   "prompt_tokens_details": null,
+   "total_tokens": 442
+  }
+ },
+ "bfa8aef45daad2e92247b8686126688bc62953340273f01c23982e2039e5eae7": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503540,
+  "id": "chatcmpl-npm976fn0f216fm8awyae",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 275,
+   "prompt_tokens_details": null,
+   "total_tokens": 290
+  }
+ },
+ "c056693f2d2467784a39ddb617520af28ee088bfad692df336befa3c9f822bb0": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503537,
+  "id": "chatcmpl-b6lkg0n74peuuh9yzxsea",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 417,
+   "prompt_tokens_details": null,
+   "total_tokens": 432
+  }
+ },
+ "c31b54d1882d8518e483deba8823f9dfa489a671182c1f7f489c75ba32588a58": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"The author frames the Pirate Party's stance on moral rights as nuanced, noting strong support for attribution to promote culture, while dismissing anonymity as common practice and proposing a strengthened right to derivative works through free sampling.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503439,
+  "id": "chatcmpl-rtom0y88lgdz87lves5yfk",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 48,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 931,
+   "prompt_tokens_details": null,
+   "total_tokens": 979
+  }
+ },
+ "cc53d770ccdc9f82546d4cf423ef2eb95b8022fee74510917ae1904ece816e33": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"We face a crossroads: either society values copyright over private communication, or we must let copyright give way to protect privacy.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503449,
+  "id": "chatcmpl-dh650729kfdgyhsdmpvrc9",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 32,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1160,
+   "prompt_tokens_details": null,
+   "total_tokens": 1192
+  }
+ },
+ "ce1f58a6c629b4ab430edbe8d773b6bf134c53a1d9743223adb73c1418aee7cd": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503533,
+  "id": "chatcmpl-oy4a4xhvp684evjd2khgu",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 612,
+   "prompt_tokens_details": null,
+   "total_tokens": 627
   }
  },
  "cec6c58bbaa3169929741e1e0ebb51beaaffb08d957ece2504a83b268b49500f": {
@@ -2313,8 +1616,8 @@
     }
    }
   ],
-  "created": 1796390015,
-  "id": "chatcmpl-7b52u82v1aqou78b0bp0qb",
+  "created": 1796503422,
+  "id": "chatcmpl-081tsn0vojboy5q3vnwmh5",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2336,7 +1639,7 @@
    "total_tokens": 4919
   }
  },
- "d1e257cc83484a4441c82965d4b57b9c882294eacf618f137e99e1039790d783": {
+ "d167f17cece957b889b52c42883570ea1197cf426a8b4f5530511c3969c8ff5d": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2345,7 +1648,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Rickard Falkvinge\": [\"Following the raid on the Pirate Bay and our tripling of members, we no longer need advertising.\"]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2354,49 +1657,8 @@
     }
    }
   ],
-  "created": 1796390026,
-  "id": "chatcmpl-l5wuam8fms9d7zo14teq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 30,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1067,
-   "prompt_tokens_details": null,
-   "total_tokens": 1097
-  }
- },
- "d23d096a5c4220460703c150859c1f05e5b2bccf53b69b342d9d75e60769e726": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390147,
-  "id": "chatcmpl-ornm70i88e4igxhjzichl",
+  "created": 1796503537,
+  "id": "chatcmpl-7j7yp10ipaqxpr8xl1sk7",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2413,12 +1675,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 203,
+   "prompt_tokens": 557,
    "prompt_tokens_details": null,
-   "total_tokens": 218
+   "total_tokens": 572
   }
  },
- "d3243dc455a8c923fba31b8d2ed9781dbde164c26f852933763b0e1f08e141ea": {
+ "d1a2a2b56e56eebb83967118e48fa636355f31545038e62d53a4567d4bed641a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2427,7 +1689,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"According to the Swedish Pirate Party, the music industry will no longer control how music is distributed. Instead, it will exist solely as a service provider.\"}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2436,49 +1698,8 @@
     }
    }
   ],
-  "created": 1796390142,
-  "id": "chatcmpl-bmcea8xw11beuwtgthf0iq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 40,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 179,
-   "prompt_tokens_details": null,
-   "total_tokens": 219
-  }
- },
- "d53e4da3030e735e3ba56b673180da2117aaa36914bbcdf26b006905a495a216": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390156,
-  "id": "chatcmpl-spvt1lrd4uoq9kc06glglq",
+  "created": 1796503545,
+  "id": "chatcmpl-mlo3v00rrqkknkxfooq2wp",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2495,12 +1716,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 563,
+   "prompt_tokens": 481,
    "prompt_tokens_details": null,
-   "total_tokens": 578
+   "total_tokens": 496
   }
  },
- "dc77a86f0125d8a489822fa495f0f18a899c9d5e180fd6644cabcaa1cb41084b": {
+ "d2c2d0dd0974d9e7640d404a491ab2b505705a3b5f82a59ccc525b0ee64a963a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2509,7 +1730,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"According to the Swedish Pirate Party, the raid on the Pirate Bay constituted a breach of Swedish law that was supported by foreign powers.\"}",
+     "content": "{\"20\": {\"original\": \"The music industry will lose its control over distribution as it no longer adds \", \"rephrased\": \"The music industry in Sweden is losing its monopoly on distribution because it no longer provides essential value to the final product, meaning it can only survive by transforming into a service bureau for artists if it adapts to this new reality. This shift occurs as the sector attempts to enforce outdated laws that force consumers to pay for services they no longer need, a strategy that is unsustainable in the long term.\", \"summary\": \"The Swedish music industry faces obsolescence as a distribution gatekeeper and must adapt to survive.\"}, \"21\": {\"original\": \"Enforcing copyright on private digital communications requires constant monitori\", \"rephrased\": \"Enforcing current copyright laws on private digital communications in Sweden would necessitate the constant, intrusive monitoring of all private messages, a requirement that fundamentally threatens individual privacy. Consequently, the state faces an impossible choice between maintaining these laws or abandoning the concept of private communication to avoid such surveillance.\", \"summary\": \"Enforcing copyright on private digital communications requires total surveillance, threatening privacy.\"}, \"22\": {\"original\": \"We must choose between giving up private communications to protect copyright\", \"rephrased\": \"Society must make a definitive choice between sacrificing the right to private communication to enforce copyright or allowing copyright laws to evolve to protect privacy. This dilemma highlights that the current legal framework demands a level of state surveillance over private messages that is incompatible with a free society, forcing a trade-off between intellectual property rights and personal liberty.\", \"summary\": \"Society must choose between sacrificing privacy to enforce copyright or letting copyright give way.\"}, \"23\": {\"original\": \"We face a crossroads: either society values copyright over private communicat\", \"rephrased\": \"Swedish society stands at a critical crossroads where it must decide whether to prioritize copyright enforcement over the fundamental right to private communication. This decision requires accepting that either the state must give up the concept of private communications to stop copyright infringement, or it must let copyright laws give way to preserve the ability to communicate without constant government monitoring.\", \"summary\": \"Society must choose between prioritizing copyright or preserving private communication.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2518,8 +1739,8 @@
     }
    }
   ],
-  "created": 1796390140,
-  "id": "chatcmpl-dyq4narx9kv5ugp8849fdo",
+  "created": 1796503518,
+  "id": "chatcmpl-sipz8sepc302p9x1ur5wl2",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2528,7 +1749,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 36,
+   "completion_tokens": 464,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -2536,12 +1757,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 177,
+   "prompt_tokens": 2794,
    "prompt_tokens_details": null,
-   "total_tokens": 213
+   "total_tokens": 3258
   }
  },
- "dce5d95823cc5bcf74ecf3ec5125ce31ecd7b0542c5ffebef76ae92c8e393407": {
+ "d2dd8c7897410e7b21b1a9b16cc060eba2202cc20cf0c009bcecb29dc240c5ed": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2550,7 +1771,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"Uses 1950s-60s rock covers of classical music as historical proof that violating artist integrity can create great new culture.\"]}",
+     "content": "{\"8\": {\"original\": \"Current copyright laws criminalize 20% of voters, making the law broken rather\\n\\n\", \"rephrased\": \"In Sweden, the current copyright framework is fundamentally flawed because it criminalizes the behavior of approximately 20% of the electorate, thereby punishing ordinary citizens for activities that constitute a significant portion of the population. Rather than viewing the public as broken, the argument posits that the legislation itself is defective and must be reformed to align with the reality of widespread digital sharing practices. This perspective challenges the established political narrative by reframing the issue as a failure of the law, not a failure of the people, suggesting that legal reform is the necessary solution to restore justice and cultural participation.\", \"summary\": \"Swedish copyright laws are flawed because they criminalize the behavior of 20% of voters, requiring legal reform rather than blaming the public.\"}, \"9\": {\"original\": \"We reclaim the 'pirate' label by wearing it proudly to counter media shame\\n\\n\", \"rephrased\": \"To counteract negative media narratives and public shaming, the strategy involves actively reclaiming the term 'pirate' by wearing it proudly in public, thereby transforming a stigmatized label into a symbol of resistance and identity. This approach aims to neutralize the psychological impact of the word 'piracy' by demonstrating that the term is not inherently negative in the Swedish context, where public education campaigns have already shifted societal perceptions. By embracing the label, the movement seeks to expose the hypocrisy of those who use the term to shame individuals while simultaneously advocating for the decriminalization of file-sharing.\", \"summary\": \"The movement reclaims the 'pirate' label by wearing it proudly to counter media shaming and reframe the term as a symbol of resistance.\"}, \"10\": {\"original\": \"Our strategy is to hold the balance of power, selling votes on other issues to\\n\\n\", \"rephrased\": \"The proposed strategy involves securing a pivotal position in the Swedish parliament by ensuring that both major political blocs require the party's support to achieve a majority, effectively holding the balance of power. This approach relies on a pragmatic bargaining mechanism where votes are exchanged on other policy issues in exchange for the government committing to drive specific legislative reforms regarding intellectual property and privacy. By maintaining this leverage, the party aims to force the establishment to adopt its agenda without necessarily joining the government, thus preserving its independence while achieving its core policy objectives.\", \"summary\": \"The strategy involves holding the balance of power in parliament by trading votes on other issues to force the government to adopt intellectual property and privacy reforms.\"}, \"11\": {\"original\": \"We are taken seriously by most youth leagues and at least one represented\\n\\n\", \"rephrased\": \"The party has gained significant traction by being taken seriously by most youth leagues, at least one established political party, and increasingly by national media outlets following the high-profile raid on the Pirate Bay. This growing recognition reflects a shift in the political landscape where established parties are beginning to acknowledge the validity of the party's critique regarding the current copyright situation, even if they have not yet fully embraced the proposed solutions. However, the party maintains a strict non-binding stance on potential coalition partners to preserve its bargaining power and ensure it can effectively influence policy outcomes regardless of which government is formed.\", \"summary\": \"The party has gained traction with youth leagues, one established party, and national media, though it maintains a non-binding stance to preserve bargaining power.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2559,8 +1780,8 @@
     }
    }
   ],
-  "created": 1796390041,
-  "id": "chatcmpl-iphk0of6tdsufs6g7eqr",
+  "created": 1796503476,
+  "id": "chatcmpl-7kdka3mncci839jwpnir67",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2569,7 +1790,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 36,
+   "completion_tokens": 722,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -2577,12 +1798,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 876,
+   "prompt_tokens": 3168,
    "prompt_tokens_details": null,
-   "total_tokens": 912
+   "total_tokens": 3890
   }
  },
- "e35af7fea794ffa557c452d3f6202881b3e1045ca9b259f225feaca284aef920": {
+ "da112cda64ee38717dfad44a8bc130f8caee0ea433f9be8693746ae5853c5c06": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2591,7 +1812,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"European Union\": [\"the right of attribution, the right to have a work published anonymously or pseudonymously, and the right to the integrity of the work\"]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2600,90 +1821,8 @@
     }
    }
   ],
-  "created": 1796390036,
-  "id": "chatcmpl-7falqhgf68g1zt6ik9yjah",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 34,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 815,
-   "prompt_tokens_details": null,
-   "total_tokens": 849
-  }
- },
- "e842b7dceff948787f68a5cb8a0755bd63ea406e9c15aeb25ac3dfa0e8da105e": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Pirate Party lacks momentum elsewhere; we expect success only after entering Swedish Parliament.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390031,
-  "id": "chatcmpl-m850ga3iukrfkb2hlabx3e",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 23,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1242,
-   "prompt_tokens_details": null,
-   "total_tokens": 1265
-  }
- },
- "eb62df4d2589aecb6580e4208da739f2cc1c049f0bf68216cade278737abd3ad": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390143,
-  "id": "chatcmpl-l4aqa8r34ip33jjmwh4o",
+  "created": 1796503544,
+  "id": "chatcmpl-hpyfb8om9cabs26ovr2eah",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2700,12 +1839,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 208,
+   "prompt_tokens": 545,
    "prompt_tokens_details": null,
-   "total_tokens": 223
+   "total_tokens": 560
   }
  },
- "eb70e166f1b11a3269389279d080992902fd9fe2c0a9cdac729e2ad1823ad512": {
+ "f06b1246b5fb65175e73979f784ae115fe7f23ba321be5621bbe8f2675c11e06": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2714,7 +1853,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"Countries need to think more like corporations, accepting fines when they are less than the cost to society, rather than avoiding penalties by breaking international treaties.\"]}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2723,49 +1862,8 @@
     }
    }
   ],
-  "created": 1796390043,
-  "id": "chatcmpl-mrsqmwpxazm8ndgin86iej",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 36,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 828,
-   "prompt_tokens_details": null,
-   "total_tokens": 864
-  }
- },
- "ec54ce37d1fff9fec8758d9be64a380bf641e8fc78dc657f85cc72913243294a": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390146,
-  "id": "chatcmpl-lwanbsmfvnf5xfkdj6up2r",
+  "created": 1796503541,
+  "id": "chatcmpl-tz8787yyxnvxn7b8ekuj",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2782,12 +1880,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 533,
+   "prompt_tokens": 213,
    "prompt_tokens_details": null,
-   "total_tokens": 548
+   "total_tokens": 228
   }
  },
- "f0f4957940b477be541c12d232c3ee531f4f9ddc15aea90bb2d23691901bd9ee": {
+ "f5459e47f10b5ad7ad079a1cbf1525f955c29e7478193b9a1d8b39c3a32559cb": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -2796,7 +1894,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"8\": {\"original\": \"Minister of Justice is open to changes to copyright laws that would make file‑sh\", \"rephrased\": \"The Minister of Justice in Sweden has publicly expressed openness to reforming current copyright legislation to legalize file-sharing, a significant shift that acknowledges the unsustainable nature of existing laws and the growing public demand for digital freedom. This willingness to reconsider the legal framework marks a departure from previous rigid stances, suggesting that the government recognizes the need to balance intellectual property rights with the realities of modern digital consumption.\", \"summary\": \"Sweden's Minister of Justice signals openness to legalizing file-sharing, acknowledging the need for copyright reform.\"}, \"9\": {\"original\": \"Media now publishes Pirate Party comments directly next to government statements\", \"rephrased\": \"Following the shutdown of the Pirate Bay, national media outlets have begun placing the Pirate Party's commentary directly alongside official government statements regarding file-sharing, a strategic positioning that highlights the party's rapid rise in political relevance and its ability to frame the national debate on digital rights. This media behavior reflects a broader societal shift where the party's arguments for copyright reform and privacy protection are now considered central to the public conversation, validating the group's claim that their message has gained significant traction.\", \"summary\": \"Media outlets now place the Pirate Party's comments alongside government statements, highlighting the party's growing political influence.\"}, \"10\": {\"original\": \"We will never be able to pay for television ads unless a very wealthy donor\", \"rephrased\": \"The leadership of the Swedish Pirate Party asserts that the organization will be unable to fund television advertising campaigns to reach a mass audience, as such expenses require capital far beyond the reach of a small, grassroots movement unless a single wealthy individual provides a substantial donation. This financial limitation underscores the party's reliance on alternative funding strategies and public donations, while acknowledging that their current growth strategy focuses on leveraging media attention and grassroots mobilization rather than purchasing traditional airtime.\", \"summary\": \"The Swedish Pirate Party states it cannot afford TV ads without a wealthy donor, relying instead on alternative funding.\"}, \"11\": {\"original\": \"Pirate Party lacks momentum elsewhere; we expect success only after entering Sw\", \"rephrased\": \"While the Pirate Party's initiatives for copyright reform and privacy protection have achieved critical mass in Sweden, the organization notes that similar movements in other countries have yet to generate comparable momentum or political success. The party attributes this disparity to the unique context of the Swedish political landscape and expects that their strategy of entering parliament to hold the balance of power will be the necessary catalyst for achieving their goals elsewhere, rather than relying on external pressure alone.\", \"summary\": \"The Pirate Party notes its unique momentum in Sweden, expecting success there before it can spread globally.\"}}",
+     "content": "{\"Rickard Falkvinge\": [\"The music industry will lose its control over distribution as it no longer adds value to the end product, surviving only as a service bureau if it adapts.\", \"Enforcing copyright on private digital communications requires constant monitoring of all private messages, a choice between sacrificing privacy or copyright.\", \"We must choose between giving up private communications to protect copyright or letting copyright give way to preserve the ability to communicate privately.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -2805,8 +1903,8 @@
     }
    }
   ],
-  "created": 1796390070,
-  "id": "chatcmpl-4u55vu9d38f5ib3bkjqaqb",
+  "created": 1796503446,
+  "id": "chatcmpl-fb2cs3wcpb5brlgzkk2bg",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -2815,7 +1913,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 566,
+   "completion_tokens": 90,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -2823,91 +1921,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 2698,
+   "prompt_tokens": 1561,
    "prompt_tokens_details": null,
-   "total_tokens": 3264
-  }
- },
- "f17e324af773fae537f6a42e5c55ab5dbcef8ee7997cd012cf8ab51f67c7ebd3": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390156,
-  "id": "chatcmpl-frmdsk1mjcpap2uiip7pw9",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 554,
-   "prompt_tokens_details": null,
-   "total_tokens": 569
-  }
- },
- "fdf4c07235936728543ca0b1c8f54f46035def66cb48c5423f396df349113f8f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390152,
-  "id": "chatcmpl-eqna9im04ltj8453dazu5",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 222,
-   "prompt_tokens_details": null,
-   "total_tokens": 237
+   "total_tokens": 1651
   }
  }
 }

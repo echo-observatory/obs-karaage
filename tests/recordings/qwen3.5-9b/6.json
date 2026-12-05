@@ -1,5 +1,5 @@
 {
- "1241f969e2960788825ec5adc17f3be7716393b3ff2d61bff6c189c47c129779": {
+ "0d64835b965d7eb99690178eeb2c32ccec0e28a0c163b3b9cf08bcba76c6dd8a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"BitTorrent trackers are legal targets for assisting data distribution, but administrators can easily remove torrents to stop downloads.\"]}",
+     "content": "{\"sources\": [{\"main\": \"Andrej Preston\", \"other\": [\"Sloncek\", \"Preston\"], \"kind\": \"person\", \"passages\": [{\"cue\": 1, \"segments\": [1, 2]}, {\"cue\": 6, \"segments\": [6, 8]}, {\"cue\": 10, \"segments\": [10, 11]}, {\"cue\": 12, \"segments\": [12, 13]}, {\"cue\": 17, \"segments\": [17, 18]}, {\"cue\": 24, \"segments\": [24, 25]}, {\"cue\": 28, \"segments\": [28, 29]}, {\"cue\": 30, \"segments\": [30, 31]}, {\"cue\": 33, \"segments\": [33, 35]}, {\"cue\": 38, \"segments\": [38, 39]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796389486,
-  "id": "chatcmpl-pbhdkm7byvd0myueq2ofu",
+  "created": 1796502923,
+  "id": "chatcmpl-n2olleqvhtec3f2vyd955",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 28,
+   "completion_tokens": 211,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,94 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 821,
+   "prompt_tokens": 1494,
    "prompt_tokens_details": null,
-   "total_tokens": 849
+   "total_tokens": 1705
   }
  },
- "2a1fd788c6cb273bf7eccdc1d58d71526db5e7aea40d2eafe673fea1acf861b3": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Andrej Preston\", \"other\": [\"Sloncek\"], \"kind\": \"person\", \"segments\": [[1, 2], [6, 8], [10, 11], [12, 13], [17, 18], [24, 25], [28, 29], [38, 39]]}, {\"main\": \"BitTorrent protocol\", \"other\": [], \"kind\": \"document\", \"segments\": [[43, 48]]}, {\"main\": \"eXeem\", \"other\": [], \"kind\": \"document\", \"segments\": [[57, 64]]}, {\"main\": \"Suprnova\", \"other\": [\"Suprnova BitTorrent link site\"], \"kind\": \"organisation\", \"segments\": [[65, 69]]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389475,
-  "id": "chatcmpl-b6fqvlokvnwfufe4keqtyj",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 189,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1424,
-   "prompt_tokens_details": null,
-   "total_tokens": 1613
-  }
- },
- "2b77caf3951894bdd72ca30445d8412a03b53e3677e97836ba672a32cbf16dbf": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"eXeem\": [\"eXeem was designed as a completely decentralised network with no centralised trackers, but its development ceased after the discovery of bundled Cydoor adware.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389488,
-  "id": "chatcmpl-18v8k59wpr7hw81427dwy9",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 39,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 770,
-   "prompt_tokens_details": null,
-   "total_tokens": 809
-  }
- },
- "30fc6d6f21282a1d1a1ffc0cf3ae9524a6abaa8955a69869ea0fc2c8a2745c35": {
+ "10207bf2ae6d509bce49c4432a9d35d7587321f4ffc47589fcf6211cb351f0c0": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -140,8 +58,8 @@
     }
    }
   ],
-  "created": 1796389517,
-  "id": "chatcmpl-nu90ivcoenijtz4auw6fv",
+  "created": 1796502947,
+  "id": "chatcmpl-4agpz37tb5di7tddewtgv",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -158,12 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 373,
+   "prompt_tokens": 331,
    "prompt_tokens_details": null,
-   "total_tokens": 388
+   "total_tokens": 346
   }
  },
- "35e75b65c1914d3d045833cf5ff9374fa2bd100a9e5ad383cdd1b9c9a53b7feb": {
+ "1d3ddbb4b09179c6a3f5e6fa265f37e95f56253383004be85e1c791b68d80a98": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "content": "{\"Andrej Preston\": [\"Preston's home was raided by police, who seized two computers and documents.\", \"Preston was called to a police hearing a month later but chose not to answer questions.\", \"Receiving a notice to pick up a prosecutor's letter caused Preston to become completely depressed and sad.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +99,8 @@
     }
    }
   ],
-  "created": 1796389519,
-  "id": "chatcmpl-j5t5o6jq31oixzxm8g33k",
+  "created": 1796502930,
+  "id": "chatcmpl-jhsw0ph6sxp1s6ucmq5vbj",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -191,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 66,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,12 +117,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 214,
+   "prompt_tokens": 1235,
    "prompt_tokens_details": null,
-   "total_tokens": 229
+   "total_tokens": 1301
   }
  },
- "3ac6bf36648eaf0f84534186bb04880a9ded81542325ea257d06f410e7d1df3a": {
+ "3ad50240adbf464fc1fe8848997537fe18306f06aa63b8c4a5080d2b6f0df031": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -222,8 +140,8 @@
     }
    }
   ],
-  "created": 1796389517,
-  "id": "chatcmpl-l6p16xokn9j6v23kdl35uo",
+  "created": 1796502946,
+  "id": "chatcmpl-7i0wifw7irf4ts37opisps",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -240,12 +158,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 369,
+   "prompt_tokens": 332,
    "prompt_tokens_details": null,
-   "total_tokens": 384
+   "total_tokens": 347
   }
  },
- "53cb3f3958674562320e4c1af2a2ae2aae07ce6cfce0c43f5de279d7d19fb2d4": {
+ "3bb14942f3cd44f1d16884fe5f3f4d1989a58048264cabf7604576719e382a74": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -254,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -263,8 +181,8 @@
     }
    }
   ],
-  "created": 1796389518,
-  "id": "chatcmpl-9fwb0lrmpuqu5zu02n4uj",
+  "created": 1796502945,
+  "id": "chatcmpl-pexynnxl2ypjh6vgb9101l",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -281,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 239,
+   "prompt_tokens": 325,
    "prompt_tokens_details": null,
-   "total_tokens": 254
+   "total_tokens": 340
   }
  },
- "57724bc6c5c724a7a727a20c67012f352e10da6ddabfdf1af268401335051508": {
+ "3fb5b91373185a977890232cb207866cbf8a308150f71e4e9e5f84a1c40511d7": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -295,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"8\": {\"original\": \"BitTorrent trackers are legal targets for assisting data distribution, but their\", \"rephrased\": \"While BitTorrent trackers face legal scrutiny for assisting in data distribution, administrators possess the technical capacity to remove specific torrents and halt downloads at will. This inherent flexibility allows operators to mitigate legal risks by disabling content, distinguishing the protocol's architecture from systems that host files on centralized servers.\", \"summary\": \"BitTorrent administrators can easily remove illegal content to avoid legal liability.\"}, \"9\": {\"original\": \"eXeem on the other hand was to be completely decentralised. There was no need\", \"rephrased\": \"Unlike centralized file-sharing systems, the eXeem project was engineered as a fully decentralized network where every user's computer acted as a tracker, eliminating the need for a central server. However, the project's development ultimately ceased after the software was found to bundle unwanted Cydoor adware, which damaged its reputation within the internet community.\", \"summary\": \"The decentralized eXeem project failed due to bundled adware rather than legal pressure.\"}}",
+     "content": "{\"0\": {\"original\": \"It is time for everybody to know the truth and for me to stop pretending like no\", \"rephrased\": \"The founder of the defunct Suprnova file-sharing site asserts that it is now necessary for the public to learn the full details of the legal crackdown that occurred in Slovenia, marking a definitive end to his previous silence regarding the events that led to the site's shutdown.\", \"summary\": \"The Suprnova founder demands public transparency regarding the legal crackdown that shut down his site.\"}, \"1\": {\"original\": \"Preston's home was raided by police, who seized two computers and documents.\", \"rephrased\": \"Following the shutdown of his Suprnova service, the founder reports that law enforcement conducted a raid on his residence, seizing two computers and various documents as part of the investigation into the file-sharing operation.\", \"summary\": \"Police raided the founder's home and seized digital evidence following the site's shutdown.\"}, \"2\": {\"original\": \"Preston was called to a police hearing a month later but chose not to answer\", \"rephrased\": \"After being summoned to a formal police hearing approximately one month after the initial raid, the founder of Suprnova exercised his right to remain silent, choosing not to provide any verbal answers to the investigators' questions.\", \"summary\": \"The Suprnova founder chose to remain silent during a subsequent police hearing.\"}, \"3\": {\"original\": \"Receiving a notice to pick up a prosecutor's letter caused Preston to become com\", \"rephrased\": \"Upon receiving official notification to collect a letter from the prosecutor, the founder of Suprnova experienced a severe emotional downturn, describing the anticipation of the legal proceedings as a source of profound depression and sadness.\", \"summary\": \"The prospect of facing criminal prosecution caused the Suprnova founder significant emotional distress.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -304,8 +222,8 @@
     }
    }
   ],
-  "created": 1796389509,
-  "id": "chatcmpl-yga11z5z3c3fcvct15qvp",
+  "created": 1796502933,
+  "id": "chatcmpl-l2j81plf6ldg3nxdkvchz",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -314,7 +232,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 224,
+   "completion_tokens": 390,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -322,9 +240,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 2084,
+   "prompt_tokens": 2116,
    "prompt_tokens_details": null,
-   "total_tokens": 2308
+   "total_tokens": 2506
   }
  },
  "5ef8c6e8a35f4e33f69fe80801d9c2413980e8825d19f60186d612fe867f1940": {
@@ -345,8 +263,8 @@
     }
    }
   ],
-  "created": 1796389480,
-  "id": "chatcmpl-k1k59ghh3j8i4s190pf8i",
+  "created": 1796502927,
+  "id": "chatcmpl-diu3y5v723vr5q0iodmzeb",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -368,48 +286,7 @@
    "total_tokens": 1161
   }
  },
- "8ab269b41237529fe487b73adb254a889cc27876b3070e2fe4b16f0029fe0967": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"It is time to reveal the truth and stop pretending nothing happened.\", \"rephrased\": \"Following twelve months of public speculation regarding the shutdown of the Suprnova BitTorrent site, the founder asserts that it is now necessary to disclose the full reality of the events and cease any pretense that the incident never occurred. This call for transparency comes after a year of uncertainty for former users and competing sites attempting to fill the void left by the defunct platform.\", \"summary\": \"The Suprnova founder demands an end to public speculation by revealing the true timeline of the site's shutdown.\"}, \"1\": {\"original\": \"My nightmare began in November 2004 when my servers were raided.\", \"rephrased\": \"The founder of the Suprnova BitTorrent site describes the initial police raid on his servers in November 2004 as the start of a personal nightmare, a traumatic event that occurred without prior warning or communication from law enforcement. This unannounced intrusion by authorities marked the beginning of a legal battle that would eventually force the closure of the popular file-sharing platform.\", \"summary\": \"The Suprnova founder identifies an unannounced police raid on his servers in 2004 as the traumatic origin of his legal troubles.\"}, \"2\": {\"original\": \"I decided to take my site offline after reading about myself in newspapers.\", \"rephrased\": \"After seeing his name reported in various Slovenian newspapers in early December, the Suprnova founder made the difficult decision to voluntarily take his website offline. This proactive move to shut down the service was a direct response to the negative media coverage, which he feared would lead to further legal consequences for the BitTorrent site.\", \"summary\": \"The Suprnova founder voluntarily shut down his website after reading negative reports about himself in the Slovenian press.\"}, \"3\": {\"original\": \"I became completely depressed and sad upon receiving a legal notice.\", \"rephrased\": \"Upon receiving a formal legal notice to appear at the post office in October 2005, the Suprnova founder experienced severe emotional distress, describing himself as completely depressed and sad. This specific moment of receiving the summons, which required a signature, triggered a deep sense of despair before he later discovered that the legal charges against him had been unexpectedly dropped.\", \"summary\": \"The Suprnova founder describes receiving a legal summons in 2005 as a moment of severe emotional distress before the charges were dropped.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389489,
-  "id": "chatcmpl-q6kvyg7f7eqxtr8gz19vmq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 519,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1995,
-   "prompt_tokens_details": null,
-   "total_tokens": 2514
-  }
- },
- "8f0028c9fa10055563a9bba614e52ad790c644f32d0df3f7511e5cd615dfc708": {
+ "773e3a91f51179a57beee16bc1d486aa8f5d93b5c6d1d703836d9bbdd99a97c0": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -427,8 +304,8 @@
     }
    }
   ],
-  "created": 1796389516,
-  "id": "chatcmpl-wrb7gxaperkaa3ite32wzf",
+  "created": 1796502947,
+  "id": "chatcmpl-2p78shl6slcxcrxia3uec",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -445,12 +322,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 337,
+   "prompt_tokens": 332,
    "prompt_tokens_details": null,
-   "total_tokens": 352
+   "total_tokens": 347
   }
  },
- "a3e51d23e9103369389b3cb913df505504de9fb376da3dd27ab55f60fc80725e": {
+ "9d84c52fff885c01cb3f5725cb4afcb9c344476640cc183dc3d9fe2e6d3a4d8a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -459,7 +336,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"Andrej Preston\": [\"It is time for everybody to know the truth and for me to stop pretending like nothing ever happened.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -468,8 +345,8 @@
     }
    }
   ],
-  "created": 1796389518,
-  "id": "chatcmpl-u270wn89elkl081e3vvtw",
+  "created": 1796502929,
+  "id": "chatcmpl-fr7r2t5l2g3qx25brpbx4",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -478,7 +355,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 28,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -486,12 +363,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 241,
+   "prompt_tokens": 922,
    "prompt_tokens_details": null,
-   "total_tokens": 256
+   "total_tokens": 950
   }
  },
- "baf4b3b1b00d80641e06aae80509fba1b322de443795607a351aed958b6da668": {
+ "da04d548ef94d0d4f710260a037c7581593b7913ab8fee3c237a4251ae400e83": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -509,8 +386,8 @@
     }
    }
   ],
-  "created": 1796389516,
-  "id": "chatcmpl-5bkjh29o17gj344a8bt9a",
+  "created": 1796502947,
+  "id": "chatcmpl-ozdsikt4rtirlus2crwnde",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -527,12 +404,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 336,
+   "prompt_tokens": 462,
    "prompt_tokens_details": null,
-   "total_tokens": 351
+   "total_tokens": 477
   }
  },
- "bd5dedcb752dfa9a9358310f11a4ba01d588e0aecd3825c4d70da1a880826151": {
+ "f2994c45c162239f15b91a19239434d447acbcdf1e4a3cecc0cdabaf2de9ee28": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -541,7 +418,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Andrej Preston\": [\"It is time to reveal the truth and stop pretending nothing happened.\", \"My nightmare began in November 2004 when my servers were raided.\", \"I decided to take my site offline after reading about myself in newspapers.\", \"I became completely depressed and sad upon receiving a legal notice.\"]}",
+     "content": "{\"base_author\": [\"Preston received good news when his legal matter was dropped and his property returned.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -550,8 +427,8 @@
     }
    }
   ],
-  "created": 1796389481,
-  "id": "chatcmpl-r27jbhe28ybsa046u8cdv",
+  "created": 1796502932,
+  "id": "chatcmpl-9j03xjmgwbtpdk5dejccg",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -560,7 +437,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 66,
+   "completion_tokens": 24,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -568,12 +445,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 956,
+   "prompt_tokens": 1057,
    "prompt_tokens_details": null,
-   "total_tokens": 1022
+   "total_tokens": 1081
   }
  },
- "c5cb5689591a4bc0ba85ef90874ca53e2a7b941c6a11c41520cbf954c6174ee6": {
+ "f80714ffb127c8f160a1a97c2355be19efe575a0b96a43a50bfe7f21170dad6a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -582,7 +459,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"4\": {\"original\": \"Preston received good news when his legal matter was dropped and his property.\", \"rephrased\": \"Following the initial police raids and legal proceedings that targeted the founder of the Suprnova BitTorrent link site, the specific charges against him were eventually dismissed, allowing for the return of his seized computers and other property. This resolution marked a significant turnaround for the individual, ending the legal nightmare that began in late 2004 when his servers were raided and his home was subsequently searched by authorities.\", \"summary\": \"The founder of the Suprnova site had his legal charges dropped and property returned after police raids.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -591,8 +468,8 @@
     }
    }
   ],
-  "created": 1796389519,
-  "id": "chatcmpl-x35v4wfzcem66exd4fgiw7",
+  "created": 1796502942,
+  "id": "chatcmpl-9d750sdga0fqlgyh0xsny",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -601,7 +478,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 136,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -609,255 +486,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 245,
+   "prompt_tokens": 1954,
    "prompt_tokens_details": null,
-   "total_tokens": 260
-  }
- },
- "cc5fbadf5de2c7a0208ab2cf63a9e0550718865e00c14004857401e071154029": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Preston's home was raided, police seized computers and documents, and he was later called for a hearing where he remained silent.\", \"Preston received a notice to pick up a letter, became depressed, but was then told the charges were dropped and his property returned.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389483,
-  "id": "chatcmpl-qhs0svrswgnrauuwlyosz",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 63,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1048,
-   "prompt_tokens_details": null,
-   "total_tokens": 1111
-  }
- },
- "e31c659e53def9accc64a579a60234e840a6d007f7fccacd6202978af15d4135": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389515,
-  "id": "chatcmpl-ayqa348xmxji8vn94a0yt",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 329,
-   "prompt_tokens_details": null,
-   "total_tokens": 344
-  }
- },
- "ecfa86c5d58fb707e79a6b4f3771afa44f48a66895ac2ce3d3d4589d7c8d3095": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"BitTorrent protocol\": [\"uses .torrent metadata files to direct clients to trackers and provide verification data\", \"was thought to be 'safer' legally as files were not hosted on a centralised server but on users' computers\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389485,
-  "id": "chatcmpl-ep34ecxpq1eyh08otevfz",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 48,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 944,
-   "prompt_tokens_details": null,
-   "total_tokens": 992
-  }
- },
- "eda898a65278b32fb5828533a2b1dcd177054471c69cc08e9ecbda1c39eea930": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"BitTorrent relies on distributed metadata files to link clients with trackers and confirm downloads.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389514,
-  "id": "chatcmpl-7mgr5xdkkkd0txqslcs0cb",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 26,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 176,
-   "prompt_tokens_details": null,
-   "total_tokens": 202
-  }
- },
- "fbdc83e7ea13568e45a4321ff964550028352290601a2055577df62055c46560": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"original\": \"Preston's home was raided, police seized computers and documents, and he was后来叫去\", \"rephrased\": \"Following the shutdown of the Suprnova file-sharing site, authorities conducted a raid on the founder's residence, seizing personal computers and documents before summoning him for a formal police hearing where he chose to remain silent.\", \"summary\": \"Authorities raided the Suprnova founder's home, seized property, and summoned him for a hearing where he remained silent.\"}, \"5\": {\"original\": \"Preston received a notice to pick up a letter, became depressed, but was then\", \"rephrased\": \"After enduring months of legal uncertainty, the Suprnova founder received a summons to collect a court notice that initially caused severe distress, only to discover upon arrival that the criminal charges against him had been dropped and his seized property returned.\", \"summary\": \"The Suprnova founder's legal case was eventually dropped, returning his property and ending his ordeal.\"}, \"6\": {\"original\": \"uses .torrent metadata files to direct clients to trackers and provide verifica\", \"rephrased\": \"The BitTorrent protocol relies on distributed .torrent metadata files to direct client applications to peer-to-peer trackers and provide necessary verification data for downloading files.\", \"summary\": \"The BitTorrent protocol uses distributed metadata files to connect clients to trackers and verify downloads.\"}, \"7\": {\"original\": \"was thought to be 'safer' legally as files were not hosted on a centralised serv\", \"rephrased\": \"The BitTorrent protocol was initially perceived as legally safer than traditional file sharing because it did not host copyrighted files on centralized servers, instead distributing them directly across users' personal computers.\", \"summary\": \"BitTorrent was initially viewed as legally safer than traditional file sharing due to its decentralized nature.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389500,
-  "id": "chatcmpl-ogz2e8hzkive8gboy2ppe",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 384,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2194,
-   "prompt_tokens_details": null,
-   "total_tokens": 2578
-  }
- },
- "ffbab9a081d8d00cb38c313425a5b7b26093f9670a6a4fce312464c1432ad87d": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796389516,
-  "id": "chatcmpl-3f3ha1kenhp0bhnuzy8q2dj",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 329,
-   "prompt_tokens_details": null,
-   "total_tokens": 344
+   "total_tokens": 2090
   }
  }
 }

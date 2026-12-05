@@ -1,5 +1,5 @@
 {
- "0467243119b73365421ce9fc59f3601db2edb5c5a87af9087d105310d803c956": {
+ "07de1d7ebef384321be45606c12d2f67053372dd89fa5fded78be6d16ff9474d": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"rephrased_statement\": \"The Delhi High Court has restarted the legal action for copyright violation targeting the photocopy service belonging to Delhi University.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796391073,
-  "id": "chatcmpl-s9z32e341oa0yqj2kpsjh3",
+  "created": 1796504417,
+  "id": "chatcmpl-0mmvtgk92kyexddhqqms7d",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 32,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,9 +35,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 230,
+   "prompt_tokens": 225,
    "prompt_tokens_details": null,
-   "total_tokens": 245
+   "total_tokens": 257
+  }
+ },
+ "1267551e0665d59368fc5857303138e9862b727c1912c9e335a4f8718b014c67": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"4\": {\"original\": \"There is no reason to prepare course packs beyond the curriculum, as they only\\n\\n\", \"rephrased\": \"The Rameshwari Photocopy Service, which distributes materials for Delhi University, maintains that preparing course packs containing copyrighted books is unnecessary because the university curriculum already includes all required readings and essential excerpts from published works. This position argues that the service's current practice of photocopying specific sections does not go beyond what is needed for students to meet their academic requirements, thereby challenging the claim that the service is engaging in unauthorized copyright infringement.\", \"summary\": \"The photocopy service argues its distribution of course packs is necessary for student access to required readings and essential book excerpts.\"}, \"5\": {\"original\": \"The law in India warrants assessing if copyrighted work inclusion is justified\\n\\n\", \"rephrased\": \"The Delhi High Court asserts that Indian copyright law should be interpreted to determine if the inclusion of copyrighted works in university course packs is justified by the educational purpose of those packs, rather than simply judging whether the compiled material has become a substitute textbook. This legal framework prioritizes the intent behind the use of the material over the final form of the publication, setting a new standard for evaluating fair use in academic settings.\", \"summary\": \"The Delhi High Court argues that Indian copyright law should judge course pack usage based on educational justification rather than whether the material replaces a textbook.\"}, \"6\": {\"original\": \"Students need course packs due to book availability, price, and circulation\\n\\n\", \"rephrased\": \"The owner of the Rameshwari Photocopy Service explains that students require access to course packs because many essential academic books suffer from severe limitations in availability, high prices, and poor circulation. This argument highlights that the service acts as a necessary bridge for students to access educational content that is otherwise inaccessible or unaffordable, framing the photocopying practice as a response to market failures in the book trade.\", \"summary\": \"The photocopy service owner argues that student access to course packs is essential due to widespread issues with book availability, high costs, and poor circulation.\"}, \"7\": {\"original\": \"Copyright is not an absolute right but intended to increase knowledge and\\n\\n\", \"rephrased\": \"Justice Rajiv Sahan Endlaw of the Delhi High Court emphasizes that copyright in literary works is not an absolute or natural right granting authors complete ownership, but rather a legal tool designed to increase public knowledge and motivate creative activity for the benefit of society. This perspective suggests that copyright laws should be applied in a way that facilitates the dissemination of information and encourages innovation, rather than restricting access to ideas and knowledge.\", \"summary\": \"Justice Endlaw argues that copyright is a tool to increase public knowledge and motivate creativity, not an absolute right for authors.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504404,
+  "id": "chatcmpl-a3nxovoofow6ztpsc6jsbv",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 577,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 2054,
+   "prompt_tokens_details": null,
+   "total_tokens": 2631
   }
  },
  "1c96ebbe791ef6634b4225542acebfd00ee32dbcec28241a4ef72a308ab16530": {
@@ -58,8 +99,8 @@
     }
    }
   ],
-  "created": 1796391045,
-  "id": "chatcmpl-9bxr1kyecogalhva3feu19",
+  "created": 1796504386,
+  "id": "chatcmpl-d4uu8h79t2dj1zpixwm7ao",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -81,7 +122,7 @@
    "total_tokens": 851
   }
  },
- "2acbe68c7ac209f91931615e03886c00fdc79fbe2efe2e2f7149677d679bd65c": {
+ "2027b7e4c62d275c552a0e7befb6a953c2a74ec1d0fd1637daca963bb74aa49a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +131,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"4\": {\"original\": \"Students need course packs due to book availability, price, and circulation.\", \"rephrased\": \"The owner of the Rameshwari Photocopy Service, Dharam Pal Singh, argues that the photocopying of course packs is a necessary response to severe market failures in the academic publishing sector. He contends that students require these materials because original textbooks are often unavailable, prohibitively expensive, or suffer from poor circulation, with some titles costing over ₹2,000 and others being out of print for decades. Consequently, he maintains that the practice preserves vital data for students and serves a legitimate educational purpose rather than constituting an illegal act of copyright infringement.\", \"summary\": \"The photocopy shop owner argues that student course packs are a necessary response to high textbook costs and scarcity, serving a legitimate educational purpose.\"}, \"5\": {\"original\": \"Copyright is not an absolute right but intended to increase knowledge and motive\", \"rephrased\": \"Justice Endlaw of the Delhi High Court asserts that copyright law in India should not be interpreted as granting authors absolute, divine ownership over their creations. Instead, the judge emphasizes that the legal framework is designed to increase the public harvest of knowledge and motivate creative activity for the benefit of society, rather than to impede access to information. Therefore, the court must evaluate whether the inclusion of copyrighted works in educational course packs is justified by the specific purpose of the course, rather than simply checking if the material has become a standalone textbook.\", \"summary\": \"Justice Endlaw argues that copyright law aims to benefit the public by increasing knowledge, not by granting authors absolute ownership.\"}}",
+     "content": "{\"Delhi High Court\": [\"restored a trial over copyright infringement claims against Delhi University's photocopy service\", \"ruled the case raises a 'triable issue' requiring expert evidence to determine fair use\", \"temporarily allowed the service to continue operating under strict reporting conditions\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +140,8 @@
     }
    }
   ],
-  "created": 1796391063,
-  "id": "chatcmpl-m6wi2aj6a6cgs143fpkps",
+  "created": 1796504387,
+  "id": "chatcmpl-a4z6m1vgrxipoked11u2",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -109,7 +150,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 337,
+   "completion_tokens": 58,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -117,9 +158,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1840,
+   "prompt_tokens": 760,
    "prompt_tokens_details": null,
-   "total_tokens": 2177
+   "total_tokens": 818
   }
  },
  "33f3e3adecc5e2c82fc088fb3bd368edfa332c30e1e6ada169631dc13ee4c907": {
@@ -140,8 +181,8 @@
     }
    }
   ],
-  "created": 1796391052,
-  "id": "chatcmpl-je8b26ls0zch3zb8p9vdd",
+  "created": 1796504393,
+  "id": "chatcmpl-8eq7tdwqtffeynsbemlmun",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -163,48 +204,7 @@
    "total_tokens": 836
   }
  },
- "4fc7ed8a5ee90741ac1df4b913519f8822b195fa48151c6eb1c91f390335df6f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"The Delhi High Court restored a copyright infringement case targeting the photocopying service of Delhi University.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391071,
-  "id": "chatcmpl-14ihdoldpv3m72s702o1al",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 29,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 178,
-   "prompt_tokens_details": null,
-   "total_tokens": 207
-  }
- },
- "58747538e2263d9b9b8fd6684ed9884e04fc76933487a43a56650292904be059": {
+ "34802c84012cd3eaefadcb144257716daeb537c3cb5c53a5c0797d3d4cbaee17": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -222,8 +222,8 @@
     }
    }
   ],
-  "created": 1796391075,
-  "id": "chatcmpl-ir45mbakqrovbmn1a5a1g",
+  "created": 1796504417,
+  "id": "chatcmpl-ydew2zq1xdqmyubv7hejv",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -240,53 +240,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 271,
+   "prompt_tokens": 264,
    "prompt_tokens_details": null,
-   "total_tokens": 286
+   "total_tokens": 279
   }
  },
- "5f200d32653de7b2fac9e96a524be524ec6d41cb177115148ded3ba23a626890": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Rameshwari Photocopy Service\": [], \"base_author\": [\"The Delhi High Court restored a trial over copyright infringement claims against DU's photocopy service, reversing a previous dismissal that found no violation.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391046,
-  "id": "chatcmpl-89rqasiarqhp7r1mysuuoa",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 45,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 742,
-   "prompt_tokens_details": null,
-   "total_tokens": 787
-  }
- },
- "6263ef19590dd10df714f1c4a46a60532951ca3a3fd6bec6ec3f6fdf16adaab2": {
+ "3be9fc3260d09b63a5e1fefffccbecd59f3df475d1bab3238d71087aa22ad126": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -304,8 +263,8 @@
     }
    }
   ],
-  "created": 1796391073,
-  "id": "chatcmpl-p2pt83u9zbm85x98d63xq",
+  "created": 1796504418,
+  "id": "chatcmpl-vkji4a0lb6km3ldch9t55d",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -322,12 +281,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 232,
+   "prompt_tokens": 265,
    "prompt_tokens_details": null,
-   "total_tokens": 247
+   "total_tokens": 280
   }
  },
- "73268990045e51c8568fb55c08afbc283e558c441a7bbc9645eadb6fee55d2ac": {
+ "65d03441ee99cd67d7628ef6bbab279fb81c6243e86686975fbe0cc7fb84c3b9": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -336,7 +295,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"A copyright infringement suit filed against the photocopying service of Delhi University was reinstated by the Delhi High Court.\"}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -345,49 +304,8 @@
     }
    }
   ],
-  "created": 1796391072,
-  "id": "chatcmpl-6jlk4lsugjupjfd5o7o7ud",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 33,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 226,
-   "prompt_tokens_details": null,
-   "total_tokens": 259
-  }
- },
- "7c35bdb115d0182e7ca1f68f483e4ea81d25f8d75a224f5adaa6dd00ae41266b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391074,
-  "id": "chatcmpl-bc327g7l2777nze07tguik",
+  "created": 1796504419,
+  "id": "chatcmpl-660je5iqfob82g39lrcylb",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -404,12 +322,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 247,
+   "prompt_tokens": 235,
    "prompt_tokens_details": null,
-   "total_tokens": 262
+   "total_tokens": 250
   }
  },
- "7c98a16b4a8d0a24c3f1621862ee224c694e80fb06f3a9e66a8c2cc09305b32e": {
+ "7a19a311a1496bee10015ddfd07ae21532dabd9ee860ec7a31c12e9c34b2e4e8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -418,7 +336,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"Oxford University Press\": [\"The court temporarily allows the photocopy service to distribute course packs containing OUP's copyrighted material, subject to strict reporting requirements.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -427,8 +345,8 @@
     }
    }
   ],
-  "created": 1796391074,
-  "id": "chatcmpl-rvvnrbzb2pomihi3c17p",
+  "created": 1796504389,
+  "id": "chatcmpl-n5ovpngbjosbjcymtnk7ze",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -437,171 +355,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 273,
-   "prompt_tokens_details": null,
-   "total_tokens": 288
-  }
- },
- "86b8f1a363eee81f4122e92e827afdc485754d6b82d95639fdc7c6e0e600a396": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Dharam Pal Singh\": [\"The shop owner claims there is no reason to prepare course packs beyond the curriculum, stating they only include readings professors require or recommend and only important sections of books.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391049,
-  "id": "chatcmpl-5bsrponasfoq756i2jyfrn",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 42,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 814,
-   "prompt_tokens_details": null,
-   "total_tokens": 856
-  }
- },
- "89a9e70f6f349c4b76eb616443b7d1b91c62480d027a3bab8221a206508996cb": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"The High Court\": [\"The law in India warrants assessing if copyrighted work inclusion is justified by the course pack's purpose, rather than whether the pack became a textbook.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391050,
-  "id": "chatcmpl-2c7fljzqlgdqj5tsytbazh",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 36,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 846,
-   "prompt_tokens_details": null,
-   "total_tokens": 882
-  }
- },
- "aca0947df20200f1e9402e9d2e0b5ea5468dcd9d0888882c5e15d1aa97775c3b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"The Delhi High Court restored a trial over copyright infringement claims against\", \"rephrased\": \"The Delhi High Court has reinstated a lawsuit regarding copyright violations by Delhi University's photocopying service, overturning a prior September ruling that had dismissed the infringement charges against the institution.\", \"summary\": \"The Delhi High Court reinstated a copyright infringement lawsuit against Delhi University's photocopying service.\"}, \"1\": {\"original\": \"The case involves photocopying of study materials from their publications.\", \"rephrased\": \"As a primary claimant in the dispute over Delhi University's photocopying practices, the publishing house asserts that the service distributes unauthorized reproductions of its copyrighted academic texts, which are essential for university course materials.\", \"summary\": \"The publishing house asserts that the photocopying service distributes unauthorized reproductions of its copyrighted academic texts.\"}, \"2\": {\"original\": \"The shop owner claims there is no reason to prepare course packs beyond the\", \"rephrased\": \"The owner of the photocopying shop operating within Delhi University argues that the service merely reproduces specific, professor-recommended sections of books required by the curriculum, contending that there is no legal or educational justification for creating full course packs that go beyond these specific instructional needs.\", \"summary\": \"The photocopy shop owner argues that the service only reproduces specific, professor-recommended book sections required by the curriculum.\"}, \"3\": {\"original\": \"The law in India warrants assessing if copyrighted work inclusion is justified\", \"rephrased\": \"The judicial bench ruling on the copyright dispute clarifies that Indian law requires evaluating whether the inclusion of copyrighted works in course packs is justified by the specific educational purpose of the pack, rather than simply determining if the resulting compilation functions as a standalone textbook.\", \"summary\": \"The judicial bench clarifies that Indian law requires evaluating whether the inclusion of copyrighted works is justified by the specific educational purpose of the pack.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391054,
-  "id": "chatcmpl-3p7pi7fh9uxz3l4xwm0yyh",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 405,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2061,
-   "prompt_tokens_details": null,
-   "total_tokens": 2466
-  }
- },
- "ae56ec9f0cc2bb731bed47a1c118f63432a02eaf628800f024e304917a0b180f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Oxford University Press\": [\"The case involves photocopying of study materials from their publications.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391048,
-  "id": "chatcmpl-2urk4zmqwwdyqr1pyrippk",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 22,
+   "completion_tokens": 34,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -611,10 +365,133 @@
    },
    "prompt_tokens": 825,
    "prompt_tokens_details": null,
-   "total_tokens": 847
+   "total_tokens": 859
   }
  },
- "d52fd54a306e8ac41af0c6f1c30a90741ebebb469ff493e8d22c0dcf3dccb99b": {
+ "7af8a765cfb98562e5eac1d25054cf85aabaaf68fa89747281426c598a62b7a0": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"restored a trial over copyright infringement claims against Delhi University's\\n\\n\", \"rephrased\": \"The Delhi High Court has reinstated legal proceedings regarding allegations that Delhi University's photocopy service violated copyright laws by distributing study materials, overturning a previous dismissal that had cleared the institution of wrongdoing.\", \"summary\": \"The Delhi High Court reinstated copyright infringement proceedings against Delhi University's photocopy service.\"}, \"1\": {\"original\": \"ruled the case raises a 'triable issue' requiring expert evidence to determine\\n\\n\", \"rephrased\": \"The Delhi High Court determined that the legality of the photocopying practice depends on unresolved questions regarding fair use versus copyright violation, necessitating specialized expert testimony to resolve the dispute before a final judgment can be rendered.\", \"summary\": \"The Delhi High Court ruled that expert evidence is required to determine if the photocopying practice constitutes fair use or copyright infringement.\"}, \"2\": {\"original\": \"temporarily allowed the service to continue operating under strict reporting\\n\\n\", \"rephrased\": \"While the legal dispute remains pending, the Delhi High Court has granted a temporary order permitting the photocopy service to continue distributing course packs, provided the vendor submits detailed reports to the court every six months regarding the specific materials copied and the quantities distributed.\", \"summary\": \"The Delhi High Court temporarily allowed the photocopy service to continue operating under strict reporting conditions while the case is pending.\"}, \"3\": {\"original\": \"The owner of the photocopy service shop, Dharam Pal Singh, said there was no\\n\\n\", \"rephrased\": \"The owner of the photocopy service shop, Dharam Pal Singh, argues that the service merely compiles essential readings required by professors and preserves access to older, expensive books, asserting that the Indian legal framework should evaluate the justification for including copyrighted works based on the course pack's educational purpose rather than simply checking if the compilation functions as a standalone textbook.\", \"summary\": \"The photocopy service owner argues that course packs are justified by educational purpose and should be evaluated under Indian law as fair use rather than as unauthorized textbooks.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504394,
+  "id": "chatcmpl-tgz8yopj33kkk9h24scm",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 442,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1912,
+   "prompt_tokens_details": null,
+   "total_tokens": 2354
+  }
+ },
+ "930a66930ca22f21a11cca09d501f4c2933b4d7cdf6eb44814e955b3b82e4753": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Dharam Pal Singh\": [\"There is no reason to prepare course packs beyond the curriculum, as they contain only required readings and important sections of books.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504390,
+  "id": "chatcmpl-w2fsouz5wx9apxh4bplp95",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 34,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 780,
+   "prompt_tokens_details": null,
+   "total_tokens": 814
+  }
+ },
+ "9726d1af591b93a0cbcf558ea8804b646c10a4f984aaaf50d895d2473fdb9a04": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"sources\": [{\"main\": \"Delhi High Court\", \"other\": [\"the bench\", \"the High Court\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 0, \"segments\": [0, 0]}, {\"cue\": 3, \"segments\": [3, 6]}, {\"cue\": 17, \"segments\": [16, 17]}, {\"cue\": 23, \"segments\": [23, 25]}]}, {\"main\": \"Justice Rajiv Sahan Endlaw\", \"other\": [\"Justice Endlaw\", \"justice Rajiv Sahan Endlaw\"], \"kind\": \"person\", \"passages\": [{\"cue\": 1, \"segments\": [1, 2]}, {\"cue\": 27, \"segments\": [27, 28]}, {\"cue\": 29, \"segments\": [29, 30]}, {\"cue\": 31, \"segments\": [31, 34]}]}, {\"main\": \"Justice Pradeep Nandrajog\", \"other\": [], \"kind\": \"person\", \"passages\": [{\"cue\": 3, \"segments\": [3, 6]}]}, {\"main\": \"Justice Yogesh Khanna\", \"other\": [], \"kind\": \"person\", \"passages\": [{\"cue\": 3, \"segments\": [3, 6]}]}, {\"main\": \"Dharam Pal Singh\", \"other\": [\"Dharam Pal\", \"the owner of the photocopy service shop\"], \"kind\": \"person\", \"passages\": [{\"cue\": 11, \"segments\": [11, 15]}, {\"cue\": 18, \"segments\": [18, 22]}]}, {\"main\": \"Oxford University Press\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 7, \"segments\": [7, 7]}]}, {\"main\": \"Cambridge University Press\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 7, \"segments\": [7, 7]}]}, {\"main\": \"Taylor and Francis\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 7, \"segments\": [7, 7]}]}]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504376,
+  "id": "chatcmpl-avt6sb2clgi6anwkuyzgzp",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 487,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1168,
+   "prompt_tokens_details": null,
+   "total_tokens": 1655
+  }
+ },
+ "aa8209b62c9c74b23521f26e2b1b24efa2959a51e777432955cf4fe5f6dce7c0": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -632,8 +509,254 @@
     }
    }
   ],
-  "created": 1796391074,
-  "id": "chatcmpl-6j7o9vk1wu3565v600aw3i",
+  "created": 1796504421,
+  "id": "chatcmpl-t500fzyb2h93zz4x9x65lf",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 272,
+   "prompt_tokens_details": null,
+   "total_tokens": 287
+  }
+ },
+ "c741b4f4054a19a3d7e33718e4cd4e21b31ea67becf02cce95cb008156f72311": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504418,
+  "id": "chatcmpl-mf2bv6862mhdu5nsagza",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 267,
+   "prompt_tokens_details": null,
+   "total_tokens": 282
+  }
+ },
+ "d60601d80c8e450dd20f9ec6bafa85cbae651c0a36c3c99bec64ff58c4c94a41": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Delhi High Court\": [\"The law in India warrants assessing if copyrighted work inclusion is justified by the course pack's purpose, rather than whether the pack became a textbook.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504391,
+  "id": "chatcmpl-331qgxy9jybovomtuu6a2s",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 37,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 819,
+   "prompt_tokens_details": null,
+   "total_tokens": 856
+  }
+ },
+ "ea55a248ddb2424ca59027b71a7ba396ab3b0b8b79d009613a572b9d89ec9512": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"The Delhi High Court ordered the copyright infringement case to resume against the photocopy service of Delhi University.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504416,
+  "id": "chatcmpl-t8ethggsmshf85sryphlps",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 30,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 176,
+   "prompt_tokens_details": null,
+   "total_tokens": 206
+  }
+ },
+ "ef6ad5316cf1b6dab69ab586b4c3057b59ab2d4679c4e1ccedd59cd60acb0254": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504420,
+  "id": "chatcmpl-719n5lgts4djbtyz3o8jek",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 275,
+   "prompt_tokens_details": null,
+   "total_tokens": 290
+  }
+ },
+ "fbe066099cc7dcfe523b4aefd2c0aa011caed770d6591e02ea49c9219abe09a9": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Dharam Pal Singh\": [\"Students need course packs due to book availability, price, and circulation limits.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504392,
+  "id": "chatcmpl-bkem2cx1yc6w7blmbtctnf",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 25,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 869,
+   "prompt_tokens_details": null,
+   "total_tokens": 894
+  }
+ },
+ "fdb8a6c0ab9d8ead0fbe8ded110815a1d25940d1a9ff8f698697c9fa0a5cc487": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504420,
+  "id": "chatcmpl-h61lwudhfkey9ynx0oe12d",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -655,7 +778,7 @@
    "total_tokens": 238
   }
  },
- "f8091305222cf2ff6174bd835c80802c83505b510d44185418484e0361023543": {
+ "fe50bd71f52ec0ae659cf68a94e150f32bca13abbe41849e0cf64a2f6a0442c3": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -664,7 +787,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Rameshwari Photocopy Service\", \"other\": [\"DU's Rameshwari Photocopy Service\", \"The shop\", \"the photocopy service shop\"], \"kind\": \"organisation\", \"segments\": [[1, 2]]}, {\"main\": \"Pradeep Nandrajog\", \"other\": [], \"kind\": \"person\", \"segments\": [[3, 4]]}, {\"main\": \"Yogesh Khanna\", \"other\": [], \"kind\": \"person\", \"segments\": [[3, 4]]}, {\"main\": \"Oxford University Press\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[7, 7]]}, {\"main\": \"Cambridge University Press\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[7, 7]]}, {\"main\": \"Taylor and Francis\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[7, 7]]}, {\"main\": \"Dharam Pal Singh\", \"other\": [\"Dharam Pal\", \"The owner of the photocopy service shop\"], \"kind\": \"person\", \"segments\": [[11, 15], [18, 22]]}, {\"main\": \"The High Court\", \"other\": [\"Delhi High Court\", \"the bench\"], \"kind\": \"organisation\", \"segments\": [[0, 6], [16, 17], [23, 25]]}, {\"main\": \"Justice Rajiv Sahan Endlaw\", \"other\": [\"Justice Endlaw\", \"judge Sahani\"], \"kind\": \"person\", \"segments\": [[1, 2], [27, 34]]}]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -673,8 +796,8 @@
     }
    }
   ],
-  "created": 1796391037,
-  "id": "chatcmpl-m3nafwl6eb5k704fkb0v",
+  "created": 1796504419,
+  "id": "chatcmpl-g6qfobj20wvgt2e39ypwy",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -683,7 +806,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 365,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -691,50 +814,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1098,
+   "prompt_tokens": 219,
    "prompt_tokens_details": null,
-   "total_tokens": 1463
-  }
- },
- "fbe066099cc7dcfe523b4aefd2c0aa011caed770d6591e02ea49c9219abe09a9": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Dharam Pal Singh\": [\"Students need course packs due to book availability, price, and circulation limits.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391051,
-  "id": "chatcmpl-fnwbf1o8gsrsdl73szud3",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 25,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 869,
-   "prompt_tokens_details": null,
-   "total_tokens": 894
+   "total_tokens": 234
   }
  }
 }

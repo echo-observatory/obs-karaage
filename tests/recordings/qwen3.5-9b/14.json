@@ -1,5 +1,87 @@
 {
- "012c000c57977a69e79e4421ab25a3def8c971ca396d558994d38024735befd5": {
+ "28ae6e11bffe089b5f810cc5cc8ff2fe5b50955c3d454e8e53c59f813a6fc672": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Art Brodsky\": [\"Time Warner Cable's $54.90 plan limits users to 15 Mbps and 40 GB, which barely covers three HD movies. Brodsky argues this isn't about relieving congestion but is a rationing scheme that protects inadequate infrastructure.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503630,
+  "id": "chatcmpl-2afuafkgu5oxrob45r7goj",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 62,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 767,
+   "prompt_tokens_details": null,
+   "total_tokens": 829
+  }
+ },
+ "454cce8fe4e9d66d2b7443c02d1f836ef61332ac14cf4089cc8a7ef40dc794e6": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"sources\": [{\"main\": \"Comcast\", \"other\": [\"two of the largest ISPs in North America\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": null, \"segments\": [0, 1]}, {\"cue\": null, \"segments\": [2, 3]}]}, {\"main\": \"Time Warner Cable\", \"other\": [\"two of the largest ISPs in North America\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": null, \"segments\": [2, 3]}]}, {\"main\": \"Federal Communications Commission\", \"other\": [\"FCC\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": null, \"segments\": [4, 5]}, {\"cue\": null, \"segments\": [6, 7]}]}, {\"main\": \"US Congress\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": null, \"segments\": [6, 7]}]}, {\"main\": \"Free Press\", \"other\": [\"an advocacy group that pushes for better oversight of cable operators such as Comcast\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 14, \"segments\": [15, 15]}]}, {\"main\": \"Ben Scott\", \"other\": [\"head of the group\"], \"kind\": \"person\", \"passages\": [{\"cue\": 14, \"segments\": [16, 17]}]}, {\"main\": \"Roger Entner\", \"other\": [\"a senior vice president from Nielsen IAG\"], \"kind\": \"person\", \"passages\": [{\"cue\": 18, \"segments\": [19, 21]}]}, {\"main\": \"Sena Fitzmaurice\", \"other\": [\"a Comcast spokesperson\"], \"kind\": \"person\", \"passages\": [{\"cue\": 22, \"segments\": [23, 24]}]}, {\"main\": \"Associated Press\", \"other\": [], \"kind\": \"document\", \"passages\": [{\"cue\": 38, \"segments\": [38, 39]}]}, {\"main\": \"Time Warner Cable\", \"other\": [\"the cable operator\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 39, \"segments\": [40, 40]}]}, {\"main\": \"Alex Dudley\", \"other\": [\"a Time Warner Cable spokesman\"], \"kind\": \"person\", \"passages\": [{\"cue\": 34, \"segments\": [35, 36]}]}, {\"main\": \"Art Brodsky\", \"other\": [\"communications director of Public Knowledge\", \"a consumer advocacy group in Washington D.C.\"], \"kind\": \"person\", \"passages\": [{\"cue\": 41, \"segments\": [42, 44]}, {\"cue\": null, \"segments\": [45, 49]}]}]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503610,
+  "id": "chatcmpl-l1evquiaxys1nerrkwc6jv",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 604,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1470,
+   "prompt_tokens_details": null,
+   "total_tokens": 2074
+  }
+ },
+ "499ee0c767029daa5efd973d93bf505e3b5595a9adb41cca0e29bf847c3f84d0": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -17,8 +99,8 @@
     }
    }
   ],
-  "created": 1796390296,
-  "id": "chatcmpl-43fals45ysuc74zo8jmx3l",
+  "created": 1796503658,
+  "id": "chatcmpl-v061ccrcxfi1axge6ibck4",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -35,296 +117,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 218,
+   "prompt_tokens": 299,
    "prompt_tokens_details": null,
-   "total_tokens": 233
-  }
- },
- "036790c39eb8c87d294d9fe85703ce811b742e8d1636392fd12e7559631ec995": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Time Warner Cable plans to meter and bill clients for faster speeds and larger data amounts, functioning like a traditional public utility.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390258,
-  "id": "chatcmpl-mgs8itz8sjvi1i4ub4ha",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 31,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 860,
-   "prompt_tokens_details": null,
-   "total_tokens": 891
-  }
- },
- "0958b702560ff71f0a6310a7f2beb40bfde4173d88deb0e03aa681c6cc6beecd": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Usage-based billing represents the most equitable method for financing the necessary investment to support this usage. This approach charges clients only for the additional data they use past their plan caps. Consequently, the individuals who increase network expenses are the ones who must pay to keep the infrastructure running.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390290,
-  "id": "chatcmpl-4lanuzkd77tigomhw7ezp",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 64,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 219,
-   "prompt_tokens_details": null,
-   "total_tokens": 283
-  }
- },
- "0e8a03b1dc67c3f924910b89c1e0e568f155b976d4bdf7f6a885c5afbb04de59": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Time Warner Cable uses paid data caps to limit usage, which shields their poor network from being overused.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390293,
-  "id": "chatcmpl-bwhdbnpq3r8l3bzu9kyrvr",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 31,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 177,
-   "prompt_tokens_details": null,
-   "total_tokens": 208
-  }
- },
- "10d2d29af1220f64840ac03b1dc286a0ee1f76acd3718d531f9c50a420356a14": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Art Brodsky\": [\"Time Warner Cable's plan is a rationing scheme, not a congestion relief measure, designed to protect inadequate infrastructure.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390260,
-  "id": "chatcmpl-051hzuir9925m3ixuoygr5h",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 32,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 837,
-   "prompt_tokens_details": null,
-   "total_tokens": 869
-  }
- },
- "3701450d2816789737f5ecf600183ec7db9b104c8f58091cb1eb240bae6ad72c": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Time Warner Cable intends to charge customers based on speed and data volume, operating the service like a standard utility. This approach moves the expense of using the network onto users, viewing internet access as a paid service similar to power or mobile phone plans instead of an unlimited public benefit.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390288,
-  "id": "chatcmpl-4tqqe7nbzgq2zg9w38shy5",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 65,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 213,
-   "prompt_tokens_details": null,
-   "total_tokens": 278
-  }
- },
- "39584efd74c9a047d7d5e700ae9c1065d7138aef2a7bd54bd1ba0fda48176475": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390296,
-  "id": "chatcmpl-09ttg4pr70ldkapl1vlr53",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 235,
-   "prompt_tokens_details": null,
-   "total_tokens": 250
-  }
- },
- "3f82a18c6a21f8d8224744843cf72e9ff35159d7fba1b884fad6bc314e109b45": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390294,
-  "id": "chatcmpl-0n2px220nj4nl6k4iwi2n",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 243,
-   "prompt_tokens_details": null,
-   "total_tokens": 258
+   "total_tokens": 314
   }
  },
  "4d5a20b758b3919ba2db514f50e2ae4f2f38ee8587b358c2c791985707491b47": {
@@ -345,8 +140,8 @@
     }
    }
   ],
-  "created": 1796390253,
-  "id": "chatcmpl-28q0ki7y7ov2n7i585t2hi",
+  "created": 1796503624,
+  "id": "chatcmpl-z68v8h2bgo9moz02vavz9g",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -368,48 +163,7 @@
    "total_tokens": 719
   }
  },
- "50a6352b38ff46730a5cbf4a51aef4fc9346bb7569931d3cf520a5f8b991adcf": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Time Warner Cable intends to charge customers based on usage volume and speed tiers, operating in a manner similar to standard public utilities.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390289,
-  "id": "chatcmpl-6ecbbg11bkh0c4rkv9pehgv",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 35,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 183,
-   "prompt_tokens_details": null,
-   "total_tokens": 218
-  }
- },
- "5f311f4756037928ecfecd2cc9b132917c1065efc83e21a25dca70e1cd066552": {
+ "50a285d02b4dd0b4de2bb3293b9b7a860a1fcd90d5c5c3d6dad939e84ed29d27": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -427,8 +181,8 @@
     }
    }
   ],
-  "created": 1796390295,
-  "id": "chatcmpl-8abuvpvs7p9brk8jovx4ws",
+  "created": 1796503655,
+  "id": "chatcmpl-63hg2myrhsr3bkwgogof9",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -445,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 220,
+   "prompt_tokens": 262,
    "prompt_tokens_details": null,
-   "total_tokens": 235
+   "total_tokens": 277
   }
  },
- "62f674911676db15c94a838f37df8fc29312bec5250d48e20a89bdf0366e2005": {
+ "576c6ebadf3e88ca964b02fde85383ce1af983b14b24e08d33947347bea43a52": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -459,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"base_author\": [\"Comcast will throttle high-volume users while ignoring traffic type, whereas Time Warner Cable plans to meter and bill for speed and data volume.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -468,8 +222,131 @@
     }
    }
   ],
-  "created": 1796390297,
-  "id": "chatcmpl-2l2rityfdya4t0yzyl6q38",
+  "created": 1796503629,
+  "id": "chatcmpl-qbntxflqg7c9bxxnayyau",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 34,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 912,
+   "prompt_tokens_details": null,
+   "total_tokens": 946
+  }
+ },
+ "634f61fe78848ff98227a3c0ab54162ba3aaade3c3d78ea1045908d4b305108f": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Roger Entner\": [\"As little as 5% of users consume 50% of bandwidth, making current network management a politically correct way to ration infrastructure while sparing occasional peer-to-peer users.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503627,
+  "id": "chatcmpl-7fxln4pjz6q1hvky67jlob",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 43,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 902,
+   "prompt_tokens_details": null,
+   "total_tokens": 945
+  }
+ },
+ "64b3a6e3702dd7f8108e3559bcab60002f64fbcf9dd9ad4ba969a7108dbfd632": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"On June 3rd, 2008, two major U.S. ISPs announced tests to slow web access for\", \"rephrased\": \"Following an FCC investigation into Comcast's file-sharing restrictions, two major U.S. Internet service providers announced plans to slow web access for their most active customers and charge them for additional speed. These actions, taken by Comcast and Time Warner Cable, reflect a strategic shift toward managing limited network infrastructure, sparking debate over whether such measures are necessary for stability or merely a way to ration access for heavy users.\", \"summary\": \"Two major U.S. ISPs announced controversial network management tests following an FCC investigation, sparking debate over infrastructure rationing.\"}, \"1\": {\"original\": \"FCC investigation into Comcast's file-sharing restrictions sparked a US Congress\", \"rephrased\": \"The Federal Communications Commission's investigation into Comcast's specific targeting of BitTorrent users has ignited a broader debate within the U.S. Congress regarding the extent of control Internet service providers should have over the flow of customer data. This legislative scrutiny arises directly from the controversy surrounding the cable company's file-sharing restrictions, raising fundamental questions about the balance between network management and consumer rights in the digital age.\", \"summary\": \"An FCC investigation into Comcast's file-sharing restrictions has sparked a U.S. Congressional debate over ISP control of customer data.\"}, \"2\": {\"original\": \"Comcast practices discriminate against legal technology users.\", \"rephrased\": \"Comcast's current network management practices unfairly discriminate against users of legal technology by specifically targeting customers who utilize the BitTorrent system for sharing videos and music. This approach penalizes consumers using lawful applications, creating a two-tiered system where the burden of network congestion is disproportionately placed on those accessing legal content rather than illegal file sharing.\", \"summary\": \"Comcast's network management practices discriminate against users of legal technology by specifically targeting BitTorrent users.\"}, \"3\": {\"original\": \"As little as 5% of users consume 50% of bandwidth, making current network\", \"rephrased\": \"Given that as little as 5 percent of all Internet users may consume as much as 50 percent of all bandwidth, current network management strategies represent a politically correct method of rationing limited infrastructure. While these measures spare occasional peer-to-peer users, they effectively address the core issue of extreme bandwidth consumption by a tiny minority, suggesting that prioritizing heavy users for speed reduction is a necessary compromise for network stability.\", \"summary\": \"Extreme bandwidth consumption by a small minority of users makes current network management a necessary form of infrastructure rationing.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503632,
+  "id": "chatcmpl-56pyhlrc192jqa63xlzal8",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 538,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 2198,
+   "prompt_tokens_details": null,
+   "total_tokens": 2736
+  }
+ },
+ "7c67f1ff5ec5851d01e22dee03a1b00fa83249b4f50d9044201e4bde4bcdbead": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503656,
+  "id": "chatcmpl-fbxg3emdirjpii1arcq92",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -486,12 +363,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 267,
+   "prompt_tokens": 236,
    "prompt_tokens_details": null,
-   "total_tokens": 282
+   "total_tokens": 251
   }
  },
- "6aa4d0b87de228ab6c8e0c96c75eabf3e940449a0cea67d7cfbd9548bf9c6973": {
+ "8577aacb6458e4d1daba9ba55f2986ff00f1f3b5bd4dc2b4d3cac74f61294cc0": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -500,7 +377,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"base_author\": [\"Time Warner Cable charges clients an extra $1 for each GB exceeding their plan.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -509,8 +386,8 @@
     }
    }
   ],
-  "created": 1796390297,
-  "id": "chatcmpl-s0l7od8l8iv29f1fv0xpl",
+  "created": 1796503630,
+  "id": "chatcmpl-pwp9099vr9oymfp9nrf",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -519,7 +396,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 23,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -527,173 +404,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 256,
+   "prompt_tokens": 834,
    "prompt_tokens_details": null,
-   "total_tokens": 271
-  }
- },
- "6d7e4f5479ba9d0ed76b8eb2a5bafce46e265e04641bfb8abe4152c6e6068c60": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Alex Dudley\": [\"It is clearly the fairest way to fund the investment that is going to be required to support that use.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390259,
-  "id": "chatcmpl-oucz9vfjvfqkhz69tzuas",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 29,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 948,
-   "prompt_tokens_details": null,
-   "total_tokens": 977
-  }
- },
- "830c7161c4d88d4abc786fd5d33bfa38e2455c212920cbfcac92706a2cb9f24c": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390295,
-  "id": "chatcmpl-9ma2jprrd8lhcfjgveucdg",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 213,
-   "prompt_tokens_details": null,
-   "total_tokens": 228
-  }
- },
- "8962c9180eaa14413618358d975a4852fb537eba234fcf396af850cc267ddcbb": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"original\": \"As little as 5% of users consume 50% of bandwidth, making current network manag\", \"rephrased\": \"Because a tiny fraction of internet users consumes the majority of available bandwidth, network operators are justified in implementing management strategies that prioritize heavy data usage over equal access for all users. This approach represents a politically acceptable method for rationing limited infrastructure, even if it inadvertently exempts specific peer-to-peer technologies from strict controls.\", \"summary\": \"A minority of users consume most bandwidth, justifying network management as necessary infrastructure rationing.\"}, \"5\": {\"original\": \"Comcast will not filter traffic types but still needs to manage the network.\", \"rephrased\": \"Comcast will not filter traffic types but still needs to manage the network.\", \"summary\": \"Comcast will not filter traffic types but still needs to manage the network.\"}, \"6\": {\"original\": \"Time Warner Cable plans to meter and bill clients for faster speeds and larger\", \"rephrased\": \"Time Warner Cable plans to meter and bill clients for faster speeds and larger data amounts, functioning like a traditional public utility. This strategy shifts the cost of network usage directly to consumers, treating internet access similarly to electricity or cell phone service rather than a flat-rate public good.\", \"summary\": \"Time Warner Cable plans to meter and bill clients for faster speeds and larger data amounts, functioning like a traditional public utility.\"}, \"7\": {\"original\": \"It is clearly the fairest way to fund the investment that is going to be requ\", \"rephrased\": \"Implementing usage-based billing is clearly the fairest way to fund the investment that is going to be required to support that use. By charging customers specifically for the extra data they consume beyond their plan limits, this model ensures that those who drive up network costs bear the financial responsibility for maintaining the infrastructure.\", \"summary\": \"Usage-based billing is the fairest way to fund the investment required to support that use.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390274,
-  "id": "chatcmpl-wvei0r2vg0mtdcu9xqo41",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 414,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2280,
-   "prompt_tokens_details": null,
-   "total_tokens": 2694
-  }
- },
- "93fd0a8fcb5f787a3b33be88043ff971e07726da0e5ed0f519c963e431e7e354": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Sena Fitzmaurice\": [\"Comcast will not filter traffic types but still needs to manage the network.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390257,
-  "id": "chatcmpl-8qf5pa3brna4qw7uvx0uab",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 26,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 849,
-   "prompt_tokens_details": null,
-   "total_tokens": 875
+   "total_tokens": 857
   }
  },
  "a4c9f60b929af16514a855cd95a1bcfaf9b6302abc75b486994efdf9904dc235": {
@@ -714,8 +427,8 @@
     }
    }
   ],
-  "created": 1796390251,
-  "id": "chatcmpl-2q75prhzj8pziq8bxyey9q",
+  "created": 1796503623,
+  "id": "chatcmpl-g88ml28fs3658q9f0kilv",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -737,7 +450,7 @@
    "total_tokens": 1156
   }
  },
- "a7a4c9ed3b21a637c6263ca1c8888d681a328bc058c91d998a0229fae989d2db": {
+ "a9c10bb31b7175b88863cf3481db5e4da7ad459f2bd0c8eed45b4d7244968051": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -755,8 +468,8 @@
     }
    }
   ],
-  "created": 1796390254,
-  "id": "chatcmpl-p6vy5qb5hpoi63wkicaji",
+  "created": 1796503626,
+  "id": "chatcmpl-rdwq1ugqq6a5xix69rgwbw",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -773,381 +486,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 789,
+   "prompt_tokens": 792,
    "prompt_tokens_details": null,
-   "total_tokens": 817
+   "total_tokens": 820
   }
  },
- "b272b103d3c84d9bea2159865f24241d9223a5aebf6b136d96e741928adcefe3": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Free Press\": [\"Comcast practices are discriminatory towards users of legal technology.\"], \"Ben Scott\": [\"Cable companies are scrambling to reduce the appearance of wrongdoing.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390255,
-  "id": "chatcmpl-i1gdulc1ym1yc9ui8chih",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 36,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 830,
-   "prompt_tokens_details": null,
-   "total_tokens": 866
-  }
- },
- "d26127f69f8270b5a4cc5cb9f20470a1c2d610e0e58a2dfa92ee65ed2e6fb648": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"8\": {\"original\": \"Time Warner Cable's plan is a rationing scheme, not a congestion relief measure,\", \"rephrased\": \"The proposed strategy by Time Warner Cable to charge extra fees for exceeding data limits functions primarily as a rationing scheme rather than a method to relieve network congestion, effectively protecting an inadequate infrastructure from the cable company while restricting consumer access to high-definition content.\", \"summary\": \"Time Warner Cable's fee-based data limits act as a rationing scheme protecting inadequate infrastructure.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390283,
-  "id": "chatcmpl-hkvjjo0y6bvrgjsh71fol",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 105,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1753,
-   "prompt_tokens_details": null,
-   "total_tokens": 1858
-  }
- },
- "d523803a3e3a849286c90eef62a2e505319f3d75e3274fce9db8d8b69ab8f647": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Comcast\", \"other\": [\"two of the largest ISPs in North America\"], \"kind\": \"organisation\", \"segments\": [[0, 1], [2, 3]]}, {\"main\": \"Time Warner Cable\", \"other\": [\"two of the largest ISPs in North America\"], \"kind\": \"organisation\", \"segments\": [[2, 3], [28, 29], [39, 40]]}, {\"main\": \"Federal Communications Commission\", \"other\": [\"FCC\"], \"kind\": \"organisation\", \"segments\": [[4, 5], [6, 7]]}, {\"main\": \"US Congress\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[6, 7]]}, {\"main\": \"Free Press\", \"other\": [\"an advocacy group that pushes for better oversight of cable operators such as Comcast\"], \"kind\": \"organisation\", \"segments\": [[12, 15]]}, {\"main\": \"Ben Scott\", \"other\": [\"head of the group\"], \"kind\": \"person\", \"segments\": [[16, 17]]}, {\"main\": \"Roger Entner\", \"other\": [\"a senior vice president from Nielsen IAG\"], \"kind\": \"person\", \"segments\": [[18, 21]]}, {\"main\": \"Sena Fitzmaurice\", \"other\": [\"a Comcast spokesperson\"], \"kind\": \"person\", \"segments\": [[22, 24]]}, {\"main\": \"Alex Dudley\", \"other\": [\"a Time Warner Cable spokesman\"], \"kind\": \"person\", \"segments\": [[34, 37]]}, {\"main\": \"Associated Press\", \"other\": [\"report\"], \"kind\": \"document\", \"segments\": [[38, 39]]}, {\"main\": \"Art Brodsky\", \"other\": [\"communications director of Public Knowledge\", \"a consumer advocacy group in Washington D.C.\"], \"kind\": \"person\", \"segments\": [[41, 44], [45, 49]]}, {\"main\": \"Public Knowledge\", \"other\": [\"a consumer advocacy group in Washington D.C.\"], \"kind\": \"organisation\", \"segments\": [[41, 44], [45, 49]]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390240,
-  "id": "chatcmpl-zzctapefnga1r84j0ur292",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 487,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1400,
-   "prompt_tokens_details": null,
-   "total_tokens": 1887
-  }
- },
- "e564b5b604c43e8777c73f436aa272a03990a9ad7907dc5e8a3e48e7ce99c888": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Telecom firms are rushing to make it look like they did not break the rules.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390287,
-  "id": "chatcmpl-2oxspnjqc0y3c3vazx1mr7",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 27,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 171,
-   "prompt_tokens_details": null,
-   "total_tokens": 198
-  }
- },
- "e6d3ecf6266fb9ddc60f6aadecdb96c5df59f8680f4e43cd3e2a372b58dabf53": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"To pay for the investment needed to back a specific use, charging based on how much is used is the most just method.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390292,
-  "id": "chatcmpl-wvt32ahgfw9fhnh3s7j",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 35,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 177,
-   "prompt_tokens_details": null,
-   "total_tokens": 212
-  }
- },
- "e8282c07147ce7c02b7fe7cc98b6af7d4c28aeb70e0b051d08a243cecab61b8e": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390298,
-  "id": "chatcmpl-y6hlmeplposlfrzvf4im9",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 310,
-   "prompt_tokens_details": null,
-   "total_tokens": 325
-  }
- },
- "e9c09140eb52e5057d01a491a392f35f4d23e17c06a20ec3e43f3dd2d937e1d3": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Comcast treats people who use legal technology unfairly.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390286,
-  "id": "chatcmpl-ozsbgf5gdwovthsnq61u",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 20,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 170,
-   "prompt_tokens_details": null,
-   "total_tokens": 190
-  }
- },
- "f26a5be8527d3564f94b6cf674d5fb7f467d825ca26f5e501136d77d8152c4a3": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"On June 3rd, 2008, two major U.S. ISPs announced tests to slow web access for\", \"rephrased\": \"Following the Federal Communications Commission's investigation into Comcast's file-sharing restrictions, two of the largest Internet service providers in North America announced plans to test controversial network management strategies. These tests involve either slowing down web access for their most active customers or charging them additional fees for extra speed, measures that are being debated as either necessary for network stability or merely a way to ration limited infrastructure.\", \"summary\": \"Two major U.S. ISPs announced tests to slow web access or charge fees for heavy users following an FCC investigation.\"}, \"1\": {\"original\": \"FCC investigation into Comcast's file-sharing restrictions sparked a US Congress\", \"rephrased\": \"The Federal Communications Commission's investigation into Comcast's specific targeting of customers using the BitTorrent file-sharing system has ignited a debate within the U.S. Congress regarding the appropriate level of control Internet service providers should have over the flow of customer data. This legislative discussion centers on whether ISPs require broad authority to manage network congestion or if such restrictions unfairly infringe upon consumer rights to access legal content and applications.\", \"summary\": \"An FCC investigation into Comcast's file-sharing restrictions has sparked a U.S. Congress debate over ISP control of customer data.\"}, \"2\": {\"original\": \"Comcast practices are discriminatory towards users of legal technology.\", \"rephrased\": \"Comcast's network management practices are discriminatory because they specifically target and penalize users of legal technology, such as the BitTorrent system, while failing to address the root cause of network congestion which is actually driven by a small minority of heavy users consuming the majority of bandwidth. This approach unfairly disadvantages the vast majority of consumers who use the internet for standard, legal purposes, effectively punishing them for the behavior of a few high-volume users.\", \"summary\": \"Comcast practices are discriminatory towards users of legal technology.\"}, \"3\": {\"original\": \"Cable companies are scrambling to reduce the appearance of wrongdoing.\", \"rephrased\": \"Cable companies are scrambling to reduce the appearance of wrongdoing by rapidly adopting new network management strategies that mimic the controversial practices of Comcast, even though these measures are designed to address a specific problem where a tiny fraction of users consume the majority of available bandwidth. This shift in strategy suggests that the industry is reacting to regulatory pressure by trying to justify throttling or metering services as a necessary utility model, rather than addressing the underlying issue of unbalanced traffic distribution that threatens network stability for all users.\", \"summary\": \"Cable companies are scrambling to reduce the appearance of wrongdoing.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390261,
-  "id": "chatcmpl-bcp965pjdssovz0rluv78r",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 553,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2032,
-   "prompt_tokens_details": null,
-   "total_tokens": 2585
-  }
- },
- "f8d00f611ec73c857d6f6d7eb52978143c421186f71437ce45e1d6c099f06222": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Roger Entner\": [\"As little as 5% of users consume 50% of bandwidth, making current network management a 'politically correct' way to ration infrastructure while unfairly exempting peer-to-peer users.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390256,
-  "id": "chatcmpl-vzj6pqojkrcevi5i5fza",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 47,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 807,
-   "prompt_tokens_details": null,
-   "total_tokens": 854
-  }
- },
- "fd546f89c8c53baa4f3e917960d2f7c917bd6484cb1687ab1ebe962316297c3d": {
+ "ae3ec0f868ec10f5393c48bb1dc50fb6057fcf366e6d71c663c7d31ca4c2267e": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -1165,8 +509,8 @@
     }
    }
   ],
-  "created": 1796390294,
-  "id": "chatcmpl-315lpzxutewvqod5qrbxfl",
+  "created": 1796503655,
+  "id": "chatcmpl-r3cjnus9libtcd946d79rg",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -1186,6 +530,211 @@
    "prompt_tokens": 207,
    "prompt_tokens_details": null,
    "total_tokens": 222
+  }
+ },
+ "b4f150850450a0d5c0c28fac5f56cb18ddca58ee8a753ed4643471dbd66a50c2": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Ben Scott\": [\"Comcast practices discriminate against legal technology users.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503626,
+  "id": "chatcmpl-17gub9vtegfs2y5iepp2wq",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 16,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 827,
+   "prompt_tokens_details": null,
+   "total_tokens": 843
+  }
+ },
+ "b692103041dada3453904616d3043d53a240ab5ee069dbcbae40ef0ca9cecbca": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"4\": {\"original\": \"Comcast will throttle high-volume users while ignoring traffic type, whereasTime\", \"rephrased\": \"Following the FCC investigation into Comcast's file-sharing restrictions, the cable operator plans to throttle the internet speeds of all high-volume users without distinguishing between legal and illegal traffic. In contrast, a major competitor intends to implement a metered billing system that charges customers extra fees based on the amount of data they consume, functioning similarly to traditional public utilities. These divergent strategies emerge as ISPs scramble to manage limited network infrastructure, raising questions about whether such measures are necessary for stability or simply a way to ration access for heavy users.\", \"summary\": \"Two major U.S. ISPs are testing controversial network management strategies that could throttle heavy users or charge them extra fees, sparking debate over whether these measures are necessary for network stability or merely a way to ration limited infrastructure.\"}, \"5\": {\"original\": \"Time Warner Cable charges clients an extra $1 for each GB exceeding their plan.\", \"rephrased\": \"In response to the FCC investigation into Comcast's file-sharing restrictions, Time Warner Cable is testing a controversial approach in Beaumont, Texas, where it will charge customers an additional fee of one dollar for every gigabyte of data they exceed their monthly plan limit. This metered billing model, which treats internet access like a traditional public utility, aims to fund necessary network investments by targeting excessive usage rather than raising prices for all consumers, though critics argue it may unfairly penalize heavy users.\", \"summary\": \"Time Warner Cable is testing a metered billing system that charges customers extra fees for exceeding their data limits, aiming to fund network investments by targeting excessive usage rather than raising prices for all consumers.\"}, \"6\": {\"original\": \"Time Warner Cable's $54.90 plan limits users to 15 Mbps and 40 GB, which barely\", \"rephrased\": \"Critics of the proposed Time Warner Cable plan argue that the $54.90 monthly offering, which caps data transfer at 40 gigabytes, is insufficient for modern usage needs since a single high-definition movie consumes approximately 8 gigabytes. This expert analysis suggests that the plan effectively limits users to watching only three movies per month, indicating that the strategy is less about relieving network congestion and more about rationing access to protect an inadequate infrastructure from the cable company.\", \"summary\": \"Critics argue that Time Warner Cable's proposed data caps are insufficient for modern usage needs, suggesting the strategy is less about relieving network congestion and more about rationing access to protect an inadequate infrastructure.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503644,
+  "id": "chatcmpl-xwj4jzq1cgqwfpazib8kxf",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 534,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 2178,
+   "prompt_tokens_details": null,
+   "total_tokens": 2712
+  }
+ },
+ "bfc2fc10b8c53d9e0e4d7db2f2867e4428e10c7e4329cd37b22aefb2161b4698": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503656,
+  "id": "chatcmpl-burgk73fuqenkxecb3ibhl",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 206,
+   "prompt_tokens_details": null,
+   "total_tokens": 221
+  }
+ },
+ "f9a8d2345a4f10cbaaaa3f604805af60db9b5b3bb912bd06cf888c467e93374e": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503657,
+  "id": "chatcmpl-tj5iaiz3no0td0pzy86vf",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 229,
+   "prompt_tokens_details": null,
+   "total_tokens": 244
+  }
+ },
+ "fe4f73e216d63369b0dd263c99393729e82db96396556cabcaa26af0a9e53b70": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503657,
+  "id": "chatcmpl-927xrix2l9btr6rm6bfux",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 355,
+   "prompt_tokens_details": null,
+   "total_tokens": 370
   }
  }
 }

@@ -16,10 +16,6 @@
    "kind": "person",
    "spans": [
     [
-     0,
-     116
-    ],
-    [
      2334,
      2494
     ],
@@ -33,7 +29,7 @@
     ],
     [
      8637,
-     8954
+     8730
     ]
    ]
   },
@@ -55,7 +51,7 @@
     ],
     [
      3197,
-     3288
+     3285
     ],
     [
      3702,
@@ -66,30 +62,12 @@
      4725
     ],
     [
-     4954,
-     5053
+     5053,
+     5404
     ],
     [
      9102,
-     9410
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Alain Lauzon",
-   "aliases": [
-    "Lauzon",
-    "General Manager of Canada's Society for Reproduction Rights of Authors, Composers and Publishers (SODRAC)"
-   ],
-   "kind": "person",
-   "spans": [
-    [
-     5404,
-     6165
-    ],
-    [
-     6272,
-     7152
+     9407
     ]
    ]
   },
@@ -101,6 +79,10 @@
     [
      7152,
      7429
+    ],
+    [
+     8296,
+     8466
     ]
    ]
   },
@@ -126,7 +108,64 @@
    "spans": [
     [
      9472,
-     9507
+     9659
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The Mechanical Licensing Agreement (MLA)",
+   "aliases": [
+    "the Mechanical Licensing Agreement (MLA)",
+    "the MLA"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     3288,
+     3702
+    ],
+    [
+     4728,
+     4954
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The Class Proceedings Act of 1992",
+   "aliases": [
+    "the Class Proceedings Act of 1992"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     116,
+     271
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The Copyright Act",
+   "aliases": [
+    "the Copyright Act"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     2025,
+     2334
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The court",
+   "aliases": [
+    "the court"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     6073,
+     6165
     ]
    ]
   }
@@ -138,14 +177,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "According to the 1992 Class Proceedings Act in Canada, a legal action brought by the estate of jazz artist Chet Baker along with two collecting societies claims that the nation's four primary record companies did not distribute royalty payments for hundreds of thousands of songs without proper licensing. This situation could lead to fines totaling billions of dollars for the music industry.",
-   "text_short": "A Canadian class action alleges major record labels owe billions in unpaid royalties for unlicensed songs.",
+   "text": "According to the 1992 Class Proceedings Act in Canada, a legal action brought by the estate of jazz artist Chet Baker along with two collecting societies claims that the nation's four primary record companies did not distribute royalty payments for hundreds of thousands of songs without proper licensing. This failure could lead to fines amounting to billions of dollars.",
+   "text_short": "A Canadian class action lawsuit alleges major record labels owe billions in unpaid royalties for unlicensed songs.",
    "char_start": 0,
    "char_end": 1076,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1774,
+    "rouge2_precision": 0.1525,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -159,36 +198,37 @@
     "Basskin",
     "President and CEO of CMRRA"
    ],
-   "text": "Over the past two decades, the Canadian Musical Reproduction Rights Agency (CMRRA) has tried many times to clear the 'pending list' of unlicensed works. However, fixing these matters on their own is not financially possible, and record labels have mostly refused to take the actions needed to solve the issue.",
-   "text_short": "CMRRA claims it tried to fix unlicensed works internally for 20 years but labels refused to cooperate.",
+   "text": "The Canadian Musical Reproduction Rights Agency (CMRRA) asserts that despite two decades of efforts to resolve licensing issues, the organization cannot afford to build the internal systems needed to clear its list of unlicensed works, while accusing major record labels of refusing to take the necessary steps to fix the problem.",
+   "text_short": "CMRRA claims it cannot afford to fix unlicensed works internally and accuses record labels of refusing to help.",
    "char_start": 1076,
-   "char_end": 1856,
+   "char_end": 2025,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1837,
-    "paraphrased": true,
+    "rouge2_precision": 0.14,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "17-s3",
-   "actor": "base_author",
+   "actor": "The Copyright Act",
    "actor_aliases": [
-    "base_author"
+    "The Copyright Act",
+    "the Copyright Act"
    ],
-   "text": "Chet Baker's estate has filed a lawsuit against four specific major record labels. This legal move requires the labels to cover the costs of an independent financial audit. The audit must examine their financial records, specifically the 'Pending Lists' that track unlicensed works. This process is intended to help secure damages for copyright infringement.",
-   "text_short": "The legal action requires big record companies to fund an outside review of their files on unauthorized material.",
-   "char_start": 1856,
-   "char_end": 3702,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Canada's Copyright Act provides the legal framework for the lawsuit, allowing plaintiffs to seek statutory damages ranging from CA$500 to CA$20,000 for every unlicensed song identified as an infringement.",
+   "text_short": "Canada's Copyright Act allows for statutory damages of CA$500 to CA$20,000 per unlicensed song.",
+   "char_start": 2025,
+   "char_end": 2494,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
     "rouge2_precision": 0.1176,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
@@ -197,36 +237,38 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Canadian Musical Reproduction Rights Agency (CMRRA) president provided sworn testimony confirming that the 'Pending Lists' contain more than 300,000 items. This evidence supports the calculation of potential penalties totaling six billion dollars, based on the assumption that every item on the list represents a distinct infringement case.",
-   "text_short": "Potential billions in penalties are calculated based on the number of items on the 'Pending Lists' of unlicensed works.",
-   "char_start": 1856,
-   "char_end": 3702,
+   "text": "The affidavit submitted by the head of CMRRA explains that the current mechanical licensing system replaced a flawed compulsory license scheme with poor recordkeeping, establishing a 'pending list' mechanism to handle unlicensed works where rights could not be negotiated in time.",
+   "text_short": "CMRRA's affidavit explains the current licensing system replaced a flawed scheme with a pending list for unlicensed works.",
+   "char_start": 2494,
+   "char_end": 3197,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2292,
-    "paraphrased": true,
+    "rouge2_precision": 0.2222,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "17-s5",
-   "actor": "base_author",
+   "actor": "The Mechanical Licensing Agreement (MLA)",
    "actor_aliases": [
-    "base_author"
+    "The Mechanical Licensing Agreement (MLA)",
+    "the Mechanical Licensing Agreement (MLA)",
+    "the MLA"
    ],
-   "text": "The current Mechanical Licensing Agreement, which governs the relationship between the Canadian Recording Industry Association and the collective rights society CMRRA, is scheduled to expire on December 31, 2012. This expiration occurs after a series of previous negotiations that progressively expanded the agreement's terms and established a code of conduct to address licensing issues. The impending end of this contract highlights the necessity for the industry to renew its commitment to resolving the 'pending lists' of unlicensed works that form the basis of the ongoing copyright lawsuit.",
-   "text_short": "The current licensing deal between major record labels and the rights collective is set to expire in late 2012.",
-   "char_start": 1856,
+   "text": "The Canadian Recording Industry Association and the Canadian Music Rights Association have a Mechanical Licensing Agreement in place. This deal has been renewed several times since 1990. It will end on December 31, 2012.",
+   "text_short": "The current licensing agreement between major Canadian record labels and music rights holders expires in late 2012.",
+   "char_start": 3197,
    "char_end": 3702,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.2778,
-    "paraphrased": false,
+    "rouge2_precision": 0.303,
+    "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -237,16 +279,16 @@
     "Basskin",
     "President and CEO of CMRRA"
    ],
-   "text": "The four major record labels operating in Canada are legally and operationally responsible for creating, maintaining, and administering the 'Pending Lists' of unlicensed songs that are central to the current class action lawsuit. These same companies, which represent the largest music publishers in the country, are being sued by the estate of Chet Baker and collecting societies for failing to properly license hundreds of thousands of works, a failure that the industry attributes to the inherent complexity of the pending list system rather than negligence.",
-   "text_short": "Major Canadian record labels are accused of creating and failing to resolve the pending lists of unlicensed songs.",
+   "text": "A class action lawsuit is based on 'Pending Lists' of unlicensed songs. These lists are created, kept up to date, and managed by the four major record labels in Canada. The labels are legally and contractually responsible for this work.",
+   "text_short": "Major Canadian record labels are responsible for the unlicensed song lists central to the lawsuit.",
    "char_start": 3702,
    "char_end": 4064,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1786,
-    "paraphrased": false,
-    "in_text": "no",
+    "rouge2_precision": 0.1282,
+    "paraphrased": true,
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -256,33 +298,35 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The number of music publishers represented by the Canadian Recording Industry Association has significantly decreased over time due to corporate consolidation and independent publishers leaving the industry body. This trend of consolidation and defection has weakened the collective bargaining power of rights holders, creating a situation where the remaining major labels hold disproportionate control over the market and the administration of licensing agreements, thereby exacerbating the issues regarding unpaid royalties.",
-   "text_short": "Industry consolidation and defections have reduced publisher representation, weakening rights holders' leverage.",
+   "text": "The number of music publishers represented by the industry's main collective body has decreased over time due to corporate consolidation and publishers leaving the association, a trend that complicates the administration of licensing rights.",
+   "text_short": "Industry consolidation has reduced the number of music publishers represented by the main industry body.",
    "char_start": 4064,
    "char_end": 4601,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1594,
+    "rouge2_precision": 0.2941,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "17-s8",
-   "actor": "base_author",
+   "actor": "The Mechanical Licensing Agreement (MLA)",
    "actor_aliases": [
-    "base_author"
+    "The Mechanical Licensing Agreement (MLA)",
+    "the Mechanical Licensing Agreement (MLA)",
+    "the MLA"
    ],
-   "text": "The terms of the current licensing agreement are so broad that they effectively prevent any party from exercising their legal right to decline a license for their musical works. This restrictive framework, combined with the industry's resistance to implementing necessary internal systems for tracking rights, contributes to the accumulation of unlicensed works and the resulting financial penalties sought by the plaintiffs in the copyright infringement lawsuit.",
-   "text_short": "Broad licensing terms prevent rights holders from refusing licenses, fueling the copyright dispute.",
+   "text": "Under the current licensing framework, record labels are contractually obligated to submit an updated cumulative list of unlicensed works to the music rights collective with every quarterly royalty payment.",
+   "text_short": "The licensing agreement requires labels to submit updated lists of unlicensed songs with each royalty payment.",
    "char_start": 4601,
-   "char_end": 5404,
+   "char_end": 4954,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1515,
+    "rouge2_precision": 0.1786,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -294,36 +338,36 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Under the existing Mechanical Licensing Agreement between the Canadian Recording Industry Association and the collective societies, major record labels are contractually obligated to provide an updated cumulative list of unlicensed songs to the collecting societies with each quarterly royalty payment, a mechanism designed to facilitate the assessment and collection of owed fees.",
-   "text_short": "The current licensing agreement mandates that major record labels submit updated pending lists quarterly to collecting societies.",
-   "char_start": 4601,
-   "char_end": 5404,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The General Manager of SODRAC, which represents authors, composers, and publishers in Canada, states that major record labels have mostly refused to fix the outstanding list of issues. This individual holds Chartered Accountant credentials and more than 20 years of professional experience. Their expert opinion shows that the music industry has failed to solve the licensing disputes at the heart of the current class action lawsuit.",
+   "text_short": "An experienced SODRAC executive confirms record labels' unwillingness to resolve pending list licensing issues.",
+   "char_start": 4954,
+   "char_end": 7116,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2353,
-    "paraphrased": false,
+    "rouge2_precision": 0.2308,
+    "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "17-s10",
-   "actor": "base_author",
+   "actor": "Wikinews",
    "actor_aliases": [
-    "base_author"
+    "Wikinews"
    ],
-   "text": "David Basskin, representing the Canadian Mechanical Rights Reproduction Association, reveals that the industry practice of using 'pending lists' to track unlicensed songs was not a known concept within the sector until 1989, suggesting the system is a relatively recent development that has since expanded significantly over time.",
-   "text_short": "David Basskin indicates that the industry practice of using pending lists to track unlicensed songs emerged only in 1989.",
-   "char_start": 4601,
-   "char_end": 5404,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "Investigative journalists attempted to contact the four major record labels named as defendants in the lawsuit but received no timely responses from three of them, while one company merely forwarded the inquiry to a public relations firm. This lack of direct engagement from the industry leaders suggests a reluctance to address the allegations of unpaid royalties and inadequate licensing practices.",
+   "text_short": "Journalists failed to get direct responses from most major record labels regarding the lawsuit.",
+   "char_start": 7116,
+   "char_end": 7429,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0556,
+    "rouge2_precision": 0.1538,
     "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
@@ -332,14 +376,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Alain Lauzon, General Manager of the Society for Reproduction Rights of Authors, Composers and Publishers, confirms that his organization formally joined the class action lawsuit against major record labels as a plaintiff in January 2009, aligning with the estate of Chet Baker and other rightsholders to pursue claims regarding unpaid royalties for unlicensed musical works.",
-   "text_short": "Alain Lauzon confirms that his collecting society joined the lawsuit against major record labels as a plaintiff in January 2009.",
-   "char_start": 4601,
-   "char_end": 5404,
+   "text": "A public relations representative for the major record labels avoided answering specific questions about the lawsuit and instead directed inquiries to a blog post written by a paid lobbyist for the Canadian Recording Industry Association. This strategy of deflecting to a biased source, which contains numerous factual inaccuracies, indicates an attempt to shape public perception without engaging with the substantive claims of unpaid royalties.",
+   "text_short": "Industry PR representatives deflected questions to a biased lobbyist who made unqualified claims.",
+   "char_start": 7429,
+   "char_end": 8071,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2778,
+    "rouge2_precision": 0.1429,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -347,41 +391,38 @@
   },
   {
    "id": "17-s12",
-   "actor": "Alain Lauzon",
+   "actor": "Professor Michael Geist",
    "actor_aliases": [
-    "Alain Lauzon",
-    "Lauzon",
-    "General Manager of Canada's Society for Reproduction Rights of Authors, Composers and Publishers (SODRAC)"
+    "Professor Michael Geist",
+    "Geist"
    ],
-   "text": "Alain Lauzon is a Chartered Accountant who has worked in business for more than 20 years, focusing on IT and music licensing. He clearly says he knows the facts in his affidavit personally. This proves he is a credible expert witness for managing music licensing deals across the entire industry.",
-   "text_short": "Alain Lauzon asserts his personal knowledge of the case matters based on his extensive professional experience as a Chartered Accountant.",
-   "char_start": 5404,
-   "char_end": 7429,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "A paid lobbyist for the Canadian Recording Industry Association launched a personal attack on Professor Michael Geist, accusing him of using exaggeration and half-truths to achieve his ends. This aggressive rhetoric, which dismisses Geist's analysis of the industry's failure to pay royalties, serves to discredit the expert evidence supporting the class action lawsuit against the major labels.",
+   "text_short": "A paid industry lobbyist attacked the lawsuit's expert analyst with unsubstantiated claims.",
+   "char_start": 8071,
+   "char_end": 8296,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2105,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
+    "rouge2_precision": 0.1017,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
    "id": "17-s13",
-   "actor": "Alain Lauzon",
+   "actor": "Wikinews",
    "actor_aliases": [
-    "Alain Lauzon",
-    "Lauzon",
-    "General Manager of Canada's Society for Reproduction Rights of Authors, Composers and Publishers (SODRAC)"
+    "Wikinews"
    ],
-   "text": "The estate of jazz musician Chet Baker, along with the Canadian collecting societies CMRRA and SODRAC, have reached a formal agreement to move forward with a class action lawsuit against the four largest record labels in Canada. This legal strategy targets the industry's failure to pay royalties for unlicensed songs, a dispute that has already been partially validated by the court through the acceptance of amended case submissions. The plaintiffs intend to pursue this collective legal action to secure compensation for the millions of works that remain unlicensed under the current system.",
-   "text_short": "The estate of Chet Baker and Canadian collecting societies have settled to sue the four major Canadian record labels for failing to pay royalties on unlicensed songs.",
-   "char_start": 5404,
-   "char_end": 7429,
+   "text": "A Canadian court officially accepted amendments to the ongoing lawsuit regarding unpaid music royalties on October 6, validating the recent legal submissions made by the heads of the Canadian Mechanical Rights Reproduction Association and the Society of Composers and Authors of Canada. This judicial approval confirms that the collective societies have actively engaged in the dispute within the past year, establishing a formal procedural timeline for the case against major record labels.",
+   "text_short": "A Canadian court validated recent legal submissions by music collective societies in the royalty dispute.",
+   "char_start": 8296,
+   "char_end": 8578,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1957,
+    "rouge2_precision": 0.169,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -389,41 +430,39 @@
   },
   {
    "id": "17-s14",
-   "actor": "Alain Lauzon",
+   "actor": "base_author",
    "actor_aliases": [
-    "Alain Lauzon",
-    "Lauzon",
-    "General Manager of Canada's Society for Reproduction Rights of Authors, Composers and Publishers (SODRAC)"
+    "base_author"
    ],
-   "text": "The General Manager of SODRAC, a major Canadian collecting society, states that record labels have consistently refused to take the necessary steps required to resolve the 'Pending List' problem. This issue arises because labels are legally obligated to obtain mechanical licenses for all music reproduced on sound recordings, yet they frequently fail to negotiate with rights holders or pay the resulting fees and accrued interest. Consequently, the industry's reluctance to address this administrative gap has led to a significant backlog of unlicensed works that the collecting societies must now litigate to resolve.",
-   "text_short": "The head of SODRAC argues that major record labels are unwilling to resolve the 'Pending List' problem, causing a backlog of unlicensed songs that requires legal action to fix.",
-   "char_start": 5404,
-   "char_end": 7429,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The argument that the industry's 'pending list' of unlicensed songs is a recent development is factually incorrect, as the industry's own representative previously admitted in a 2008 blog post that this list has existed for decades. This contradiction undermines the industry's defense that the current legal claims are exaggerated or based on new problems, revealing a long-standing failure to license works properly.",
+   "text_short": "The industry's claim that the pending list of unlicensed songs is new is contradicted by its own past admissions.",
+   "char_start": 8578,
+   "char_end": 9102,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.25,
+    "rouge2_precision": 0.1579,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "17-s15",
-   "actor": "Alain Lauzon",
+   "actor": "David A. Basskin",
    "actor_aliases": [
-    "Alain Lauzon",
-    "Lauzon",
-    "General Manager of Canada's Society for Reproduction Rights of Authors, Composers and Publishers (SODRAC)"
+    "David A. Basskin",
+    "Basskin",
+    "President and CEO of CMRRA"
    ],
-   "text": "As an expert authority on the Canadian music industry, the General Manager of SODRAC confirms that the society represents approximately 10 to 15 percent of all musical works reproduced on sound recordings sold across Canada, with the representation figure rising to more than 50 percent specifically within the province of Quebec. This data underscores the substantial scope of the collective society's portfolio and highlights the significant financial stakes involved in the ongoing dispute regarding unpaid mechanical royalties for these unlicensed compositions.",
-   "text_short": "SODRAC represents 10-15% of Canadian musical works, or over 50% in Quebec, highlighting the significant scope of the unlicensed works dispute.",
-   "char_start": 5404,
-   "char_end": 7429,
+   "text": "Industry insiders confirm that major record labels have actively resisted two decades of efforts by Canadian collecting societies to negotiate fair mechanical licensing agreements and ensure the timely payment of owed fees, royalties, and accrued interest. This prolonged resistance highlights a systemic failure by the labels to address the licensing backlog, which has resulted in a growing financial liability for the industry.",
+   "text_short": "Major record labels have failed to negotiate fair licensing deals for twenty years, causing a growing debt.",
+   "char_start": 9102,
+   "char_end": 9472,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2222,
+    "rouge2_precision": 0.125,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -431,20 +470,23 @@
   },
   {
    "id": "17-s16",
-   "actor": "base_author",
+   "actor": "Barry Sookman",
    "actor_aliases": [
-    "base_author"
+    "Barry Sookman",
+    "Sookman",
+    "lobbyist at the Canadian Parliament",
+    "a lobbyist at the Canadian Parliament"
    ],
-   "text": "Don Hogarth, a public relations representative for the Canadian Recording Industry Association, responded to a media inquiry by ignoring all submitted questions and instead directing attention to a blog post by Barry Sookman. Sookman, who is a paid lobbyist for the industry association, authored the referenced content which contains numerous factual inaccuracies and misleading statements regarding the current legal case. This response demonstrates a clear effort by the industry to shape public perception through unqualified commentary rather than addressing the specific allegations of royalty non-payment made by the plaintiffs.",
-   "text_short": "A record industry PR representative ignored media questions and promoted a lobbyist's blog post containing factual inaccuracies about the royalty lawsuit.",
-   "char_start": 7429,
-   "char_end": 8071,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "The industry's defense ignores the critical reality that the total dollar value of unpaid royalties is increasing rapidly each quarter, a trend that will result in a massive outstanding debt for the four major labels by the end of the licensing agreement. This mathematical projection demonstrates that the financial burden of the unlicensed songs is not static but is expanding significantly over time, invalidating any suggestion that the industry's position is sustainable.",
+   "text_short": "The value of unpaid royalties is increasing rapidly, creating a massive future debt for major labels.",
+   "char_start": 9472,
+   "char_end": 9675,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1798,
+    "rouge2_precision": 0.1333,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
@@ -454,94 +496,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Canadian Recording Industry Association (CRIA) hired lobbyist Barry Sookman to defend the industry against a class action lawsuit alleging unpaid royalties, yet Sookman's public statements dismiss the legal arguments as exaggerated and misleading. This defensive posture contrasts with the fact that the court has already accepted the plaintiffs' case amendments, validating the lawsuit's procedural standing rather than its merits. By framing the legal challenge as an attack, the industry's representative attempts to undermine the credibility of the opposing counsel and the underlying claims of financial negligence.",
-   "text_short": "The CRIA's hired lobbyist dismisses the lawsuit as exaggerated, despite the court accepting the plaintiffs' case amendments.",
-   "char_start": 8071,
-   "char_end": 8637,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0588,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "17-s18",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The court officially accepted amendments to the class action lawsuit regarding unpaid music royalties on October 6, confirming the plaintiffs' procedural arguments. This judicial approval validates the legal strategy employed by the estate of Chet Baker and Canadian collecting societies, countering the industry's attempt to portray the legal proceedings as baseless or lacking newsworthiness. The ruling indicates that the legal framework for pursuing the major record labels is sound, even if the industry disputes the specific financial outcomes.",
-   "text_short": "The court accepted amendments to the royalty lawsuit, validating the plaintiffs' legal strategy against the industry's claims.",
-   "char_start": 8071,
-   "char_end": 8637,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.2941,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "17-s19",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The heads of the Canadian Mechanical Reproduction Rights Association (CMRRA) and the Society for Reproduction Rights of Authors, Composers and Publishers (SODRAC) submitted formal affidavits supporting the lawsuit within the past year. These submissions, including one from SODRAC's General Manager dated January 28, 2009, demonstrate that the collective societies are actively and recently engaged in the legal process to secure unpaid royalties. This ongoing legal activity contradicts the industry's narrative that the case is stale or that the plaintiffs are not pursuing their claims with necessary diligence.",
-   "text_short": "Collective societies recently submitted formal affidavits supporting the lawsuit, contradicting the industry's claim of inaction.",
-   "char_start": 8071,
-   "char_end": 8637,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.1023,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "17-s20",
-   "actor": "David A. Basskin",
-   "actor_aliases": [
-    "David A. Basskin",
-    "Basskin",
-    "President and CEO of CMRRA"
-   ],
-   "text": "David A. Basskin, a lawyer representing the Canadian Mechanical Reproduction Rights Association (CMRRA), argues that major record labels have actively resisted twenty years of efforts by collective societies to negotiate adequate mechanical licensing fees and royalties. He contends that the industry's refusal to take necessary steps to resolve the 'pending list' problem is the root cause of the current legal dispute, shifting responsibility for the unpaid fees onto the labels rather than the collecting societies. This stance frames the lawsuit as a necessary consequence of the labels' long-standing unwillingness to comply with industry customs and legal obligations.",
-   "text_short": "The CMRRA argues that major labels' long resistance to licensing negotiations is the cause of the unpaid royalties lawsuit.",
-   "char_start": 8954,
-   "char_end": 9410,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.1224,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "17-s21",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The value of the unlicensed songs held in the pending list by major record labels in Canada increased by over one million Canadian dollars every quarter even before interest was calculated. If this rate of growth continues and includes accrued interest, the industry faces a projected debt of at least seventy-three million Canadian dollars by the end of 2012, highlighting the severe financial liability of failing to pay mechanical royalties to songwriters.",
-   "text_short": "Canadian data shows the pending list of unlicensed songs is growing rapidly, projecting a massive industry debt by 2012.",
-   "char_start": 9410,
+   "text": "The value of the unlicensed music pending list increased by C$1.1 million in just three months, a trend that indicates major record labels are failing to pay owed mechanical royalties and interest. If this rate of growth continues and unvalued lists are included, the industry faces an outstanding debt of at least C$73 million by the end of 2012, when the current licensing agreement expires. This financial trajectory suggests that the industry's defense of the pending list as a temporary issue is unfounded, as the accumulating debt represents a significant and growing liability for the collective society.",
+   "text_short": "Rising unlicensed music debt indicates major labels are failing to pay owed royalties and interest.",
+   "char_start": 9675,
    "char_end": 10018,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1528,
+    "rouge2_precision": 0.22,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   }
