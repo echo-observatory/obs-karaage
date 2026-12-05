@@ -105,9 +105,18 @@ def test_schema_bounds_every_list():
     # Unbounded lists let a looping model generate until the token limit (articles 11, 17 and 24).
     actors = ATTRIBUTION_SCHEMA["properties"]["sources"]   # the answer format calls actors "sources"
     actor = actors["items"]["properties"]
-    assert actors["maxItems"] == MAX_ACTORS and actor["segments"]["maxItems"] == MAX_RANGES
-    assert actor["segments"]["items"]["minItems"] == actor["segments"]["items"]["maxItems"] == 2
+    assert actors["maxItems"] == MAX_ACTORS and actor["passages"]["maxItems"] == MAX_RANGES
+    passage = actor["passages"]["items"]["properties"]
+    assert passage["segments"]["minItems"] == passage["segments"]["maxItems"] == 2
     assert actor["other"]["maxItems"] == MAX_ALIASES
+
+
+def test_passages_become_ranges():
+    # The answer gives a cue with each range (#53); the actor keeps the ranges only.
+    answer = ('{"sources": [{"main": "Ann", "other": [], "kind": "person", "passages": '
+              '[{"cue": 6, "segments": [4, 5]}, {"cue": null, "segments": [9, 9]}]}]}')
+    actor, = AttributionResult.model_validate_json(answer).actors
+    assert actor.segments == [[4, 5], [9, 9]]
 
 
 def test_normalize_answer():
