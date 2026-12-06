@@ -30,7 +30,7 @@ PROVENANCE = {
     "profile_settings": {"name": "qwen3.5-9b", "description": "", "context_tokens": 8000, "temperature": 0.0,
                          "embedding_model": "e", "backends": {}, "seed": None, "custom": False},
     "backend": "lmstudio", "model": "qwen/qwen3.5-9b", "model_reported": "qwen/qwen3.5-9b", "model_build": None,
-    "paraphrase": True,
+    "paraphrase": True, "narrator_statements": True,
     "inferred_at": "2026-11-03T10:11:00Z", "step_seconds": {"segmentation": 0.4},
 }
 
@@ -165,6 +165,11 @@ def test_schema_rejects_inconsistent_outputs():
     rejected = {**data["statements"][0], "valid": False, "rejection_reason": "too similar to source"}
     assert not validator.is_valid({**data, "provenance": paraphrase_off, "statements": [rejected]})
     assert validator.is_valid({**data, "provenance": paraphrase_off})
+    narrator_off = {**data["provenance"], "narrator_statements": False}
+    assert validator.is_valid({**data, "provenance": narrator_off})
+    narrator = {**data["statements"][0], "actor": "base_author", "actor_aliases": ["base_author"]}
+    assert validator.is_valid({**data, "statements": [narrator]})
+    assert not validator.is_valid({**data, "provenance": narrator_off, "statements": [narrator]})
 
     failed = output(failure={"step": "attribution", "excerpt": None, "statement": None, "message": "M", "answer": None},
                     statements=None)

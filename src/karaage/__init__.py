@@ -77,8 +77,8 @@ def _setup(settings, *, llm_mode: str = "live", recordings=None) -> Resources:
     return Resources(client=client, nlp=nlp, sim_model=sim_model)
 
 
-def read_document(document) -> tuple[str, str, str | None, str | None]:
-    """The id, text, title and publication date of a document (docs/design-1.1.0.md, section 5)."""
+def read_document(document) -> tuple[str, str, str | None, str | None, bool | None]:
+    """The id, text, title, publication date and narrator setting of a document (docs/design-1.1.0.md, section 5)."""
     if not isinstance(document, Mapping):
         raise TypeError("run() takes a document: a dict with an 'id' and a 'text'.")
     document_id = document.get("id")
@@ -100,16 +100,24 @@ def read_document(document) -> tuple[str, str, str | None, str | None]:
     if published_at is not None and not isinstance(published_at, str):
         raise ValueError(f"The publication date of document {document_id} must be a string or a date, "
                          f"not {type(published_at).__name__}.")
-    return str(document_id), text, title or None, published_at or None
+    narrator_statements = document.get("narrator_statements")
+    if narrator_statements is not None and not isinstance(narrator_statements, bool):
+        raise ValueError(f"narrator_statements of document {document_id} must be true or false, "
+                         f"not {narrator_statements!r}.")
+    return str(document_id), text, title or None, published_at or None, narrator_statements
 
 
-def run(document, resources: Resources, *, paraphrase: bool = True) -> RunResult:
+def run(document, resources: Resources, *, paraphrase: bool = True, narrator_statements: bool = False) -> RunResult:
     """Process one document: a dict with an `id` (string or integer) and a `text`,
-    and optionally a `title` and a `published_at` date, given as context to the main point step.
+    and optionally a `title` and a `published_at` date, given as context to the main point step,
+    and `narrator_statements`, which overrides the argument of the same name for this document.
 
     `paraphrase=False` turns off step 6, which rewords statements too close to their
     source, and validation's check for them. Only for sources whose wording may be
     reproduced, e.g. in the public domain; never for Retriever data (README).
+
+    `narrator_statements=False` (the default) extracts no statements for the text's own
+    voice (`base_author`), only for the actors it quotes or cites (#57).
 
     Never raises on a failing step: the output then has the status `failed`, with the error.
     """
@@ -122,7 +130,9 @@ def run(document, resources: Resources, *, paraphrase: bool = True) -> RunResult
     from karaage.validation import step_7_validate
     from karaage.output import STEPS, TOOL, build_output, build_report, error, timestamp
 
-    document_id, text, title, published_at = read_document(document)
+    document_id, text, title, published_at, own_setting = read_document(document)
+    if own_setting is not None:
+        narrator_statements = own_setting
     llm.activate(resources.client)
     resources.client.start_document()
     step_seconds = {}
@@ -147,7 +157,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True) -> RunResult
     segments,       step_html["segmentation"] = _step("segmentation", lambda: step_1_segment(text, resources.nlp))
     attribution,    step_html["attribution"]  = _step("attribution",  lambda: step_2_attribute_actors(segments))
     excerpts_list,  step_html["excerpts"]     = _step("excerpts",     lambda: step_3_excerpts(segments, attribution))
-    key_statements, step_html["extraction"]   = _step("extraction",   lambda: step_4_key_statements(segments, excerpts_list, title, published_at))
+    key_statements, step_html["extraction"]   = _step("extraction",   lambda: step_4_key_statements(segments, excerpts_list, title, published_at, narrator_statements))
     rephrased,      step_html["rephrasing"]   = _step("rephrasing",   lambda: step_5_rephrase(key_statements.statements, excerpts_list, key_statements.main_point))
     paraphrased,    step_html["paraphrasing"] = _step("paraphrasing", lambda: step_6_paraphrase(rephrased, resources.sim_model, paraphrase))
     validated,      step_html["validation"]   = _step("validation",   lambda: step_7_validate(paraphrased, check_similarity=paraphrase))
@@ -158,6 +168,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True) -> RunResult
         "commit": __commit_id__,
         **resources.client.provenance(),
         "paraphrase": paraphrase,
+        "narrator_statements": narrator_statements,
         "inferred_at": timestamp(datetime.datetime.now(datetime.timezone.utc)),
         "step_seconds": step_seconds,
     }

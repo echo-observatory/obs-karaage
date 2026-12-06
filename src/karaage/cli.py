@@ -62,7 +62,7 @@ def run(args, parser) -> int:
         turn_on_debug_logs()
     resources = karaage.setup(profile=args.profile)
     statuses = run_documents(documents, args.output, resources, report=args.report,
-                             paraphrase=not args.no_paraphrase)
+                             paraphrase=not args.no_paraphrase, narrator_statements=args.narrator_statements)
     return 1 if statuses["failed"] else 0
 
 
@@ -88,7 +88,7 @@ def main(argv=None) -> int:
         "run",
         help="run Karaage on a JSONL file of documents",
         description="Run Karaage on a JSONL file, one document per line with an id, a text, and optionally "
-                    "a title and a published_at date. Writes <id>.json per document, and <id>.html with --report. "
+                    "a title, a published_at date and narrator_statements. Writes <id>.json per document, and <id>.html with --report. "
                     "Documents whose output is already ok are skipped, so running the same command again "
                     "resumes an interrupted run and retries the documents that failed. The backend comes "
                     "from KARAAGE_* environment variables or a .env file.",
@@ -106,12 +106,17 @@ def main(argv=None) -> int:
              "only for sources whose wording may be reproduced, e.g. in the public domain, never for Retriever data",
     )
     run_parser.add_argument(
+        "--narrator-statements", action="store_true",
+        help="also extract the statements of the text's own voice (base_author); a document's own "
+             "narrator_statements field, true or false, overrides this",
+    )
+    run_parser.add_argument(
         "--verbose", action="store_true",
         help="log each LLM call and the steps' internals on stderr; the logs contain the text",
     )
     run_parser.add_argument(
         "--field", action="append", default=[], metavar="FIELD=NAME",
-        help="read FIELD (id, text, title or published_at) from the input field NAME, "
+        help="read FIELD (id, text, title, published_at or narrator_statements) from the input field NAME, "
              "e.g. --field published_at=date; can be repeated",
     )
 

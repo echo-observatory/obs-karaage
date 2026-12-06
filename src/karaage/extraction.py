@@ -67,6 +67,8 @@ statement_max_length = 400
 ACTOR_MIN_SHARE = 40.0
 # ... and at least this many characters.
 ACTOR_MIN_CHARS = 150
+# The text's own voice, queried only when the narrator's statements are asked for (#57).
+BASE_AUTHOR = "base_author"
 # How many excerpts on each side are given as context.
 CONTEXT_EXCERPTS_BEFORE = 1
 CONTEXT_EXCERPTS_AFTER = 1
@@ -173,13 +175,17 @@ def extract_main_point(segments: list, excerpts: list, title=None, published_at=
     return result.main_point, method, summaries
 
 
-def analyze_excerpt(excerpts, excerpt_index, main_point):
+def analyze_excerpt(excerpts, excerpt_index, main_point, narrator_statements=True):
     excerpt = excerpts[excerpt_index]
+    shares = excerpt['actor_pcts']
+    if not narrator_statements and BASE_AUTHOR in shares:
+        log.debug("Excerpt %d: %s left out, since the narrator's statements weren't asked for",
+                  excerpt_index + 1, BASE_AUTHOR)
+        shares = {actor: pct for actor, pct in shares.items() if actor != BASE_AUTHOR}
 
     # First gate: percentage share. Actors below this threshold are so marginal
     # in the excerpt (e.g. a single attribution tag) that asking about them
     # produces noise rather than signal.
-    shares = excerpt['actor_pcts']
     retained = [actor for actor, pct in shares.items()
                 if pct >= ACTOR_MIN_SHARE]
     by_share = [actor for actor in shares if actor not in retained]
@@ -251,14 +257,15 @@ def analyze_excerpt(excerpts, excerpt_index, main_point):
                              parse=json.loads)
 
 
-def extract_statements(excerpts: list, main_point: str) -> tuple[list[dict], list[dict]]:
+def extract_statements(excerpts: list, main_point: str, narrator_statements: bool = True) -> tuple[list[dict], list[dict]]:
     """Extract statements excerpt by excerpt. An excerpt that fails is skipped and
-    returned in the list of errors, so that the document can be marked as partial."""
+    returned in the list of errors, so that the document can be marked as partial.
+    Without `narrator_statements`, the narrator (`base_author`) is not asked about."""
     all_statements = []
     errors = []
     for i in tqdm(range(len(excerpts)), desc="Extracting statements"):
         try:
-            result = analyze_excerpt(excerpts, i, main_point)
+            result = analyze_excerpt(excerpts, i, main_point, narrator_statements)
             all_statements.append({"excerpt_index": i, "statements": result})
         except Exception as e:
             errors.append({"excerpt_index": i, "error": f"{type(e).__name__}: {e}", "answer": llm.answer_of(e)})
@@ -271,7 +278,8 @@ def extract_statements(excerpts: list, main_point: str) -> tuple[list[dict], lis
 
 
 def key_statements_monitoring_html(all_statements: list, excerpts: list, main_point: str,
-                                   main_point_method: str = "single", part_summaries=()) -> str:
+                                   main_point_method: str = "single", part_summaries=(),
+                                   narrator_statements: bool = True) -> str:
     """Return statements_content for the monitoring report."""
     method_description = (
         "The article's central argument is extracted first, from the whole text; "
@@ -290,11 +298,14 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
         "a <i>position</i> (stance, values, commitment, or framing), "
         "or a <i>course of action</i> (something the actor proposes, opposes, or enacts). "
         "Any combination of the three is valid. This is enforced in the prompt.</li>"
-        "<li><b>Base author treatment.</b> The author's own voice (<i>base_author</i>) is "
-        "treated as a first-class actor. For this actor the model targets framing choices "
-        "and factual claims that establish the article's narrative: which facts are selected, "
-        "how situations are characterised, and what causal links are asserted.</li>"
-        "</ul>"
+        + ("<li><b>Base author treatment.</b> The author's own voice (<i>base_author</i>) is "
+           "treated as a first-class actor. For this actor the model targets framing choices "
+           "and factual claims that establish the article's narrative: which facts are selected, "
+           "how situations are characterised, and what causal links are asserted.</li>"
+           if narrator_statements else
+           "<li><b>No narrator statements.</b> The author's own voice (<i>base_author</i>) was not "
+           "asked about: its statements weren't asked for.</li>")
+        + "</ul>"
     )
 
     content_parts = []
@@ -322,8 +333,10 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
         + "\n"
     )
 
-def step_4_key_statements(segments, excerpts, title=None, published_at=None) -> tuple[KeyStatements, str]:
+def step_4_key_statements(segments, excerpts, title=None, published_at=None,
+                          narrator_statements=True) -> tuple[KeyStatements, str]:
     main_point, method, part_summaries = extract_main_point(segments, excerpts, title, published_at)
-    all_statements, errors = extract_statements(excerpts, main_point)
-    html_statements_content = key_statements_monitoring_html(all_statements, excerpts, main_point, method, part_summaries)
+    all_statements, errors = extract_statements(excerpts, main_point, narrator_statements)
+    html_statements_content = key_statements_monitoring_html(all_statements, excerpts, main_point, method,
+                                                             part_summaries, narrator_statements)
     return KeyStatements(all_statements, main_point, method, errors), html_statements_content

@@ -11,7 +11,7 @@ from pathlib import Path
 import karaage
 from karaage.output import timestamp
 
-FIELDS = ("id", "text", "title", "published_at")
+FIELDS = ("id", "text", "title", "published_at", "narrator_statements")
 MAX_NAME_LENGTH = 200   # characters of an encoded file name, under the usual limit of 255 bytes
 
 
@@ -98,7 +98,7 @@ def is_done(previous: dict | None, text: str) -> bool:
 
 
 def run_documents(documents: list[dict], output_dir, resources, *, report: bool = False,
-                  paraphrase: bool = True) -> Counter:
+                  paraphrase: bool = True, narrator_statements: bool = False) -> Counter:
     """Run each document and write `<name>.json`, plus `<name>.html` with `report`.
 
     Documents whose output is already ok are skipped, so an interrupted run resumes where
@@ -108,7 +108,6 @@ def run_documents(documents: list[dict], output_dir, resources, *, report: bool 
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     statuses, seconds, chars, other_runs = Counter(), 0.0, 0, 0
-    current = (resources.client.profile.label, karaage.__version__, paraphrase)
     for i, document in enumerate(documents, 1):
         document_id = str(document["id"])
         name = output_name(document_id)
@@ -116,12 +115,15 @@ def run_documents(documents: list[dict], output_dir, resources, *, report: bool 
         if is_done(previous, document["text"]):
             statuses["skipped"] += 1
             provenance = previous.get("provenance") or {}
-            other_runs += (provenance.get("profile"), provenance.get("version"), provenance.get("paraphrase")) != current
+            current = (resources.client.profile.label, karaage.__version__, paraphrase,
+                       document.get("narrator_statements", narrator_statements))
+            other_runs += (provenance.get("profile"), provenance.get("version"), provenance.get("paraphrase"),
+                           provenance.get("narrator_statements")) != current
             continue
         started = timestamp(datetime.datetime.now(datetime.timezone.utc))
         print(f"\n[{i}/{len(documents)}] Document {document_id} - {started}")
         t0 = time.perf_counter()
-        result = karaage.run(document, resources, paraphrase=paraphrase)
+        result = karaage.run(document, resources, paraphrase=paraphrase, narrator_statements=narrator_statements)
         seconds += time.perf_counter() - t0
         chars += len(document["text"])
         karaage.save(result, data_path=output_dir / f"{name}.json",
@@ -139,7 +141,7 @@ def print_summary(statuses: Counter, seconds: float, chars: int, other_runs: int
     if statuses["skipped"]:
         print("Skipped documents already had an ok output, made from the same text.")
     if other_runs:
-        print(f"⚠️  {other_runs} of them were made by another profile, Karaage version or paraphrasing setting. "
+        print(f"⚠️  {other_runs} of them were made by another profile, Karaage version, paraphrasing setting or narrator setting. "
               f"Use another output directory to run them again.")
     if statuses["failed"] or statuses["partial"]:
         print("Run the same command again to retry the failed and partial documents.")

@@ -29,7 +29,7 @@ Karaage runs seven steps on each text, one module each in `src/karaage/`:
 1. **Segmentation:** splits the text into clause-level segments, with spaCy and benepar.
 2. **Attribution:** an LLM assigns the segments to the actors quoted or cited in the text. Segments in the text's own voice go to `base_author`.
 3. **Excerpts:** groups consecutive segments into excerpts of about 2,000 characters at most, each dominated by one actor where possible.
-4. **Extraction:** an LLM states the main point of the text, then extracts up to four statements per actor and excerpt.
+4. **Extraction:** an LLM states the main point of the text, then extracts up to four statements per actor and excerpt. The text's own voice gets statements only when they are asked for (see [Narrator's statements](#narrators-statements)).
 5. **Rephrasing:** an LLM rewrites each statement so that it stands alone, plus a one-sentence version.
 6. **Paraphrasing:** statements too close to the source wording are paraphrased again, with an embedding check that the meaning is kept. It can be turned off (see [Paraphrasing](#paraphrasing)).
 7. **Validation:** an LLM checks that each statement is in its excerpt and attributed to the right actor. Statements that fail are kept in the output, marked as rejected.
@@ -144,19 +144,21 @@ Documents, in English. Karaage does not translate: sources in other languages mu
 | `text` | yes | The text. |
 | `title` | no | Title or headline, given to the model as context when it states the text's main point. |
 | `published_at` | no | Publication date or time, used the same way. |
+| `narrator_statements` | no | `true` or `false`: whether to extract this document's narrator statements, overriding the run's setting (see [Narrator's statements](#narrators-statements)). |
 
 ### Command line
 
 `karaage run` reads a JSONL file, one document per line:
 
 ```bash
-karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-paraphrase] [--verbose] [--field FIELD=NAME]...
+karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-paraphrase] [--narrator-statements] [--verbose] [--field FIELD=NAME]...
 ```
 
 - **Output:** `out/<id>.json` for each document, and `out/<id>.html` with `--report`. Characters unsafe in file names are percent-encoded, e.g. id `a/b` gives `a%2Fb.json`.
 - **Field names:** `--field FIELD=NAME` reads a field under another name, e.g. `--field published_at=date`.
 - **Input check:** every line is checked before anything runs: valid JSON, an id and a text, and unique ids. Ids that differ only by case are refused, since some file systems ignore case.
 - **Paraphrasing:** `--no-paraphrase` turns it off; see [Paraphrasing](#paraphrasing).
+- **Narrator's statements:** `--narrator-statements` asks for them; see [Narrator's statements](#narrators-statements).
 - **Debug logs:** `--verbose` writes them on stderr; see [Debug logs](#debug-logs).
 - **Resume:** running the same command again skips the documents whose output is `ok` and was made from the same text. Documents that failed or are partial are run again, so the same command also retries them.
 - **Summary:** at the end, the number of documents per status, and the time per 1,000 characters.
@@ -170,7 +172,7 @@ karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-p
 import karaage
 
 resources = karaage.setup()   # or e.g. karaage.setup(profile="my-profile.toml")
-result = karaage.run({"id": "doc-1", "text": text, "title": title}, resources)   # paraphrase=False turns it off
+result = karaage.run({"id": "doc-1", "text": text, "title": title}, resources)   # paraphrase=False, narrator_statements=True
 result.data                   # the output, described below
 karaage.save(result, data_path="out/doc-1.json", html_path="out/doc-1.html")
 ```
@@ -208,6 +210,12 @@ Statements must not reproduce their source's wording, for ethical and legal reas
 
 This isn't needed when the source's wording may be reproduced, typically when it is in the public domain or under a licence that allows it. `--no-paraphrase`, or `paraphrase=False` in Python, then turns off both the paraphrasing and the rejection. The similarity is still measured and reported in each statement's `diagnostics`, and the output records the setting in `provenance.paraphrase`.
 
+### Narrator's statements
+
+By default, Karaage extracts statements only for the actors that a text quotes or cites, not for its own voice (`base_author`). Their statements are often not used: the naive claim builder sets them aside by default. Skipping them saves the extraction, rephrasing, paraphrasing and validation calls they would cost. The narrator's text is still identified: it is the text in no actor's span.
+
+`--narrator-statements`, or `narrator_statements=True` in Python, asks for them. A document's own `narrator_statements` field, `true` or `false`, overrides the run's setting, so that a caller can ask for them for some documents only, such as opinion pieces. The output records the setting used in `provenance.narrator_statements`.
+
 Retriever data is always processed with paraphrasing on (team rule).
 
 ### Time
@@ -230,11 +238,11 @@ Each document's output is a JSON object, described by the JSON Schema [`src/kara
 | `main_point_method` | `single`, or `chunked` when the text did not fit the model's context: its parts were summarised, and the summaries combined. |
 | `actors` | The actors quoted or cited (*inferred actors*, in the snapshot specification's terms): `canonical_name`, `aliases`, `kind` (`person`, `organisation`, or `null`), and `spans`: the text attributed to the actor, as sorted `[start, end]` pairs in code points, end excluded. Spans of different actors don't overlap, and text in no span is the text's own voice (`base_author`). |
 | `statements` | Every statement extracted, rejected ones included (below). |
-| `provenance` | Karaage version and commit, profile and its settings, backend, model and its build, whether paraphrasing was on (`paraphrase`), `inferred_at` (UTC, `YYYY-MM-DDTHH:MM:SSZ`), and the duration of each step. |
+| `provenance` | Karaage version and commit, profile and its settings, backend, model and its build, whether paraphrasing was on (`paraphrase`), whether the narrator's statements were extracted (`narrator_statements`), `inferred_at` (UTC, `YYYY-MM-DDTHH:MM:SSZ`), and the duration of each step. |
 
 Each statement has:
 - `id`: `<document_id>-s<n>`, numbered from 1 in extraction order;
-- `actor`: the actor's canonical name, or `base_author` for the text's own voice. `actor_aliases` lists the canonical name, then the aliases;
+- `actor`: the actor's canonical name, or `base_author` for the text's own voice, only when the narrator's statements were asked for. `actor_aliases` lists the canonical name, then the aliases;
 - `text`: the statement, rephrased to stand alone. `text_short`: a one-sentence version. Both are `null` if rephrasing failed;
 - `char_start` and `char_end`: the offsets of the excerpt the statement comes from, in code points, end excluded;
 - `valid` and `rejection_reason`: `validation error`, `rephrasing error`, `too similar to source`, `not found in source text` or `wrong actor attribution`;
