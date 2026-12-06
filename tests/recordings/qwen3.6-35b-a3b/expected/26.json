@@ -9,9 +9,10 @@
  "main_point_method": "single",
  "actors": [
   {
-   "canonical_name": "Open Rights Group",
+   "canonical_name": "UK's Open Rights Group (ORG)",
    "aliases": [
-    "the UK's Open Rights Group (ORG)"
+    "Open Rights Group",
+    "ORG"
    ],
    "kind": "organisation",
    "spans": [
@@ -25,18 +26,17 @@
    "canonical_name": "Charles Arthur",
    "aliases": [
     "The Guardian's technology editor",
-    "Arthur",
-    "he"
+    "Arthur"
    ],
    "kind": "person",
    "spans": [
     [
      1036,
-     1263
+     1075
     ],
     [
      1472,
-     2171
+     1569
     ]
    ]
   },
@@ -48,15 +48,15 @@
    "kind": "person",
    "spans": [
     [
-     2247,
-     2537
+     2174,
+     2247
     ]
    ]
   },
   {
    "canonical_name": "Accessnow.org",
    "aliases": [
-    "US-based pressure group Accessnow.org"
+    "US-based pressure group"
    ],
    "kind": "organisation",
    "spans": [
@@ -69,13 +69,12 @@
   {
    "canonical_name": "Wikileaks",
    "aliases": [
-    "whistleblowing site Wikileaks",
-    "Their"
+    "whistleblowing site"
    ],
    "kind": "organisation",
    "spans": [
     [
-     2992,
+     2967,
      3229
     ]
    ]
@@ -84,19 +83,20 @@
  "statements": [
   {
    "id": "26-s1",
-   "actor": "Open Rights Group",
+   "actor": "UK's Open Rights Group (ORG)",
    "actor_aliases": [
+    "UK's Open Rights Group (ORG)",
     "Open Rights Group",
-    "the UK's Open Rights Group (ORG)"
+    "ORG"
    ],
-   "text": "Karel de Gucht, a European Commissioner, is required to postpone all choices about the Anti-Counterfeiting Trade Agreement's future. This pause must last until the European Court of Justice determines if the agreement aligns with European law. The goal is to prevent legal ambiguities from forcing the adoption of a deal that the European Parliament has already turned down.",
-   "text_short": "The European Commissioner must wait for a court ruling on ACTA's legal compatibility before deciding its future.",
+   "text": "The European Parliament's rejection of the Anti-Counterfeiting Trade Agreement (ACTA) marks a significant victory for digital rights, yet the UK's Open Rights Group warns that the outcome remains uncertain because European Commissioner Karel de Gucht has deferred final decisions until the European Court of Justice rules on the agreement's compatibility with European law. This caution highlights that while public pressure successfully blocked the secret deal, legal ambiguities regarding its enforcement and potential impact on internet freedom persist until judicial clarification is provided.",
+   "text_short": "The Open Rights Group, based in the UK, states that the rejection of ACTA is not final until the European Court of Justice determines whether it aligns with legal standards.",
    "char_start": 0,
-   "char_end": 1036,
+   "char_end": 1569,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2542,
+    "rouge2_precision": 0.2941,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -104,42 +104,19 @@
   },
   {
    "id": "26-s2",
-   "actor": "Charles Arthur",
-   "actor_aliases": [
-    "Charles Arthur",
-    "The Guardian's technology editor",
-    "Arthur",
-    "he"
-   ],
-   "text": "The Anti-Counterfeiting Trade Agreement failed because its vague wording threatened to allow customs officials to search travelers' electronic devices for copyright-infringing content, a risk amplified by the secrecy maintained by both the Bush and Obama administrations, which fueled a massive public opposition movement that ultimately defeated the deal in the European Parliament.",
-   "text_short": "ACTA's vague provisions and negotiation secrecy fueled public opposition that defeated the deal in the European Parliament.",
-   "char_start": 1036,
-   "char_end": 2247,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.1509,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "26-s3",
    "actor": "Wikileaks",
    "actor_aliases": [
     "Wikileaks",
-    "whistleblowing site Wikileaks",
-    "Their"
+    "whistleblowing site"
    ],
-   "text": "The leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer' and demonstrating how the agreement threatened digital freedoms and consumer rights across signatory nations.",
-   "text_short": "Leaked ACTA provisions threatened digital freedoms by forcing ISP data disclosure and banning multi-region media players.",
-   "char_start": 2992,
+   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement (ACTA) exposed the deal as a 'Pirate Bay killer' that would force internet service providers to disclose customer information and likely outlaw multi-region CD and DVD players. This revelation underscores how the agreement's vague provisions threatened internet freedom by enabling surveillance and restricting consumer technology, thereby fueling the widespread public opposition that ultimately led to its rejection by the European Parliament.",
+   "text_short": "A leaked ACTA draft revealed provisions that would force ISPs to disclose customer data and ban multi-region players, threatening internet freedom.",
+   "char_start": 2967,
    "char_end": 3229,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2745,
+    "rouge2_precision": 0.2394,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"

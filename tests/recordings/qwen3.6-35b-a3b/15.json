@@ -1,5 +1,5 @@
 {
- "14c65ec13b079e7990bf62f759353eb96a71960c56daa18ecaf56c5578f7724e": {
+ "2625fcb27056a146a6e4a347d89ee4e173759385b3c580e4c66a7a09e9b3f269": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796570583,
-  "id": "chatcmpl-jtydbyo83tmao1rfbmi9as",
+  "created": 1796593281,
+  "id": "chatcmpl-8w0605ngt5m5or8sncp3b4",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -35,9 +35,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 209,
+   "prompt_tokens": 325,
    "prompt_tokens_details": null,
-   "total_tokens": 224
+   "total_tokens": 340
+  }
+ },
+ "28b2f5070b4a5da6bb990955b054fa17f846b875841b7b983ce9d23fb1c68b2d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Stockholm district court\": [\"Found four individuals guilty of accessory to breaching copyright laws and sentenced each to one year in prison.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796593278,
+  "id": "chatcmpl-q6kuyqifmrcvk4ypvonyr",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 29,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 852,
+   "prompt_tokens_details": null,
+   "total_tokens": 881
   }
  },
  "540ea504cf6aaf325bc4b2d5afbee47cb9ed163251cbe1afd4dbadb118cf7772": {
@@ -58,8 +99,8 @@
     }
    }
   ],
-  "created": 1796570578,
-  "id": "chatcmpl-mc65a9x0sflyies2vce11o",
+  "created": 1796593278,
+  "id": "chatcmpl-cccvjrxtyti7ez14x4ke1n",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -81,7 +122,7 @@
    "total_tokens": 572
   }
  },
- "7d6736cf1d81bad377f31d07cae80a3362382df8c296f4a7125530d01c01d631": {
+ "58a11c4aa9b8836fb6a61e81df4abfbd943d525b06f2e702fe11daa39adf5ce9": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +131,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Stockholm district court\": [\"Found four individuals guilty of accessory to breaching copyright laws and sentenced each to one year in prison.\"]}",
+     "content": "{\"0\": {\"original\": \"Found four individuals guilty of accessory to breaching copyright laws and sen\", \"rephrased\": \"The Stockholm district court has convicted four administrators of The Pirate Bay of being accessories to copyright infringement, sentencing each to one year in prison and ordering them to pay substantial damages. This legal judgment serves as a formal condemnation of the file-sharing platform's operations, establishing a legal precedent that facilitates access to copyrighted material constitutes a criminal offense, regardless of the site's claim that the proceedings are merely theatrical.\", \"summary\": \"A Swedish court sentenced four Pirate Bay administrators to prison for copyright infringement, treating file-sharing access as a criminal act.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +140,8 @@
     }
    }
   ],
-  "created": 1796570579,
-  "id": "chatcmpl-o4ctg8bueo2dqzsy03zam",
+  "created": 1796593279,
+  "id": "chatcmpl-f9x75ajqnilf3n9xopkedw",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -109,7 +150,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 29,
+   "completion_tokens": 136,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -117,12 +158,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 788,
+   "prompt_tokens": 1569,
    "prompt_tokens_details": null,
-   "total_tokens": 817
+   "total_tokens": 1705
   }
  },
- "8eb5481087899ae978cec2d89194b68d33bf0b8048e1439cb2a9938dffb0abb4": {
+ "ad4edd495dc10d3cd6407c4c55ccee25a7db5f3b147286432b78077aa28ccbfd": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -131,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Four individuals who managed The Pirate Bay were given a 12-month jail term by the Stockholm district court for violating copyright laws.\"}",
+     "content": "{\"sources\": [{\"main\": \"Stockholm district court\", \"other\": [\"the court\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 8, \"segments\": [5, 7]}]}, {\"main\": \"TPB spokesman\", \"other\": [\"a spokesman for TPB\", \"The spokesman\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [11, 14]}]}, {\"main\": \"TPB\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 9, \"segments\": [10, 10]}]}, {\"main\": \"Investigators\", \"other\": [\"authorities\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 23, \"segments\": [24, 24]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +181,8 @@
     }
    }
   ],
-  "created": 1796570582,
-  "id": "chatcmpl-kv5mmlp49rhiw5rqdhpyra",
+  "created": 1796593276,
+  "id": "chatcmpl-bubvh8b80993vaobzcsesw",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -150,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 36,
+   "completion_tokens": 179,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -158,91 +199,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 177,
+   "prompt_tokens": 953,
    "prompt_tokens_details": null,
-   "total_tokens": 213
-  }
- },
- "e447d00011b0e0064c49252d835416c6a224cb7e97df14ae2cdd048530bbd478": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Stockholm district court\", \"other\": [\"a statement released by the court\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 8, \"segments\": [5, 7]}]}, {\"main\": \"TPB spokesman\", \"other\": [\"a spokesman for TPB\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [11, 14]}]}, {\"main\": \"TPB\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 9, \"segments\": [10, 10]}]}, {\"main\": \"TPB\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 16, \"segments\": [17, 17]}]}, {\"main\": \"TPB\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 18, \"segments\": [19, 20]}]}, {\"main\": \"Investigators\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 23, \"segments\": [24, 24]}]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796570575,
-  "id": "chatcmpl-vsd049pt4ychbh544aqn9",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 256,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 901,
-   "prompt_tokens_details": null,
-   "total_tokens": 1157
-  }
- },
- "ffb3c372e9193d7e0a34bffa7e186e0d6e0c5cd05827d1fa48793e54c9e5ec83": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"Found four individuals guilty of accessory to breaching copyright laws and sen\", \"rephrased\": \"The Stockholm district court has convicted four administrators of The Pirate Bay of being accessories to copyright infringement, sentencing each to one year in prison and imposing significant financial damages. This legal judgment serves as a formal condemnation of the platform's role in facilitating unauthorized distribution of copyrighted material, establishing a precedent that operating such services carries severe criminal consequences regardless of the site's operational continuity.\", \"summary\": \"The Stockholm district court sentenced four Pirate Bay administrators to one year in prison for copyright infringement.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796570580,
-  "id": "chatcmpl-knrptlh5efck59ufhhii",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 124,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1611,
-   "prompt_tokens_details": null,
-   "total_tokens": 1735
+   "total_tokens": 1132
   }
  }
 }

@@ -11,7 +11,7 @@
   {
    "canonical_name": "Stockholm district court",
    "aliases": [
-    "a statement released by the court"
+    "the court"
    ],
    "kind": "organisation",
    "spans": [
@@ -24,7 +24,8 @@
   {
    "canonical_name": "TPB spokesman",
    "aliases": [
-    "a spokesman for TPB"
+    "a spokesman for TPB",
+    "The spokesman"
    ],
    "kind": "person",
    "spans": [
@@ -42,16 +43,14 @@
     [
      604,
      679
-    ],
-    [
-     853,
-     937
     ]
    ]
   },
   {
    "canonical_name": "Investigators",
-   "aliases": [],
+   "aliases": [
+    "authorities"
+   ],
    "kind": "organisation",
    "spans": [
     [
@@ -67,17 +66,17 @@
    "actor": "Stockholm district court",
    "actor_aliases": [
     "Stockholm district court",
-    "a statement released by the court"
+    "the court"
    ],
-   "text": "The Stockholm district court has convicted four administrators of The Pirate Bay of being accessories to copyright infringement, sentencing each to one year in prison and imposing significant financial damages. This legal judgment serves as a formal condemnation of the platform's role in facilitating unauthorized distribution of copyrighted material, establishing a precedent that operating such services carries severe criminal consequences regardless of the site's operational continuity.",
-   "text_short": "Four individuals who managed The Pirate Bay were given a 12-month jail term by the Stockholm district court for violating copyright laws.",
+   "text": "The Stockholm district court has convicted four administrators of The Pirate Bay of being accessories to copyright infringement, sentencing each to one year in prison and ordering them to pay substantial damages. This legal judgment serves as a formal condemnation of the file-sharing platform's operations, establishing a legal precedent that facilitates access to copyrighted material constitutes a criminal offense, regardless of the site's claim that the proceedings are merely theatrical.",
+   "text_short": "A Swedish court sentenced four Pirate Bay administrators to prison for copyright infringement, treating file-sharing access as a criminal act.",
    "char_start": 337,
-   "char_end": 575,
+   "char_end": 1115,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2727,
-    "paraphrased": true,
+    "rouge2_precision": 0.1389,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }

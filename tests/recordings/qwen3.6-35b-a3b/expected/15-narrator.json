@@ -11,7 +11,7 @@
   {
    "canonical_name": "Stockholm district court",
    "aliases": [
-    "a statement released by the court"
+    "the court"
    ],
    "kind": "organisation",
    "spans": [
@@ -24,7 +24,8 @@
   {
    "canonical_name": "TPB spokesman",
    "aliases": [
-    "a spokesman for TPB"
+    "a spokesman for TPB",
+    "The spokesman"
    ],
    "kind": "person",
    "spans": [
@@ -42,16 +43,14 @@
     [
      604,
      679
-    ],
-    [
-     853,
-     937
     ]
    ]
   },
   {
    "canonical_name": "Investigators",
-   "aliases": [],
+   "aliases": [
+    "authorities"
+   ],
    "kind": "organisation",
    "spans": [
     [
@@ -68,72 +67,33 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "A Swedish court has sentenced four administrators of The Pirate Bay to prison and substantial fines for facilitating copyright infringement, establishing a legal precedent that file-sharing operators face severe criminal consequences for enabling unauthorized distribution of copyrighted material.",
-   "text_short": "Swedish court sentences Pirate Bay admins to prison and fines for copyright infringement.",
+   "text": "The Swedish court's sentencing of four Pirate Bay administrators to prison and substantial fines for copyright infringement is dismissed by the site as mere media theater. The platform vows to continue its file-sharing operations without interruption and will not pay the awarded damages, instead choosing to appeal the verdict while maintaining that the legal proceedings have no impact on its ongoing services.",
+   "text_short": "Pirate Bay dismisses Swedish copyright sentencing as theater, vows to continue operations and appeal.",
    "char_start": 0,
    "char_end": 337,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.25,
+    "rouge2_precision": 0.0769,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "15-s2",
-   "actor": "Stockholm district court",
+   "actor": "base_author",
    "actor_aliases": [
-    "Stockholm district court",
-    "a statement released by the court"
+    "base_author"
    ],
-   "text": "The Stockholm district court convicted four individuals of being accessories to copyright infringement and sentenced each to one year in prison, thereby holding file-sharing site administrators legally responsible for facilitating the unauthorized distribution of protected content.",
-   "text_short": "Stockholm court sentences four Pirate Bay administrators to one year in prison for copyright infringement.",
+   "text": "The Swedish court's sentencing of four Pirate Bay administrators to prison and substantial fines for copyright infringement is dismissed by the site as mere media theater. The platform vows to continue its file-sharing operations without interruption and will not pay the awarded damages, instead choosing to appeal the verdict while maintaining that the legal proceedings have no impact on its ongoing services.",
+   "text_short": "Pirate Bay dismisses Swedish copyright sentencing as theater, vows to continue operations and appeal.",
    "char_start": 337,
-   "char_end": 575,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2857,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "15-s3",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The Pirate Bay is expected to appeal the copyright infringement verdict, signaling that the file-sharing platform intends to challenge the legal judgment and continue its operations despite the court's ruling against its administrators.",
-   "text_short": "The Pirate Bay plans to appeal the court's copyright infringement verdict against its administrators.",
-   "char_start": 901,
    "char_end": 1115,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0882,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "15-s4",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The two-week trial, which concluded on March 2, was initiated by major entertainment corporations including Sony Music, Warner Bros., and Columbia Pictures, highlighting the direct involvement of the music and film industries in prosecuting file-sharing administrators for copyright violations.",
-   "text_short": "Major entertainment companies initiated the two-week trial against Pirate Bay administrators that ended in March.",
-   "char_start": 901,
-   "char_end": 1115,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.175,
+    "rouge2_precision": 0.127,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

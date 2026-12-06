@@ -1,5 +1,5 @@
 {
- "3bcf4fb07af5435f3877facdae0374b175d6d476108afc73078f1122ba6b67f1": {
+ "155b16435989c568075ea4bae84dd849fd494f6bdbe46c845b2916a44d2e1d72": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"Wikileaks\": [\"Leaked draft of ACTA revealed it was a 'Pirate Bay killer' that would force ISPs to disclose customer information and likely outlaw multi-region CD/DVD players.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,172 +17,8 @@
     }
    }
   ],
-  "created": 1796570605,
-  "id": "chatcmpl-5nh4xarf7kmvs9aifodm9c",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 374,
-   "prompt_tokens_details": null,
-   "total_tokens": 389
-  }
- },
- "3cb6b85f7bd3b64e6fb4822c2d52312e9b4f6df38dcdcb209b74872b274f0c32": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Sebastian Nerz\": []}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796570596,
-  "id": "chatcmpl-9d2p8l342yod8lcxq1r5ee",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 9,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 944,
-   "prompt_tokens_details": null,
-   "total_tokens": 953
-  }
- },
- "5b481360311ca1ed235e831c543c08ed0e4b09d62053441323b46e5a63e0e979": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Karel de Gucht, a European Commissioner, is required to postpone all choices about the Anti-Counterfeiting Trade Agreement's future. This pause must last until the European Court of Justice determines if the agreement aligns with European law. The goal is to prevent legal ambiguities from forcing the adoption of a deal that the European Parliament has already turned down.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796570603,
-  "id": "chatcmpl-t5sqxhf65og8x9tj1p9dkr",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 82,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 219,
-   "prompt_tokens_details": null,
-   "total_tokens": 301
-  }
- },
- "5bbc9b5d53b7e4b4310de5cac69c52c93660d7f81c1b0e22d9c3a3fe4bd71e45": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"ORg cautioned that European Commissioner Karel de Gucht deferred decisions on\", \"rephrased\": \"European Commissioner Karel de Gucht must defer any decisions regarding the future of the Anti-Counterfeiting Trade Agreement until the European Court of Justice rules on its compatibility with European law, ensuring that legal uncertainties do not prematurely dictate the implementation of a deal that has already been rejected by the European Parliament.\", \"summary\": \"The European Commissioner must wait for a court ruling on ACTA's legal compatibility before deciding its future.\"}, \"1\": {\"original\": \"ACTA 'didn't stand a chance' due to vague wording risking device searches for\", \"rephrased\": \"The Anti-Counterfeiting Trade Agreement failed because its vague wording threatened to allow customs officials to search travelers' electronic devices for copyright-infringing content, a risk amplified by the secrecy maintained by both the Bush and Obama administrations, which fueled a massive public opposition movement that ultimately defeated the deal in the European Parliament.\", \"summary\": \"ACTA's vague provisions and negotiation secrecy fueled public opposition that defeated the deal in the European Parliament.\"}, \"2\": {\"original\": \"The leaked ACTA draft contained a 'Pirate Bay killer' provision, forced ISPs to\", \"rephrased\": \"The leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer' and demonstrating how the agreement threatened digital freedoms and consumer rights across signatory nations.\", \"summary\": \"Leaked ACTA provisions threatened digital freedoms by forcing ISP data disclosure and banning multi-region media players.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796570598,
-  "id": "chatcmpl-mmq7hrgiwgee17wkliz6ja",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 355,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2106,
-   "prompt_tokens_details": null,
-   "total_tokens": 2461
-  }
- },
- "6a1d863df2975de774afb7eff4ac52e34f980bfd647479d61bb1dc7f9ff3b9de": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Open Rights Group\": [\"ORg cautioned that European Commissioner Karel de Gucht deferred decisions on ACTA's future until after a European Court of Justice ruling on its compatibility with European law.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796570595,
-  "id": "chatcmpl-025d3ufodzil0qi37724elwm",
+  "created": 1796593295,
+  "id": "chatcmpl-583ikpdza2wll885c1mnn",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -199,12 +35,53 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 998,
+   "prompt_tokens": 714,
    "prompt_tokens_details": null,
-   "total_tokens": 1039
+   "total_tokens": 755
   }
  },
- "7021d25f2c583e09d403741db3596b8a0d60b40149fb2f97691e4b46137d172a": {
+ "2b9350285802bb5cd11e201a98ae79ee317f0d5b706f97fc41b07bfd4a2a293e": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"UK's Open Rights Group (ORG)\": [\"ORG thanked supporters for the ACTA defeat but cautioned that European Commissioner Karel de Gucht deferred decisions on the Commission's next steps until after a European Court of Justice ruling on ACTA's compatibility with European law.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796593294,
+  "id": "chatcmpl-zbls56wn9ezlm6yv5snqh",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 55,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1059,
+   "prompt_tokens_details": null,
+   "total_tokens": 1114
+  }
+ },
+ "4ecc379a2d1148bab168546c6fb46c293f041111fec656325b9470564fc5a907": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -222,8 +99,8 @@
     }
    }
   ],
-  "created": 1796570605,
-  "id": "chatcmpl-iusanrozq3k1q5zr2lz7uwi",
+  "created": 1796593302,
+  "id": "chatcmpl-uvhfoob95pxtqrqs6c4un",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -240,12 +117,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 210,
+   "prompt_tokens": 218,
    "prompt_tokens_details": null,
-   "total_tokens": 225
+   "total_tokens": 233
   }
  },
- "82362195e6fde535292db527717aaefe3d16dc6ce82ffc18e5319119f0e923f0": {
+ "59d1b97e2c319fb5b7ad3212a0603983fd65c1bae47876f994e89a6e95d65f5d": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -254,7 +131,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Charles Arthur\": [\"ACTA 'didn't stand a chance' due to vague wording risking device searches for copyright content; secrecy during Bush/Obama administrations fueled opposition against internet freedom.\"]}",
+     "content": "{\"sources\": [{\"main\": \"UK's Open Rights Group (ORG)\", \"other\": [\"Open Rights Group\", \"ORG\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Charles Arthur\", \"other\": [\"The Guardian's technology editor\", \"Arthur\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}, {\"cue\": 21, \"segments\": [22, 22]}]}, {\"main\": \"Sebastian Nerz\", \"other\": [\"vice-president of the Pirate Party of Germany\"], \"kind\": \"person\", \"passages\": [{\"cue\": 29, \"segments\": [29, 29]}]}, {\"main\": \"Accessnow.org\", \"other\": [\"US-based pressure group\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 35, \"segments\": [35, 35]}]}, {\"main\": \"Wikileaks\", \"other\": [\"whistleblowing site\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 38, \"segments\": [38, 39]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -263,8 +140,8 @@
     }
    }
   ],
-  "created": 1796570596,
-  "id": "chatcmpl-kbrl5s9etpg9fnxd9ea4r",
+  "created": 1796593290,
+  "id": "chatcmpl-41juzr5f5otcwqftkall",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -273,7 +150,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 39,
+   "completion_tokens": 264,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -281,12 +158,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1058,
+   "prompt_tokens": 1364,
    "prompt_tokens_details": null,
-   "total_tokens": 1097
+   "total_tokens": 1628
   }
  },
- "ae8a61bd35e1929bfe651dc31a9562099dc58d71834300ca7cdd61901c8f507d": {
+ "620b7e0cd8706206402156da8d02ef0864096d7ae73aa4a7ac3cb0b2bb24b0ea": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -295,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Open Rights Group\", \"other\": [\"the UK's Open Rights Group (ORG)\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Charles Arthur\", \"other\": [\"The Guardian's technology editor\", \"Arthur\", \"he\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}, {\"cue\": 17, \"segments\": [18, 18]}, {\"cue\": 21, \"segments\": [22, 22]}, {\"cue\": 24, \"segments\": [24, 27]}]}, {\"main\": \"Sebastian Nerz\", \"other\": [\"vice-president of the Pirate Party of Germany\"], \"kind\": \"person\", \"passages\": [{\"cue\": 29, \"segments\": [30, 33]}]}, {\"main\": \"Accessnow.org\", \"other\": [\"US-based pressure group Accessnow.org\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 35, \"segments\": [35, 35]}]}, {\"main\": \"Wikileaks\", \"other\": [\"whistleblowing site Wikileaks\", \"Their\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 38, \"segments\": [39, 39]}]}]}",
+     "content": "{\"rephrased_statement\": \"The Open Rights Group, based in the UK, states that the rejection of ACTA is not final until the European Court of Justice determines whether it aligns with legal standards.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -304,8 +181,8 @@
     }
    }
   ],
-  "created": 1796570590,
-  "id": "chatcmpl-lho9jijcl5n6sb6nkn5kk",
+  "created": 1796593300,
+  "id": "chatcmpl-w38fmz3l0e92ita9a7uud",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -314,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 310,
+   "completion_tokens": 45,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -322,9 +199,91 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1312,
+   "prompt_tokens": 185,
    "prompt_tokens_details": null,
-   "total_tokens": 1622
+   "total_tokens": 230
+  }
+ },
+ "a10c611b0e69b31bb0cf4645f87b5d6b3dfdb5e091490a928821953334de381f": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796593301,
+  "id": "chatcmpl-ncpwi72lm3ci9su7grwl3",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 481,
+   "prompt_tokens_details": null,
+   "total_tokens": 496
+  }
+ },
+ "b15e1c152043d41ae99c0bbadf935ba016114b213a8e65d16de7e3606e4edcd4": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"ORG thanked supporters for the ACTA defeat but cautioned that European\", \"rephrased\": \"The European Parliament's rejection of the Anti-Counterfeiting Trade Agreement (ACTA) marks a significant victory for digital rights, yet the UK's Open Rights Group warns that the outcome remains uncertain because European Commissioner Karel de Gucht has deferred final decisions until the European Court of Justice rules on the agreement's compatibility with European law. This caution highlights that while public pressure successfully blocked the secret deal, legal ambiguities regarding its enforcement and potential impact on internet freedom persist until judicial clarification is provided.\", \"summary\": \"The UK's Open Rights Group warns that ACTA's defeat is incomplete until the European Court of Justice rules on its legal compatibility.\"}, \"1\": {\"original\": \"Leaked draft of ACTA revealed it was a 'Pirate Bay killer' that would\", \"rephrased\": \"A leaked draft of the Anti-Counterfeiting Trade Agreement (ACTA) exposed the deal as a 'Pirate Bay killer' that would force internet service providers to disclose customer information and likely outlaw multi-region CD and DVD players. This revelation underscores how the agreement's vague provisions threatened internet freedom by enabling surveillance and restricting consumer technology, thereby fueling the widespread public opposition that ultimately led to its rejection by the European Parliament.\", \"summary\": \"A leaked ACTA draft revealed provisions that would force ISPs to disclose customer data and ban multi-region players, threatening internet freedom.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796593296,
+  "id": "chatcmpl-9jaw0iuqpwpcgr3gg1do1t",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 306,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 2035,
+   "prompt_tokens_details": null,
+   "total_tokens": 2341
   }
  },
  "b6fb28590151bdc7f24a490a90bdfcd254ab3288b6386b6eec33ea2c63423039": {
@@ -345,8 +304,8 @@
     }
    }
   ],
-  "created": 1796570594,
-  "id": "chatcmpl-lwgu214c36da5mtjtrh7o9",
+  "created": 1796593293,
+  "id": "chatcmpl-1cj8p5dtqczxy00v4cxy99",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -366,88 +325,6 @@
    "prompt_tokens": 936,
    "prompt_tokens_details": null,
    "total_tokens": 981
-  }
- },
- "c440a8adb8c077ec30665e17e351f6c4373e9d878814730137319dac893476a9": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Wikileaks\": [\"The leaked ACTA draft contained a 'Pirate Bay killer' provision, forced ISPs to disclose customer information, and likely outlawed multi-region CD/DVD players.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796570597,
-  "id": "chatcmpl-xljxmmdgwfnjjp3ofz77g",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 40,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 718,
-   "prompt_tokens_details": null,
-   "total_tokens": 758
-  }
- },
- "cfe66fce221dd41f54e33063187f064ff454c17d7d187fa09ca272788cdda50c": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796570604,
-  "id": "chatcmpl-1cv6f9cx51cziqo61ufp4",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 363,
-   "prompt_tokens_details": null,
-   "total_tokens": 378
   }
  }
 }
