@@ -21,6 +21,21 @@ def test_failed_excerpt_is_returned(monkeypatch):
     assert statements == [] and errors == [{"excerpt_index": 0, "error": "RuntimeError: backend down", "answer": None}]
 
 
+def test_narrator_text_counts_in_the_share_gate_only_when_asked_about(monkeypatch):
+    # Ann has 20% of the excerpt, the rest is the narrator's: with the narrator's statements off,
+    # her share is of the actors' text alone, so she is asked about (#57).
+    asked = []
+    def complete_json(system, prompt, schema, **kwargs):
+        asked.append(sorted(schema["properties"]))
+        return {actor: [] for actor in schema["properties"]}
+    monkeypatch.setattr(extraction.llm, "complete_json", complete_json)
+    excerpt = {"text": "x" * 1000, "segments": [0], "actor_pcts": {"base_author": 80.0, "Ann": 20.0},
+               "actor_chars": {"base_author": 800, "Ann": 200}}
+    extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=False)
+    extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=True)
+    assert asked == [["Ann"], ["base_author"]]
+
+
 def fake_segments_and_excerpts(n_excerpts, chars_per_excerpt):
     segments = [{"id": i, "text": "x" * chars_per_excerpt} for i in range(n_excerpts)]
     excerpts = [{"segments": [i]} for i in range(n_excerpts)]

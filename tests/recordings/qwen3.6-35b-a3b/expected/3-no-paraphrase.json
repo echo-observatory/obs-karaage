@@ -9,15 +9,28 @@
  "main_point_method": "single",
  "actors": [
   {
-   "canonical_name": "Jack Valenti",
+   "canonical_name": "Annalee Newitz",
    "aliases": [
-    "Valenti",
-    "president of the Motion Picture Association of America (MPAA)"
+    "EFF Media Coordinator"
    ],
    "kind": "person",
    "spans": [
     [
-     713,
+     297,
+     515
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Jack Valenti",
+   "aliases": [
+    "president of the Motion Picture Association of America",
+    "MPAA"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     658,
      957
     ]
    ]
@@ -26,13 +39,12 @@
    "canonical_name": "Sheryl Crow",
    "aliases": [
     "Recording Artists' Coalition spokesperson",
-    "professional singer",
-    "Crow"
+    "professional singer"
    ],
    "kind": "person",
    "spans": [
     [
-     1269,
+     1154,
      1702
     ]
    ]
@@ -41,24 +53,64 @@
  "statements": [
   {
    "id": "3-s1",
+   "actor": "Annalee Newitz",
+   "actor_aliases": [
+    "Annalee Newitz",
+    "EFF Media Coordinator"
+   ],
+   "text": "When Electronic Frontier Foundation protesters asked former MPAA president Jack Valenti to sign a Betamax tape during the Grokster Supreme Court hearings, his compliance underscored the stark irony of his 1982 condemnation of VCR technology versus the current digital distribution debate. This act highlights how Valenti, who once argued that VCRs threatened the film industry, now finds himself associated with the very type of media copying technology he previously opposed, illustrating the evolving nature of copyright enforcement.",
+   "text_short": "EFF protesters highlighted Jack Valenti's irony by having him sign a Betamax tape during Grokster hearings, contrasting his 1982 VCR opposition with current file-sharing debates.",
+   "char_start": 297,
+   "char_end": 515,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0395,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "3-s2",
+   "actor": "Jack Valenti",
+   "actor_aliases": [
+    "Jack Valenti",
+    "president of the Motion Picture Association of America",
+    "MPAA"
+   ],
+   "text": "In 1982, former MPAA president Jack Valenti testified before Congress against Sony's Betamax technology, famously comparing the VCR to the Boston Strangler to argue that it posed an existential threat to the American film industry and public. This historical stance serves as a critical backdrop for understanding the current legal battles over digital file-sharing, where similar concerns about unauthorized copying and industry disruption are being re-evaluated in the context of modern technology.",
+   "text_short": "Jack Valenti's 1982 testimony against Betamax, comparing VCRs to the Boston Strangler, provides historical context for current digital file-sharing legal battles.",
+   "char_start": 515,
+   "char_end": 1154,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1486,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "3-s3",
    "actor": "Sheryl Crow",
    "actor_aliases": [
     "Sheryl Crow",
     "Recording Artists' Coalition spokesperson",
-    "professional singer",
-    "Crow"
+    "professional singer"
    ],
-   "text": "The Grokster file-sharing technology enables the distribution of millions of perfect digital copies, a capability that starkly contrasts with the measurably inferior quality of second copies produced by Betamax video recorders. This technological shift necessitates a strict interpretation of the US Constitution's copyright clause, which grants authors exclusive rights to their writings, to ensure that the progress of useful arts is not undermined by the ease of mass reproduction inherent in digital media.",
-   "text_short": "Grokster's ability to distribute millions of perfect copies demands strict constitutional copyright enforcement to protect authors' rights against digital reproduction.",
-   "char_start": 1269,
+   "text": "Sheryl Crow, speaking for the Recording Artists' Coalition, contrasts the physical limitations of Betamax technology, which produced measurably inferior second copies, with the digital capabilities of Grokster, which allows for the distribution of millions of perfect reproductions. She argues that copyright law must secure exclusive rights to authors to promote progress, emphasizing that the scale and quality of digital copying necessitate stronger protections for intellectual property than those required for analog formats.",
+   "text_short": "Sheryl Crow argues that Grokster's ability to distribute millions of perfect copies, unlike Betamax's inferior ones, requires stronger copyright protections to promote progress.",
+   "char_start": 1154,
    "char_end": 1702,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1622,
+    "rouge2_precision": 0.1667,
     "paraphrased": false,
-    "in_text": "uncertain",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   }
  ],

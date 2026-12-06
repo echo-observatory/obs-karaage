@@ -179,9 +179,13 @@ def analyze_excerpt(excerpts, excerpt_index, main_point, narrator_statements=Tru
     excerpt = excerpts[excerpt_index]
     shares = excerpt['actor_pcts']
     if not narrator_statements and BASE_AUTHOR in shares:
+        # The narrator isn't asked about, so its text doesn't make the others marginal: their
+        # shares are of the actors' text alone. The length gate still leaves out thin text.
         log.debug("Excerpt %d: %s left out, since the narrator's statements weren't asked for",
                   excerpt_index + 1, BASE_AUTHOR)
-        shares = {actor: pct for actor, pct in shares.items() if actor != BASE_AUTHOR}
+        actors_chars = {actor: n for actor, n in excerpt['actor_chars'].items() if actor != BASE_AUTHOR}
+        total = sum(actors_chars.values())
+        shares = {actor: round(n / total * 100, 1) for actor, n in actors_chars.items()} if total else {}
 
     # First gate: percentage share. Actors below this threshold are so marginal
     # in the excerpt (e.g. a single attribution tag) that asking about them
@@ -290,7 +294,8 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
         "(up to 4 statements per actor, each capped at 200 characters). "
         "<ul>"
         "<li><b>Actor filtering (two gates).</b> Only actors who clear both a "
-        "<i>share gate</i> (≥40% of excerpt characters) and an "
+        "<i>share gate</i> (≥40% of excerpt characters, not counting the narrator's when its "
+        "statements aren't asked for) and an "
         "<i>absolute gate</i> (≥150 characters of text) are queried. "
         "Actors below either threshold are too marginal to yield non-trivial statements.</li>"
         "<li><b>Statement types.</b> A statement can be a "
