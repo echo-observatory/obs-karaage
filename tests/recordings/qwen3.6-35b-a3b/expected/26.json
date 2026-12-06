@@ -24,7 +24,7 @@
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
-    "The Guardian's technology editor Charles Arthur",
+    "The Guardian's technology editor",
     "Arthur",
     "he"
    ],
@@ -84,42 +84,62 @@
  "statements": [
   {
    "id": "26-s1",
-   "actor": "Charles Arthur",
+   "actor": "Open Rights Group",
    "actor_aliases": [
-    "Charles Arthur",
-    "The Guardian's technology editor Charles Arthur",
-    "Arthur",
-    "he"
+    "Open Rights Group",
+    "the UK's Open Rights Group (ORG)"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement failed because its vague wording allowed customs officials to search travelers' electronic devices for copyright-infringing content, while the secrecy maintained by both the Bush and Obama administrations during negotiations fueled widespread public opposition to the deal's threat to internet freedom.",
-   "text_short": "Vague ACTA provisions and government secrecy caused its defeat by threatening internet freedom.",
-   "char_start": 1036,
-   "char_end": 2247,
+   "text": "Karel de Gucht, a European Commissioner, is required to postpone all choices about the Anti-Counterfeiting Trade Agreement's future. This pause must last until the European Court of Justice determines if the agreement aligns with European law. The goal is to prevent legal ambiguities from forcing the adoption of a deal that the European Parliament has already turned down.",
+   "text_short": "The European Commissioner must wait for a court ruling on ACTA's legal compatibility before deciding its future.",
+   "char_start": 0,
+   "char_end": 1036,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1739,
-    "paraphrased": false,
+    "rouge2_precision": 0.2542,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "26-s2",
+   "actor": "Charles Arthur",
+   "actor_aliases": [
+    "Charles Arthur",
+    "The Guardian's technology editor",
+    "Arthur",
+    "he"
+   ],
+   "text": "The Anti-Counterfeiting Trade Agreement failed because its vague wording threatened to allow customs officials to search travelers' electronic devices for copyright-infringing content, a risk amplified by the secrecy maintained by both the Bush and Obama administrations, which fueled a massive public opposition movement that ultimately defeated the deal in the European Parliament.",
+   "text_short": "ACTA's vague provisions and negotiation secrecy fueled public opposition that defeated the deal in the European Parliament.",
+   "char_start": 1036,
+   "char_end": 2247,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1509,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s3",
    "actor": "Wikileaks",
    "actor_aliases": [
     "Wikileaks",
     "whistleblowing site Wikileaks",
     "Their"
    ],
-   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer' that threatened digital rights and fair use.",
-   "text_short": "Leaked ACTA drafts threatened digital rights by targeting file-sharing sites and consumer electronics.",
+   "text": "The leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer' and demonstrating how the agreement threatened digital freedoms and consumer rights across signatory nations.",
+   "text_short": "Leaked ACTA provisions threatened digital freedoms by forcing ISP data disclosure and banning multi-region media players.",
    "char_start": 2992,
    "char_end": 3229,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2955,
+    "rouge2_precision": 0.2745,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"

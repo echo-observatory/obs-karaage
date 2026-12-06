@@ -1,5 +1,5 @@
 {
- "2f3651d10e56edc8e2ee4b9f11f4970fd56188ed23d3531a034f5ce567ef76cc": {
+ "50f2606c9880281c8035638620403a0dfbd783ce4c06690c29fd199b883b7cc6": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Swartz is accused of sneaking a laptop into MIT, connecting it to the network, a\", \"rephrased\": \"The U.S. District Court in Massachusetts has indicted Aaron Swartz for allegedly bypassing institutional security by connecting a laptop to the MIT network and using automated scripts to download a substantial portion of JSTOR’s academic journal repository. This legal action, resulting in a $100,000 unsecured bond after Swartz pleaded not guilty, underscores the severe criminal penalties applied to acts of digital access that challenge the restrictive business models of academic publishing, highlighting the intense conflict between open information advocates and established intellectual property regimes.\", \"summary\": \"Federal indictment of Aaron Swartz for mass-downloading JSTOR articles highlights the criminalization of challenging academic publishing restrictions.\"}}",
+     "content": "{\"indictment\": [\"Swartz is accused of sneaking a laptop into MIT, connecting it to the network, and running a script to download JSTOR files. He was indicted by the U.S. District Court in Massachusetts and bailed on a $100,000 unsecured bond after pleading not guilty.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796565283,
-  "id": "chatcmpl-cote6aeh6cc6r0w6qilikd",
+  "created": 1796570585,
+  "id": "chatcmpl-i2r5d1fdkmd2loxfozpfqd",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 169,
+   "completion_tokens": 70,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,50 +35,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1685,
+   "prompt_tokens": 923,
    "prompt_tokens_details": null,
-   "total_tokens": 1854
-  }
- },
- "623218f84a0d54c6e5c3968271b8f250abfc8aedcfc9279071ba9fa5aa77b6ec": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796565286,
-  "id": "chatcmpl-lgbyq9qlv5rwhz58zmmkjd",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 273,
-   "prompt_tokens_details": null,
-   "total_tokens": 288
+   "total_tokens": 993
   }
  },
  "af778297208fe24767b549472cd8db4db941c02f0dfe2e3c66876d491cd95473": {
@@ -90,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"indictment\", \"other\": [], \"kind\": \"document\", \"passages\": [{\"cue\": 5, \"segments\": [5, 12]}]}]}",
+     "content": "{\"sources\": [{\"main\": \"indictment\", \"other\": [], \"kind\": \"document\", \"passages\": [{\"cue\": 5, \"segments\": [5, 11]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +58,8 @@
     }
    }
   ],
-  "created": 1796565280,
-  "id": "chatcmpl-ear1g48gytpn0uskmpa2gk",
+  "created": 1796570583,
+  "id": "chatcmpl-aztkafyut6d3xszi16l6wg",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -122,7 +81,7 @@
    "total_tokens": 995
   }
  },
- "aff59db455ad09d14d2314c19e5de90b1fbae51479dba44946ed048568e867b5": {
+ "c90411ecba491e9e669f34aca3163d64a44264e447d9b583966a865419247886": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -131,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"indictment\": [\"Swartz is accused of sneaking a laptop into MIT, connecting it to the network, and running a script to download JSTOR files. He was indicted by the U.S. District Court in Massachusetts and bailed on a $100,000 unsecured bond after pleading not guilty.\"]}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +99,8 @@
     }
    }
   ],
-  "created": 1796565282,
-  "id": "chatcmpl-uu11gx10v7bo2na17a91a",
+  "created": 1796570589,
+  "id": "chatcmpl-btwwonk9mufyzfn32jse99",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -150,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 70,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -158,9 +117,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 922,
+   "prompt_tokens": 274,
    "prompt_tokens_details": null,
-   "total_tokens": 992
+   "total_tokens": 289
   }
  },
  "ce27d10f45b00a4e58e3b1db366a06ef94ec57fde3810230b3a83fc676081b02": {
@@ -181,8 +140,8 @@
     }
    }
   ],
-  "created": 1796565281,
-  "id": "chatcmpl-1812x64j7zhcewunknszro",
+  "created": 1796570584,
+  "id": "chatcmpl-u56fjfrk0iywzi0esyvh",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -202,6 +161,47 @@
    "prompt_tokens": 578,
    "prompt_tokens_details": null,
    "total_tokens": 617
+  }
+ },
+ "dbf56a8360376e6ac874f17d6144a01f3c2bfa78fd051266c7b39076c9a13eb1": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"Swartz is accused of sneaking a laptop into MIT, connecting it to the network, a\", \"rephrased\": \"The indictment against Aaron Swartz alleges that he bypassed MIT's security by bringing a laptop into the campus, connecting it to the network, and using a script to mass-download academic journals from JSTOR. This technical act led to federal charges in Massachusetts, resulting in a $100,000 bail and a not-guilty plea, underscoring the severe legal consequences faced by open-access advocates who challenge restrictive academic publishing models.\", \"summary\": \"Federal charges against Aaron Swartz for downloading JSTOR articles highlight the legal risks open-access advocates face when challenging restrictive academic publishing.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796570586,
+  "id": "chatcmpl-r7com1k55gp11bd40jiykwl",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 157,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1685,
+   "prompt_tokens_details": null,
+   "total_tokens": 1842
   }
  }
 }

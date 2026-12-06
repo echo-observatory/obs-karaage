@@ -21,8 +21,8 @@
      475
     ],
     [
-     1329,
-     1406
+     943,
+     1158
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "spans": [
     [
      1480,
-     1614
+     1707
     ]
    ]
   }
@@ -62,17 +62,59 @@
     "Justice David Souter",
     "Writing for the court"
    ],
-   "text": "Companies that distribute devices with the explicit goal of encouraging their use for copyright violations are legally responsible for the resulting third-party infringement. This responsibility applies even if the devices have legitimate uses. The court determined that actively promoting illegal use, rather than simply distributing devices while knowing about third-party actions, creates liability for the infringing acts committed by users.",
-   "text_short": "Companies actively encouraging copyright infringement via their devices are liable for resulting illegal acts, regardless of lawful uses.",
+   "text": "Companies that distribute devices with the explicit intent of promoting copyright infringement, demonstrated through clear expression or affirmative steps to foster such use, are legally liable for the resulting third-party infringement, regardless of whether the device has lawful applications. This standard establishes that active encouragement of illegal activity, rather than mere distribution with knowledge, triggers liability for the distributors.",
+   "text_short": "Legal responsibility for downstream actions falls on distributors that promote copyright violations, even when those actions include legitimate uses.",
    "char_start": 328,
-   "char_end": 895,
+   "char_end": 943,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1765,
+    "rouge2_precision": 0.2712,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "4-s2",
+   "actor": "U.S. Supreme Court",
+   "actor_aliases": [
+    "U.S. Supreme Court",
+    "the court",
+    "the Justices"
+   ],
+   "text": "The U.S. Supreme Court’s unanimous decision sends a clear signal that it will not tolerate business models specifically designed to facilitate copyright violations. By ruling that file-sharing networks can be sued for actively encouraging illegal use, the Court has established a strong precedent against such business models while leaving specific legal tests for lower courts to determine.",
+   "text_short": "The Supreme Court issued a unanimous decision, indicating that there is no leniency for businesses created to infringe upon copyright regulations.",
+   "char_start": 943,
+   "char_end": 1158,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "4-s3",
+   "actor": "Fred von Lohmann",
+   "actor_aliases": [
+    "Fred von Lohmann",
+    "senior staff attorney for the EFF",
+    "He"
+   ],
+   "text": "The Supreme Court’s failure to provide a clear legal test for what constitutes inducement of infringement discourages innovators who are uncertain about the legality of their projects. While this ambiguity creates uncertainty for developers, the senior staff attorney for the Electronic Frontier Foundation remains optimistic that file-sharing companies like Grokster and StreamCast will still succeed in lower courts.",
+   "text_short": "The lack of a clear legal test for inducement discourages innovators, though optimism remains for file-sharing defendants.",
+   "char_start": 1480,
+   "char_end": 1707,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1525,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
    }
   }
  ],

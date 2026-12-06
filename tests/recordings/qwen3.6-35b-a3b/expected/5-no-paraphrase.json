@@ -55,6 +55,19 @@
    ]
   },
   {
+   "canonical_name": "Mark Russinovich",
+   "aliases": [
+    "programmer"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     1212,
+     1315
+    ]
+   ]
+  },
+  {
    "canonical_name": "security experts",
    "aliases": [],
    "kind": "organisation",
@@ -90,8 +103,7 @@
   {
    "canonical_name": "The license agreement",
    "aliases": [
-    "end user license agreement",
-    "EULA"
+    "end user license agreement (EULA)"
    ],
    "kind": null,
    "spans": [
@@ -122,16 +134,16 @@
    "actor_aliases": [
     "California"
    ],
-   "text": "Legal challenges filed in California assert that Sony BMG’s digital rights management software violates state consumer protection and computer spyware laws by secretly installing hidden rootkits on users' computers. These lawsuits argue that the deceptive installation process and the resulting security vulnerabilities constitute unfair competition and a breach of consumer rights, demanding legal accountability for the company's actions.",
-   "text_short": "California lawsuits claim Sony BMG's hidden DRM software violates state consumer protection laws by installing security risks without clear consent.",
+   "text": "Legal challenges filed in California assert that Sony BMG’s digital rights management software violates state consumer protection laws by secretly installing hidden rootkits on users' computers. These rootkits create security vulnerabilities that expose Windows systems to external threats, constituting a deceptive practice that breaches the Consumer Legal Remedies Act and the Unfair Competition Law. The litigation seeks to hold the company accountable for compromising user safety and privacy without adequate disclosure.",
+   "text_short": "California lawsuits claim Sony BMG's hidden DRM rootkits violate consumer protection laws by creating security vulnerabilities.",
    "char_start": 471,
    "char_end": 680,
    "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1017,
+    "rouge2_precision": 0.1408,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "uncertain",
     "actor_correct": "no"
    }
   },
@@ -141,14 +153,14 @@
    "actor_aliases": [
     "Sony BMG Music Entertainment Vice President"
    ],
-   "text": "A Sony BMG executive argues that the average consumer lacks the technical knowledge to understand what a rootkit is, and therefore should not be concerned about its presence on their computers. This stance dismisses the ethical and security implications of the hidden software, suggesting that user ignorance negates the need for transparency or concern regarding the potential risks posed by the DRM system.",
-   "text_short": "A Sony executive argues consumers should ignore hidden rootkits because they lack the technical knowledge to understand the associated security risks.",
+   "text": "The argument that consumers should disregard the presence of hidden rootkits in music software because they lack technical understanding is fundamentally flawed. Ignorance of the security risks does not negate the reality that these hidden programs expose computers to exploitation and violate the trust established by the end-user license agreement. Companies must prioritize user security and transparency over the assumption that technical complexity excuses deceptive practices.",
+   "text_short": "Claiming consumers should ignore hidden rootkits due to lack of technical knowledge ignores the serious security risks and ethical violations involved.",
    "char_start": 969,
    "char_end": 1212,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0645,
+    "rouge2_precision": 0.0,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
@@ -160,16 +172,16 @@
    "actor_aliases": [
     "media rights activists"
    ],
-   "text": "Media rights activists and artists are challenging Sony BMG’s digital rights management software because it imposes stricter copy protection than the creators originally approved. This backlash highlights significant ethical and legal concerns regarding deceptive practices, as the software restricts consumer rights and violates the trust between artists and their audience by enforcing controls that were not explicitly consented to.",
-   "text_short": "Activists and artists criticize Sony BMG's DRM for imposing unauthorized, strict copy protection that violates consumer rights and ethical standards.",
+   "text": "Media rights activists and artists are challenging Sony BMG’s digital rights management software because it imposes stricter protections than those explicitly approved by the creators. This discrepancy raises significant ethical and legal concerns regarding the violation of consumer rights and the deceptive nature of the software's operation. The backlash highlights a conflict between corporate control strategies and the artistic intent to distribute music without undue restriction.",
+   "text_short": "Activists and artists challenge Sony BMG's DRM for imposing unauthorized, stringent protections that violate consumer rights and artistic intent.",
    "char_start": 1421,
    "char_end": 1626,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0508,
+    "rouge2_precision": 0.0526,
     "paraphrased": false,
-    "in_text": "uncertain",
+    "in_text": "yes",
     "actor_correct": "no"
    }
   },
@@ -180,16 +192,16 @@
     "Thomas Hesse",
     "of Sony BMG"
    ],
-   "text": "Sony BMG plans to implement copy protection measures on 100 percent of its US CD releases by early 2006, a significant increase from the current 60 percent. This aggressive expansion of digital rights management reflects a corporate strategy to maximize control over music distribution, regardless of the resulting controversy over consumer privacy and security risks associated with the underlying software.",
-   "text_short": "Sony BMG aims to apply copy protection to all US CDs by early 2006, expanding from 60 percent to 100 percent despite ongoing consumer backlash.",
-   "char_start": 1893,
+   "text": "Sony BMG’s strategy to implement copy protection on 60 percent of its US CDs, with a target of 100 percent by early 2006, prioritizes corporate control over user experience. This aggressive expansion of digital rights management ignores the resulting security vulnerabilities and consumer backlash associated with hidden rootkits. The company’s commitment to universal protection must be weighed against the ethical obligation to provide safe, transparent software that respects consumer rights.",
+   "text_short": "Sony BMG’s plan to apply copy protection to all US CDs prioritizes corporate control despite known security risks and consumer backlash.",
+   "char_start": 1826,
    "char_end": 2047,
    "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.25,
+    "rouge2_precision": 0.1127,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "no"
    }
   }
