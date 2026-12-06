@@ -22,7 +22,7 @@ Check each item. If one fails, fix it or say so before committing.
 ## Before publishing a release
 
 - [ ] The release workflow passed and created the draft release, with the wheel, the sdist and the requirements file.
-- [ ] The reference run is attached: the release's version, with the default profile, run live on the test dataset (`karaage run --report`), outputs and reports zipped together.
+- [ ] The reference run is attached: the release's version, with the default profile, run live on the seven test articles whose responses the tests record (`RECORDED_IDS` in `tests/conftest.py`) with `karaage run --report`, outputs and reports zipped together.
 - [ ] The release notes list the shipped profiles.
 
 ## Before opening a PR
