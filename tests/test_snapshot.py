@@ -14,7 +14,7 @@ import json
 import pytest
 
 import karaage
-from conftest import ARTICLE_IDS
+from conftest import RECORDED_IDS
 
 obs_corpus_snapshot = pytest.importorskip(
     "obs_corpus_snapshot", reason="needs the snapshot validator: uv run --with ../obs-corpus-snapshot pytest")
@@ -136,7 +136,7 @@ def test_outputs_make_a_valid_snapshot(tmp_path, articles, run_article, resource
     (tmp_path / "data").mkdir()
     (tmp_path / "monitoring").mkdir()
     documents, statements = [], []
-    for article_id in ARTICLE_IDS:
+    for article_id in RECORDED_IDS:
         article, result = articles[article_id], run_article(article_id)
         data, provenance = result.data, result.data["provenance"]
         report_path = f"monitoring/{data['document_id']}.html"

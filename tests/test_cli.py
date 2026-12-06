@@ -74,15 +74,15 @@ def replay(resources, monkeypatch):
 
 
 def test_run_command(tmp_path, articles, replay, monkeypatch):
-    records = [{k: articles[i][k] for k in ("id", "text", "title", "date")} for i in (7, 19)]
+    records = [{k: articles[i][k] for k in ("id", "text", "title", "date")} for i in (4, 15)]
     records.append({"id": "invented/1", "text": INVENTED_TEXT})   # no recorded responses: it fails
     out = tmp_path / "out"
     argv = ["run", "--input", str(write_jsonl(tmp_path / "docs.jsonl", records)), "--output", str(out),
             "--report", "--field", "published_at=date"]
     assert cli.main(argv) == 1   # a document failed
     assert sorted(p.name for p in out.iterdir()) == [
-        "19.html", "19.json", "7.html", "7.json", "invented%2F1.html", "invented%2F1.json"]
-    for article_id in (7, 19):
+        "15.html", "15.json", "4.html", "4.json", "invented%2F1.html", "invented%2F1.json"]
+    for article_id in (4, 15):
         data = json.loads((out / f"{article_id}.json").read_text(encoding="utf-8"))
         check_output(data, articles[article_id]["text"])
         assert comparable(data) == json.loads((EXPECTED / f"{article_id}.json").read_text(encoding="utf-8"))
@@ -95,22 +95,22 @@ def test_run_command(tmp_path, articles, replay, monkeypatch):
 
 
 def test_interrupted_run_resumes(tmp_path, articles, replay, monkeypatch):
-    documents = [as_document(articles[i]) for i in (7, 19)]
+    documents = [as_document(articles[i]) for i in (4, 15)]
     out = tmp_path / "out"
     calls, run = [], karaage.run
 
-    def interrupted_at_19(document, resources, **kw):
-        if document["id"] == 19:
+    def interrupted_at_15(document, resources, **kw):
+        if document["id"] == 15:
             raise KeyboardInterrupt
         return run(document, resources, **kw)
-    monkeypatch.setattr(karaage, "run", interrupted_at_19)
+    monkeypatch.setattr(karaage, "run", interrupted_at_15)
     with pytest.raises(KeyboardInterrupt):
         run_documents(documents, out, replay)
-    assert [p.name for p in out.iterdir()] == ["7.json"]
+    assert [p.name for p in out.iterdir()] == ["4.json"]
 
     monkeypatch.setattr(karaage, "run", lambda document, resources, **kw: calls.append(document["id"]) or run(document, resources, **kw))
     statuses = run_documents(documents, out, replay)
-    assert calls == [19] and statuses["skipped"] == 1 and sum(statuses.values()) == 2
+    assert calls == [15] and statuses["skipped"] == 1 and sum(statuses.values()) == 2
 
 
 def test_run_command_without_paraphrasing(tmp_path, articles, replay, capsys):

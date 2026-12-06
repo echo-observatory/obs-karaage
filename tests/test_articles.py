@@ -1,4 +1,4 @@
-"""Karaage on each test article, replaying recorded LLM responses (docs/design-1.1.0.md, section 7.1).
+"""Karaage on the recorded test articles, replaying recorded LLM responses (docs/design-1.1.0.md, section 7.1).
 
 Each article's LLM responses are recorded in tests/recordings/<profile>/<id>.json,
 and its output must match tests/recordings/<profile>/expected/<id>.json. To
@@ -8,7 +8,7 @@ model loaded in LM Studio:
     KARAAGE_LLM_MODE=record uv run pytest tests/test_articles.py
 
 Recording an article rewrites its file from scratch. One article alone:
-    KARAAGE_LLM_MODE=record uv run pytest "tests/test_articles.py::test_article[30]"
+    KARAAGE_LLM_MODE=record uv run pytest "tests/test_articles.py::test_article[26]"
 
 Three short articles are also run without paraphrasing, recorded as
 <id>-no-paraphrase.json; they are recorded with the others.
@@ -30,10 +30,10 @@ from openai.types.chat import ChatCompletion
 
 import karaage
 from karaage import extraction
-from conftest import ARTICLE_IDS, EXPECTED, INVENTED_TEXT, as_document, check_output, comparable
+from conftest import EXPECTED, INVENTED_TEXT, RECORDED_IDS, as_document, check_output, comparable
 
 
-@pytest.mark.parametrize("article_id", ARTICLE_IDS)
+@pytest.mark.parametrize("article_id", RECORDED_IDS)
 def test_article(article_id, articles, run_article, resources):
     result = run_article(article_id)
     data, text = result.data, articles[article_id]["text"]
@@ -163,7 +163,7 @@ def test_an_answer_cut_off_reaches_the_output(resources, monkeypatch):
 
 def test_failed_excerpt_gives_a_partial_output(articles, resources, monkeypatch):
     if resources.client.mode != "replay":
-        pytest.skip("replays article 19, whose later requests change")
+        pytest.skip("replays article 26, whose later requests change")
     analyze_excerpt = extraction.analyze_excerpt
     def failing_first_excerpt(excerpts, excerpt_index, *args, **kwargs):
         if excerpt_index == 0:
@@ -171,9 +171,9 @@ def test_failed_excerpt_gives_a_partial_output(articles, resources, monkeypatch)
         return analyze_excerpt(excerpts, excerpt_index, *args, **kwargs)
     monkeypatch.setattr(extraction, "analyze_excerpt", failing_first_excerpt)
 
-    resources.client.use_recording("19")
-    data = karaage.run(as_document(articles[19]), resources).data
-    check_output(data, articles[19]["text"])
+    resources.client.use_recording("26")
+    data = karaage.run(as_document(articles[26]), resources).data
+    check_output(data, articles[26]["text"])
     assert data["status"] == "partial"
     assert data["errors"][0] == {"step": "extraction", "excerpt": 1, "statement": None,
                                  "message": "RuntimeError: backend down", "answer": None}
