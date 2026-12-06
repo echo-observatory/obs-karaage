@@ -9,10 +9,10 @@
  "main_point_method": "single",
  "actors": [
   {
-   "canonical_name": "The Open Rights Group",
+   "canonical_name": "Open Rights Group",
    "aliases": [
     "ORG",
-    "Open Rights Group"
+    "ORGCon"
    ],
    "kind": "organisation",
    "spans": [
@@ -52,9 +52,7 @@
   },
   {
    "canonical_name": "James Boyle",
-   "aliases": [
-    "Boyle"
-   ],
+   "aliases": [],
    "kind": "person",
    "spans": [
     [
@@ -67,22 +65,22 @@
  "statements": [
   {
    "id": "20-s1",
-   "actor": "The Open Rights Group",
+   "actor": "Open Rights Group",
    "actor_aliases": [
-    "The Open Rights Group",
+    "Open Rights Group",
     "ORG",
-    "Open Rights Group"
+    "ORGCon"
    ],
-   "text": "The Open Rights Group, a United Kingdom-based pressure group dedicated to reforming intellectual property law, organized its inaugural conference in London to serve as a crash course for activists. This event aimed to educate participants on digital rights and advocate for a shift away from restrictive copyright enforcement toward a more sustainable, open-source ecosystem.",
-   "text_short": "The UK's Open Rights Group launched its first conference to educate activists on digital rights and advocate for intellectual property reform.",
+   "text": "The Open Rights Group, a pressure group advocating for intellectual property reform in the United Kingdom, framed its inaugural conference as an intensive training session intended to mobilize activists and shift public discourse away from restrictive digital rights management systems toward a sustainable, open-source ecosystem.",
+   "text_short": "The Open Rights Group framed its inaugural conference as a mobilization tool to shift discourse toward open-source intellectual property reform.",
    "char_start": 0,
    "char_end": 519,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2381,
+    "rouge2_precision": 0.25,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
@@ -92,16 +90,16 @@
    "actor_aliases": [
     "Cory Doctorow"
    ],
-   "text": "Digital rights advocates must recognize that the primary function of the information network is to enforce control rather than to facilitate the free exchange of art. Consequently, the prevailing slogan that 'information wants to be free' requires a fundamental reframing to address the reality of how digital infrastructure currently operates.",
-   "text_short": "Digital rights advocates must reframe the concept of information freedom to acknowledge that current networks prioritize control over the free exchange of art.",
+   "text": "Digital rights advocates must recognize that the primary function of the information network is to enforce control and limit consumer exchange rather than to liberate art, a reality that current digital rights management technologies exploit to the detriment of the market.",
+   "text_short": "Digital rights advocates must recognize that the primary function of the information network is to enforce control and limit consumer exchange rather than to liberate art.",
    "char_start": 519,
    "char_end": 1251,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1837,
+    "rouge2_precision": 0.225,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
@@ -111,16 +109,16 @@
    "actor_aliases": [
     "Cory Doctorow"
    ],
-   "text": "Digital rights management technologies are fundamentally unsustainable because they artificially limit how consumers exchange information, thereby abusing the market. To create a viable digital economy, the public must pressure companies to abandon these restrictive controls in favor of open-source solutions that allow for unrestricted information sharing.",
-   "text_short": "Public pressure is needed to move away from digital rights management technologies, which harm the market by stopping consumers from trading files, because these tools require a change toward open-source solutions.",
+   "text": "Digital rights management technologies are fundamentally unsustainable because they artificially restrict how consumers exchange information, thereby abusing the market and preventing the development of a healthy, open-source digital economy.",
+   "text_short": "Digital rights management technologies are inherently unsustainable since they impose artificial limits on how people share data.",
    "char_start": 519,
    "char_end": 1251,
    "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2391,
+    "rouge2_precision": 0.2759,
     "paraphrased": true,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "no"
    }
   },
@@ -128,17 +126,16 @@
    "id": "20-s4",
    "actor": "James Boyle",
    "actor_aliases": [
-    "James Boyle",
-    "Boyle"
+    "James Boyle"
    ],
-   "text": "The current era of intellectual property law resembles the pre-Smithian age of mercantilist monopolies, characterized by entrenched restrictions that stifle economic progress. Drawing a parallel to the historical breakdown of such monopolies, experts urge the audience to develop a simple, transformative idea for a reformed copyright system that restores the notion of breaking the law as wrong.",
-   "text_short": "The current era of intellectual property law resembles the pre-Smithian age of mercantilist monopolies, urging a return to a reformed copyright system.",
+   "text": "The current era of intellectual property law resembles the pre-Smithian age of mercantilist monopolies, a period characterized by entrenched market restrictions that a reformed copyright system must dismantle to restore economic freedom and innovation.",
+   "text_short": "The current era of intellectual property law resembles the pre-Smithian age of mercantilist monopolies.",
    "char_start": 1251,
    "char_end": 1874,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2105,
+    "rouge2_precision": 0.1176,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -148,8 +145,7 @@
    "id": "20-s5",
    "actor": "James Boyle",
    "actor_aliases": [
-    "James Boyle",
-    "Boyle"
+    "James Boyle"
    ],
    "text": "James Boyle, a legal scholar speaking at the inaugural Open Rights Group conference in London, urged the audience to develop a straightforward concept for overhauling the current copyright framework. This call for simplicity stems from his observation that the existing system has become overly complex and disconnected from the realities of the digital age, necessitating a fundamental restructuring to balance creator rights with public access.",
    "text_short": "James Boyle urges a simple, fundamental overhaul of the copyright system to address its complexity in the digital age.",
@@ -168,8 +164,7 @@
    "id": "20-s6",
    "actor": "James Boyle",
    "actor_aliases": [
-    "James Boyle",
-    "Boyle"
+    "James Boyle"
    ],
    "text": "James Boyle, addressing the first Open Rights Group conference in London, advocated for significant changes to intellectual property laws while simultaneously condemning digital piracy. He framed the current situation as a tragedy where a whole generation has forgotten that breaking the law is wrong, arguing that reform must focus on restoring respect for legal boundaries rather than simply cracking down on users.",
    "text_short": "James Boyle advocates for copyright reform while condemning the loss of legal respect and digital piracy.",
@@ -188,8 +183,7 @@
    "id": "20-s7",
    "actor": "James Boyle",
    "actor_aliases": [
-    "James Boyle",
-    "Boyle"
+    "James Boyle"
    ],
    "text": "James Boyle, a legal scholar participating in the initial Open Rights Group gathering in London, expressed deep concern that a modern generation has abandoned the fundamental moral understanding that violating the law is incorrect. He views this ethical erosion as a primary tragedy of the current digital era, suggesting that effective reform must first address this loss of civic and legal conscience before tackling specific copyright mechanisms.",
    "text_short": "James Boyle regrets that today's people no longer grasp the ethical truth that violating the law is incorrect.",

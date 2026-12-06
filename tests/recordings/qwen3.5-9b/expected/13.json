@@ -28,12 +28,12 @@
      759
     ],
     [
-     868,
-     936
+     1093,
+     1186
     ],
     [
-     1900,
-     1945
+     1401,
+     1991
     ],
     [
      2277,
@@ -42,42 +42,28 @@
    ]
   },
   {
-   "canonical_name": "Lionsgate Studios",
-   "aliases": [],
-   "kind": "organisation",
-   "spans": [
-    [
-     117,
-     199
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Office of Foreign Assets Control",
+   "canonical_name": "Associated Press",
    "aliases": [
-    "agency reports",
-    "Office of Foreign Assets Control",
-    "Treasury department"
+    "Associated Press"
    ],
    "kind": "organisation",
    "spans": [
     [
-     357,
-     483
+     855,
+     1093
     ]
    ]
   },
   {
-   "canonical_name": "Health insurance companies",
+   "canonical_name": "Karen Ignagni",
    "aliases": [
-    "America's Health Insurance Plans",
-    "AHIP"
+    "Karen Ignagni"
    ],
-   "kind": "organisation",
+   "kind": "person",
    "spans": [
     [
      2852,
-     3013
+     3067
     ]
    ]
   }
@@ -89,33 +75,34 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The upcoming documentary 'Sicko,' produced by Lionsgate Studios and scheduled for release in the United States and Canada, has already been distributed on peer-to-peer networks. This incident represents a second unauthorized pre-release leak within a single month, raising concerns about the film's ability to reach its intended audience before its official June 2007 premiere.",
-   "text_short": "A Lionsgate film comparing American and worldwide medical systems was released on the internet again this month, marking its second leak in 30 days.",
+   "text": "The upcoming documentary 'SiCKO,' produced by Lionsgate Studios and scheduled for release in the United States, has already been distributed illegally across peer-to-peer file-sharing networks, marking a second unauthorized pre-release leak for the studio.",
+   "text_short": "The documentary 'SiCKO' has been illegally distributed online before its official release.",
    "char_start": 0,
-   "char_end": 1945,
+   "char_end": 605,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1754,
-    "paraphrased": true,
+    "rouge2_precision": 0.1892,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "13-s2",
-   "actor": "base_author",
+   "actor": "Michael Moore",
    "actor_aliases": [
-    "base_author"
+    "Michael Moore",
+    "Moore"
    ],
-   "text": "The documentary 'Sicko' highlights a stark disparity in healthcare access by documenting how victims of the September 11 attacks were denied necessary medical aid by U.S. funds, only to receive free treatment in Cuba. By illustrating that a simple inhaler costs roughly five cents in Havana compared to one hundred and twenty dollars in the United States, the film argues that the current American system prioritizes profit over human life, effectively forcing citizens to seek care abroad when domestic options fail them.",
-   "text_short": "The film 'Sicko' exposes U.S. healthcare failures by contrasting denied domestic care for 9/11 victims with free treatment in Cuba.",
-   "char_start": 1945,
-   "char_end": 2852,
+   "text": "In response to a federal investigation by the U.S. Treasury's Office of Foreign Assets Control regarding a violation of the Cuban embargo, the film's creator has stored a copy of the documentary in Canada to prevent authorities from confiscating the footage shot in Cuba.",
+   "text_short": "The film's creator stored a copy in Canada to protect Cuba footage from U.S. seizure.",
+   "char_start": 605,
+   "char_end": 855,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2381,
+    "rouge2_precision": 0.2609,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -123,23 +110,79 @@
   },
   {
    "id": "13-s3",
-   "actor": "Health insurance companies",
+   "actor": "Associated Press",
    "actor_aliases": [
-    "Health insurance companies",
-    "America's Health Insurance Plans",
-    "AHIP"
+    "Associated Press"
    ],
-   "text": "In response to the growing debate over healthcare reform, the American health insurance industry, represented by America's Health Insurance Plans, insists that the solution must be a uniquely American model. This approach requires a specific collaboration between public and private sectors designed to ensure every citizen receives high-quality, affordable healthcare, rather than adopting the foreign systems criticized in recent documentaries.",
-   "text_short": "Health insurers advocate for a hybrid public-private healthcare model that ensures affordable, high-quality care for all Americans.",
-   "char_start": 2852,
-   "char_end": 3067,
+   "text": "Legal counsel for the documentary's director suggests that federal authorities are targeting the filmmaker's unauthorized travel to Cuba as political retaliation for the film's sharp criticism of the current U.S. administration, rather than solely for alleged embargo violations.",
+   "text_short": "The director's attorney attributes the investigation to political retaliation for the film's criticism.",
+   "char_start": 855,
+   "char_end": 1093,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1311,
+    "rouge2_precision": 0.0976,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
+   }
+  },
+  {
+   "id": "13-s4",
+   "actor": "Michael Moore",
+   "actor_aliases": [
+    "Michael Moore",
+    "Moore"
+   ],
+   "text": "The documentary exposes a critical flaw in the American healthcare system by contrasting it with Cuba's model, revealing that 45 million Americans lack insurance while the U.S. system prioritizes corporate profit over providing necessary medical care.",
+   "text_short": "The film argues the U.S. healthcare system prioritizes profit over care compared to Cuba.",
+   "char_start": 1093,
+   "char_end": 1991,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1429,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "13-s5",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Volunteer workers who responded to the September 11 attacks in the United States were denied financial assistance from the federal government-funded relief fund, forcing them to seek medical treatment in Cuba, where they received care at no cost. This stark contrast highlights a specific segment of the documentary that has triggered a federal investigation into potential violations of the Cuban embargo, while major health insurance companies in the U.S. oppose the film's broader argument for adopting a foreign-style healthcare system.",
+   "text_short": "Denied U.S. aid, 9/11 volunteers received free care in Cuba, fueling a federal investigation and insurance opposition to the film's foreign healthcare model.",
+   "char_start": 1991,
+   "char_end": 2852,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1928,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "13-s6",
+   "actor": "Karen Ignagni",
+   "actor_aliases": [
+    "Karen Ignagni"
+   ],
+   "text": "In response to the debate over adopting foreign healthcare models, the president of America's Health Insurance Plans argues that the United States must develop a distinct solution where public and private sectors collaborate to ensure everyone has access to high-quality, affordable healthcare.",
+   "text_short": "The AHIP president advocates for a unique U.S. solution combining public and private sectors to ensure affordable, high-quality healthcare for all.",
+   "char_start": 2852,
+   "char_end": 3067,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.186,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   }
  ],

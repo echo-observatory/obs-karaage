@@ -9,59 +9,27 @@
  "main_point_method": "single",
  "actors": [
   {
-   "canonical_name": "The Swedish National Criminal Police",
+   "canonical_name": "Swedish National Criminal Police",
    "aliases": [
-    "the police",
     "police"
    ],
    "kind": "organisation",
    "spans": [
     [
-     1138,
-     1319
+     0,
+     231
+    ],
+    [
+     699,
+     876
     ],
     [
      2435,
-     2589
+     2524
     ],
     [
      3481,
      3657
-    ]
-   ]
-  },
-  {
-   "canonical_name": "The Pirate Bay",
-   "aliases": [
-    "the site",
-    "the site operators",
-    "they"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     0,
-     214
-    ],
-    [
-     377,
-     518
-    ],
-    [
-     879,
-     968
-    ],
-    [
-     1866,
-     1915
-    ],
-    [
-     2626,
-     2926
-    ],
-    [
-     3043,
-     3179
     ]
    ]
   },
@@ -75,19 +43,10 @@
     [
      518,
      699
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Ulf Goranzon",
-   "aliases": [
-    "a police spokesman"
-   ],
-   "kind": "person",
-   "spans": [
+    ],
     [
-     743,
-     876
+     1138,
+     1319
     ]
    ]
   },
@@ -117,75 +76,61 @@
   },
   {
    "canonical_name": "Tobias Andersson",
-   "aliases": [],
+   "aliases": [
+    "of Piratbyrån"
+   ],
    "kind": "person",
    "spans": [
     [
-     1359,
+     1319,
      1503
     ]
    ]
   },
   {
-   "canonical_name": "Dan Glickman",
+   "canonical_name": "Motion Picture Association of America",
    "aliases": [
-    "CEO of the Motion Picture Association of America"
+    "MPAA"
    ],
-   "kind": "person",
-   "spans": [
-    [
-     1644,
-     1819
-    ]
-   ]
-  },
-  {
-   "canonical_name": "webhotel PRQ",
-   "aliases": [],
    "kind": "organisation",
    "spans": [
     [
-     3179,
-     3227
-    ],
-    [
-     3660,
-     3854
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Mission: Impossible III",
-   "aliases": [],
-   "kind": null,
-   "spans": [
-    [
-     1931,
+     1644,
      2068
     ]
    ]
   },
   {
-   "canonical_name": "some Linux distributions",
+   "canonical_name": "The Pirate Bay",
    "aliases": [],
-   "kind": null,
+   "kind": "organisation",
    "spans": [
     [
-     2220,
-     2366
+     2071,
+     2220
+    ],
+    [
+     2366,
+     2435
+    ],
+    [
+     2626,
+     2926
+    ],
+    [
+     3043,
+     3179
     ]
    ]
   },
   {
-   "canonical_name": "Bahnhof",
-   "aliases": [
-    "the Swedish ISP Bahnhof"
-   ],
-   "kind": "organisation",
+   "canonical_name": "Some",
+   "aliases": [],
+   "kind": null,
    "spans": [
     [
-     1553,
-     1641
+     2524,
+     2589
     ]
    ]
   }
@@ -193,24 +138,22 @@
  "statements": [
   {
    "id": "10-s1",
-   "actor": "The Pirate Bay",
+   "actor": "Swedish National Criminal Police",
    "actor_aliases": [
-    "The Pirate Bay",
-    "the site",
-    "the site operators",
-    "they"
+    "Swedish National Criminal Police",
+    "police"
    ],
-   "text": "Swedish National Criminal Police officers, acting on allegations of copyright infringement, executed a raid to seize the servers of The Pirate Bay, a major Swedish file-sharing platform, and Piratbyrån, the organization that originally developed the site. This law enforcement action represents a significant escalation in the ongoing legal and public debate regarding the site's operations.",
-   "text_short": "Swedish police seized The Pirate Bay servers based on copyright infringement allegations, escalating a long-standing legal debate.",
+   "text": "The Swedish National Criminal Police, acting on a warrant, have executed a large-scale operation to seize the servers of The Pirate Bay and Piratbyrån, a Swedish organization that originally developed the site. This enforcement action targets the infrastructure of both the file-sharing platform and its founding lobby group, marking a significant escalation in the ongoing legal conflict over copyright infringement in Sweden.",
+   "text_short": "Swedish police seized servers from The Pirate Bay and Piratbyrån in a coordinated raid targeting copyright infringement.",
    "char_start": 0,
-   "char_end": 214,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "char_end": 231,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
     "rouge2_precision": 0.25,
     "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
@@ -219,14 +162,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The sudden police raid on The Pirate Bay and Piratbyrån is notable because the legality of the site had been under intense public scrutiny and debate for over three years, with operators frequently issuing press releases to defend their operations. This unexpected move suggests a shift in the legal or political landscape that has not been anticipated by the site's defenders.",
-   "text_short": "The surprise nature of the raid stems from the site's long history of public debate over its legality.",
-   "char_start": 214,
+   "text": "The Swedish National Criminal Police justified the raid on The Pirate Bay and Piratbyrån by citing alleged copyright violations, a move that comes as a notable surprise given that the site's legal status has been under intense public debate for over three years. This decision suggests a shift in the judicial approach to the long-standing controversy, potentially prioritizing the enforcement of intellectual property rights over the previously established arguments regarding the site's legality.",
+   "text_short": "Police justified the raid on The Pirate Bay based on copyright violations, surprising observers given the site's long-standing legal debate.",
+   "char_start": 231,
    "char_end": 518,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2295,
+    "rouge2_precision": 0.16,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -239,53 +182,54 @@
     "Rickard Falkvinge",
     "head of the Swedish Pirate Party"
    ],
-   "text": "Rickard Falkvinge, the head of the Swedish Pirate Party, was arrested by Swedish police during the raid on The Pirate Bay, alongside two other staff members, raising immediate concerns about the proportionality of the action and the rights of digital activists. This arrest contradicts reports suggesting no one was taken into custody, highlighting a significant discrepancy in the official narrative versus the claims of the site's leadership.",
-   "text_short": "The arrest of the Swedish Pirate Party head during the raid contradicts police claims and raises concerns about the action's proportionality.",
-   "char_start": 518,
-   "char_end": 743,
+   "text": "Rickard Falkvinge, head of the Swedish Pirate Party, asserts that the Swedish Anti-Piracy Bureau has admitted to orchestrating the police action against The Pirate Bay, while also suspecting the International Federation of the Phonographic Industry (IFPI) is involved in the operation. This claim challenges the official narrative by suggesting a coordinated effort by industry groups to suppress the site, rather than a purely independent law enforcement initiative.",
+   "text_short": "The head of the Swedish Pirate Party claims the Anti-Piracy Bureau orchestrated the raid, suspecting industry involvement.",
+   "char_start": 1068,
+   "char_end": 1319,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1791,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "10-s4",
+   "actor": "Tobias Andersson",
+   "actor_aliases": [
+    "Tobias Andersson",
+    "of Piratbyrån"
+   ],
+   "text": "Ulf Goranzon, a spokesman for the Swedish National Criminal Police, clarifies that no staff members of The Pirate Bay were arrested, but rather held under suspicion of violating copyright law. This correction addresses conflicting reports regarding the arrest of personnel, while the site operators speculate the operation may be a political stunt driven by pressure from United States media corporations to test the legality of the platform.",
+   "text_short": "A police spokesman clarified no arrests were made, while site operators suspect the raid was a political stunt by US media corporations.",
+   "char_start": 1319,
+   "char_end": 1644,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1905,
+    "rouge2_precision": 0.0152,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
    }
   },
   {
-   "id": "10-s4",
-   "actor": "Dan Glickman",
-   "actor_aliases": [
-    "Dan Glickman",
-    "CEO of the Motion Picture Association of America"
-   ],
-   "text": "Dan Glickman, who leads the Motion Picture Association of America, backs the police raid on The Pirate Bay. He views this operation as a required enforcement step that proves copyright thieves have no safe harbors. This position from the US media sector highlights the global pressure on Swedish officials to fight digital piracy hard, even if the legal details of the case are complex.",
-   "text_short": "The US MPAA CEO supports the raid as a vital enforcement action against copyright infringement, reflecting international industry pressure.",
-   "char_start": 1553,
-   "char_end": 1819,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.1905,
-    "paraphrased": true,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
    "id": "10-s5",
-   "actor": "base_author",
+   "actor": "Motion Picture Association of America",
    "actor_aliases": [
-    "base_author"
+    "Motion Picture Association of America",
+    "MPAA"
    ],
-   "text": "The Motion Picture Association of America asserts that The Pirate Bay is a primary target for copyright infringement because it allegedly distributes over 150,000 files, including major summer blockbusters. However, the site maintains that it merely hosts .torrent files which are not themselves copyrighted material, arguing this technical distinction means their operations do not violate copyright laws. This fundamental disagreement over the legal definition of the site's function highlights the core conflict between the US media industry's enforcement goals and the tracker's defense of its specific business model.",
-   "text_short": "The MPAA accuses The Pirate Bay of copyright infringement, while the site defends itself by claiming it only distributes metadata files.",
-   "char_start": 1819,
-   "char_end": 2220,
+   "text": "The Motion Picture Association of America views the Swedish police raid on The Pirate Bay as a necessary enforcement action, arguing that digital platforms must face consequences for hosting copyrighted material. The organization asserts that the seizure of servers and arrest of operators demonstrate that there are no safe harbors for copyright thieves, citing the site's alleged distribution of over 150,000 files including major Hollywood blockbusters as evidence of its role in facilitating piracy.",
+   "text_short": "The MPAA supports the raid as proof that digital platforms must face consequences for hosting copyrighted material.",
+   "char_start": 1644,
+   "char_end": 2068,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
+    "rouge2_precision": 0.2533,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -295,62 +239,77 @@
    "id": "10-s6",
    "actor": "The Pirate Bay",
    "actor_aliases": [
-    "The Pirate Bay",
-    "the site",
-    "the site operators",
-    "they"
+    "The Pirate Bay"
    ],
-   "text": "While some observers initially speculated that the police raid on The Pirate Bay was merely a publicity stunt designed to generate awareness about copyright issues, subsequent evidence has largely dismissed this theory. The operation appears to be a serious law enforcement action rather than a marketing exercise, a conclusion supported by the fact that the raid occurred approximately one year after a similar event where the site simply updated its servers without any actual takedown attempt. This shift from rumor to confirmed enforcement action underscores the escalating legal pressure facing the organization.",
-   "text_short": "Initial rumors suggested the police raid was a publicity stunt, but evidence indicates it was a serious law enforcement action.",
-   "char_start": 2435,
+   "text": "The operators of The Pirate Bay suggest that the Swedish police raid was not a genuine crackdown on illegal activity but rather a strategic publicity stunt designed to generate media attention and promote awareness of the site's existence. This interpretation frames the event as a marketing opportunity for the organization rather than a legal necessity, implying that the authorities may have been manipulated into taking action against a service that primarily distributes freely licensed content.",
+   "text_short": "The Pirate Bay operators suggest the raid was a strategic publicity stunt designed to generate media attention.",
+   "char_start": 2626,
    "char_end": 2926,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.0989,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "10-s7",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Swedish officials have officially confirmed the authenticity of the police raid on The Pirate Bay, a move that coincided with the site going down on June 1st with a promise to return within 48 hours. Concurrently, the web host responsible for the site's servers, Gottfrid Svartholm, was arrested for interrogation regarding his connections to the organization, raising immediate concerns about the procedural fairness of the operation. These developments confirm that the raid was a genuine and significant legal intervention rather than a temporary disruption, marking a pivotal moment in the conflict over the site's operations.",
-   "text_short": "Swedish officials confirmed the raid's authenticity, leading to the site's temporary shutdown and the arrest of the web host.",
-   "char_start": 2926,
-   "char_end": 3481,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1354,
+    "rouge2_precision": 0.125,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "10-s8",
-   "actor": "The Swedish National Criminal Police",
+   "id": "10-s7",
+   "actor": "The Pirate Bay",
    "actor_aliases": [
-    "The Swedish National Criminal Police",
-    "the police",
-    "police"
+    "The Pirate Bay"
    ],
-   "text": "The Swedish National Criminal Police informed the arrested web host, Gottfrid Svartholm, that they were not legally obligated to provide him with a public defender because the specific crime he was accused of did not carry a potential jail sentence. This decision has sparked significant controversy regarding the adequacy of legal representation for individuals facing complex digital investigations, even when the immediate charges appear minor, as the host was simultaneously detained alongside his regular legal representative who was also under arrest. The situation highlights a critical tension between procedural justice and the specific legal thresholds for mandatory defense in the context of the raid.",
-   "text_short": "Police denied Svartholm a public defender, arguing the charge carried no jail risk, despite his detention alongside his own lawyer.",
-   "char_start": 3481,
-   "char_end": 3708,
+   "text": "The operators of The Pirate Bay maintain that the site's temporary unavailability following the police raid was simply the result of routine technical maintenance involving server updates, explicitly rejecting the narrative that the shutdown was caused by legal intervention. This position frames the incident as a minor operational hiccup rather than a significant legal defeat, arguing that the site's core functionality and commitment to distributing freely licensed material remained intact throughout the brief interruption.",
+   "text_short": "The Pirate Bay operators maintain the site's temporary unavailability was simply the result of routine technical maintenance.",
+   "char_start": 2626,
+   "char_end": 2926,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1359,
+    "rouge2_precision": 0.1176,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
+   }
+  },
+  {
+   "id": "10-s8",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Swedish officials have confirmed the authenticity of the police raid on The Pirate Bay, validating the site's announcement of a temporary shutdown on June 1st as a genuine response to law enforcement action. While the site argues it only hosts torrent files and distributes freely licensed material, the raid involved the seizure of unrelated private servers and the arrest of a web host who was interrogated without a public defender, raising serious concerns about the legal procedures and the potential for disproportionate harm to innocent third parties.",
+   "text_short": "Swedish officials confirmed the raid's authenticity, validating the site's temporary shutdown announcement.",
+   "char_start": 2926,
+   "char_end": 3481,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1034,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "10-s9",
+   "actor": "Swedish National Criminal Police",
+   "actor_aliases": [
+    "Swedish National Criminal Police",
+    "police"
+   ],
+   "text": "Swedish authorities informed the arrested web host that legal representation would not be provided because the specific charges of copyright infringement do not carry a potential prison sentence, thereby bypassing the standard requirement for a public defender in cases involving custodial risk. This decision was made despite the host's detention during the raid of The Pirate Bay and the seizure of unrelated servers, raising questions about the procedural safeguards available to individuals accused of non-custodial offenses in this context.",
+   "text_short": "Swedish police denied a public defender to the arrested web host because the copyright charges did not carry a prison sentence.",
+   "char_start": 3481,
+   "char_end": 3708,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   }
  ],

@@ -48,24 +48,8 @@
    ]
   },
   {
-   "canonical_name": "Recording Artists' Coalition",
-   "aliases": [
-    "RAC"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     1154,
-     1269
-    ]
-   ]
-  },
-  {
    "canonical_name": "US Constitution",
-   "aliases": [
-    "copyright clause of the US Constitution",
-    "original text"
-   ],
+   "aliases": [],
    "kind": null,
    "spans": [
     [
@@ -78,19 +62,18 @@
  "statements": [
   {
    "id": "3-s1",
-   "actor": "Annalee Newitz",
+   "actor": "base_author",
    "actor_aliases": [
-    "Annalee Newitz",
-    "EFF Media Coordinator"
+    "base_author"
    ],
-   "text": "Annalee Newitz, who serves as the Media Coordinator for the Electronic Frontier Foundation, asked Jack Valenti, the head of the Motion Picture Association of America, to sign a Betamax tape. This request was made as a symbolic act within the context of the current MGM v. Grokster copyright lawsuit.",
-   "text_short": "An EFF coordinator asked the MPAA president to sign a VCR tape.",
-   "char_start": 208,
-   "char_end": 482,
+   "text": "While the MGM v. Grokster case moves forward in the US Supreme Court, activists from the Electronic Frontier Foundation (EFF) presented Betamax tapes to Jack Valenti. Valenti once served as the head of the Motion Picture Association of America (MPAA). This action underscores a stark irony regarding Valenti's previous remarks made before Congress. Back then, he stated that VCR technology posed a severe risk to the film industry. However, the Supreme Court ultimately determined that possessing this technology was legal.",
+   "text_short": "EFF protesters handed Betamax tapes to MPAA president Jack Valenti to highlight the hypocrisy of his past support for outlawing VCRs.",
+   "char_start": 0,
+   "char_end": 1458,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2292,
+    "rouge2_precision": 0.3,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -98,58 +81,37 @@
   },
   {
    "id": "3-s2",
-   "actor": "base_author",
+   "actor": "US Constitution",
    "actor_aliases": [
-    "base_author"
+    "US Constitution"
    ],
-   "text": "Jack Valenti, the president of the Motion Picture Association of America, signed a Betamax tape, an action that contradicts his 1982 testimony before Congress where he advocated outlawing VCRs by comparing them to a serial killer, despite the Supreme Court later ruling that such technology was legal.",
-   "text_short": "The MPAA president signed a VCR tape, contradicting his past call to ban the technology.",
-   "char_start": 482,
-   "char_end": 1458,
+   "text": "The US Constitution's original text states: 'To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;' This legal framework shows that copyright law aims to move public knowledge forward by giving creators short-term exclusive rights, not permanent monopolies over their works.",
+   "text_short": "To encourage advancement, the initial version of the US Constitution provides writers and creators with sole ownership for a set duration.",
+   "char_start": 1458,
+   "char_end": 1702,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0652,
-    "paraphrased": false,
+    "rouge2_precision": 0.2881,
+    "paraphrased": true,
     "in_text": "no",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "3-s3",
-   "actor": "US Constitution",
-   "actor_aliases": [
-    "US Constitution",
-    "copyright clause of the US Constitution",
-    "original text"
-   ],
-   "text": "The copyright clause in the original US Constitution text requires laws to advance science and useful arts. It does this by giving authors and inventors exclusive rights for a set period, not by creating permanent monopolies.",
-   "text_short": "The US Constitution requires copyright laws to promote progress by limiting exclusive rights.",
-   "char_start": 1458,
-   "char_end": 1876,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2571,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "3-s4",
    "actor": "base_author",
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The copyright clause within the US Constitution declares: 'To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;' This provision indicates that the goal of copyright is to further public knowledge, not merely to defend individual interests.",
-   "text_short": "The US Constitution's copyright clause aims to promote public progress through limited exclusive rights.",
-   "char_start": 1458,
+   "text": "The original Constitution text gives writers and creators a temporary monopoly on their works and inventions. This rule aims to advance scientific knowledge and practical skills.",
+   "text_short": "To advance progress, the original Constitution text gives writers and creators a temporary monopoly on their work.",
+   "char_start": 1702,
    "char_end": 1876,
-   "valid": false,
-   "rejection_reason": "too similar to source",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.566,
+    "rouge2_precision": 0.0,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"

@@ -2,7 +2,7 @@ from __future__ import annotations
 import itertools
 import logging
 import html as html_lib
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 from karaage import llm
 
 log = logging.getLogger(__name__)
@@ -13,6 +13,11 @@ log = logging.getLogger(__name__)
 # on purpose: "source" covers organisations and documents, where "speaker" suggests a person.
 # The aliases read the answer into the names used everywhere else, those of the output
 # (docs/design-1.1.0.md, section 2).
+#
+# The answer gives each actor's ranges as "passages", each with its cue: the segment that
+# names the source or signals their words, such as "she said". Asking for the cue first leads
+# the model to leave it out of the range (#53). The cues are not used further: an actor keeps
+# the passages' ranges only.
 
 class Actor(BaseModel):
     model_config = ConfigDict(validate_by_name=True, validate_by_alias=True)
@@ -20,6 +25,15 @@ class Actor(BaseModel):
     aliases: list[str] = Field(alias="other")
     kind: str | None = None    # one of ACTOR_KINDS
     segments: list[list[int]]  # list of [start, end] inclusive ranges
+
+    @model_validator(mode="before")
+    @classmethod
+    def read_passages(cls, data):
+        """Read the answer's passages into the actor's ranges, dropping their cues."""
+        if isinstance(data, dict) and "passages" in data:
+            data = {**data, "segments": [passage["segments"] for passage in data.pop("passages")
+                                         if isinstance(passage, dict) and "segments" in passage]}
+        return data
 
 
 class AttributionResult(BaseModel):
@@ -43,17 +57,19 @@ ACTOR_KINDS = ["person", "organisation", "document", "unknown"]
 SYSTEM_PROMPT_ATTRIBUTION = """\
 You analyze a text to identify who or what is the declared source of information in each segment. A source is a person, an organization, or a document.
 
-The text is divided into numbered segments. For each source, you list the segment IDs containing what they said.
+The text is divided into numbered segments. For each source, you list the passages containing what they said, each with its cue.
 
-Important: when text contains an attribution like "X said", "according to Y", or "Z noted", attribute the surrounding quoted or reported claim to that source — not the segment that contains the words "X said" themselves.
+For each passage, first give its cue: the segment where the text names the source or signals their words, such as "X said", "according to Y" or "Z noted". Then give the segments that hold the source's own words: they do not include the cue's segment, unless the cue and the words share one segment.
 
-Example: in `[5] The deal will close by March, [6] she confirmed.` — segment 5 is attributed to her, not segment 6.
+Example: in `[5] The deal will close by March, [6] she confirmed.` — the cue is segment 6, and the passage's segments are [5, 5].
 
 For each source, provide:
 - "main": canonical name: the full name of a person, the official name of an organization, or the title of a document, as far as the text gives it
 - "other": list of the other names and descriptions the text uses for the source (may be empty); do not include pronouns
 - "kind": "person", "organisation", "document", or "unknown"
-- "segments": list of [start, end] inclusive segment ID ranges containing what the source said
+- "passages": list of passages, each with:
+  - "cue": the ID of the segment holding the passage's cue, or null when the text gives none
+  - "segments": the [start, end] inclusive segment ID range containing what the source said
 
 Rules:
 - Do not include the base author/narrator.
@@ -61,7 +77,7 @@ Rules:
 - Prefer a human as the source when one is named. When no human is named but a document, study, or report is identified, use that as the "main" name.
 - All quoted or reported text must be attributed to a source. Use context to infer the source when not explicitly named.
 - Ranges are inclusive: [3, 5] covers segments 3, 4, and 5. A single segment is [n, n].
-- If a source's statements appear in non-contiguous parts, list each contiguous block as a separate range.
+- If a source's statements appear in non-contiguous parts, list each contiguous block as a separate passage.
 """
 
 
@@ -78,18 +94,25 @@ ATTRIBUTION_SCHEMA = {
                     "main": {"type": "string"},
                     "other": {"type": "array", "items": {"type": "string"}, "maxItems": MAX_ALIASES},
                     "kind": {"type": "string", "enum": ACTOR_KINDS},
-                    "segments": {
+                    "passages": {
                         "type": "array",
                         "maxItems": MAX_RANGES,
                         "items": {
-                            "type": "array",
-                            "items": {"type": "integer"},
-                            "minItems": 2,
-                            "maxItems": 2,
+                            "type": "object",
+                            "properties": {   # the cue first, so that the model gives it before the range
+                                "cue": {"type": ["integer", "null"]},
+                                "segments": {
+                                    "type": "array",
+                                    "items": {"type": "integer"},
+                                    "minItems": 2,
+                                    "maxItems": 2,
+                                },
+                            },
+                            "required": ["cue", "segments"],
                         },
                     },
                 },
-                "required": ["main", "other", "kind", "segments"],
+                "required": ["main", "other", "kind", "passages"],
             },
         }
     },

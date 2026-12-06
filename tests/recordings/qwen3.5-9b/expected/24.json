@@ -17,7 +17,7 @@
    "spans": [
     [
      267,
-     465
+     461
     ]
    ]
   },
@@ -35,6 +35,28 @@
    ]
   },
   {
+   "canonical_name": "Sue Gardner",
+   "aliases": [
+    "executive director of the Wikimedia Foundation",
+    "I"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     679,
+     1166
+    ],
+    [
+     1348,
+     1525
+    ],
+    [
+     3013,
+     3720
+    ]
+   ]
+  },
+  {
    "canonical_name": "Geoff Brigham",
    "aliases": [
     "Wikimedia's legal counsel"
@@ -42,16 +64,14 @@
    "kind": "person",
    "spans": [
     [
-     2269,
+     2241,
      2501
     ]
    ]
   },
   {
    "canonical_name": "admins",
-   "aliases": [
-    "the admins who closed it"
-   ],
+   "aliases": [],
    "kind": "organisation",
    "spans": [
     [
@@ -61,103 +81,25 @@
    ]
   },
   {
-   "canonical_name": "Italian Wikipedians",
+   "canonical_name": "Wikimedia Foundation",
    "aliases": [
-    "the Italian Wikipedia"
+    "the Foundation",
+    "the Wikimedia Foundation",
+    "the Wikimedia movement"
    ],
    "kind": "organisation",
    "spans": [
     [
-     3126,
-     3288
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Arabic Wikipedia",
-   "aliases": [],
-   "kind": "organisation",
-   "spans": [
+     2984,
+     3013
+    ],
     [
-     3399,
-     3481
-    ]
-   ]
-  },
-  {
-   "canonical_name": "German Wikipedia",
-   "aliases": [
-    "the German Wikipedia"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     3288,
-     3399
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Jimmy",
-   "aliases": [],
-   "kind": "person",
-   "spans": [
-    [
-     1588,
-     1634
-    ]
-   ]
-  },
-  {
-   "canonical_name": "English Wikipedians",
-   "aliases": [
-    "Over 1,800 English Wikipedians"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     1634,
-     1752
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Twitter",
-   "aliases": [
-    "sites of the size of Twitter"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     3720,
-     3735
-    ]
-   ]
-  },
-  {
-   "canonical_name": "community",
-   "aliases": [
-    "the community",
-    "plenty in the community"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     4660,
+     4504,
      4779
-    ]
-   ]
-  },
-  {
-   "canonical_name": "project-wide protests page on Meta",
-   "aliases": [
-    "the project-wide protests page on Meta"
-   ],
-   "kind": null,
-   "spans": [
+    ],
     [
-     5347,
-     5401
+     4970,
+     5229
     ]
    ]
   }
@@ -169,72 +111,76 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Wikimedia Foundation's executive director asserts that the 24-hour Wikipedia blackout against U.S. anti-piracy laws has successfully achieved its primary goal of raising public awareness, evidenced by thousands of news stories and trending social media activity, though the impact on legislative pressure remains uncertain. This stance validates the community-led decision-making process while acknowledging the need for future advocacy policies to guide such actions.",
-   "text_short": "The Wikimedia Foundation confirms the blackout raised awareness but notes uncertainty about legislative impact.",
-   "char_start": 679,
-   "char_end": 1588,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Other websites are joining English Wikipedia for a 24-hour shutdown. This action opposes U.S. anti-piracy laws, specifically the Stop Online Piracy Act and the PROTECT IP Act.",
+   "text_short": "Wikipedia takes part in a 24-hour shutdown with other online platforms to demonstrate against American anti-piracy regulations.",
+   "char_start": 0,
+   "char_end": 267,
+   "valid": false,
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.0769,
-    "paraphrased": false,
+    "rouge2_precision": 0.5517,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "24-s2",
-   "actor": "base_author",
+   "actor": "Wikinews",
    "actor_aliases": [
-    "base_author"
+    "Wikinews",
+    "Tom Morris"
    ],
-   "text": "The executive director of the Wikimedia Foundation argues that the decision to halt the English Wikipedia was the result of the largest-ever community discussion, involving over 1,800 participants from diverse countries who overwhelmingly supported the action, thereby legitimizing the outcome for opponents. Furthermore, the organization emphasizes that extensive technical planning and engineering assessments were conducted prior to the consensus, ensuring the blackout's feasibility without disrupting other language projects or sister sites.",
-   "text_short": "The Wikimedia Foundation defends the blackout as a legitimate, well-planned decision based on broad community consensus.",
-   "char_start": 1588,
-   "char_end": 3481,
+   "text": "Journalists covering the event are actively questioning the effectiveness of the Wikipedia blackout and the background circumstances surrounding the community's decision to halt operations in protest of the proposed legislation.",
+   "text_short": "News reporters are challenging the Wikipedia blackout by examining its origins and asking if it works.",
+   "char_start": 267,
+   "char_end": 679,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2055,
-    "paraphrased": false,
+    "rouge2_precision": 0.2,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "24-s3",
-   "actor": "base_author",
+   "actor": "White House",
    "actor_aliases": [
-    "base_author"
+    "White House",
+    "they"
    ],
-   "text": "The Wikimedia Foundation maintains that there is no single correct approach for all projects, asserting that each language version and sister site must determine its own specific actions or lack thereof based on unique local circumstances. This flexible framework allows for varied responses, such as informational banners on German or Arabic sites, rather than a uniform global shutdown, reflecting the organization's commitment to context-specific advocacy strategies.",
-   "text_short": "The Wikimedia Foundation advocates for flexible, context-specific actions across different language projects rather than a uniform global response.",
-   "char_start": 3481,
-   "char_end": 5229,
+   "text": "The White House has made it clear that it will not back any laws that limit free speech, raise cybersecurity dangers, or harm the open and creative global internet. This stance matches the worries expressed during the current Wikipedia blackout.",
+   "text_short": "The White House will not back laws that damage free speech or cybersecurity.",
+   "char_start": 267,
+   "char_end": 679,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1111,
-    "paraphrased": false,
+    "rouge2_precision": 0.25,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "24-s4",
-   "actor": "base_author",
+   "actor": "Sue Gardner",
    "actor_aliases": [
-    "base_author"
+    "Sue Gardner",
+    "executive director of the Wikimedia Foundation",
+    "I"
    ],
-   "text": "The executive director of the Wikimedia Foundation states that the absence of major commercial internet companies in the blackout is not a concern, as these entities are constrained by shareholder interests, revenue protection, and contractual uptime agreements that prevent participation. Consequently, the organization argues that the involvement of the non-profit Wikimedia project is particularly powerful and important precisely because it operates free from these commercial limitations.",
-   "text_short": "The Wikimedia Foundation states that commercial websites not joining the blackout is a normal occurrence and does not reduce the event's importance.",
-   "char_start": 3481,
-   "char_end": 5229,
+   "text": "The executive director of the Wikimedia Foundation asserts that the blackout has successfully raised public awareness regarding the dangers of the proposed U.S. anti-piracy laws, citing thousands of news stories and trending social media activity as proof, while expressing hope that no community members will leave the editing process as a result of the protest.",
+   "text_short": "The Wikimedia Foundation confirms the blackout raised awareness and hopes no editors leave.",
+   "char_start": 679,
+   "char_end": 1525,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2273,
-    "paraphrased": true,
+    "rouge2_precision": 0.2143,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
    }
@@ -245,17 +191,194 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Wikimedia Foundation acknowledges that the community-led decision to temporarily shut down the English Wikipedia to protest U.S. anti-piracy laws carries risks of setting a negative precedent for future digital activism, yet it currently has no plans to establish formal policies governing such protests. Instead, the organization believes it is more appropriate to create open forums where diverse stakeholders can share expertise and debate the conditions under which future advocacy actions should be taken, allowing the movement to learn from experience rather than imposing rigid rules prematurely.",
-   "text_short": "The Wikimedia Foundation prioritizes open dialogue over formal policy for future digital protests while acknowledging the risks of setting a negative precedent.",
-   "char_start": 3481,
+   "text": "Discussions regarding the proposed Stop Online Piracy Act (SOPA) began over a month prior to the current protest, establishing a timeline that allowed for extensive community deliberation before the decision to halt operations was made.",
+   "text_short": "The debate over the Stop Online Piracy Act began over a month before the protest.",
+   "char_start": 1525,
+   "char_end": 1752,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1429,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "24-s6",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The initial straw poll to gauge community sentiment on the Stop Online Piracy Act was launched in mid-December, providing a structured mechanism for editors across various countries to voice their opinions before any formal action was taken.",
+   "text_short": "A straw poll on the Stop Online Piracy Act was launched in mid-December.",
+   "char_start": 1525,
+   "char_end": 1752,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2308,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "24-s7",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "More than 1,800 editors from English Wikipedia, representing numerous countries, actively participated in the recent community discussions, demonstrating a broad international consensus that supported taking action against the proposed legislation.",
+   "text_short": "More than 1,800 editors from around the world took part in the community talks.",
+   "char_start": 1525,
+   "char_end": 1752,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2143,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "24-s8",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The decision-making process for the blackout is considered exemplary due to record-breaking participation, and opponents are urged to accept the outcome even if they disagree, given the overwhelming support from the diverse global community.",
+   "text_short": "The blackout decision-making process is exemplary due to record participation.",
+   "char_start": 1752,
+   "char_end": 2241,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.3,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "24-s9",
+   "actor": "Geoff Brigham",
+   "actor_aliases": [
+    "Geoff Brigham",
+    "Wikimedia's legal counsel"
+   ],
+   "text": "The Wikimedia Foundation's legal counsel directed its engineering team to evaluate the technical feasibility of shutting down the English Wikipedia, anticipating that the community would reach a consensus to protest the proposed U.S. anti-piracy laws. This proactive assessment was crucial for preparing the infrastructure to execute a coordinated blackout that would effectively raise awareness about the legislation's dangers.",
+   "text_short": "Legal counsel directed engineering to assess technical feasibility for a community-led Wikipedia blackout against U.S. anti-piracy laws.",
+   "char_start": 2241,
+   "char_end": 2501,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1053,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "24-s10",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Following the initial technical assessment, the Wikimedia Foundation's engineering team undertook intensive development sprints over the weekend, culminating in final launch testing on Tuesday to ensure the blackout against U.S. anti-piracy laws could be executed reliably. This rapid mobilization demonstrates the organization's commitment to translating community consensus into immediate, effective action to pressure lawmakers.",
+   "text_short": "Engineering completed rapid development and testing to ensure the blackout against U.S. anti-piracy laws could be executed reliably.",
+   "char_start": 2501,
+   "char_end": 3013,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1053,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "24-s11",
+   "actor": "Sue Gardner",
+   "actor_aliases": [
+    "Sue Gardner",
+    "executive director of the Wikimedia Foundation",
+    "I"
+   ],
+   "text": "The Wikimedia Foundation acknowledges that different language versions of Wikipedia face unique circumstances, meaning there is no single correct approach for all projects when deciding how to respond to legislative threats. Consequently, while the English site enacted a full blackout, other language versions appropriately chose alternative actions like informational banners, reflecting a flexible, community-led strategy tailored to local contexts.",
+   "text_short": "The Foundation acknowledges no single correct approach for all language versions when deciding how to respond to legislative threats.",
+   "char_start": 3013,
+   "char_end": 3720,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0847,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "24-s12",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The effectiveness of the Wikipedia blackout against U.S. anti-piracy laws is amplified because major commercial internet sites cannot participate due to constraints like shareholder pressure, revenue loss, or contractual uptime obligations. This reality highlights that Wikipedia's voluntary involvement is uniquely powerful, as it represents a significant portion of the internet's content that these commercial entities are legally or financially unable to shut down.",
+   "text_short": "Wikipedia's blackout is uniquely powerful because major commercial sites cannot participate due to legal and financial constraints.",
+   "char_start": 3720,
+   "char_end": 4970,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1765,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "24-s13",
+   "actor": "Wikimedia Foundation",
+   "actor_aliases": [
+    "Wikimedia Foundation",
+    "the Foundation",
+    "the Wikimedia Foundation",
+    "the Wikimedia movement"
+   ],
+   "text": "The Wikimedia Foundation currently has no intention of establishing formal rules to restrict when or how its community-led protests against U.S. anti-piracy laws should occur, as it believes the diverse circumstances of different language versions require flexible, community-driven decisions rather than rigid mandates. However, the organization acknowledges that the movement lacks experience in advocacy and supports creating open forums where stakeholders can share expertise and debate the potential long-term consequences of such actions.",
+   "text_short": "The Wikimedia Foundation currently lacks plans to restrict future protests but supports creating forums for advocacy discussions.",
+   "char_start": 4970,
    "char_end": 5229,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0952,
+    "rouge2_precision": 0.1875,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
+   }
+  },
+  {
+   "id": "24-s14",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "While the Wikimedia Foundation has not yet formalized rules for its community-led protests, the author suggests establishing a dedicated mailing list to facilitate ongoing discussions about advocacy and lobbying strategies, noting that valuable ideas are already emerging from the project-wide protests page to help guide future community decisions.",
+   "text_short": "The author suggests creating a dedicated mailing list to facilitate discussions on advocacy and lobbying strategies.",
+   "char_start": 5229,
+   "char_end": 5401,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.102,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   }
  ],

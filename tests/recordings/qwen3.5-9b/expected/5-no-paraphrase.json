@@ -16,20 +16,18 @@
    "kind": "person",
    "spans": [
     [
-     763,
+     860,
      884
     ]
    ]
   },
   {
-   "canonical_name": "Sony BMG Music Entertainment",
-   "aliases": [
-    "Sony"
-   ],
-   "kind": "organisation",
+   "canonical_name": "Sony BMG Music Entertainment Vice President",
+   "aliases": [],
+   "kind": "person",
    "spans": [
     [
-     884,
+     969,
      1212
     ]
    ]
@@ -51,7 +49,7 @@
    "kind": "person",
    "spans": [
     [
-     1826,
+     1893,
      2047
     ]
    ]
@@ -64,37 +62,36 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Consumers in California, Italy, and New York are initiating legal action against Sony BMG because the company's digital rights management software, embedded in at least 20 music discs, secretly compromises computer security and tracks user activity through hidden rootkit technology. This aggressive strategy raises serious legal and ethical concerns regarding the violation of consumer protection laws and the unauthorized surveillance of private devices.",
-   "text_short": "Consumers in multiple states are suing Sony BMG over hidden rootkit software that compromises security and tracks users.",
+   "text": "State and federal authorities in California, Italy, and New York have initiated legal action against Sony BMG, alleging that the company's digital rights management software embedded in music discs contains hidden rootkit technology. This software, which automatically installs upon purchase, creates security vulnerabilities in users' computers and secretly tracks listening habits, prompting claims of unfair competition and consumer protection violations. These lawsuits argue that the aggressive enforcement of copy protection infringes upon user privacy and computer security, establishing a legal precedent for challenging such restrictive digital media strategies.",
+   "text_short": "Authorities in multiple jurisdictions are suing Sony BMG over security risks and privacy violations caused by hidden rootkit software in music discs.",
    "char_start": 0,
-   "char_end": 884,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "char_end": 969,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2857,
+    "rouge2_precision": 0.1932,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "5-s2",
-   "actor": "Sony BMG Music Entertainment",
+   "actor": "Sony BMG Music Entertainment Vice President",
    "actor_aliases": [
-    "Sony BMG Music Entertainment",
-    "Sony"
+    "Sony BMG Music Entertainment Vice President"
    ],
-   "text": "The company argues that the general public lacks sufficient technical knowledge to understand the nature of rootkit software, implying that widespread awareness of the security risks is a prerequisite for consumers to feel concerned or take action against the technology. This stance suggests that the perceived threat to computer security is currently abstract to the average user, thereby minimizing the urgency of the privacy and safety issues raised by the software's behavior.",
-   "text_short": "The company argues that the general public lacks sufficient technical knowledge to understand the nature of rootkit software, implying that widespread awareness of the security risks is a prerequisite for consumers to feel concerned or take action against the technology.",
-   "char_start": 884,
+   "text": "The Sony BMG Music Entertainment Vice President argues that the general public lacks sufficient technical knowledge to understand the severity of the rootkit issue, suggesting that consumers should not be concerned about the hidden software compromising their computer security. This stance minimizes the potential risks posed by the digital rights management system, framing the controversy as a matter of technical obscurity rather than a critical threat to user safety or privacy rights.",
+   "text_short": "A Sony executive dismisses public concern over rootkit security risks by claiming consumers lack the technical knowledge to understand the threat.",
+   "char_start": 969,
    "char_end": 1212,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0,
+    "rouge2_precision": 0.0282,
     "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
+    "in_text": "no",
+    "actor_correct": "uncertain"
    }
   },
   {
@@ -103,16 +100,16 @@
    "actor_aliases": [
     "Mark Russinovich"
    ],
-   "text": "The remedial uninstall kits provided to address the security flaws are distributed exclusively through an ActiveX application, a technology that security experts widely advise users to deactivate due to its high execution privileges on host computers. This delivery method creates a significant barrier for consumers attempting to remove the harmful software, as it inadvertently exposes their systems to further security vulnerabilities while trying to fix the initial problem.",
-   "text_short": "The remedial uninstall kits provided to address the security flaws are distributed exclusively through an ActiveX application, a technology that security experts widely advise users to deactivate due to its high execution privileges on host computers.",
+   "text": "The removal tools provided to fix the security vulnerabilities are distributed exclusively through ActiveX applications, a technology widely regarded by security experts as dangerous due to its high execution privileges on host computers. This delivery method creates a significant barrier for users attempting to protect their systems, as relying on such high-risk software to remove the malicious rootkit components contradicts standard cybersecurity best practices and may inadvertently expose users to further security threats.",
+   "text_short": "The provided uninstallation tools rely on a high-risk technology that security experts advise against, creating a dangerous paradox for users trying to fix the software vulnerabilities.",
    "char_start": 1212,
    "char_end": 1418,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.5429,
+    "rouge2_precision": 0.1507,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "uncertain"
    }
   },
@@ -122,16 +119,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The company's digital rights management software secretly transmits data back to the manufacturer each time a music disc is played, a behavior that remains completely hidden from users and is not acknowledged in the provided license agreement. This undisclosed surveillance capability violates consumer trust and raises critical ethical questions about the transparency and fairness of the company's aggressive protection measures.",
-   "text_short": "The company's digital rights management software secretly transmits data back to the manufacturer each time a music disc is played, a behavior that remains completely hidden from users and is not acknowledged in the provided license agreement.",
+   "text": "Sony BMG's digital rights management software secretly transmits user data to the company's servers every time a music disc is played, a behavior that remains completely undisclosed in the provided license agreement. This hidden surveillance capability, combined with the undisclosed presence of the rootkit, raises serious ethical concerns about informed consent and consumer trust, as users are effectively monitored without their knowledge or explicit permission.",
+   "text_short": "Sony BMG's software secretly tracks users without disclosure, violating consumer trust and raising ethical concerns about privacy.",
    "char_start": 1418,
-   "char_end": 1826,
-   "valid": true,
-   "rejection_reason": null,
+   "char_end": 1893,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0811,
+    "rouge2_precision": 0.0758,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
@@ -141,17 +138,17 @@
    "actor_aliases": [
     "Thomas Hesse"
    ],
-   "text": "Thomas Hesse, a representative for Sony BMG Music Entertainment, stated that approximately sixty percent of music discs distributed in the United States currently contain aggressive copy protection software, and the company intends to expand this coverage to one hundred percent of its releases by early 2006. This expansion plan directly supports the corporation's strategy to enforce strict digital rights management controls, even as critics argue that such measures compromise consumer security and privacy.",
-   "text_short": "Sony BMG plans to extend its aggressive copy protection software to all US music discs by early 2006.",
-   "char_start": 1826,
+   "text": "The current landscape of digital music distribution in the United States is dominated by aggressive copy protection measures, with approximately sixty percent of Sony BMG music discs already containing these restrictions. Industry representatives indicate that this restrictive strategy is being intensified, with a specific corporate objective to ensure that one hundred percent of their upcoming releases will be protected by early 2006, a move that significantly expands the scope of the controversial rootkit technology.",
+   "text_short": "Sony BMG plans to expand its aggressive rootkit-based copy protection on US music discs to cover all releases by early 2006.",
+   "char_start": 1893,
    "char_end": 2047,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2353,
+    "rouge2_precision": 0.1905,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   }
  ],

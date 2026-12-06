@@ -1,5 +1,5 @@
 {
- "0fb37e5ed8c2fa7cb3c7937f082472af5b7a8a51284767beffc88b53e5c26ba6": {
+ "38d14cb838c0e7abfc95ba54fa6f8df722e63d833d1140b04394696ae748ccdf": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"Peter Tonagh\": [\"This judgment is a major step in both directly combating piracy and educating the public that accessing content through these sites is not OK, in fact it is theft.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796391110,
-  "id": "chatcmpl-ocsyp99q4k85l39cmp5b65",
+  "created": 1796504431,
+  "id": "chatcmpl-auys405m3j7e6s8o783ob",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 39,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,214 +35,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 210,
+   "prompt_tokens": 840,
    "prompt_tokens_details": null,
-   "total_tokens": 225
-  }
- },
- "2c2ba82a8016879b7d1c75c5ded9a1e872dccdb0bbaaf00aa761f2f5a684b218": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391108,
-  "id": "chatcmpl-i7oe1byvffeigr7m1xzola",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 274,
-   "prompt_tokens_details": null,
-   "total_tokens": 289
-  }
- },
- "5c0d227f74a6fc3152bfff5f4c8fe3ceaad9f88470151dd83471ecaad2f51317": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"Ordered ISPs to block five specific copyright-infringing websites (Pirate Bay, T\", \"rephrased\": \"The Australian Federal Court has mandated that Internet service providers in Australia block five specific websites known for copyright infringement—Pirate Bay, Torrentz, isoHunt, Torrenthound, and SolarMovie—within fifteen business days. This ruling represents the initial enforcement of new national legislation, which shifts the financial burden of blocking these sites onto copyright holders rather than the service providers. Consequently, the blocked domains must be replaced with a standardized 'access denied' page that explicitly informs users the content facilitates copyright theft.\", \"summary\": \"The Australian Federal Court ordered ISPs to block five specific copyright-infringing websites within 15 days, marking the first enforcement of new legislation that requires copyright holders to pay for the blocking and replace the sites with 'access denied' pages.\"}, \"1\": {\"original\": \"ISPs can choose blocking methods like DNS, IP, or URL blocking.\", \"rephrased\": \"Internet service providers in Australia retain the autonomy to select their preferred technical method for blocking the court-ordered infringing websites, with viable options including Domain Name System (DNS) blocking, blocking of specific IP addresses, or URL filtering. This flexibility allows the companies to implement the mandatory blockades using the approach that best fits their existing network infrastructure while still complying with the legal requirement to restrict access.\", \"summary\": \"Internet service providers in Australia retain the autonomy to select their preferred technical method for blocking the court-ordered infringing websites, with viable options including Domain Name System (DNS) blocking, blocking of specific IP addresses, or URL filtering.\"}, \"2\": {\"original\": \"Copyright holders pay up to A$50 per domain for blocking.\", \"rephrased\": \"Under the newly enacted Australian copyright legislation, the copyright holders are responsible for funding the blocking of infringing websites, with the court having set a maximum compensation rate of A$50 for each domain that must be blocked. This financial arrangement ensures that the cost of implementing the technical blocks is borne by the rights owners, such as major media companies, rather than the Internet service providers who must execute the blocks.\", \"summary\": \"Under the newly enacted Australian copyright legislation, the copyright holders are responsible for funding the blocking of infringing websites, with the court having set a maximum compensation rate of A$50 for each domain that must be blocked.\"}, \"3\": {\"original\": \"Blocked sites are replaced with an 'access denied' notice stating they infringe\", \"rephrased\": \"Once the Internet service providers successfully block the designated infringing websites, the specific URLs must be replaced with a standardized landing page displaying an 'access denied' message. This mandatory notice must also explicitly inform the user that the website either directly infringes on copyright or facilitates the infringement of copyrighted material, ensuring that the public is clearly aware of the legal status of the blocked content.\", \"summary\": \"Once the Internet service providers successfully block the designated infringing websites, the specific URLs must be replaced with a standardized landing page displaying an 'access denied' message that explicitly informs users of the copyright infringement.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391087,
-  "id": "chatcmpl-27lmo4g34kayhjyvepmdo",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 653,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1817,
-   "prompt_tokens_details": null,
-   "total_tokens": 2470
-  }
- },
- "6c1d76beab84aab36517bc31ebb174ed6c38ba34d39e1ec023905b54502a8118": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"ISPs can choose blocking methods like DNS, IP, or URL blocking.\", \"Copyright holders pay up to A$50 per domain for blocking.\", \"Blocked sites are replaced with an 'access denied' notice stating they infringe copyright.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391083,
-  "id": "chatcmpl-lby9np23lff3p4iu7jfoy4",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 55,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 812,
-   "prompt_tokens_details": null,
-   "total_tokens": 867
-  }
- },
- "81766730350d64fb715c90ad62eb05226dc9750223ffab34e9473d473c8026a7": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Australian Federal Court\", \"other\": [\"the court\"], \"kind\": \"organisation\", \"segments\": [[0, 1], [2, 4], [5, 6]]}, {\"main\": \"Peter Tonagh\", \"other\": [\"chief executive of copyright holders Foxtel\"], \"kind\": \"person\", \"segments\": [[14, 16]]}, {\"main\": \"Graham Bruke\", \"other\": [\"co-executive of the other copyright holder in the case, Village Roadshow\"], \"kind\": \"person\", \"segments\": [[19, 20]]}, {\"main\": \"Village Roadshow\", \"other\": [\"the other copyright holder in the case\"], \"kind\": \"organisation\", \"segments\": [[21, 24]]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391076,
-  "id": "chatcmpl-5rokeb8hn6ishckg3btnp",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 173,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 891,
-   "prompt_tokens_details": null,
-   "total_tokens": 1064
-  }
- },
- "862f602a6646448c15fb595e0a492c87eaf88f5b507b57bc06b48dcaae81bbbe": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391110,
-  "id": "chatcmpl-4yk9qrf3b0knevckpevx3b",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 262,
-   "prompt_tokens_details": null,
-   "total_tokens": 277
+   "total_tokens": 879
   }
  },
  "8854db5a17ee74cd1bf614ad82cc569c74431c9d9573d142ca2aa67ec4c050b5": {
@@ -263,8 +58,8 @@
     }
    }
   ],
-  "created": 1796391081,
-  "id": "chatcmpl-qbfoy1fgporptg9nvgpwyd",
+  "created": 1796504428,
+  "id": "chatcmpl-3tt38vax378wclgrfe5sbb",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -286,7 +81,7 @@
    "total_tokens": 800
   }
  },
- "92e67fb57ea2597f82bc31671434571b5a74c2a2f985cab67d0f3245c8b5325a": {
+ "88b5b5f4cfee2f225c56016e2d029da6dde13d3f040cf945b10497801199b83b": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -295,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"The court ordered ISPs to block five copyright sites within 15 days, replacing them with 'access denied' pages under new legislation requiring copyright holders to pay for the blocking.\"]}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -304,8 +99,8 @@
     }
    }
   ],
-  "created": 1796391086,
-  "id": "chatcmpl-6i2gkssaxfvp1ojxsm6h2a",
+  "created": 1796504454,
+  "id": "chatcmpl-m44zz5efevjz7tekjg9vxg",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -314,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 42,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -322,9 +117,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 739,
+   "prompt_tokens": 264,
    "prompt_tokens_details": null,
-   "total_tokens": 781
+   "total_tokens": 279
+  }
+ },
+ "9c8fd928cc7046698fc582751998a04e2f1d9a86e155d30e6c55e64449637f1d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504453,
+  "id": "chatcmpl-jqnzxjd4fsffjubz15rwr",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 251,
+   "prompt_tokens_details": null,
+   "total_tokens": 266
   }
  },
  "a082d1e67f1c14b685bd9635bde6099283e5cf43ed57cefdee5e47a6fe3b6201": {
@@ -345,8 +181,8 @@
     }
    }
   ],
-  "created": 1796391080,
-  "id": "chatcmpl-qm7siy0vxom9m79w6cbc8c",
+  "created": 1796504426,
+  "id": "chatcmpl-v7r56mwomlrsovdb55b6ur",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -368,7 +204,7 @@
    "total_tokens": 642
   }
  },
- "a58e4b0aeca9483eca031c7efe5c462a03c2c10ca0ca305b96e896c61e338d53": {
+ "a782a212c4210135c28474098d13a0df8215d775bc49c23c30131228610abb4f": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -386,8 +222,8 @@
     }
    }
   ],
-  "created": 1796391109,
-  "id": "chatcmpl-eoqjftj0mininika0guvv",
+  "created": 1796504452,
+  "id": "chatcmpl-wbqaqkimucnt7zij44imd",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -404,12 +240,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 268,
+   "prompt_tokens": 248,
    "prompt_tokens_details": null,
-   "total_tokens": 283
+   "total_tokens": 263
   }
  },
- "c36b484a578f4968410a4721a08f66fe231181b2babcf14a6a9aa56c88f815b7": {
+ "d2e7920afee0c6e39a1320002895251c7463e56dad7eeef41204332968fd92b1": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -418,7 +254,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"rephrased_statement\": \"Stopping illegal download websites through a court order is a big move to fight stealing and teach people.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -427,8 +263,8 @@
     }
    }
   ],
-  "created": 1796391109,
-  "id": "chatcmpl-unfjw0dw5bescne5xd7at",
+  "created": 1796504451,
+  "id": "chatcmpl-i94w3z1ntgmsi2nnyaek",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -437,7 +273,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 29,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -445,12 +281,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 272,
+   "prompt_tokens": 177,
    "prompt_tokens_details": null,
-   "total_tokens": 287
+   "total_tokens": 206
   }
  },
- "cba91c964fd632a80fe9c5de89ef5a4210405d099a7615736575625092181f09": {
+ "d4c2db64f11fc28996f20cdef0c551e0e2fb54f887cc4db213cc4e1ad08783a4": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -459,7 +295,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"4\": {\"original\": \"\\\"\\n\\nPeter Tonagh, the chief executive of copyright holders Foxtel said, \\\"This jud\", \"rephrased\": \"The recent court ruling mandating that internet service providers block specific copyright-infringing websites represents a significant advancement in the fight against digital piracy. This legal decision not only forces the removal of access to these platforms but also serves as a powerful educational tool, reinforcing the public understanding that downloading protected material without permission constitutes theft.\", \"summary\": \"The court ruling against piracy is a major step in combating theft and educating the public.\"}, \"5\": {\"original\": \"The court ordered ISPs to block five copyright sites within 15 days, replacing\", \"rephrased\": \"Under new Australian legislation requiring copyright holders to fund the process, the Federal Court has ordered internet service providers to block five specific websites within fifteen days, replacing access to them with an 'access denied' landing page that notifies users of the infringement.\", \"summary\": \"New Australian law requires ISPs to block five copyright sites within 15 days at the cost of copyright holders.\"}}",
+     "content": "{\"base_author\": [\"The court ordered ISPs to block five copyright sites within 15 days, replacing them with 'access denied' pages under new legislation that requires copyright holders to pay for the blocking.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -468,8 +304,8 @@
     }
    }
   ],
-  "created": 1796391101,
-  "id": "chatcmpl-korujerfxmi8l9gbum8wjl",
+  "created": 1796504432,
+  "id": "chatcmpl-yvjv3n0g1pkgh168gtntdk",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -478,7 +314,48 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 229,
+   "completion_tokens": 43,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 740,
+   "prompt_tokens_details": null,
+   "total_tokens": 783
+  }
+ },
+ "d4f0907316d89ecebefb109069e8d35cd1ad4a23a28f27df66dea30674bf2a3d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"4\": {\"original\": \"\\\"\\n\\nPeter Tonagh, the chief executive of copyright holders Foxtel said, \\\"This jud\", \"rephrased\": \"The recent court ruling mandating that internet service providers block specific copyright-infringing websites represents a significant advancement in the fight against digital piracy. This legal order not only restricts access to these platforms but also serves as a powerful educational tool, reinforcing the public understanding that downloading material from such sites constitutes theft rather than a legitimate activity.\", \"summary\": \"The court ruling blocking piracy sites is a major step in combating theft and educating the public.\"}, \"5\": {\"original\": \"The court ordered ISPs to block five copyright sites within 15 days, replacing\", \"rephrased\": \"Under the new Australian legislation requiring copyright holders to fund the process, the Federal Court has directed internet service providers to block five specific infringing websites within fifteen business days. These blocked domains must be replaced with landing pages displaying an 'access denied' message and a notice stating that the sites facilitate copyright infringement, a measure designed to enforce the law while compensating rights holders for the costs of implementation.\", \"summary\": \"New Australian law requires ISPs to block five copyright sites within 15 days at the cost of rights holders.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504444,
+  "id": "chatcmpl-0hu30lb65ynicxxa5il662a",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 263,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -488,10 +365,10 @@
    },
    "prompt_tokens": 1733,
    "prompt_tokens_details": null,
-   "total_tokens": 1962
+   "total_tokens": 1996
   }
  },
- "d5ac6d00c76fff70363af015b4c9abf8000f214fd601d30e0f3ae37d3f7ba59e": {
+ "d6a7af05189e49f793b3b0649fa446f2d820da5e399c96faf3305a9a95c709bc": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -500,7 +377,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "content": "{\"0\": {\"original\": \"Ordered ISPs to block five specific copyright-infringing websites (Pirate Bay, T\", \"rephrased\": \"The Australian Federal Court has mandated that Internet service providers in Australia block access to five specific websites known for copyright infringement, including Pirate Bay and Torrentz, within fifteen business days. This ruling represents the initial enforcement of new national legislation that shifts the financial burden of blocking these sites onto copyright holders, requiring them to compensate the service providers for the implementation of the bans.\", \"summary\": \"The Australian Federal Court ordered ISPs to block five specific copyright-infringing websites within 15 days under new legislation.\"}, \"1\": {\"original\": \"ISPs can choose blocking methods like DNS, IP, or URL blocking.\", \"rephrased\": \"Internet service providers in Australia retain the autonomy to select their preferred technical method for blocking the mandated websites, with available options ranging from Domain Name System (DNS) filtering to blocking specific IP addresses or URLs. This flexibility allows the companies to implement the court's order using the approach that best fits their existing network infrastructure while still ensuring the required access restrictions are effective.\", \"summary\": \"Internet service providers in Australia retain the autonomy to select their preferred technical method for blocking the mandated websites.\"}, \"2\": {\"original\": \"Copyright holders pay up to A$50 per domain for blocking.\", \"rephrased\": \"Under the newly enacted Australian copyright legislation, the copyright holders involved in the case are responsible for funding the blocking process, having agreed to pay Internet service providers up to fifty Australian dollars for each specific domain that is ordered to be restricted. This financial arrangement ensures that the cost of implementing the technical blocks is covered by the rights owners rather than the service providers, facilitating the immediate execution of the court's injunction.\", \"summary\": \"Under the newly enacted Australian copyright legislation, the copyright holders involved in the case are responsible for funding the blocking process.\"}, \"3\": {\"original\": \"Blocked sites are replaced with an 'access denied' notice stating they infringe\", \"rephrased\": \"Once the Internet service providers successfully implement the blocking of the infringing websites, the sites must be replaced with a dedicated landing page that displays an 'access denied' message along with a clear notice informing users that the website infringes or facilitates the infringement of copyright. This specific replacement page serves as a public warning to users, ensuring they are immediately informed of the legal status of the content they attempted to access while preventing any further unauthorized downloads or streaming.\", \"summary\": \"Once the Internet service providers successfully implement the blocking of the infringing websites, the sites must be replaced with a dedicated landing page that displays an 'access denied' message.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -509,8 +386,49 @@
     }
    }
   ],
-  "created": 1796391108,
-  "id": "chatcmpl-165s4pw1p37lv37y5p88u",
+  "created": 1796504433,
+  "id": "chatcmpl-lx5syghoau4sy6rk54qat",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 554,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1816,
+   "prompt_tokens_details": null,
+   "total_tokens": 2370
+  }
+ },
+ "ddb2de28c9807a7144195a9892937b91553f3c28e109b54ebf98b0ef291e74d5": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504454,
+  "id": "chatcmpl-4cyi3m5noyrp2yu9d8vjs",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -527,12 +445,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 263,
+   "prompt_tokens": 207,
    "prompt_tokens_details": null,
-   "total_tokens": 278
+   "total_tokens": 222
   }
  },
- "d8cbd1a904747075640991c1500d77bfa1e6c1f4a1fc30a70250fb31fd55de8d": {
+ "e2477abb4dd07c464664de86c6272ac13db7df962cdaf1686b350ede1c35ef3b": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -541,7 +459,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Peter Tonagh\": [\"This judgment is a major step in both directly combating piracy and educating the public that accessing content through these sites is not OK, in fact it is theft.\"]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -550,8 +468,8 @@
     }
    }
   ],
-  "created": 1796391084,
-  "id": "chatcmpl-120yhqmevvwa0hktpvribufo",
+  "created": 1796504452,
+  "id": "chatcmpl-nfj3x0gw045bexf78vojw",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -560,7 +478,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 39,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -568,12 +486,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 839,
+   "prompt_tokens": 246,
    "prompt_tokens_details": null,
-   "total_tokens": 878
+   "total_tokens": 261
   }
  },
- "e1b7e654fded07c6c00beab3d9798bc7910bb98cb35335e074ad2fb65d25493c": {
+ "ed0d270fa8f19652df3d3c2ce22c2e1e5c7f9bbfd09ec6fd7043820404c35f10": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -582,7 +500,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The decision by the court to punish piracy represents a significant move in stopping theft and teaching people about it.\"}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -591,8 +509,8 @@
     }
    }
   ],
-  "created": 1796391107,
-  "id": "chatcmpl-6qb3ouwcl2rmyhunfxtfwm",
+  "created": 1796504453,
+  "id": "chatcmpl-8pwn0ohhgergxo3ei72r5t",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -601,7 +519,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 31,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -609,9 +527,132 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 176,
+   "prompt_tokens": 262,
    "prompt_tokens_details": null,
-   "total_tokens": 207
+   "total_tokens": 277
+  }
+ },
+ "f81cab9d87e50fd86e829748a0702e7c9ae7c46badeea428ceb90a501e12f81a": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"New laws require the Australian Federal Court to direct internet service providers to stop access to five particular sites that violate copyright rules within a 15-day timeframe.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504450,
+  "id": "chatcmpl-vsfcl6t7zyhn327lu2mi8",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 41,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 183,
+   "prompt_tokens_details": null,
+   "total_tokens": 224
+  }
+ },
+ "fd145456b91567bf3b9227cf90d3ff77be238ee8d9b4ff943d370dd1e52e146d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"ISPs can choose blocking methods like DNS, IP, or URL blocking.\", \"Copyright holders pay up to A$50 per domain for blocking.\", \"Blocked sites are replaced with an 'access denied' notice stating they infringe copyright.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504429,
+  "id": "chatcmpl-7tq4d4h2srve9mo4mgo9bq",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 55,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 811,
+   "prompt_tokens_details": null,
+   "total_tokens": 866
+  }
+ },
+ "fe364d2e9a355f2ef62e8a3b5acac18b281c27f2fbfe7522524b48dda9210a34": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"sources\": [{\"main\": \"Australian Federal Court\", \"other\": [\"the court\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 2, \"segments\": [2, 3]}, {\"cue\": 5, \"segments\": [5, 6]}]}, {\"main\": \"Peter Tonagh\", \"other\": [\"chief executive of copyright holders Foxtel\"], \"kind\": \"person\", \"passages\": [{\"cue\": 14, \"segments\": [14, 15]}]}, {\"main\": \"Graham Bruke\", \"other\": [\"co-executive of the other copyright holder in the case, Village Roadshow\"], \"kind\": \"person\", \"passages\": [{\"cue\": 19, \"segments\": [19, 19]}]}, {\"main\": \"Village Roadshow\", \"other\": [\"the other copyright holder in the case\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 21, \"segments\": [21, 23]}]}]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504422,
+  "id": "chatcmpl-o34j72i59z9q03scdpkif",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 219,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 961,
+   "prompt_tokens_details": null,
+   "total_tokens": 1180
   }
  }
 }

@@ -1,5 +1,46 @@
 {
- "077212e0bfc64607e18ab8a8663608c5feb7f0534c31ee45f4f2376c91e69fcc": {
+ "04057734fc2bb48091cc044dedaf15bc3e2e06de0e12d0ca65ff4853a534b3ae": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"Joost's deal with Warner Brothers positions it as the 'sweetheart aggregator' in online TV, blending consumer flexibility with industry control.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503553,
+  "id": "chatcmpl-ptbihafbscgfi9vu05kzc4",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 34,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1314,
+   "prompt_tokens_details": null,
+   "total_tokens": 1348
+  }
+ },
+ "14b69f1785be53545737aff0e5c43549fd313abf060cb86f338ad9612c4c41c3": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -17,8 +58,8 @@
     }
    }
   ],
-  "created": 1796390211,
-  "id": "chatcmpl-fpx54kjsqjvti1qlqfil",
+  "created": 1796503572,
+  "id": "chatcmpl-b61h8my5b75kdsm0xadv5",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -35,12 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 205,
+   "prompt_tokens": 542,
    "prompt_tokens_details": null,
-   "total_tokens": 220
+   "total_tokens": 557
   }
  },
- "1636ba2a7d48b4cd1e529a3232d852409ee3e787290baa1400af60a34c0a4e2e": {
+ "196cfa30169ca27b96201c1c46dd86b8d9d149907c05fe04956732e10a1dc6e3": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Joost\", \"other\": [\"web broadcaster\", \"online community\", \"sweetheart aggregator\", \"provider\"], \"kind\": \"organisation\", \"segments\": [[1, 1], [3, 3], [5, 5], [6, 6], [44, 44], [57, 58], [60, 61]]}, {\"main\": \"Warner Brothers\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[1, 1]]}, {\"main\": \"Time Warner\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[2, 2]]}, {\"main\": \"Sony Pictures Television\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[2, 2]]}, {\"main\": \"John P. Gamboa\", \"other\": [\"Dailey Aztec\"], \"kind\": \"person\", \"segments\": [[17, 18]]}, {\"main\": \"Niklas Zennström\", \"other\": [], \"kind\": \"person\", \"segments\": [[19, 19], [26, 26]]}, {\"main\": \"Janus Friis\", \"other\": [], \"kind\": \"person\", \"segments\": [[19, 19], [26, 26]]}, {\"main\": \"Fredrik de Wahl\", \"other\": [\"Joost chief executive officer\"], \"kind\": \"person\", \"segments\": [[40, 40], [41, 42]]}, {\"main\": \"media conglomerates\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[43, 43]]}, {\"main\": \"Sharman Networks\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[27, 27]]}, {\"main\": \"eBay\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[28, 28]]}, {\"main\": \"music record labels\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[29, 30]]}, {\"main\": \"telcom carriers\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[34, 34]]}, {\"main\": \"users\", \"other\": [], \"kind\": \"person\", \"segments\": [[6, 6], [12, 12], [16, 16], [34, 34], [52, 52], [55, 56], [57, 57], [61, 61]]}, {\"main\": \"Internet users\", \"other\": [], \"kind\": \"person\", \"segments\": [[34, 34]]}, {\"main\": \"viewers\", \"other\": [], \"kind\": \"person\", \"segments\": [[6, 6], [9, 9], [57, 57]]}, {\"main\": \"consumers\", \"other\": [], \"kind\": \"person\", \"segments\": [[41, 42]]}, {\"main\": \"the entertainment industry\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[39, 39]]}, {\"main\": \"established subscription cable and satellite distribution channels\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[46, 46]]}, {\"main\": \"free airwave TV\", \"other\": [], \"kind\": \"organisation\", \"segments\": [[46, 46]]}, {\"main\": \"content arrangements\", \"other\": [], \"kind\": \"document\", \"segments\": [[57, 57]]}, {\"main\": \"Beta version\", \"other\": [], \"kind\": \"document\", \"segments\": [[60, 61]]}]}",
+     "content": "{\"base_author\": [\"Joost's expansionist decision to let Beta users distribute 99 invitations to others, announced May 1, is driving the current excitement.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +99,8 @@
     }
    }
   ],
-  "created": 1796390160,
-  "id": "chatcmpl-c42vj9trtz1owgshtiel",
+  "created": 1796503558,
+  "id": "chatcmpl-ohi8y0z78ul12dbpnsv1",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -68,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 819,
+   "completion_tokens": 36,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -76,12 +117,94 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1550,
+   "prompt_tokens": 666,
    "prompt_tokens_details": null,
-   "total_tokens": 2369
+   "total_tokens": 702
   }
  },
- "1917f4f7f346ae802f4f7bbf4d2499d3eca18d375c0809a06dc4ec2493f28335": {
+ "28e2c5170334933ff038c059f066cc6c874f03326baeb1b780c87f96c00224d1": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Joost offers free online television by securing content agreements, yet it does not include advertisements in its service.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503571,
+  "id": "chatcmpl-0czprjwvvfhvtkxrxm3olw",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 31,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 179,
+   "prompt_tokens_details": null,
+   "total_tokens": 210
+  }
+ },
+ "48e7c8b3bb2f72f2215646263e13201289693a81e027180e9b79029b005211a8": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796503573,
+  "id": "chatcmpl-l75f7bqx5cyaj0k59a08i",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 202,
+   "prompt_tokens_details": null,
+   "total_tokens": 217
+  }
+ },
+ "5583e49b0cea33b0156fe0dd74ec38eed90c71f6758d544530c12cd308d8a1a1": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -99,8 +222,8 @@
     }
    }
   ],
-  "created": 1796390211,
-  "id": "chatcmpl-rx7v0gunmfe6ngovhv6q88",
+  "created": 1796503573,
+  "id": "chatcmpl-jvf3q853beigtv3kxi0avr",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -117,12 +240,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 373,
+   "prompt_tokens": 198,
    "prompt_tokens_details": null,
-   "total_tokens": 388
+   "total_tokens": 213
   }
  },
- "1d691edc52adfdf8a35c83933a855dd230e25c1a4b9678a7a52a8c2c6eeb653b": {
+ "67f84203151b4aa23bf29f2d9c06fb61904532cf8049cd86606fb8f20617851c": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -131,7 +254,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Traditional telecommunications carriers have lost control over voice transmission because broadband users and peer-to-peer technology have disrupted their management systems.\"}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +263,8 @@
     }
    }
   ],
-  "created": 1796390210,
-  "id": "chatcmpl-dg09k6ldy7jthlpz76arlh",
+  "created": 1796503571,
+  "id": "chatcmpl-g8anlyes6utxne46r32us",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -150,7 +273,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 33,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -158,12 +281,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 178,
+   "prompt_tokens": 509,
    "prompt_tokens_details": null,
-   "total_tokens": 211
+   "total_tokens": 524
   }
  },
- "28c47bd8d614354e10cdf5aba11f3a646cf2bebc8012c969f364958fc6f24c43": {
+ "91676e05c4d75cfcb6273223020a9bf277589d8755e691fd1d63f9f8847f262a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +295,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"4\": {\"original\": \"The evolution is distinctively one-way. Online broadband peer-to-peer technology\", \"rephrased\": \"The shift toward online broadband peer-to-peer technology represents a permanent, irreversible evolution in media consumption, having emerged from a turbulent start to fundamentally alter how audiences access entertainment. This trajectory suggests that the industry must adapt to this new, flexible distribution model rather than attempting to revert to older methods.\", \"summary\": \"The shift to broadband peer-to-peer technology is an irreversible evolution in media consumption.\"}, \"5\": {\"original\": \"Joost's content is not the highest quality programming available through\", \"rephrased\": \"While the emerging online TV platform offers a viable alternative for viewers, the programming it currently distributes falls short of the production standards found in established subscription cable and satellite channels, as well as traditional free-to-air television broadcasts. Consequently, the new service faces a significant challenge in competing for audiences who prioritize high-quality content over the convenience of on-demand access.\", \"summary\": \"The emerging online TV platform currently offers lower-quality programming than established channels.\"}, \"6\": {\"original\": \"Joost's peer-to-peer model offers efficient, on-demand distribution that\", \"rephrased\": \"The peer-to-peer architecture utilized by the new web broadcaster provides a distinct advantage by enabling efficient, on-demand content distribution that conserves network bandwidth and allows users to access programming without cost. However, this efficiency comes with a trade-off, as the service remains dependent on advertising revenue to sustain its operations, distinguishing it from truly free alternatives.\", \"summary\": \"The peer-to-peer model offers efficient, on-demand distribution but relies on advertising.\"}}",
+     "content": "{\"sources\": [{\"main\": \"Joost\", \"other\": [\"web broadcaster\", \"online community\", \"startup\", \"aggregator\", \"provider\", \"web broadcaster\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": null, \"segments\": [1, 1]}, {\"cue\": null, \"segments\": [5, 5]}, {\"cue\": null, \"segments\": [57, 58]}]}, {\"main\": \"Fredrik de Wahl\", \"other\": [\"Joost chief executive officer\"], \"kind\": \"person\", \"passages\": [{\"cue\": 40, \"segments\": [39, 41]}]}, {\"main\": \"John P. Gamboa\", \"other\": [], \"kind\": \"person\", \"passages\": [{\"cue\": 17, \"segments\": [14, 16]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +304,8 @@
     }
    }
   ],
-  "created": 1796390197,
-  "id": "chatcmpl-34c9uz5shoj28s6jq3v53dj",
+  "created": 1796503547,
+  "id": "chatcmpl-sx8bfjv4barhvxnfds93",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -191,7 +314,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 340,
+   "completion_tokens": 183,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,12 +322,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 2055,
+   "prompt_tokens": 1620,
    "prompt_tokens_details": null,
-   "total_tokens": 2395
+   "total_tokens": 1803
   }
  },
- "299839b738a0d285bf2371a3b89cb0318c1ad49b71f8dedffc7325aead9c5f0a": {
+ "98fe531d13e447ff07eaaac5dbe1d09a6eeecb1ccbee55bca71e136323c7f9c4": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -213,7 +336,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The peer-to-peer software Kazaa paid a $100 million settlement to music record labels for the illegal sharing of music files.\"}",
+     "content": "{\"Joost\": [\"It lets viewers opt for free online TV programming, but the service is not advertising-free.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -222,49 +345,8 @@
     }
    }
   ],
-  "created": 1796390207,
-  "id": "chatcmpl-6xu0dxznl1f90k3hmlkjbj",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 37,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 184,
-   "prompt_tokens_details": null,
-   "total_tokens": 221
-  }
- },
- "353ea0f2214b4a1b4b64ee91612911120a2d1ddbce521333dffef666fd1c2f54": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"music record labels\": [\"Kazaa paid $100 million in reparations for illegal file sharing.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390181,
-  "id": "chatcmpl-pe3c26cbxlnm83xbhyemu",
+  "created": 1796503556,
+  "id": "chatcmpl-23hbql3i6hcqd3anh2vkzb",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -281,12 +363,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 760,
+   "prompt_tokens": 1053,
    "prompt_tokens_details": null,
-   "total_tokens": 785
+   "total_tokens": 1078
   }
  },
- "41d6c4955e53c566db276ba5f3a1bf0be3a131acda153fd72378ec49511194d6": {
+ "aa4775f5180c9e8e7e38bb4a54e8ef76a7049c2b05691ee39b832b2cbe0b6d8e": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -295,7 +377,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Traditional telecom companies lost control over voice calls because more people got broadband and learned about peer-to-peer web tools. This change happened after the peer-to-peer app Skype became popular worldwide. The situation shows that old voice transmission systems are weak against decentralized internet tech.\"}",
+     "content": "{\"base_author\": [\"Joost's evolution mirrors a distinct one-way path: from the 'copyright bust' of Kazaa to the industry-disrupting success of Skype, proving peer-to-peer connectivity is here to stay.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -304,8 +386,8 @@
     }
    }
   ],
-  "created": 1796390208,
-  "id": "chatcmpl-k3ipdzzqbbbjs3mjsfkr",
+  "created": 1796503555,
+  "id": "chatcmpl-1uzavggh17r0qc8dqi2pbu",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -314,7 +396,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 61,
+   "completion_tokens": 47,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -322,337 +404,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 219,
+   "prompt_tokens": 1362,
    "prompt_tokens_details": null,
-   "total_tokens": 280
-  }
- },
- "591fe0eb91b5ad01d20af645bffd7135df799d1910c6ada64e4e1a021408d6fb": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"Joost's Warner Bros. deal positions it as a key player in online TV by blending\\n\", \"rephrased\": \"The startup web broadcaster Joost has signed a deal with Warner Brothers to host content, a move that positions the service as a critical aggregator in the emerging online television market. This partnership successfully combines the consumer demand for flexible, on-demand viewing with the entertainment industry's necessity to retain control over its programming, addressing the core tension in digital media distribution.\", \"summary\": \"Joost's deal with Warner Brothers blends consumer flexibility with industry control to establish a key role in online TV.\"}, \"1\": {\"original\": \"Joost's founders built Kazaa and Skype, whose cutting-edge tech now shapes their\", \"rephrased\": \"The technology-savvy entrepreneurs who founded the startup web broadcaster Joost previously created the peer-to-peer applications Kazaa and Skype, and they are now applying the cutting-edge networking strategies from those earlier ventures to their current approach for delivering online television. This evolution leverages the same innovative spirit that once disrupted music and telephony to now reshape the television landscape.\", \"summary\": \"Joost's founders are applying the cutting-edge peer-to-peer technology from their past ventures to shape the startup's current online TV strategy.\"}, \"2\": {\"original\": \"Kazaa paid $100 million in reparations for illegal file sharing.\", \"rephrased\": \"Following the rise of the peer-to-peer application Kazaa, which enabled the widespread distribution of copyright-infringed music files, the music record labels secured a settlement that required the software provider to make a $100 million payment as reparations for the illegal activities employed by users of the application.\", \"summary\": \"Music record labels secured a $100 million settlement from the peer-to-peer application Kazaa for illegal music file sharing.\"}, \"3\": {\"original\": \"management of voice transmission became undermined by users with broadband and\", \"rephrased\": \"The management of voice transmission by traditional telecommunications carriers has been significantly undermined by the growing number of users with broadband connectivity and peer-to-peer web awareness, a shift that occurred as the peer-to-peer application Skype became a global hit. This disruption highlights the vulnerability of established voice transmission models to decentralized internet technologies.\", \"summary\": \"Broadband users and peer-to-peer technology have undermined the voice transmission management of traditional telecommunications carriers.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390186,
-  "id": "chatcmpl-dthlq2gcad5agth9a8dy04",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 499,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2224,
-   "prompt_tokens_details": null,
-   "total_tokens": 2723
-  }
- },
- "688e56fcd6302f229c9936814a7650e4042dfcad0f5009975b5d5d222494e571": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"established subscription cable and satellite distribution channels\": [\"Joost's content is not the highest quality programming available through established subscription cable and satellite distribution channels, or even free airwave TV.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390184,
-  "id": "chatcmpl-r02rakqfz6g12028rkrz4z",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 40,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 858,
-   "prompt_tokens_details": null,
-   "total_tokens": 898
-  }
- },
- "75447be69469e54f670a4eb9aef13e20b4df4fbaa29468d6814396ae906f16f3": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"telcom carriers\": [\"management of voice transmission became undermined by users with broadband and peer-to-peer awareness\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390182,
-  "id": "chatcmpl-n309th62w4d1v8cbfw2k2k",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 23,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 757,
-   "prompt_tokens_details": null,
-   "total_tokens": 780
-  }
- },
- "7e1c3f2c10a98e3397ca78853404f307f3da4ef213462a1bde4a4c245910bd5f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Joost's founders built Kazaa and Skype, whose cutting-edge tech now shapes their current strategy.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390180,
-  "id": "chatcmpl-z6ruh8aqwas6ufdyy4k3c",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 27,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 754,
-   "prompt_tokens_details": null,
-   "total_tokens": 781
-  }
- },
- "9f4e8d26f511f9e137ae9a1d5d00193169675c56f27f6cba5ab4264e0220922e": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390212,
-  "id": "chatcmpl-dgcq44ej2p6h5zo9jbwrai",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 213,
-   "prompt_tokens_details": null,
-   "total_tokens": 228
-  }
- },
- "bd47c6515d4363b5a93e1fdd033a749f085c175548bbd4f70194ce58f7a5b9df": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390213,
-  "id": "chatcmpl-1tlhd4kfp2po4keutjbimn",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 215,
-   "prompt_tokens_details": null,
-   "total_tokens": 230
-  }
- },
- "c9e3d9b6deb34ff3ebd86c83172fef5dcd96c5e51139fffcc317873575b39736": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390212,
-  "id": "chatcmpl-y0ce0vtmesrlujcbemjx9s",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 215,
-   "prompt_tokens_details": null,
-   "total_tokens": 230
-  }
- },
- "c9e8db789367b62cb850fc594aaa639729101edc3a1fa974a17a47e5dd817186": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390214,
-  "id": "chatcmpl-tu37lq894mzq82ogehumn",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 315,
-   "prompt_tokens_details": null,
-   "total_tokens": 330
+   "total_tokens": 1409
   }
  },
  "cefe316330d887aa1cc4ce3be7f83bb5320d0a20cb5a9929e44bdd9a10e0ad37": {
@@ -673,8 +427,8 @@
     }
    }
   ],
-  "created": 1796390177,
-  "id": "chatcmpl-l7ayl7d6d5rztrvm2urtaa",
+  "created": 1796503551,
+  "id": "chatcmpl-smqpman2pa95wak53ohjcl",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -696,7 +450,7 @@
    "total_tokens": 1299
   }
  },
- "d1a5376d30edf6f56b8d3e9b44cb57f89dfee16d9b0ee30bfd65413527065a84": {
+ "f0350956b9dfeef7075878e7673f9c05c683a4fc90f3e9fd95e47dff7d2c530e": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -705,7 +459,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"Joost's peer-to-peer model offers efficient, on-demand distribution that conserves bandwidth and lets viewers access free content, though the service still relies on advertising.\"]}",
+     "content": "{\"0\": {\"original\": \"Joost's deal with Warner Brothers positions it as the 'sweetheart aggregator' in\", \"rephrased\": \"The startup web broadcaster Joost has secured a distribution agreement with Warner Brothers, establishing itself as a primary aggregator for online television. This partnership, alongside deals with other major providers, allows the service to combine the consumer demand for flexible, on-demand viewing with the entertainment industry's requirement to retain control over its programming, effectively bridging the gap between free internet access and traditional content ownership.\", \"summary\": \"Joost's partnership with Warner Brothers creates a hybrid online TV model balancing consumer flexibility with industry content control.\"}, \"1\": {\"original\": \"Joost's evolution mirrors a distinct one-way path: from the 'copyright bust' of\", \"rephrased\": \"The development history of the startup web broadcaster Joost reflects a distinct evolutionary trajectory, moving from the copyright-infringing peer-to-peer model of Kazaa to the industry-disrupting success of Skype. This progression demonstrates that online broadband peer-to-peer connectivity is a permanent shift in media distribution, validating the approach now being used by Joost to deliver efficient, on-demand programming that bypasses traditional distribution bottlenecks.\", \"summary\": \"Joost's evolution from a controversial file-sharing model to a successful telecom disruptor validates the permanence of peer-to-peer internet connectivity.\"}, \"2\": {\"original\": \"It lets viewers opt for free online TV programming, but the service is not\", \"rephrased\": \"The startup web broadcaster Joost offers viewers the ability to access free online television programming through its content arrangements, yet the service explicitly does not operate as an advertising-free platform. This model relies on content partnerships rather than a complete removal of commercial elements, distinguishing it from other emerging online TV services that attempt to eliminate all advertising revenue streams.\", \"summary\": \"Joost provides free online TV access through content deals but maintains a non-advertising-free service model.\"}, \"3\": {\"original\": \"Joost's expansionist decision to let Beta users distribute 99 invitations to\", \"rephrased\": \"The current excitement surrounding the startup web broadcaster Joost is largely driven by its expansionist strategy announced on May 1, which permits Beta version users to distribute ninety-nine invitations to potential new users. This aggressive growth mechanism is designed to rapidly increase the user base and network effects, positioning the service as a key player in the emerging online television market.\", \"summary\": \"Joost's strategy of allowing Beta users to invite ninety-nine others is fueling rapid user growth and market excitement.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -714,8 +468,8 @@
     }
    }
   ],
-  "created": 1796390185,
-  "id": "chatcmpl-og9fdxeoaqettouxhuu2k",
+  "created": 1796503559,
+  "id": "chatcmpl-ek5atzewb5hq78qf5mmizm",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -724,7 +478,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 39,
+   "completion_tokens": 533,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -732,173 +486,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 822,
+   "prompt_tokens": 2339,
    "prompt_tokens_details": null,
-   "total_tokens": 861
-  }
- },
- "dde082c5df22eccbbc1867eb533c88be2ebecc5072db9c3c523733b9d0a5b4ce": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Joost's Warner Bros. deal positions it as a key player in online TV by blending viewer flexibility with industry control.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390179,
-  "id": "chatcmpl-zcozujs0uv7zt0ysx9dv9",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 31,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 854,
-   "prompt_tokens_details": null,
-   "total_tokens": 885
-  }
- },
- "de1f2177823e2e1f9f9c8a96bb14ec6edec590efffd906c185af7ba83398fac8": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Users of the Kazaa peer-to-peer application illegally shared music files. Because of this copyright violation, the music record labels obtained a settlement. This agreement forced the software provider to pay $100 million in reparations for the illegal acts committed by the app's users.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390205,
-  "id": "chatcmpl-w0dvvc73ex6m0fv0ytwgk",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 65,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 219,
-   "prompt_tokens_details": null,
-   "total_tokens": 284
-  }
- },
- "df818e13f427452a860c2a37036b3af806ee6328f74efe6d5d0a703cc755bc42": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"The evolution is distinctively one-way. Online broadband peer-to-peer connectivity is here to stay after a nasty birth.\"], \"the entertainment industry\": []}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390183,
-  "id": "chatcmpl-l7n7396lz8nqsbaztb468o",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 37,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 768,
-   "prompt_tokens_details": null,
-   "total_tokens": 805
-  }
- },
- "f3e4afd6c5d010ee96d9090b154ef7e0a580628e94cf80de90fbd692ef448818": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796390213,
-  "id": "chatcmpl-rmmsczhsgzy29rlk4p9j",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 200,
-   "prompt_tokens_details": null,
-   "total_tokens": 215
+   "total_tokens": 2872
   }
  }
 }

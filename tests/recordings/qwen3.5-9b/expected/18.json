@@ -23,7 +23,7 @@
    ]
   },
   {
-   "canonical_name": "Computer Services department",
+   "canonical_name": "Computer Services department (OUCS)",
    "aliases": [
     "OUCS"
    ],
@@ -32,25 +32,6 @@
     [
      117,
      301
-    ],
-    [
-     1487,
-     1877
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Spotify",
-   "aliases": [],
-   "kind": "organisation",
-   "spans": [
-    [
-     304,
-     514
-    ],
-    [
-     1877,
-     2085
     ]
    ]
   },
@@ -61,40 +42,44 @@
    "spans": [
     [
      788,
-     836
-    ]
-   ]
-  },
-  {
-   "canonical_name": "One student",
-   "aliases": [],
-   "kind": "person",
-   "spans": [
-    [
-     836,
-     880
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Another student",
-   "aliases": [],
-   "kind": "person",
-   "spans": [
-    [
-     880,
-     1096
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Reports",
-   "aliases": [],
-   "kind": null,
-   "spans": [
-    [
-     1096,
      1229
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Spokeswoman",
+   "aliases": [
+    "university spokeswoman"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     1260,
+     1487
+    ]
+   ]
+  },
+  {
+   "canonical_name": "OUCS",
+   "aliases": [
+    "Computer Services department"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     1500,
+     1847
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Spotify",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     1877,
+     2085
     ]
    ]
   }
@@ -102,19 +87,19 @@
  "statements": [
   {
    "id": "18-s1",
-   "actor": "Computer Services department",
+   "actor": "Computer Services department (OUCS)",
    "actor_aliases": [
-    "Computer Services department",
+    "Computer Services department (OUCS)",
     "OUCS"
    ],
-   "text": "The University of Oxford's Computer Services department argues that the institution's network infrastructure is currently overloaded by peer-to-peer data sharing, which consumes excessive bandwidth and degrades performance for other users, thereby justifying the restriction of such services for students.",
-   "text_short": "Oxford's IT department claims peer-to-peer traffic overloads the university network, justifying access restrictions.",
+   "text": "The University of Oxford's Computer Services department asserts that the legal music service Spotify consumes excessive network bandwidth, which degrades performance for other users who rely on the university's internet connection for academic work. Consequently, the department argues that blocking access to peer-to-peer music sharing is a necessary measure to preserve network stability for the thousands of students connected to the system.",
+   "text_short": "Oxford's Computer Services department argues that blocking Spotify is necessary to prevent network slowdowns caused by excessive bandwidth usage.",
    "char_start": 0,
-   "char_end": 304,
+   "char_end": 301,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2143,
+    "rouge2_precision": 0.2154,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -122,18 +107,18 @@
   },
   {
    "id": "18-s2",
-   "actor": "Spotify",
+   "actor": "base_author",
    "actor_aliases": [
-    "Spotify"
+    "base_author"
    ],
-   "text": "Spotify, a legal music service with over 2.7 million users in the United Kingdom, operates on a peer-to-peer model that allows users to stream music from other computers, a technical approach the company notes is being blocked by the University of Oxford due to bandwidth limitations.",
-   "text_short": "Spotify explains its peer-to-peer technology serves millions of UK users but is currently inaccessible at Oxford due to network constraints.",
-   "char_start": 304,
-   "char_end": 514,
+   "text": "The University of Oxford has implemented a ban preventing students from accessing the legal music service Spotify, a decision driven by the concern that the service's peer-to-peer data sharing model consumes too much network bandwidth. This restriction was applied despite the service being legal and widely used, as the university prioritizes maintaining sufficient internet speed for academic purposes over recreational streaming.",
+   "text_short": "Oxford University blocked students from using Spotify due to bandwidth concerns, prioritizing academic network stability over recreational access.",
+   "char_start": 301,
+   "char_end": 788,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1458,
+    "rouge2_precision": 0.0952,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
@@ -141,75 +126,76 @@
   },
   {
    "id": "18-s3",
-   "actor": "base_author",
+   "actor": "Students",
    "actor_aliases": [
-    "base_author"
+    "Students"
    ],
-   "text": "The University of Oxford has implemented a ban on the legal music service Spotify, citing the need to preserve limited network bandwidth for academic purposes, even though the service itself is legal and widely used by students.",
-   "text_short": "Oxford University blocked access to the legal service Spotify to protect academic network bandwidth.",
-   "char_start": 514,
-   "char_end": 880,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0833,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "18-s4",
-   "actor": "Another student",
-   "actor_aliases": [
-    "Another student"
-   ],
-   "text": "Students at the University of Oxford are expressing strong opposition to the ban on the legal music service Spotify, with some describing the restriction as unfair discrimination against music lovers and questioning the logic of blocking a service that is not exclusively recreational.",
-   "text_short": "Oxford students criticize the Spotify ban as discriminatory and question the fairness of restricting a legal service.",
-   "char_start": 880,
-   "char_end": 1096,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0952,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "uncertain"
-   }
-  },
-  {
-   "id": "18-s5",
-   "actor": "Another student",
-   "actor_aliases": [
-    "Another student"
-   ],
-   "text": "Some students argue that blocking access to the legal music service Spotify is unjustified, pointing out that the service is not universally used by every person at all times and therefore does not inherently overwhelm the university's network capacity.",
-   "text_short": "Students contest the ban on Spotify, arguing it is not a genuine network burden.",
-   "char_start": 880,
-   "char_end": 1096,
+   "text": "Many students at the University of Oxford expressed strong dissatisfaction with the decision to block access to the legal music service Spotify, with some describing the move as shocking or discriminatory against music lovers. While a minority of students felt the ban was unjustified because the service is not used by everyone at all times, the majority view suggests that the restriction unfairly limits their ability to access a legitimate digital resource.",
+   "text_short": "Students reacted negatively to the Spotify ban, with many viewing the restriction as discriminatory and unjustified.",
+   "char_start": 788,
+   "char_end": 1229,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0,
+    "rouge2_precision": 0.1408,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "18-s6",
-   "actor": "base_author",
+   "id": "18-s4",
+   "actor": "Students",
    "actor_aliases": [
-    "base_author"
+    "Students"
    ],
-   "text": "While the University of Oxford's internet restrictions on peer-to-peer services like Spotify were implemented to protect network bandwidth for academic work, reports reveal that the policy was applied inconsistently, leaving some students able to access the service despite the official ban.",
-   "text_short": "The university's inconsistent application of its internet ban allowed some students to bypass the restrictions.",
-   "char_start": 1096,
-   "char_end": 1487,
+   "text": "A university spokeswoman explained that while the institution provides free internet access as an educational resource, this privilege is conditional on usage not consuming so much bandwidth that it slows the network down for others. The department emphasized that what seems like insignificant data usage for a single user becomes a critical infrastructure burden when scaled up to the thousands of students connected to the university's network.",
+   "text_short": "A university spokeswoman justified the internet ban by explaining that recreational streaming must not compromise the network's capacity for essential academic use.",
+   "char_start": 788,
+   "char_end": 1229,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0299,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "18-s5",
+   "actor": "Students",
+   "actor_aliases": [
+    "Students"
+   ],
+   "text": "Student reports suggest that the University of Oxford's ban on the peer-to-peer music service Spotify was applied unevenly, leaving some students at specific colleges able to bypass the restrictions and continue using the platform.",
+   "text_short": "Student reports indicate the University of Oxford's ban on Spotify was applied inconsistently.",
+   "char_start": 788,
+   "char_end": 1229,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.0833,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "18-s6",
+   "actor": "OUCS",
+   "actor_aliases": [
+    "OUCS",
+    "Computer Services department"
+   ],
+   "text": "The University of Oxford's Computer Services department maintains that the institution's free internet access is intended strictly for academic purposes, warning that widespread recreational use of bandwidth-heavy services like Spotify would consume excessive network capacity and make necessary infrastructure upgrades difficult to justify.",
+   "text_short": "The University of Oxford's Computer Services department argues that free internet is for academic use only and warns that recreational streaming would strain network capacity.",
+   "char_start": 1229,
+   "char_end": 1877,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.093,
+    "rouge2_precision": 0.0889,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -217,19 +203,18 @@
   },
   {
    "id": "18-s7",
-   "actor": "Computer Services department",
+   "actor": "Spotify",
    "actor_aliases": [
-    "Computer Services department",
-    "OUCS"
+    "Spotify"
    ],
-   "text": "The Computer Services department at the University of Oxford maintains that the cumulative bandwidth consumption of thousands of students using services like Spotify would quickly degrade the network, necessitating costly infrastructure upgrades that should instead be reserved for genuine academic requirements such as data from major research facilities.",
-   "text_short": "University officials justify the ban by arguing that widespread student use of music services threatens the network's capacity for essential academic research.",
-   "char_start": 1487,
-   "char_end": 1987,
+   "text": "Spotify expressed regret over the University of Oxford's decision to block student access to its service and confirmed it is actively negotiating with the university to restore connectivity for the affected students.",
+   "text_short": "Spotify expressed regret over the University of Oxford's ban and is negotiating to restore student access.",
+   "char_start": 1877,
+   "char_end": 2085,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0638,
+    "rouge2_precision": 0.0625,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

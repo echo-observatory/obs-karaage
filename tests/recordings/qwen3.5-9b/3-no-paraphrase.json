@@ -1,5 +1,5 @@
 {
- "0f4178c302d518bfb427e7884892e9cee8812c0813b69e4a6fc38c27f7070863": {
+ "1644b892a863456391760ab239faa169f427ea181f4bf47fd74946ee1aff0992": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"asked Valenti to sign one of the tapes\", \"rephrased\": \"The Electronic Frontier Foundation's Media Coordinator, Annalee Newitz, requested that Jack Valenti, the president of the Motion Picture Association of America, sign a Betamax tape as a symbolic gesture during the ongoing MGM v. Grokster copyright case.\", \"summary\": \"An EFF coordinator asked the MPAA president to sign a VCR tape.\"}, \"1\": {\"original\": \"Valenti signed a Betamax tape, contradicting his 1982 testimony where he...\", \"rephrased\": \"Jack Valenti, the president of the Motion Picture Association of America, signed a Betamax tape, an action that contradicts his 1982 testimony before Congress where he advocated outlawing VCRs by comparing them to a serial killer, despite the Supreme Court later ruling that such technology was legal.\", \"summary\": \"The MPAA president signed a VCR tape, contradicting his past call to ban the technology.\"}, \"2\": {\"original\": \"To promote the Progress of Science and useful Arts, by securing...\", \"rephrased\": \"The original text of the US Constitution's copyright clause mandates that laws must promote the progress of science and useful arts by securing exclusive rights to authors and inventors for limited times, rather than granting absolute monopolies.\", \"summary\": \"The US Constitution requires copyright laws to promote progress by limiting exclusive rights.\"}, \"3\": {\"original\": \"The original text of the copyright clause reads: 'To promote the Progress...\", \"rephrased\": \"The original text of the US Constitution's copyright clause reads: 'To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;' which establishes that copyright protection is intended to advance public knowledge rather than solely protect private interests.\", \"summary\": \"The US Constitution's copyright clause aims to promote public progress through limited exclusive rights.\"}}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796391659,
-  "id": "chatcmpl-igzshxi3wdd5brzts4yum",
+  "created": 1796504952,
+  "id": "chatcmpl-9itxzdkzk0ea8prvyczw9",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 422,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1950,
+   "prompt_tokens": 209,
    "prompt_tokens_details": null,
-   "total_tokens": 2372
+   "total_tokens": 224
   }
  },
- "1ec12362f6c4b8916c9ef5056bd91d577197e44a13fa1163c111ec85ad547695": {
+ "2305bfc38d2d50d1dbb117e020dbb7d456769af44292f316b4d37a43a7380bcb": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Electronic Frontier Foundation\", \"other\": [\"EFF\"], \"kind\": \"organisation\", \"segments\": [[1, 1]]}, {\"main\": \"Seth Schoen\", \"other\": [\"EFF Staff Technologist\"], \"kind\": \"person\", \"segments\": [[2, 2]]}, {\"main\": \"Annalee Newitz\", \"other\": [\"EFF Media Coordinator\"], \"kind\": \"person\", \"segments\": [[3, 3]]}, {\"main\": \"Jack Valenti\", \"other\": [\"president of the Motion Picture Association of America\", \"MPAA president\"], \"kind\": \"person\", \"segments\": [[3, 4]]}, {\"main\": \"Jack Valenti\", \"other\": [\"Valenti\"], \"kind\": \"person\", \"segments\": [[6, 10]]}, {\"main\": \"Recording Artists' Coalition\", \"other\": [\"RAC\"], \"kind\": \"organisation\", \"segments\": [[15, 15]]}, {\"main\": \"Sheryl Crow\", \"other\": [\"professional singer\", \"Recording Artists' Coalition spokesperson\"], \"kind\": \"person\", \"segments\": [[15, 19]]}, {\"main\": \"US Constitution\", \"other\": [\"copyright clause of the US Constitution\"], \"kind\": \"document\", \"segments\": [[17, 19]]}, {\"main\": \"US Constitution\", \"other\": [\"original text\"], \"kind\": \"document\", \"segments\": [[20, 20]]}]}",
+     "content": "{\"base_author\": [\"The Constitution's original text grants authors and inventors exclusive rights to their writings and discoveries for limited times to promote progress.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796391646,
-  "id": "chatcmpl-dvv1db1qa29v9o9l6hqfc",
+  "created": 1796504942,
+  "id": "chatcmpl-uv7b3v3205a3kd3p5vg8r",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -68,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 320,
+   "completion_tokens": 31,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -76,12 +76,53 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 937,
+   "prompt_tokens": 676,
    "prompt_tokens_details": null,
-   "total_tokens": 1257
+   "total_tokens": 707
   }
  },
- "378105e20a1b82a4b7a02887a51b4e3cacf0293923a8e942d9d7b9e8cbbb0f66": {
+ "4dfa3440e516399800c23bd2d13daa33dda82b6f27f50a6d1e5a081dd79a51bb": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"EFF protesters handed Betamax tapes to MPAA president Jack Valenti, highlighting hypocrisy in his past support for outlawing VCRs despite the Supreme Court ruling that such technology was legal.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504939,
+  "id": "chatcmpl-1ovnnn83lvbt5qk39evwz",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 44,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 949,
+   "prompt_tokens_details": null,
+   "total_tokens": 993
+  }
+ },
+ "4fe313cbc3dee9d548d8cabbcb6f2d819b4e5fee195412e5d05929b76d6b85ed": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -99,8 +140,8 @@
     }
    }
   ],
-  "created": 1796391670,
-  "id": "chatcmpl-i6pr20ydjvdwwojt6eux5a",
+  "created": 1796504953,
+  "id": "chatcmpl-56287j49vc2az1lh2jw9k9",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -117,50 +158,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 238,
+   "prompt_tokens": 191,
    "prompt_tokens_details": null,
-   "total_tokens": 253
-  }
- },
- "4bce56adc7e63155d15c97800139e1a786323510f39387f58ce94d925f6912da": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391668,
-  "id": "chatcmpl-8p14y11j53rfm21l48dcct",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 214,
-   "prompt_tokens_details": null,
-   "total_tokens": 229
+   "total_tokens": 206
   }
  },
  "5024f463d8625e26c790533f32de92d9e282ffb11188dd2bc6be58f931a282e3": {
@@ -181,8 +181,8 @@
     }
    }
   ],
-  "created": 1796391653,
-  "id": "chatcmpl-xagda0bytaoi4ja62xiguh",
+  "created": 1796504938,
+  "id": "chatcmpl-tkpaettc2hnj914jy77pki",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -204,130 +204,7 @@
    "total_tokens": 704
   }
  },
- "68b42c81aac4f09ad36151562e27f7d4a6a2de525b58c08401d2a82b2389c4a0": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391669,
-  "id": "chatcmpl-7u0obb0aallr7yyrrtkyu",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 369,
-   "prompt_tokens_details": null,
-   "total_tokens": 384
-  }
- },
- "9a44ce3cfec902fa1aff02a66e0223496089690faca9bbce4fadf1591e46dbd6": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"US Constitution\": [\"To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;\"], \"base_author\": [\"The original text of the copyright clause reads: 'To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;'\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391657,
-  "id": "chatcmpl-jsj2fb6xbrb9y8rbsswo3i",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 89,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 891,
-   "prompt_tokens_details": null,
-   "total_tokens": 980
-  }
- },
- "c0f5fd0d7dc11ee2f087af00cd79e45131de9a1ffd8e15db393ac5661e30ccf2": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"Valenti signed a Betamax tape, contradicting his 1982 testimony where he compared VCRs to the Boston strangler, while noting Grokster allows perfect digital copies unlike inferior Betamax copies.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796391656,
-  "id": "chatcmpl-lwdcz1vzlrplbidlxapvk",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 51,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 954,
-   "prompt_tokens_details": null,
-   "total_tokens": 1005
-  }
- },
- "cd71ca38169f3cb91e99fa6d5fed0e53e6adcede18ef8f8f55c87e06ab5443db": {
+ "66c67ec65da90f43a8bbe9b7b54c9bf353b70fef51e9a3f637834b1968b94088": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -345,8 +222,8 @@
     }
    }
   ],
-  "created": 1796391669,
-  "id": "chatcmpl-hd42utskvafsd432wl52no",
+  "created": 1796504951,
+  "id": "chatcmpl-ooh2i3rn6rdo3qeyk91ojr",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -363,12 +240,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 236,
+   "prompt_tokens": 473,
    "prompt_tokens_details": null,
-   "total_tokens": 251
+   "total_tokens": 488
   }
  },
- "e01648b4c69972088233d772bbbccce5295e23d6b6dd59914d6631ffc0990105": {
+ "7c3d33321dccaffa26be106db2c4b97061175171c290135b00d0124faa12f99d": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -377,7 +254,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Annalee Newitz\": [\"asked Valenti to sign one of the tapes\"]}",
+     "content": "{\"sources\": [{\"main\": \"Electronic Frontier Foundation\", \"other\": [\"EFF\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 1, \"segments\": [1, 1]}]}, {\"main\": \"Seth Schoen\", \"other\": [\"EFF Staff Technologist\"], \"kind\": \"person\", \"passages\": [{\"cue\": 2, \"segments\": [2, 2]}]}, {\"main\": \"Annalee Newitz\", \"other\": [\"EFF Media Coordinator\"], \"kind\": \"person\", \"passages\": [{\"cue\": 3, \"segments\": [3, 3]}]}, {\"main\": \"Jack Valenti\", \"other\": [\"president of the Motion Picture Association of America\", \"MPAA\"], \"kind\": \"person\", \"passages\": [{\"cue\": 3, \"segments\": [3, 4]}, {\"cue\": 6, \"segments\": [6, 10]}]}, {\"main\": \"Recording Artists' Coalition\", \"other\": [\"Recording Artists' Coalition spokesperson\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 15, \"segments\": [15, 19]}]}, {\"main\": \"US Constitution\", \"other\": [], \"kind\": \"document\", \"passages\": [{\"cue\": 17, \"segments\": [17, 20]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -386,8 +263,8 @@
     }
    }
   ],
-  "created": 1796391655,
-  "id": "chatcmpl-xs9r6h003jlmnxku4kz3",
+  "created": 1796504932,
+  "id": "chatcmpl-noehsv6dh8tznp48c32ile",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -396,7 +273,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 20,
+   "completion_tokens": 289,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -404,9 +281,91 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 913,
+   "prompt_tokens": 1007,
    "prompt_tokens_details": null,
-   "total_tokens": 933
+   "total_tokens": 1296
+  }
+ },
+ "9c05e96daa816618b822e0451a9bf3adf5317cffc6eac68e02c9ceb9016c5a13": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"US Constitution\": [\"The original text reads: 'To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;'] }**Note:** The provided excerpt cuts off before the full text of the US Constitution is displayed. Only the \"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504941,
+  "id": "chatcmpl-7oyx1oub5upsjrwd8gshzg",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 71,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 992,
+   "prompt_tokens_details": null,
+   "total_tokens": 1063
+  }
+ },
+ "d7eb4878ddadc96a49266f2f2a1a9d70bee7f1707063f96d82873370bc016ad6": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"EFF protesters handed Betamax tapes to MPAA president Jack Valenti, highlighting\", \"rephrased\": \"As the MGM v. Grokster copyright case proceeds in the US Supreme Court, protesters from the Electronic Frontier Foundation (EFF) handed Betamax tapes to Jack Valenti, the former president of the Motion Picture Association of America (MPAA). This symbolic gesture highlights the irony of Valenti's past testimony before Congress, where he argued that the VCR was a dangerous threat to the film industry, despite the Supreme Court's eventual ruling that such technology was legal.\", \"summary\": \"EFF protesters handed Betamax tapes to MPAA president Jack Valenti to highlight the hypocrisy of his past support for outlawing VCRs.\"}, \"1\": {\"original\": \"The original text reads:\", \"rephrased\": \"The original text of the US Constitution reads: 'To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;' This legal framework establishes that copyright law is intended to advance public knowledge by granting creators temporary exclusive rights, rather than to grant them permanent monopolies over their works.\", \"summary\": \"The original text of the US Constitution grants authors and inventors exclusive rights for limited times to promote progress.\"}, \"2\": {\"original\": \"\\\"To promote the Progress of Science and useful Arts, by securing for limited\", \"rephrased\": \"The Constitution's original text grants authors and inventors exclusive rights to their writings and discoveries for limited times, a provision designed specifically to promote the progress of science and useful arts.\", \"summary\": \"The Constitution's original text grants authors and inventors exclusive rights for limited times to promote progress.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796504943,
+  "id": "chatcmpl-ji8khy45a3bv14ac6tktmm",
+  "metadata": null,
+  "model": "qwen/qwen3.5-9b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.5-9b",
+  "usage": {
+   "completion_tokens": 365,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1884,
+   "prompt_tokens_details": null,
+   "total_tokens": 2249
   }
  }
 }

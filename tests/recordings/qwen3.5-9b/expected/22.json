@@ -9,17 +9,38 @@
  "main_point_method": "single",
  "actors": [
   {
-   "canonical_name": "JSTOR",
+   "canonical_name": "Aaron Swartz",
    "aliases": [
-    "academic journal repository",
-    "JSTOR"
+    "Swartz"
    ],
-   "kind": "organisation",
+   "kind": "person",
    "spans": [
     [
-     361,
+     0,
      510
     ],
+    [
+     1004,
+     1283
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The indictment",
+   "aliases": [],
+   "kind": null,
+   "spans": [
+    [
+     513,
+     692
+    ]
+   ]
+  },
+  {
+   "canonical_name": "JSTOR",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
     [
      692,
      843
@@ -27,9 +48,9 @@
    ]
   },
   {
-   "canonical_name": "U.S. District Court in Massachusetts",
+   "canonical_name": "The U.S. District Court in Massachusetts",
    "aliases": [
-    "U.S. District Court in Massachusetts"
+    "the U.S. District Court in Massachusetts"
    ],
    "kind": "organisation",
    "spans": [
@@ -40,23 +61,9 @@
    ]
   },
   {
-   "canonical_name": "FBI",
-   "aliases": [
-    "FBI"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     1108,
-     1154
-    ]
-   ]
-  },
-  {
    "canonical_name": "Greg Maxwell",
    "aliases": [
-    "contributor to Wikipedia and Wikimedia Commons",
-    "Greg Maxwell"
+    "Maxwell"
    ],
    "kind": "person",
    "spans": [
@@ -65,98 +72,165 @@
      1508
     ]
    ]
-  },
-  {
-   "canonical_name": "Wikimedia Foundation's Board of Trustees",
-   "aliases": [
-    "Wikimedia Foundation's Board of Trustees"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     1154,
-     1267
-    ]
-   ]
   }
  ],
  "statements": [
   {
    "id": "22-s1",
-   "actor": "base_author",
+   "actor": "Aaron Swartz",
    "actor_aliases": [
-    "base_author"
+    "Aaron Swartz",
+    "Swartz"
    ],
-   "text": "The arrest and subsequent criminal charges against Aaron Swartz, a Harvard University fellow and open source programmer, stem from his unauthorized downloading of millions of copyrighted academic articles from the JSTOR repository, an act that has ignited a broader debate regarding the enforcement of digital copyright laws and public access to scholarly information.",
-   "text_short": "Aaron Swartz faces criminal charges for downloading millions of copyrighted academic articles from JSTOR, sparking debate over digital access.",
+   "text": "Aaron Swartz, a Harvard fellow and open source programmer, faces multiple computer fraud charges for downloading millions of copyrighted academic articles from JSTOR, an act that has ignited a fierce debate over the balance between strict copyright enforcement and public access to knowledge. This legal action against Swartz, who is a prominent advocate for open culture, highlights the severe consequences that current digital rights management systems can impose on individuals who attempt to share information freely.",
+   "text_short": "Aaron Swartz faces severe computer fraud charges for downloading millions of copyrighted academic articles, sparking a debate over copyright enforcement versus open access.",
    "char_start": 0,
-   "char_end": 692,
+   "char_end": 510,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1111,
+    "rouge2_precision": 0.0933,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
    "id": "22-s2",
+   "actor": "The indictment",
+   "actor_aliases": [
+    "The indictment"
+   ],
+   "text": "The federal indictment details how Swartz allegedly bypassed security measures at MIT by connecting a personal laptop as a guest to the university's network, then used a computer script to systematically download millions of restricted academic papers from the JSTOR repository. These specific allegations of unauthorized access and data exfiltration form the basis for the criminal charges brought against him, framing his actions as a deliberate violation of computer security laws rather than a simple case of accessing public information.",
+   "text_short": "The indictment alleges Swartz used a laptop to access the MIT network and download millions of restricted academic papers from JSTOR.",
+   "char_start": 510,
+   "char_end": 843,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.3,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "22-s3",
    "actor": "JSTOR",
    "actor_aliases": [
-    "JSTOR",
-    "academic journal repository"
+    "JSTOR"
    ],
-   "text": "While the JSTOR repository has decided against pursuing civil litigation against Aaron Swartz regarding the unauthorized downloading of its academic articles, the institution maintains that the individual remains legally liable for the violation of its copyright protections and the unauthorized access to its digital database.",
-   "text_short": "JSTOR has chosen not to pursue civil litigation against Swartz but maintains his actions violated its copyright protections.",
-   "char_start": 692,
-   "char_end": 913,
+   "text": "Despite the fact that JSTOR, the academic repository from which the data was stolen, has chosen not to pursue civil litigation against Swartz and has accepted the return of the stolen hard drive, the U.S. District Court in Massachusetts has proceeded to indict him with serious criminal charges. This situation underscores a critical legal and ethical conflict where the victim of the data theft has opted for a non-prosecution strategy, while the state maintains that the act of unauthorized digital access constitutes a severe crime warranting criminal prosecution.",
+   "text_short": "While JSTOR forgave Swartz and accepted the returned data, the U.S. District Court in Massachusetts indicted him with serious criminal charges.",
+   "char_start": 510,
+   "char_end": 843,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.0674,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "22-s4",
+   "actor": "Aaron Swartz",
+   "actor_aliases": [
+    "Aaron Swartz",
+    "Swartz"
+   ],
+   "text": "Aaron Swartz has entered a plea of not guilty to all criminal charges brought against him, a legal stance that reflects his deep commitment to the principles of open culture and his belief that the current legal framework is unjustly criminalizing the sharing of information. By refusing to admit guilt, Swartz challenges the prevailing judicial approach to digital rights, arguing that his actions were an attempt to democratize access to knowledge rather than a malicious act of theft.",
+   "text_short": "Aaron Swartz pleaded not guilty to all charges, asserting that the legal framework unjustly criminalizes the sharing of information.",
+   "char_start": 843,
+   "char_end": 1288,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2941,
+    "rouge2_precision": 0.2222,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "22-s5",
+   "actor": "Aaron Swartz",
+   "actor_aliases": [
+    "Aaron Swartz",
+    "Swartz"
+   ],
+   "text": "The individual previously accessed approximately 20% of the U.S. Government's publicly funded PACER database of court decisions, an action that triggered a federal investigation by the FBI and established a pattern of challenging digital access restrictions before the current legal troubles began.",
+   "text_short": "The individual's prior access to government court records triggered a federal investigation, highlighting a pattern of challenging digital access restrictions.",
+   "char_start": 843,
+   "char_end": 1288,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.2791,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
    }
   },
   {
-   "id": "22-s3",
-   "actor": "base_author",
+   "id": "22-s6",
+   "actor": "Aaron Swartz",
    "actor_aliases": [
-    "base_author"
+    "Aaron Swartz",
+    "Swartz"
    ],
-   "text": "Following his arrest for computer fraud and unauthorized access to a protected computer, Aaron Swartz was released on a $100,000 unsecured bond after entering a not guilty plea to all charges, a legal outcome that reflects the ongoing judicial process concerning the severity of the alleged digital crimes.",
-   "text_short": "Aaron Swartz entered a not guilty plea regarding several computer fraud accusations and was freed on a $100,000 bond.",
-   "char_start": 913,
+   "text": "In 2006, the individual actively campaigned for a seat on the Wikimedia Foundation's Board of Trustees, demonstrating a long-standing commitment to open culture principles that now stands in stark contrast to the severe legal consequences faced for similar digital access activities.",
+   "text_short": "The individual's past advocacy for open culture through a Wikimedia board candidacy now contrasts sharply with the severe legal consequences faced for similar digital access activities.",
+   "char_start": 843,
    "char_end": 1288,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2105,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
+    "rouge2_precision": 0.1667,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
    }
   },
   {
-   "id": "22-s4",
+   "id": "22-s7",
+   "actor": "Aaron Swartz",
+   "actor_aliases": [
+    "Aaron Swartz",
+    "Swartz"
+   ],
+   "text": "The individual authored a widely cited essay titled 'Who Writes Wikipedia?', which serves as a foundational text for understanding the collaborative nature of open-source knowledge production, a value system that underpins the current debate over copyright enforcement and digital access rights.",
+   "text_short": "The individual's authorship of a foundational essay on open-source knowledge production underscores the value system currently at odds with strict copyright enforcement.",
+   "char_start": 843,
+   "char_end": 1288,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0488,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "22-s8",
    "actor": "Greg Maxwell",
    "actor_aliases": [
     "Greg Maxwell",
-    "contributor to Wikipedia and Wikimedia Commons"
+    "Maxwell"
    ],
-   "text": "Aaron Swartz faced legal charges for downloading academic papers. Greg Maxwell, who works with the Wikimedia Foundation, released a torrent on The Pirate Bay. This file holds 33 gigabytes of public domain papers from the Philosophical Transactions of the Royal Society. The action supports a movement against limiting access to old scholarly works.",
-   "text_short": "In reaction to Swartz's prosecution, Greg Maxwell released a large collection of public domain academic papers on The Pirate Bay.",
+   "text": "A person who helps run Wikimedia Commons put up a torrent on The Pirate Bay after someone was arrested. This file holds 33 gigabytes of documents from the Philosophical Transactions of the Royal Society. The goal was to get around paywalls for items that are public domain in the United States.",
+   "text_short": "A contributor to the Wikimedia Commons has released a torrent of public domain papers to bypass paywalls, highlighting the tension between copyright enforcement and public access.",
    "char_start": 1288,
    "char_end": 1508,
    "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2692,
+    "rouge2_precision": 0.26,
     "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "no"
+    "in_text": "no",
+    "actor_correct": "yes"
    }
   }
  ],
