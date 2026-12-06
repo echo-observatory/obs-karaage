@@ -15,7 +15,7 @@ ARTICLE_IDS = range(1, 31)   # the 30 articles of the test dataset
 # Together they cover each rejection reason, actors with and without a kind, and the articles run
 # without paraphrasing. Quality is measured by the evals, not by these tests.
 RECORDED_IDS = [3, 4, 5, 15, 22, 26, 28]
-PROFILE = "qwen3.5-9b"
+PROFILE = "qwen3.6-35b-a3b"
 RECORDINGS = Path(__file__).parent / "recordings"
 EXPECTED = RECORDINGS / PROFILE / "expected"
 

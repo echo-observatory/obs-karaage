@@ -9,7 +9,7 @@ It is the "Infer statements" step of the Observatory pipeline; see the `pipeline
 
 On the test dataset of 30 articles, with [uv](https://docs.astral.sh/uv/) and [LM Studio](https://lmstudio.ai/):
 
-1. In LM Studio, on Apple silicon, download the model `qwen/qwen3.5-9b` in its MLX 4-bit build, load it with a context length of at least 8,000 tokens, and start the local server.
+1. In LM Studio, on Apple silicon, download the model `qwen/qwen3.6-35b-a3b` in its MLX 4-bit build (about 20 GB), load it with a context length of at least 8,000 tokens, and start the local server.
 2. From a clone of this repo:
 
    ```bash
@@ -79,7 +79,7 @@ Set them with `KARAAGE_*` environment variables, or in a `.env` file in the work
 
 | Variable | Meaning | Default |
 | --- | --- | --- |
-| `KARAAGE_PROFILE` | a shipped profile name, or the path to a profile file | `qwen3.5-9b` |
+| `KARAAGE_PROFILE` | a shipped profile name, or the path to a profile file | `qwen3.6-35b-a3b` |
 | `KARAAGE_BASE_URL` | API base URL of the profile's backend | `http://127.0.0.1:1234/v1` for LM Studio, `https://openrouter.ai/api/v1` for OpenRouter |
 | `KARAAGE_API_KEY` | API key, required for profiles on OpenRouter or another OpenAI-compatible server | none needed for LM Studio |
 
@@ -99,10 +99,12 @@ A profile fixes the model, the backend and build it runs on, and how it is drive
 
 | Profile | Runs | For |
 | --- | --- | --- |
-| `qwen3.5-9b` (default) | Qwen3.5 9B on LM Studio, MLX 4-bit, with reasoning off; the prompts were written for it | any data |
-| `qwen3.5-9b-openrouter` | the same model and settings on OpenRouter, from bf16 providers only | public data only (team rule above) |
+| `qwen3.6-35b-a3b` (default) | Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off: a mixture-of-experts model, fast, and more accurate than Qwen3.5 9B in the attribution eval | any data |
+| `qwen3.8-27b` | Qwen3.8 27B on LM Studio, MLX 4-bit, with reasoning off: the most precise attribution in the attribution eval, about nine times slower than the default | any data |
+| `qwen3.5-9b` | Qwen3.5 9B on LM Studio, MLX 4-bit, with reasoning off: the default up to 1.5.0 | any data |
+| `qwen3.5-9b-openrouter` | Qwen3.5 9B with the same settings on OpenRouter, from bf16 providers only | public data only (team rule above) |
 
-A custom profile is a TOML file shaped like [`src/karaage/profiles/qwen3.5-9b.toml`](src/karaage/profiles/qwen3.5-9b.toml), with a name of its own. Pass its path as the profile; outputs label it `custom:<name>`.
+A custom profile is a TOML file shaped like [`src/karaage/profiles/qwen3.6-35b-a3b.toml`](src/karaage/profiles/qwen3.6-35b-a3b.toml), with a name of its own. Pass its path as the profile; outputs label it `custom:<name>`.
 
 ```toml
 name = "my-profile"
@@ -113,7 +115,7 @@ embedding_model = "intfloat/multilingual-e5-large-instruct"
 # seed = 0                       # optional; sent with every request when set
 
 [backends.lmstudio]              # exactly one section: the backend the profile runs on
-model = "qwen/qwen3.5-9b"        # the model id on that backend
+model = "qwen/qwen3.6-35b-a3b"   # the model id on that backend
 reasoning_off = "request-parameter"
 format = "mlx"                   # the build, as LM Studio reports it
 quantization = "4bit"
@@ -225,7 +227,7 @@ On an Apple M5 Pro laptop with LM Studio, the default profile takes about 12 sec
 ## Output
 
 Each document's output is a JSON object, described by the JSON Schema [`src/karaage/schemas/output.schema.json`](src/karaage/schemas/output.schema.json). Every field is always present; empty lists and `null` stand for absent values.
-[`tests/recordings/qwen3.5-9b/expected/26.json`](tests/recordings/qwen3.5-9b/expected/26.json) is an example, without the provenance fields that change from run to run.
+[`tests/recordings/qwen3.6-35b-a3b/expected/26.json`](tests/recordings/qwen3.6-35b-a3b/expected/26.json) is an example, without the provenance fields that change from run to run.
 
 | Field | Content |
 | --- | --- |
@@ -307,8 +309,8 @@ After a change to prompts, schemas, output limits or the default profile, record
 KARAAGE_LLM_MODE=record uv run pytest tests/test_articles.py
 ```
 
-Each article's responses are in one file, `tests/recordings/qwen3.5-9b/<id>.json`, rewritten from scratch when the article is recorded again; `"tests/test_articles.py::test_article[26]"` records article 26 alone.
-Then check the changed outputs in `tests/recordings/qwen3.5-9b/expected/` before committing them. A change to the method is also checked by a human on the HTML reports of the test articles.
+Each article's responses are in one file, `tests/recordings/qwen3.6-35b-a3b/<id>.json`, rewritten from scratch when the article is recorded again; `"tests/test_articles.py::test_article[26]"` records article 26 alone.
+Then check the changed outputs in `tests/recordings/qwen3.6-35b-a3b/expected/` before committing them. A change to the method is also checked by a human on the HTML reports of the test articles.
 
 A change to the output alone, which sends no new request to the LLM, needs no recording: `KARAAGE_UPDATE_EXPECTED=1 uv run pytest tests/test_articles.py` rewrites the expected outputs from a replay.
 

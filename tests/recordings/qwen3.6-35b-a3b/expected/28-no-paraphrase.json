@@ -1,0 +1,65 @@
+{
+ "document_id": "28",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 1561,
+ "text_sha256": "c7c3c5162f91e97e261f3473094142731f9883634ecda0c2d0a2ba9f6ce8c525",
+ "main_point": "The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal precedent in combating online piracy and protecting intellectual property rights.",
+ "main_point_method": "single",
+ "actors": [
+  {
+   "canonical_name": "Peter Tonagh",
+   "aliases": [
+    "the chief executive of copyright holders Foxtel"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     899,
+     1065
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Graham Bruke",
+   "aliases": [
+    "co-executive of the other copyright holder in the case, Village Roadshow"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     1178,
+     1235
+    ]
+   ]
+  }
+ ],
+ "statements": [],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.6-35b-a3b",
+  "profile_settings": {
+   "name": "qwen3.6-35b-a3b",
+   "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.6-35b-a3b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "model_reported": "qwen/qwen3.6-35b-a3b",
+  "paraphrase": false,
+  "narrator_statements": false
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "document_id": "4",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 1707,
+ "text_sha256": "c7836c555258302a131a14ddf6cbadfdcc6257301b29bc9ed39bc909a93e1861",
+ "main_point": "The U.S. Supreme Court unanimously ruled that file-sharing companies can be sued for copyright infringement if they actively encourage illegal use, sending a strong message against such business models while leaving specific legal tests for lower courts.",
+ "main_point_method": "single",
+ "actors": [
+  {
+   "canonical_name": "U.S. Supreme Court",
+   "aliases": [
+    "the court",
+    "the Justices"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     328,
+     475
+    ],
+    [
+     1329,
+     1406
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Justice David Souter",
+   "aliases": [
+    "Writing for the court"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     526,
+     895
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Fred von Lohmann",
+   "aliases": [
+    "senior staff attorney for the EFF",
+    "He"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     1480,
+     1614
+    ]
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "4-s1",
+   "actor": "Justice David Souter",
+   "actor_aliases": [
+    "Justice David Souter",
+    "Writing for the court"
+   ],
+   "text": "Companies that distribute devices with the explicit goal of encouraging their use for copyright violations are legally responsible for the resulting third-party infringement. This responsibility applies even if the devices have legitimate uses. The court determined that actively promoting illegal use, rather than simply distributing devices while knowing about third-party actions, creates liability for the infringing acts committed by users.",
+   "text_short": "Companies actively encouraging copyright infringement via their devices are liable for resulting illegal acts, regardless of lawful uses.",
+   "char_start": 328,
+   "char_end": 895,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1765,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  }
+ ],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.6-35b-a3b",
+  "profile_settings": {
+   "name": "qwen3.6-35b-a3b",
+   "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.6-35b-a3b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "model_reported": "qwen/qwen3.6-35b-a3b",
+  "paraphrase": true,
+  "narrator_statements": false
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "document_id": "26",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 3229,
+ "text_sha256": "21ef0022bb4ca9690a0c4a5c7c82034fa3d126f67196367f57faf77d718ed1f6",
+ "main_point": "The European Parliament's rejection of ACTA, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals that threatened internet freedom.",
+ "main_point_method": "single",
+ "actors": [
+  {
+   "canonical_name": "Open Rights Group",
+   "aliases": [
+    "the UK's Open Rights Group (ORG)"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     440,
+     664
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Charles Arthur",
+   "aliases": [
+    "The Guardian's technology editor Charles Arthur",
+    "Arthur",
+    "he"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     1036,
+     1263
+    ],
+    [
+     1472,
+     2171
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Sebastian Nerz",
+   "aliases": [
+    "vice-president of the Pirate Party of Germany"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     2247,
+     2537
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Accessnow.org",
+   "aliases": [
+    "US-based pressure group Accessnow.org"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     2558,
+     2687
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Wikileaks",
+   "aliases": [
+    "whistleblowing site Wikileaks",
+    "Their"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     2992,
+     3229
+    ]
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "26-s1",
+   "actor": "Charles Arthur",
+   "actor_aliases": [
+    "Charles Arthur",
+    "The Guardian's technology editor Charles Arthur",
+    "Arthur",
+    "he"
+   ],
+   "text": "The Anti-Counterfeiting Trade Agreement failed because its vague wording allowed customs officials to search travelers' electronic devices for copyright-infringing content, while the secrecy maintained by both the Bush and Obama administrations during negotiations fueled widespread public opposition to the deal's threat to internet freedom.",
+   "text_short": "Vague ACTA provisions and government secrecy caused its defeat by threatening internet freedom.",
+   "char_start": 1036,
+   "char_end": 2247,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1739,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s2",
+   "actor": "Wikileaks",
+   "actor_aliases": [
+    "Wikileaks",
+    "whistleblowing site Wikileaks",
+    "Their"
+   ],
+   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer' that threatened digital rights and fair use.",
+   "text_short": "Leaked ACTA drafts threatened digital rights by targeting file-sharing sites and consumer electronics.",
+   "char_start": 2992,
+   "char_end": 3229,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.2955,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  }
+ ],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.6-35b-a3b",
+  "profile_settings": {
+   "name": "qwen3.6-35b-a3b",
+   "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.6-35b-a3b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "model_reported": "qwen/qwen3.6-35b-a3b",
+  "paraphrase": true,
+  "narrator_statements": false
+ }
+}

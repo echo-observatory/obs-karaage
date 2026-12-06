@@ -1,0 +1,248 @@
+{
+ "557af8d07fc87dc0e5990957242671221468d9fcb7536494e56abe4df72b84c2": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"sources\": [{\"main\": \"U.S. Supreme Court\", \"other\": [\"the court\", \"the Justices\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 5, \"segments\": [5, 7]}, {\"cue\": 20, \"segments\": [20, 21]}]}, {\"main\": \"Justice David Souter\", \"other\": [\"Writing for the court\"], \"kind\": \"person\", \"passages\": [{\"cue\": 9, \"segments\": [10, 12]}]}, {\"main\": \"Fred von Lohmann\", \"other\": [\"senior staff attorney for the EFF\", \"He\"], \"kind\": \"person\", \"passages\": [{\"cue\": 23, \"segments\": [24, 25]}]}]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796565246,
+  "id": "chatcmpl-tn2ketsapvfbxn63p57y7",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 171,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 980,
+   "prompt_tokens_details": null,
+   "total_tokens": 1151
+  }
+ },
+ "613a0fed1057ef044398ba37d2c7c9d0c445aebc2c90470bba317316846bd87d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Justice David Souter\": [\"Distributors who promote device use for copyright infringement via clear expression or affirmative steps are liable for resulting third-party infringement, regardless of lawful uses.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796565250,
+  "id": "chatcmpl-4j16pvx2xg97x4oqstxj6f",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 38,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 887,
+   "prompt_tokens_details": null,
+   "total_tokens": 925
+  }
+ },
+ "7980107a20e9bdf955620c0ab05415179a6b202ad979ef87e50ed7fb42b72a09": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Companies that distribute devices with the explicit goal of encouraging their use for copyright violations are legally responsible for the resulting third-party infringement. This responsibility applies even if the devices have legitimate uses. The court determined that actively promoting illegal use, rather than simply distributing devices while knowing about third-party actions, creates liability for the infringing acts committed by users.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796565253,
+  "id": "chatcmpl-r1k6mf9uv1iftn1mhc1yk",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 78,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 240,
+   "prompt_tokens_details": null,
+   "total_tokens": 318
+  }
+ },
+ "a69524df059d76cab8c6ba7621e7f177a78a514fa2cc7f5fa2f10bb2625e45e0": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"Distributors who promote device use for copyrigh\", \"rephrased\": \"Businesses that distribute devices with the specific intent of promoting their use for copyright infringement, demonstrated by clear expression or affirmative steps to foster such illegal activity, are legally liable for the resulting third-party infringement, regardless of whether the device has lawful applications. This ruling establishes that active encouragement of illegal use, going beyond mere distribution with knowledge of third-party actions, creates liability for the infringing acts committed by users.\", \"summary\": \"Companies actively encouraging copyright infringement via their devices are liable for resulting illegal acts, regardless of lawful uses.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796565251,
+  "id": "chatcmpl-353fxcbedildysumavlrg6",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 133,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1677,
+   "prompt_tokens_details": null,
+   "total_tokens": 1810
+  }
+ },
+ "b46a46263fb15560147a57b11ec87db2c44d5003de25699ed7cae9115344251f": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796565255,
+  "id": "chatcmpl-8iz8mnr68z685bynwtvybe",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 262,
+   "prompt_tokens_details": null,
+   "total_tokens": 277
+  }
+ },
+ "c1611f27ae893019cfe643c2cda8a64e7206ece5524826f7f0da976bb669074b": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"main_point\": \"The U.S. Supreme Court unanimously ruled that file-sharing companies can be sued for copyright infringement if they actively encourage illegal use, sending a strong message against such business models while leaving specific legal tests for lower courts.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796565249,
+  "id": "chatcmpl-zlgwt9msonu6uhqaedt0c",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 49,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 608,
+   "prompt_tokens_details": null,
+   "total_tokens": 657
+  }
+ }
+}

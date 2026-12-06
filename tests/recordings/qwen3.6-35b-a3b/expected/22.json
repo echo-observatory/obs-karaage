@@ -1,0 +1,70 @@
+{
+ "document_id": "22",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 1640,
+ "text_sha256": "304e2cebefdff49a89687195d4aadc4fdb8952f81acc921b87fe2b0bf11d0aa5",
+ "main_point": "Aaron Swartz's arrest for downloading JSTOR articles highlights the conflict between open access advocates and restrictive academic publishing, raising stakes for digital rights and free information.",
+ "main_point_method": "single",
+ "actors": [
+  {
+   "canonical_name": "indictment",
+   "aliases": [],
+   "kind": null,
+   "spans": [
+    [
+     513,
+     1004
+    ]
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "22-s1",
+   "actor": "indictment",
+   "actor_aliases": [
+    "indictment"
+   ],
+   "text": "The U.S. District Court in Massachusetts has indicted Aaron Swartz for allegedly bypassing institutional security by connecting a laptop to the MIT network and using automated scripts to download a substantial portion of JSTOR’s academic journal repository. This legal action, resulting in a $100,000 unsecured bond after Swartz pleaded not guilty, underscores the severe criminal penalties applied to acts of digital access that challenge the restrictive business models of academic publishing, highlighting the intense conflict between open information advocates and established intellectual property regimes.",
+   "text_short": "Federal indictment of Aaron Swartz for mass-downloading JSTOR articles highlights the criminalization of challenging academic publishing restrictions.",
+   "char_start": 513,
+   "char_end": 1004,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.2093,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  }
+ ],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.6-35b-a3b",
+  "profile_settings": {
+   "name": "qwen3.6-35b-a3b",
+   "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.6-35b-a3b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "model_reported": "qwen/qwen3.6-35b-a3b",
+  "paraphrase": true,
+  "narrator_statements": false
+ }
+}

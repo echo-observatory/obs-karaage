@@ -10,7 +10,7 @@ from dataclasses import dataclass, field
 
 from dotenv import find_dotenv, load_dotenv
 
-DEFAULT_PROFILE = "qwen3.5-9b"
+DEFAULT_PROFILE = "qwen3.6-35b-a3b"
 
 # Default base URL per backend; `openai` stands for any other OpenAI-compatible server.
 BACKENDS = {
