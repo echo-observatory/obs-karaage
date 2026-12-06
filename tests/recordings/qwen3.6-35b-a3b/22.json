@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Aaron Swartz\", \"other\": [\"a fellow at Harvard University's Center for Ethics\", \"an open source programmer\", \"involved with creating the RSS 1.0 specification\", \"more generally in the open culture movement\"], \"kind\": \"person\", \"passages\": []}, {\"main\": \"the indictment\", \"other\": [], \"kind\": \"document\", \"passages\": [{\"cue\": 5, \"segments\": [5, 11]}]}, {\"main\": \"JSTOR\", \"other\": [\"an academic journal repository\"], \"kind\": \"organisation\", \"passages\": []}, {\"main\": \"U.S. District Court in Massachusetts\", \"other\": [], \"kind\": \"organisation\", \"passages\": []}, {\"main\": \"FBI\", \"other\": [], \"kind\": \"organisation\", \"passages\": []}, {\"main\": \"Wikimedia Foundation\", \"other\": [], \"kind\": \"organisation\", \"passages\": []}, {\"main\": \"Greg Maxwell\", \"other\": [\"a contributor to Wikipedia and Wikimedia Commons\"], \"kind\": \"person\", \"passages\": []}]}",
+     "content": "{\"sources\": [{\"main\": \"Aaron Swartz\", \"other\": [], \"kind\": \"person\", \"passages\": []}, {\"main\": \"U.S. District Court in Massachusetts\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 5, \"segments\": [5, 12]}]}, {\"main\": \"Greg Maxwell\", \"other\": [], \"kind\": \"person\", \"passages\": []}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796593282,
-  "id": "chatcmpl-hv9ajt2hc8et793d577vy",
+  "created": 1796594253,
+  "id": "chatcmpl-a1jwe8aokw8l6s9idy4mn",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 240,
+   "completion_tokens": 95,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -37,10 +37,10 @@
    },
    "prompt_tokens": 1003,
    "prompt_tokens_details": null,
-   "total_tokens": 1243
+   "total_tokens": 1098
   }
  },
- "6985e18b50f01ab94f6dc73f6c9e3edcb3ed2f389d00f88916ac695555416940": {
+ "4be5336b1322455b16a30e958dfdf65f7b8b4914a969098ae2704c3b671a2080": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"the indictment\": [\"Swartz is accused of sneaking a laptop into MIT, connecting it to the network, and running a script to download JSTOR files. He was indicted by the U.S. District Court in Massachusetts, bailed on a $100,000 unsecured bond, and pleaded not guilty to all charges.\"]}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796593286,
-  "id": "chatcmpl-hj5x3qjcrxa749rvk9n3r7",
+  "created": 1796594261,
+  "id": "chatcmpl-yebytfm5lbguqp4il18jrl",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -68,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 73,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -76,12 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 924,
+   "prompt_tokens": 277,
    "prompt_tokens_details": null,
-   "total_tokens": 997
+   "total_tokens": 292
   }
  },
- "844aad436fd235aa41ee08fd428e2a3b3fd708752f7a1e09c870067cae34d0a8": {
+ "4ef7514b990505a1bd00800418825e390b114eb6291756e67de36f799bf42564": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Swartz is accused of sneaking a laptop into MIT, connecting it to the network, a\", \"rephrased\": \"The U.S. District Court in Massachusetts has indicted Aaron Swartz for allegedly bypassing institutional security by connecting a laptop to the MIT network and using automated scripts to download a substantial portion of JSTOR’s academic journal repository. This legal action, resulting in a $100,000 unsecured bond and a not-guilty plea, underscores the severe criminal penalties applied to digital access violations, framing the act of mass data retrieval as a serious federal offense rather than a technical oversight.\", \"summary\": \"Federal indictment of Aaron Swartz for mass JSTOR downloads highlights the criminalization of digital access violations.\"}}",
+     "content": "{\"0\": {\"original\": \"Indicted Swartz for wire fraud, computer fraud, unlawfully obtaining information\", \"rephrased\": \"The U.S. District Court in Massachusetts has indicted Aaron Swartz with wire fraud, computer fraud, and unlawfully obtaining information after he used a script on MIT's network to download two-thirds of the content from the academic repository JSTOR. This legal action underscores the severe consequences faced by individuals who challenge restrictive academic publishing models, framing the act of mass downloading not as open access advocacy but as criminal damage to protected computer systems.\", \"summary\": \"Mass downloading JSTOR content via MIT's network resulted in federal fraud charges, criminalizing open access efforts.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +99,8 @@
     }
    }
   ],
-  "created": 1796593287,
-  "id": "chatcmpl-re9wz61rd7gb3nxy89c95",
+  "created": 1796594259,
+  "id": "chatcmpl-ahp1e5ahsx76xintwnougd",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -109,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 161,
+   "completion_tokens": 144,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -117,9 +117,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1688,
+   "prompt_tokens": 1668,
    "prompt_tokens_details": null,
-   "total_tokens": 1849
+   "total_tokens": 1812
+  }
+ },
+ "bc760e3af955de188f3d438103c469e49c779fe93a0811628ba32337796990be": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"U.S. District Court in Massachusetts\": [\"Indicted Swartz for wire fraud, computer fraud, unlawfully obtaining information, and recklessly damaging a protected computer after he downloaded two-thirds of JSTOR material via a script on MIT's network.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796594258,
+  "id": "chatcmpl-7c5yzz30tesyz1kz56e7y",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 53,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 928,
+   "prompt_tokens_details": null,
+   "total_tokens": 981
   }
  },
  "ce27d10f45b00a4e58e3b1db366a06ef94ec57fde3810230b3a83fc676081b02": {
@@ -140,8 +181,8 @@
     }
    }
   ],
-  "created": 1796593285,
-  "id": "chatcmpl-r9lepoii26cl9rjzbt1",
+  "created": 1796594257,
+  "id": "chatcmpl-b4070u805hk7n954tn59yl",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -161,47 +202,6 @@
    "prompt_tokens": 578,
    "prompt_tokens_details": null,
    "total_tokens": 617
-  }
- },
- "e6191dbc5ade79c8b6cab7cc028746ea8853e6adf81c52cc5920a54c604bf751": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593289,
-  "id": "chatcmpl-dbutdtkky3nf7tnv7c009s",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 270,
-   "prompt_tokens_details": null,
-   "total_tokens": 285
   }
  }
 }
