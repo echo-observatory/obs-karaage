@@ -3,7 +3,7 @@
 Karaage infers attributable statements from English news articles. Each statement comes with the actor who made it, a rephrased version that stands alone, and the excerpt of the text it comes from.
 It is the "Infer statements" step of the Observatory pipeline; see the `pipeline` repo for how the components fit together.
 
-**Status:** the latest release is 1.4.0. Releases start at 1.1.0, the first of Karaage as a versioned package. Each release is on GitHub, with its package, a requirements file of the exact dependency versions it was tested with, and a reference run on the test dataset.
+**Status:** the latest release is 1.6.0. Releases start at 1.1.0, the first of Karaage as a versioned package. Each release is on GitHub, with its package, a requirements file of the exact dependency versions it was tested with, and a reference run on the test articles whose responses the tests record.
 
 ## Quick start
 
@@ -20,7 +20,7 @@ On the test dataset of 30 articles, with [uv](https://docs.astral.sh/uv/) and [L
 
 3. Open `out/19.html` to see how one article was processed, and `out/19.json` for its output.
 
-The run takes about 40 minutes on an Apple M5 Pro laptop. You can interrupt it at any time: the same command resumes where it stopped.
+The run takes about 12 minutes on an Apple M5 Pro laptop. You can interrupt it at any time: the same command resumes where it stopped.
 
 ## How it works
 
@@ -222,7 +222,7 @@ Retriever data is always processed with paraphrasing on (team rule).
 
 ### Time
 
-On an Apple M5 Pro laptop with LM Studio, the default profile takes about 12 seconds per 1,000 characters: about 40 minutes for the 30 test articles, which total 180,000 characters.
+On an Apple M5 Pro laptop with LM Studio, the default profile takes about 4 seconds per 1,000 characters: about 12 minutes for the 30 test articles, which total 180,000 characters. Qwen3.5 9B takes more than twice as long, and `qwen3.8-27b` takes about nine times as long.
 
 ## Output
 
@@ -287,7 +287,7 @@ A released version is never changed: a fix is a new version.
 The version comes from git tags: `1.1.0` on tag `v1.1.0`, and development versions such as `1.1.1.dev3+g1a2b3c4` in between. `karaage --version` prints it.
 Before 1.1.0, development versions read `1.1.0.devN+g…`, counted from the tag `start-1.1.0.dev0`, which marks the start of the restructuring and is not a release.
 
-Releases are made by [`.github/workflows/release.yml`](.github/workflows/release.yml) when a `v*` tag is pushed on `main`. It runs the tests, builds the package, exports the requirements file and creates a draft release. The maintainer then attaches the reference run, made live with the default profile on the test dataset, and publishes the release ([`COMMIT_CHECKLIST.md`](COMMIT_CHECKLIST.md)).
+Releases are made by [`.github/workflows/release.yml`](.github/workflows/release.yml) when a `v*` tag is pushed on `main`. It runs the tests, builds the package, exports the requirements file and creates a draft release. The maintainer then attaches the reference run, made live with the default profile on the seven test articles whose responses the tests record, and publishes the release ([`COMMIT_CHECKLIST.md`](COMMIT_CHECKLIST.md)).
 
 ## Development
 
