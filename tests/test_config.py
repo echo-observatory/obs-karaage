@@ -70,7 +70,7 @@ def sent_request(settings, profile):
 
 
 def test_shipped_profiles():
-    assert shipped_profiles() == ["qwen3.5-9b", "qwen3.5-9b-openrouter"]
+    assert shipped_profiles() == ["qwen3.5-9b", "qwen3.5-9b-openrouter", "qwen3.6-35b-a3b", "qwen3.8-27b"]
     local = load_profile("qwen3.5-9b")
     assert (local.label, local.context_tokens, local.temperature, local.seed) == ("qwen3.5-9b", 8000, 0.0, None)
     assert local.to_dict()["backends"] == {"lmstudio": {
@@ -110,7 +110,7 @@ def test_backend_sections(tmp_path, sections, error):
 
 def test_settings(monkeypatch):
     settings = load_settings()
-    assert (settings.profile, settings.base_url, settings.api_key) == ("qwen3.5-9b", None, None)
+    assert (settings.profile, settings.base_url, settings.api_key) == ("qwen3.6-35b-a3b", None, None)
     assert "api_key" not in repr(settings)
     assert connection(settings, "lmstudio") == ("http://127.0.0.1:1234/v1", "lm-studio")
     with pytest.raises(ValueError, match="needs an API key"):

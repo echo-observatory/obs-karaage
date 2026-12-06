@@ -1,0 +1,14 @@
+name = "qwen3.8-27b"
+description = "Qwen3.8 27B on LM Studio, MLX 4-bit, with reasoning off. The most precise attribution in the attribution eval, about nine times slower than the default profile."
+
+context_tokens = 8000   # LM Studio must load the model with a context length of at least this
+temperature = 0
+embedding_model = "intfloat/multilingual-e5-large-instruct"
+
+# LM Studio's own build of the model in MLX 4-bit. Its reasoning defaults to xhigh in LM Studio;
+# the `reasoning_effort` request parameter turns it off.
+[backends.lmstudio]
+model = "qwen/qwen3.8-27b"
+reasoning_off = "request-parameter"
+format = "mlx"
+quantization = "4bit"

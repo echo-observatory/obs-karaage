@@ -1,0 +1,193 @@
+{
+ "document_id": "26",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 3229,
+ "text_sha256": "21ef0022bb4ca9690a0c4a5c7c82034fa3d126f67196367f57faf77d718ed1f6",
+ "main_point": "The European Parliament's rejection of ACTA, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals that threatened internet freedom.",
+ "main_point_method": "single",
+ "actors": [
+  {
+   "canonical_name": "Open Rights Group",
+   "aliases": [
+    "the UK's Open Rights Group (ORG)"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     440,
+     664
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Charles Arthur",
+   "aliases": [
+    "The Guardian's technology editor Charles Arthur",
+    "Arthur",
+    "he"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     1036,
+     1263
+    ],
+    [
+     1472,
+     2171
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Sebastian Nerz",
+   "aliases": [
+    "vice-president of the Pirate Party of Germany"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     2247,
+     2537
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Accessnow.org",
+   "aliases": [
+    "US-based pressure group Accessnow.org"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     2558,
+     2687
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Wikileaks",
+   "aliases": [
+    "whistleblowing site Wikileaks",
+    "Their"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     2992,
+     3229
+    ]
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "26-s1",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against and only 39 in favor, represents a triumph for digital rights and democratic transparency over secretive international trade deals. This outcome was driven by sustained public pressure and activist mobilization, which successfully countered the agreement’s vague provisions and lack of legislative oversight. The UK’s Open Rights Group emphasized that the European Commission must now await a European Court of Justice ruling on the agreement’s compatibility with European law before determining any further steps.",
+   "text_short": "The European Parliament’s rejection of ACTA marks a democratic victory over secretive trade deals, with the Commission awaiting a court ruling on its legal compatibility.",
+   "char_start": 0,
+   "char_end": 1036,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2747,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s2",
+   "actor": "Charles Arthur",
+   "actor_aliases": [
+    "Charles Arthur",
+    "The Guardian's technology editor Charles Arthur",
+    "Arthur",
+    "he"
+   ],
+   "text": "The Anti-Counterfeiting Trade Agreement failed to gain traction because its vague wording threatened to allow customs officials to search travelers’ electronic devices for copyright-infringing content, thereby endangering internet freedom. This risk was amplified by the agreement’s secretive negotiation process under both the Bush and Obama administrations, which denied public access to the draft documents under claims of national security. Consequently, widespread public opposition emerged, rendering the deal politically unsustainable against the growing tide of digital rights activism.",
+   "text_short": "ACTA’s vague provisions and secretive negotiation process fueled public opposition, making the deal politically unsustainable and threatening internet freedom.",
+   "char_start": 1036,
+   "char_end": 2247,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1519,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s3",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The Anti-Counterfeiting Trade Agreement, signed by the United States, Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea, was criticized for granting the United States a structural competitive advantage over other nations. The campaign against the agreement gained momentum after a leaked draft was published on WikiLeaks, revealing provisions that would have forced internet service providers to disclose customer information and potentially outlawed multi-region CD and DVD players. These revelations highlighted the agreement’s potential to undermine digital privacy and consumer rights.",
+   "text_short": "The Anti-Counterfeiting Trade Agreement was criticized for granting the US a competitive advantage and undermining digital privacy through leaked provisions.",
+   "char_start": 2537,
+   "char_end": 2992,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.2619,
+    "paraphrased": false,
+    "in_text": "uncertain",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s4",
+   "actor": "Wikileaks",
+   "actor_aliases": [
+    "Wikileaks",
+    "whistleblowing site Wikileaks",
+    "Their"
+   ],
+   "text": "The leaked draft of the Anti-Counterfeiting Trade Agreement contained provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively targeting platforms like The Pirate Bay. These measures raised concerns about the erosion of digital privacy and the restriction of consumer access to media content. The publication of these details on WikiLeaks exposed the agreement’s potential to infringe on individual rights and digital freedoms, fueling further opposition to the deal.",
+   "text_short": "The leaked ACTA draft revealed provisions targeting digital privacy and consumer rights, such as forcing ISPs to disclose customer data and banning multi-region players.",
+   "char_start": 2992,
+   "char_end": 3229,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1463,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  }
+ ],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.6-35b-a3b",
+  "profile_settings": {
+   "name": "qwen3.6-35b-a3b",
+   "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.6-35b-a3b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "model_reported": "qwen/qwen3.6-35b-a3b",
+  "paraphrase": true,
+  "narrator_statements": true
+ }
+}

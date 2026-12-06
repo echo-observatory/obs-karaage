@@ -1,0 +1,91 @@
+{
+ "document_id": "3",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 1876,
+ "text_sha256": "6424340432b09d20bbcaedd31df34fabb5efb6fbe7c013f34fc1d7a565eb25e1",
+ "main_point": "As the Supreme Court weighs the Grokster file-sharing case, EFF protesters ironically had MPAA's Jack Valenti sign Betamax tapes, highlighting the stark contrast between his 1982 condemnation of VCRs and today's digital distribution challenges.",
+ "main_point_method": "single",
+ "actors": [
+  {
+   "canonical_name": "Jack Valenti",
+   "aliases": [
+    "Valenti",
+    "president of the Motion Picture Association of America (MPAA)"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     713,
+     957
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Sheryl Crow",
+   "aliases": [
+    "Recording Artists' Coalition spokesperson",
+    "professional singer",
+    "Crow"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     1269,
+     1702
+    ]
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "3-s1",
+   "actor": "Sheryl Crow",
+   "actor_aliases": [
+    "Sheryl Crow",
+    "Recording Artists' Coalition spokesperson",
+    "professional singer",
+    "Crow"
+   ],
+   "text": "The Grokster file-sharing technology enables the distribution of millions of perfect digital copies, a capability that starkly contrasts with the measurably inferior quality of second copies produced by Betamax video recorders. This technological shift necessitates a strict interpretation of the US Constitution's copyright clause, which grants authors exclusive rights to their writings, to ensure that the progress of useful arts is not undermined by the ease of mass reproduction inherent in digital media.",
+   "text_short": "Grokster's ability to distribute millions of perfect copies demands strict constitutional copyright enforcement to protect authors' rights against digital reproduction.",
+   "char_start": 1269,
+   "char_end": 1702,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1622,
+    "paraphrased": false,
+    "in_text": "uncertain",
+    "actor_correct": "no"
+   }
+  }
+ ],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.6-35b-a3b",
+  "profile_settings": {
+   "name": "qwen3.6-35b-a3b",
+   "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.6-35b-a3b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "model_reported": "qwen/qwen3.6-35b-a3b",
+  "paraphrase": false,
+  "narrator_statements": false
+ }
+}

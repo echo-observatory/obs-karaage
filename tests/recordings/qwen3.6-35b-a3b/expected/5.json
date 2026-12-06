@@ -1,0 +1,223 @@
+{
+ "document_id": "5",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 2047,
+ "text_sha256": "cdc0465e43c4c8e5016ad45842a861f9e5ffb6b3754d34c4558e240169cc5fdf",
+ "main_point": "Sony BMG faces class action lawsuits for secretly installing dangerous, hidden DRM rootkits on users' computers, sparking legal, security, and ethical backlash over deceptive practices and consumer rights violations.",
+ "main_point_method": "single",
+ "actors": [
+  {
+   "canonical_name": "California",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     471,
+     680
+    ]
+   ]
+  },
+  {
+   "canonical_name": "New York",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     680,
+     763
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Mathew Gilliat-Smith",
+   "aliases": [
+    "the CEO of First 4 Internet"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     860,
+     884
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Sony BMG Music Entertainment Vice President",
+   "aliases": [],
+   "kind": "person",
+   "spans": [
+    [
+     969,
+     1212
+    ]
+   ]
+  },
+  {
+   "canonical_name": "security experts",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     1315,
+     1418
+    ]
+   ]
+  },
+  {
+   "canonical_name": "media rights activists",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     1421,
+     1626
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Sony",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     1626,
+     1711
+    ]
+   ]
+  },
+  {
+   "canonical_name": "The license agreement",
+   "aliases": [
+    "end user license agreement",
+    "EULA"
+   ],
+   "kind": null,
+   "spans": [
+    [
+     1711,
+     1823
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Thomas Hesse",
+   "aliases": [
+    "of Sony BMG"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     1893,
+     2047
+    ]
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "5-s1",
+   "actor": "California",
+   "actor_aliases": [
+    "California"
+   ],
+   "text": "Legal challenges filed in California assert that Sony BMG’s digital rights management software violates state consumer protection and computer spyware laws by secretly installing hidden rootkits on users' computers. These lawsuits argue that the deceptive installation process and the resulting security vulnerabilities constitute unfair competition and a breach of consumer rights, demanding legal accountability for the company's actions.",
+   "text_short": "California lawsuits claim Sony BMG's hidden DRM software violates state consumer protection laws by installing security risks without clear consent.",
+   "char_start": 471,
+   "char_end": 680,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.1017,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "5-s2",
+   "actor": "Sony BMG Music Entertainment Vice President",
+   "actor_aliases": [
+    "Sony BMG Music Entertainment Vice President"
+   ],
+   "text": "A Sony BMG executive argues that the average consumer lacks the technical knowledge to understand what a rootkit is, and therefore should not be concerned about its presence on their computers. This stance dismisses the ethical and security implications of the hidden software, suggesting that user ignorance negates the need for transparency or concern regarding the potential risks posed by the DRM system.",
+   "text_short": "A Sony executive argues consumers should ignore hidden rootkits because they lack the technical knowledge to understand the associated security risks.",
+   "char_start": 969,
+   "char_end": 1212,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0645,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "5-s3",
+   "actor": "media rights activists",
+   "actor_aliases": [
+    "media rights activists"
+   ],
+   "text": "Media rights activists and artists are challenging Sony BMG’s digital rights management software because it imposes stricter copy protection than the creators originally approved. This backlash highlights significant ethical and legal concerns regarding deceptive practices, as the software restricts consumer rights and violates the trust between artists and their audience by enforcing controls that were not explicitly consented to.",
+   "text_short": "Activists and artists criticize Sony BMG's DRM for imposing unauthorized, strict copy protection that violates consumer rights and ethical standards.",
+   "char_start": 1421,
+   "char_end": 1626,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0508,
+    "paraphrased": false,
+    "in_text": "uncertain",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "5-s4",
+   "actor": "Thomas Hesse",
+   "actor_aliases": [
+    "Thomas Hesse",
+    "of Sony BMG"
+   ],
+   "text": "Sony BMG plans to implement copy protection measures on 100 percent of its US CD releases by early 2006, a significant increase from the current 60 percent. This aggressive expansion of digital rights management reflects a corporate strategy to maximize control over music distribution, regardless of the resulting controversy over consumer privacy and security risks associated with the underlying software.",
+   "text_short": "Sony BMG aims to apply copy protection to all US CDs by early 2006, expanding from 60 percent to 100 percent despite ongoing consumer backlash.",
+   "char_start": 1893,
+   "char_end": 2047,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.25,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  }
+ ],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.6-35b-a3b",
+  "profile_settings": {
+   "name": "qwen3.6-35b-a3b",
+   "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.6-35b-a3b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "model_reported": "qwen/qwen3.6-35b-a3b",
+  "paraphrase": true,
+  "narrator_statements": false
+ }
+}

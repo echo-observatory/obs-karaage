@@ -1,0 +1,119 @@
+{
+ "document_id": "15",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 1194,
+ "text_sha256": "01ae3fa28f5449d93958c0c64275ec955d1a7678d584222994b135886253e066",
+ "main_point": "A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site dismisses the verdict as mere theater and vows to continue operations while appealing.",
+ "main_point_method": "single",
+ "actors": [
+  {
+   "canonical_name": "Stockholm district court",
+   "aliases": [
+    "a court in Sweden",
+    "the court"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     337,
+     534
+    ]
+   ]
+  },
+  {
+   "canonical_name": "TPB spokesman",
+   "aliases": [
+    "a spokesman for TPB",
+    "The spokesman"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     679,
+     802
+    ]
+   ]
+  },
+  {
+   "canonical_name": "TPB",
+   "aliases": [
+    "file-sharing site The Pirate Bay (TPB)"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     604,
+     679
+    ],
+    [
+     853,
+     901
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Investigators",
+   "aliases": [
+    "authorities"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     1115,
+     1194
+    ]
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "15-s1",
+   "actor": "Stockholm district court",
+   "actor_aliases": [
+    "Stockholm district court",
+    "a court in Sweden",
+    "the court"
+   ],
+   "text": "The Stockholm district court has convicted four administrators of The Pirate Bay of being accessories to copyright infringement, sentencing each to one year in prison and ordering them to pay substantial damages. This legal judgment serves as a formal condemnation of the platform's role in facilitating unauthorized distribution of copyrighted material, establishing a precedent that operating such services carries significant criminal and financial consequences regardless of the site's operational continuity.",
+   "text_short": "Four individuals who managed The Pirate Bay were given a 12-month jail term by the Stockholm district court for violating copyright laws.",
+   "char_start": 337,
+   "char_end": 575,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2727,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  }
+ ],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.6-35b-a3b",
+  "profile_settings": {
+   "name": "qwen3.6-35b-a3b",
+   "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.6-35b-a3b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "model_reported": "qwen/qwen3.6-35b-a3b",
+  "paraphrase": true,
+  "narrator_statements": false
+ }
+}
