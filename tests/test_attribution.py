@@ -2,7 +2,8 @@
 
 from karaage.output import snapshot_kind
 from karaage.attribution import (ACTOR_KINDS, ATTRIBUTION_SCHEMA, MAX_ALIASES, MAX_RANGES, MAX_ACTORS, AttributionResult,
-                                 Actor, normalize_answer, resolve_actor_ranges)
+                                 Actor, normalize_answer, resolve_actor_ranges,
+                                 without_leading_the)
 
 
 def test_range_resolution():
@@ -132,6 +133,23 @@ def test_normalize_answer():
     segments = [{"id": i, "text": "XXXXXXXXXX", "start": i * 10, "end": (i + 1) * 10} for i in range(20)]
     resolved = resolve_actor_ranges(normalized, segments)
     assert {s.canonical_name: s.segments for s in resolved.actors} == {"Ann": [[4, 8]], "Cy": [[10, 14]]}
+
+
+def test_a_leading_the_leaves_the_canonical_name():
+    assert without_leading_the("The Observer", "organisation") == "Observer"
+    assert without_leading_the("the  Bajan Dream Project", "organisation") == "Bajan Dream Project"
+    assert without_leading_the("The study", "document") == "study"
+    assert without_leading_the("Therapists United", "organisation") == "Therapists United"
+    assert without_leading_the("Theodore Roe", "person") == "Theodore Roe"
+    assert without_leading_the("The Rock", "person") == "The Rock"
+    assert without_leading_the("The", "organisation") == "The"
+    # The same actor with and without "The" becomes one.
+    raw = AttributionResult(actors=[
+        Actor(canonical_name="The Observer", aliases=[], kind="organisation", segments=[[1, 2]]),
+        Actor(canonical_name="Observer", aliases=["the paper"], kind="organisation", segments=[[5, 5]]),
+    ])
+    actor, = normalize_answer(raw).actors
+    assert (actor.canonical_name, actor.aliases, actor.segments) == ("Observer", ["the paper"], [[1, 2], [5, 5]])
 
 
 def test_repeated_actors_and_aliases_are_merged():

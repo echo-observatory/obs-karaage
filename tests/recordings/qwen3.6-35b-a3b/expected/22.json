@@ -9,13 +9,13 @@
  "main_point_method": "single",
  "actors": [
   {
-   "canonical_name": "the indictment",
+   "canonical_name": "U.S. District Court in Massachusetts",
    "aliases": [],
-   "kind": null,
+   "kind": "organisation",
    "spans": [
     [
      513,
-     1001
+     1004
     ]
    ]
   }
@@ -23,18 +23,18 @@
  "statements": [
   {
    "id": "22-s1",
-   "actor": "the indictment",
+   "actor": "U.S. District Court in Massachusetts",
    "actor_aliases": [
-    "the indictment"
+    "U.S. District Court in Massachusetts"
    ],
-   "text": "The U.S. District Court in Massachusetts has indicted Aaron Swartz for allegedly bypassing institutional security by connecting a laptop to the MIT network and using automated scripts to download a substantial portion of JSTOR’s academic journal repository. This legal action, resulting in a $100,000 unsecured bond and a not-guilty plea, underscores the severe criminal penalties applied to digital access violations, framing the act of mass data retrieval as a serious federal offense rather than a technical oversight.",
-   "text_short": "Federal indictment of Aaron Swartz for mass JSTOR downloads highlights the criminalization of digital access violations.",
+   "text": "The U.S. District Court in Massachusetts has indicted Aaron Swartz with wire fraud, computer fraud, and unlawfully obtaining information after he used a script on MIT's network to download two-thirds of the content from the academic repository JSTOR. This legal action underscores the severe consequences faced by individuals who challenge restrictive academic publishing models, framing the act of mass downloading not as open access advocacy but as criminal damage to protected computer systems.",
+   "text_short": "Mass downloading JSTOR content via MIT's network resulted in federal fraud charges, criminalizing open access efforts.",
    "char_start": 513,
-   "char_end": 1001,
+   "char_end": 1004,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.225,
+    "rouge2_precision": 0.1067,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"

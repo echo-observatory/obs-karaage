@@ -1,6 +1,7 @@
 from __future__ import annotations
 import itertools
 import logging
+import re
 import html as html_lib
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 from karaage import llm
@@ -248,8 +249,8 @@ def normalize_answer(result: AttributionResult) -> AttributionResult:
     """Repair what a looping model, or a backend that ignores the schema, may return.
 
     Every range becomes a [start, end] pair: [n] becomes [n, n], [] is dropped, and a
-    longer list is read as a list of single segments. An actor listed several times is
-    merged into one, and repeated aliases are kept once.
+    longer list is read as a list of single segments. A leading "The" leaves the canonical
+    name. An actor listed several times is merged into one, and repeated aliases are kept once.
     """
     actors = []
     for actor in result.actors:
@@ -261,8 +262,21 @@ def normalize_answer(result: AttributionResult) -> AttributionResult:
                 ranges.append([r[0], r[0]])
             elif len(r) > 2:
                 ranges.extend([i, i] for i in r)
-        actors.append(Actor(canonical_name=actor.canonical_name, aliases=list(dict.fromkeys(actor.aliases)), kind=actor.kind, segments=ranges))
+        actors.append(Actor(canonical_name=without_leading_the(actor.canonical_name, actor.kind),
+                            aliases=list(dict.fromkeys(actor.aliases)), kind=actor.kind, segments=ranges))
     return AttributionResult(actors=merge_actors(actors))
+
+
+def without_leading_the(name: str, kind: str | None) -> str:
+    """The canonical name without a leading article "The", except for a person.
+
+    So that "The Observer" and "Observer" are one name, here and across documents (#54). The
+    prompt can't ask for it: wording about names moved the ranges and left the names as they were.
+    "The" must be a word of its own: "Therapists United" is kept.
+    """
+    if kind == "person":
+        return name
+    return re.sub(r"^the\s+(?=\S)", "", name, flags=re.IGNORECASE)
 
 
 def format_ranges(result: AttributionResult) -> str:
