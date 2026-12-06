@@ -127,11 +127,12 @@ def compare_with_expected(name: str, data: dict, resources) -> None:
 def test_debug_logs(articles, resources, caplog):
     """With the logs on, each call logs its prompt and answer, and the steps their internals;
     the output doesn't change. Article 15 is the shortest."""
+    if resources.client.mode != "replay":
+        pytest.skip("replays article 15; recording it again here would overwrite test_article[15]'s recording")
     caplog.set_level(logging.DEBUG, logger="karaage")
     resources.client.use_recording("15")
     data = karaage.run(as_document(articles[15]), resources).data
-    if resources.client.mode == "replay":
-        compare_with_expected("15", data, resources)
+    compare_with_expected("15", data, resources)
     calls = [r.getMessage() for r in caplog.records if r.name == "karaage.llm"]
     attribution_call = next(m for m in calls if m.startswith("AttributionResult: "))
     assert "finish_reason stop" in attribution_call
