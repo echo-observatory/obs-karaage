@@ -54,19 +54,24 @@
  "statements": [
   {
    "id": "15-s1",
-   "actor": "base_author",
+   "actor": "TPB",
    "actor_aliases": [
-    "base_author"
+    "TPB",
+    "The Pirate Bay",
+    "it",
+    "us",
+    "a spokesman for TPB",
+    "The spokesman"
    ],
-   "text": "Four people who run the file-sharing website The Pirate Bay in Sweden were found guilty by the Stockholm district court. They received prison terms of one year or more for helping with copyright violations. This decision proves that the site's operators can be held legally responsible, even while the site continues to function.",
-   "text_short": "A Swedish court sentenced four The Pirate Bay administrators to prison for copyright infringement.",
-   "char_start": 0,
-   "char_end": 337,
+   "text": "The operators of the Swedish file-sharing site The Pirate Bay characterize the recent conviction of four administrators by the Stockholm district court as a theatrical media event designed to generate headlines rather than a genuine legal outcome that will disrupt the site's operations or the personal lives of its staff.",
+   "text_short": "The Pirate Bay operators dismiss the Swedish copyright conviction as a media stunt that will not affect their operations.",
+   "char_start": 337,
+   "char_end": 901,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2308,
-    "paraphrased": true,
+    "rouge2_precision": 0.098,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -82,14 +87,14 @@
     "a spokesman for TPB",
     "The spokesman"
    ],
-   "text": "The operators of The Pirate Bay characterize the recent Swedish court ruling as a media stunt designed to generate publicity, arguing that the trial serves no practical purpose beyond entertainment value for the press.",
-   "text_short": "The Pirate Bay operators dismissed the court ruling as a media stunt.",
+   "text": "Following the sentencing of four administrators by the Stockholm district court, the operators of the Swedish file-sharing site The Pirate Bay assert that the legal ruling will have no practical impact on the site's functionality, the personal safety of its staff, or the future of peer-to-peer file sharing technology.",
+   "text_short": "The Pirate Bay operators claim the Swedish court ruling will have no practical impact on the site or file sharing.",
    "char_start": 337,
    "char_end": 901,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0909,
+    "rouge2_precision": 0.1154,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -106,38 +111,35 @@
     "a spokesman for TPB",
     "The spokesman"
    ],
-   "text": "The administrators of The Pirate Bay assert that the prison sentences and legal findings will have no impact on the site's functionality, their personal lives, or the future of file-sharing technology, maintaining that the legal outcome is purely symbolic.",
-   "text_short": "The Pirate Bay operators claimed the ruling would not affect the site or file sharing.",
+   "text": "In response to the Stockholm district court's order for the administrators of the Swedish file-sharing site The Pirate Bay to pay US$3.5 million in damages, the site's operators state they lack the financial capacity and refuse to comply with the payment requirement.",
+   "text_short": "The Pirate Bay operators refuse to pay the damages ordered by the Swedish court due to lack of capacity.",
    "char_start": 337,
    "char_end": 901,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2143,
+    "rouge2_precision": 0.1667,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "15-s4",
-   "actor": "TPB",
+   "actor": "The Stockholm district court",
    "actor_aliases": [
-    "TPB",
-    "The Pirate Bay",
-    "it",
-    "us",
-    "a spokesman for TPB",
-    "The spokesman"
+    "The Stockholm district court",
+    "the court",
+    "a statement released by the court"
    ],
-   "text": "The leadership of The Pirate Bay has declared an absolute refusal to pay the US$3.5 million in damages ordered by the Swedish court, stating that the site lacks the financial capacity and the legal willingness to comply with the compensation order.",
-   "text_short": "The Pirate Bay operators refused to pay the court-ordered damages.",
+   "text": "The Stockholm district court in Sweden has officially convicted four specific individuals of being accessories to copyright infringement, ordering them to serve prison sentences and pay damages as a result of their roles in operating the file-sharing site The Pirate Bay.",
+   "text_short": "The Stockholm district court convicted four individuals of copyright infringement related to The Pirate Bay.",
    "char_start": 337,
    "char_end": 901,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
+    "rouge2_precision": 0.2857,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -151,54 +153,14 @@
     "the court",
     "a statement released by the court"
    ],
-   "text": "The Stockholm district court in Sweden has determined that four administrators of the file-sharing site The Pirate Bay are guilty of being accessories to copyright infringement, a verdict that establishes legal liability for the operators despite their ongoing denial of wrongdoing.",
-   "text_short": "A Swedish court ruled four The Pirate Bay administrators guilty of copyright infringement.",
-   "char_start": 337,
-   "char_end": 901,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.122,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "15-s6",
-   "actor": "The Stockholm district court",
-   "actor_aliases": [
-    "The Stockholm district court",
-    "the court",
-    "a statement released by the court"
-   ],
-   "text": "The Stockholm district court in Sweden has ordered the four convicted administrators of The Pirate Bay to serve a minimum of one year in prison each, imposing a penalty that the operators argue is disproportionate to the actual disruption caused to their file-sharing services.",
-   "text_short": "A Swedish court handed down a one-year prison sentence to four administrators of The Pirate Bay.",
+   "text": "The Stockholm district court in Sweden has formally sentenced the four administrators of the file-sharing site The Pirate Bay to serve one year in prison each for their role in copyright infringement, a penalty imposed to address the legal consequences of the operators' actions against the rights of major music and film companies. This judicial decision establishes a mandatory minimum term of incarceration for the convicted individuals, reflecting the court's determination that the site's operations constituted a significant violation of intellectual property laws that required criminal punishment rather than merely civil remedies.",
+   "text_short": "Four administrators of The Pirate Bay received one-year prison sentences from the Stockholm district court in Sweden for copyright infringement.",
    "char_start": 337,
    "char_end": 901,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1818,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "15-s7",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The legal proceedings against The Pirate Bay, which were initiated by major music and film studios including Sony, Warner Bros., and Columbia Pictures, concluded on March 2 after a two-week trial that tracked over 30 specific infringing files.",
-   "text_short": "Major studios filed a trial against The Pirate Bay. The case lasted two weeks and concluded on March 2.",
-   "char_start": 901,
-   "char_end": 1115,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2778,
+    "rouge2_precision": 0.2,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -228,6 +190,7 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.5-9b",
   "model_reported": "qwen/qwen3.5-9b",
-  "paraphrase": true
+  "paraphrase": true,
+  "narrator_statements": false
  }
 }

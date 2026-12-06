@@ -26,12 +26,12 @@ def test_output_names():
 def test_field_mapping(tmp_path):
     path = write_jsonl(tmp_path / "docs.jsonl", [
         {"doc": 7, "body": "A text.", "headline": "A title", "date": "2020-01-02", "other": 1},
-        {"doc": "b", "body": "Another text.", "date": None},
+        {"doc": "b", "body": "Another text.", "date": None, "opinion": True},
     ])
-    fields = parse_fields(["id=doc", "text=body", "title=headline", "published_at=date"])
+    fields = parse_fields(["id=doc", "text=body", "title=headline", "published_at=date", "narrator_statements=opinion"])
     assert read_documents(path, fields) == [
         {"id": 7, "text": "A text.", "title": "A title", "published_at": "2020-01-02"},
-        {"id": "b", "text": "Another text."},
+        {"id": "b", "text": "Another text.", "narrator_statements": True},
     ]
     for spec in ["published_at", "date=published_at", "title="]:
         with pytest.raises(InputError):
@@ -129,4 +129,4 @@ def test_run_command_without_paraphrasing(tmp_path, articles, replay, capsys):
     # Without the flag, these outputs are skipped as done, with a warning that they were made otherwise.
     capsys.readouterr()
     assert cli.main(argv) == 0
-    assert "3 of them were made by another profile, Karaage version or paraphrasing setting" in capsys.readouterr().out
+    assert "3 of them were made by another profile, Karaage version, paraphrasing setting or narrator setting" in capsys.readouterr().out

@@ -11,7 +11,8 @@ Recording an article rewrites its file from scratch. One article alone:
     KARAAGE_LLM_MODE=record uv run pytest "tests/test_articles.py::test_article[26]"
 
 Three short articles are also run without paraphrasing, recorded as
-<id>-no-paraphrase.json; they are recorded with the others.
+<id>-no-paraphrase.json, and two with the narrator's statements, recorded as
+<id>-narrator.json; they are recorded with the others.
 
 After a change to the output alone, which changes no LLM request, rewrite the
 expected outputs from a replay instead:
@@ -43,6 +44,8 @@ def test_article(article_id, articles, run_article, resources):
     assert "<link" not in result.html_report   # self-contained
     assert {a["canonical_name"]: joined(a["spans"]) for a in data["actors"] if a["spans"]} == \
         report_attribution(result.html_report, text)
+    assert data["provenance"]["narrator_statements"] is False   # the default (#57)
+    assert "base_author" not in {s["actor"] for s in data["statements"]}
     compare_with_expected(str(article_id), data, resources)
 
 
@@ -92,6 +95,25 @@ def test_article_without_paraphrasing(article_id, articles, resources):
     compare_with_expected(name, data, resources)
 
 
+# Short articles also run with the narrator's statements (#57).
+WITH_NARRATOR_STATEMENTS = [15, 26]
+
+
+@pytest.mark.parametrize("article_id", WITH_NARRATOR_STATEMENTS)
+def test_article_with_narrator_statements(article_id, articles, resources):
+    """Recorded as `<id>-narrator`; one alone: "tests/test_articles.py::test_article_with_narrator_statements[15]".
+    The document's own setting overrides the run's."""
+    name = f"{article_id}-narrator"
+    resources.client.use_recording(name)
+    document = {**as_document(articles[article_id]), "narrator_statements": True}
+    result = karaage.run(document, resources, narrator_statements=False)
+    data = result.data
+    check_output(data, articles[article_id]["text"])
+    assert data["provenance"]["narrator_statements"] is True
+    assert "base_author" in {s["actor"] for s in data["statements"]}
+    compare_with_expected(name, data, resources)
+
+
 def compare_with_expected(name: str, data: dict, resources) -> None:
     """Compare an output with expected/<name>.json, or write it there when recording."""
     expected = EXPECTED / f"{name}.json"
@@ -105,11 +127,12 @@ def compare_with_expected(name: str, data: dict, resources) -> None:
 def test_debug_logs(articles, resources, caplog):
     """With the logs on, each call logs its prompt and answer, and the steps their internals;
     the output doesn't change. Article 15 is the shortest."""
+    if resources.client.mode != "replay":
+        pytest.skip("replays article 15; recording it again here would overwrite test_article[15]'s recording")
     caplog.set_level(logging.DEBUG, logger="karaage")
     resources.client.use_recording("15")
     data = karaage.run(as_document(articles[15]), resources).data
-    if resources.client.mode == "replay":
-        compare_with_expected("15", data, resources)
+    compare_with_expected("15", data, resources)
     calls = [r.getMessage() for r in caplog.records if r.name == "karaage.llm"]
     attribution_call = next(m for m in calls if m.startswith("AttributionResult: "))
     assert "finish_reason stop" in attribution_call
@@ -181,6 +204,7 @@ def test_failed_excerpt_gives_a_partial_output(articles, resources, monkeypatch)
 
 def test_document_needs_an_id_and_a_text(resources):
     for document in ["text alone", {"text": "no id"}, {"id": "", "text": "empty id"}, {"id": True, "text": "x"},
-                     {"id": 1}, {"id": 1, "text": "x", "title": 3}, {"id": 1, "text": "x", "published_at": 2004}]:
+                     {"id": 1}, {"id": 1, "text": "x", "title": 3}, {"id": 1, "text": "x", "published_at": 2004},
+                     {"id": 1, "text": "x", "narrator_statements": "yes"}]:
         with pytest.raises((TypeError, ValueError)):
             karaage.run(document, resources)

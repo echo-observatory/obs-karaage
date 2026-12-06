@@ -9,22 +9,10 @@
  "main_point_method": "single",
  "actors": [
   {
-   "canonical_name": "U.S. Supreme Court",
-   "aliases": [
-    "the court",
-    "the Justices"
-   ],
-   "kind": "organisation",
-   "spans": [
-    [
-     0,
-     472
-    ]
-   ]
-  },
-  {
    "canonical_name": "Justice David Souter",
-   "aliases": [],
+   "aliases": [
+    "Justice Souter"
+   ],
    "kind": "person",
    "spans": [
     [
@@ -34,14 +22,23 @@
    ]
   },
   {
-   "canonical_name": "Fred von Lohmann",
+   "canonical_name": "Grokster",
    "aliases": [
-    "senior staff attorney for the EFF"
+    "Grokster, Ltd.",
+    "Grokster and StreamCast"
    ],
-   "kind": "person",
+   "kind": "organisation",
    "spans": [
     [
-     1406,
+     111,
+     203
+    ],
+    [
+     1158,
+     1266
+    ],
+    [
+     1540,
      1614
     ]
    ]
@@ -50,99 +47,19 @@
  "statements": [
   {
    "id": "4-s1",
-   "actor": "U.S. Supreme Court",
-   "actor_aliases": [
-    "U.S. Supreme Court",
-    "the court",
-    "the Justices"
-   ],
-   "text": "A decision by the U.S. Supreme Court determined that internet file-sharing networks can face lawsuits for copyright infringement. This establishes that companies created to enable illegal activities must bear legal responsibility for the wrongdoings of their users.",
-   "text_short": "A decision by the U.S. Supreme Court established that file-sharing networks must answer for copyright infringement done by users.",
-   "char_start": 0,
-   "char_end": 472,
-   "valid": false,
-   "rejection_reason": "too similar to source",
-   "diagnostics": {
-    "rouge2_precision": 0.4,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "4-s2",
-   "actor": "U.S. Supreme Court",
-   "actor_aliases": [
-    "U.S. Supreme Court",
-    "the court",
-    "the Justices"
-   ],
-   "text": "If a company is formed solely to allow people to break copyright laws, that company must face legal consequences for the infringement. This rule holds true even if the technology can be used for legal purposes.",
-   "text_short": "Companies that make it easy to break copyright laws must be punished for the illegal actions of their users.",
-   "char_start": 0,
-   "char_end": 472,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.0857,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "4-s3",
    "actor": "Justice David Souter",
    "actor_aliases": [
-    "Justice David Souter"
+    "Justice David Souter",
+    "Justice Souter"
    ],
-   "text": "Justice David Souter, writing for the U.S. Supreme Court, defined inducement liability as applying to anyone who distributes a device with the clear objective of promoting its use for copyright infringement, asserting that such distributors are responsible for third-party violations even if the device itself has legitimate functions.",
-   "text_short": "Justice Souter defined inducement liability as responsibility for third-party infringement when a device is distributed with the intent to promote illegal use.",
-   "char_start": 472,
+   "text": "Any entity that distributes a technology specifically designed to facilitate copyright violations, demonstrated by clear statements or active efforts to encourage illegal use, must be held legally responsible for the infringing actions of its users, even if the technology has legitimate applications. This ruling establishes that the intent to promote infringement, rather than just knowledge of it, is the critical factor for liability in cases involving file-sharing services.",
+   "text_short": "The ruling mandates liability for distributors who actively promote copyright infringement through their technology.",
+   "char_start": 498,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2857,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "4-s4",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "While the U.S. Supreme Court's unanimous decision sends a powerful message condemning companies designed to violate copyright law, the lack of a clear legal test for inducement risks discouraging innovators who are unsure whether their projects might inadvertently cross the line into illegality.",
-   "text_short": "The Supreme Court's unanimous ruling sends a strong anti-infringement message but lacks a clear legal test for inducement.",
-   "char_start": 895,
-   "char_end": 1406,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.2632,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "4-s5",
-   "actor": "Fred von Lohmann",
-   "actor_aliases": [
-    "Fred von Lohmann",
-    "senior staff attorney for the EFF"
-   ],
-   "text": "The U.S. Supreme Court's unanimous ruling that companies facilitating copyright infringement are liable for users' illegal acts, while sending a strong message against lawbreaking, lacks a clear legal test for determining inducement. This ambiguity regarding what specifically constitutes inducement could discourage innovators who are unsure whether their projects meet the necessary legal standards, even as the decision remains pending in lower courts.",
-   "text_short": "The Supreme Court's unanimous ruling on copyright inducement lacks a clear legal test, potentially discouraging innovators.",
-   "char_start": 1406,
-   "char_end": 1707,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.0794,
+    "rouge2_precision": 0.0588,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -172,6 +89,7 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.5-9b",
   "model_reported": "qwen/qwen3.5-9b",
-  "paraphrase": true
+  "paraphrase": true,
+  "narrator_statements": false
  }
 }
