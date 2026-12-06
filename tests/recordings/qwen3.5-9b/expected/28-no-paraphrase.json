@@ -69,14 +69,14 @@
     "Australian Federal Court",
     "the court"
    ],
-   "text": "The Australian Federal Court has mandated that Internet service providers in Australia block access to five specific websites known for copyright infringement, including Pirate Bay and Torrentz, within fifteen business days. This ruling represents the initial enforcement of new national legislation that shifts the financial burden of blocking these sites onto copyright holders, requiring them to compensate the service providers for the implementation of the bans.",
-   "text_short": "The Australian Federal Court ordered ISPs to block five specific copyright-infringing websites within 15 days under new legislation.",
+   "text": "The Australian Federal Court has mandated that Internet service providers immediately cease access to five identified websites known for distributing unauthorized copies of copyrighted material. This ruling, issued under new national laws, requires these providers to replace the blocked sites with a standard 'access denied' message within fifteen business days, effectively forcing a shift in how the public obtains digital content.",
+   "text_short": "The Australian Federal Court mandated that ISPs block five specific copyright-infringing websites within 15 days.",
    "char_start": 0,
    "char_end": 392,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.3889,
+    "rouge2_precision": 0.2667,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -84,97 +84,21 @@
   },
   {
    "id": "28-s2",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Internet service providers in Australia retain the autonomy to select their preferred technical method for blocking the mandated websites, with available options ranging from Domain Name System (DNS) filtering to blocking specific IP addresses or URLs. This flexibility allows the companies to implement the court's order using the approach that best fits their existing network infrastructure while still ensuring the required access restrictions are effective.",
-   "text_short": "Internet service providers in Australia retain the autonomy to select their preferred technical method for blocking the mandated websites.",
-   "char_start": 392,
-   "char_end": 827,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.0556,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "28-s3",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Under the newly enacted Australian copyright legislation, the copyright holders involved in the case are responsible for funding the blocking process, having agreed to pay Internet service providers up to fifty Australian dollars for each specific domain that is ordered to be restricted. This financial arrangement ensures that the cost of implementing the technical blocks is covered by the rights owners rather than the service providers, facilitating the immediate execution of the court's injunction.",
-   "text_short": "Under the newly enacted Australian copyright legislation, the copyright holders involved in the case are responsible for funding the blocking process.",
-   "char_start": 392,
-   "char_end": 827,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.1,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "28-s4",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Once the Internet service providers successfully implement the blocking of the infringing websites, the sites must be replaced with a dedicated landing page that displays an 'access denied' message along with a clear notice informing users that the website infringes or facilitates the infringement of copyright. This specific replacement page serves as a public warning to users, ensuring they are immediately informed of the legal status of the content they attempted to access while preventing any further unauthorized downloads or streaming.",
-   "text_short": "Once the Internet service providers successfully implement the blocking of the infringing websites, the sites must be replaced with a dedicated landing page that displays an 'access denied' message.",
-   "char_start": 392,
-   "char_end": 827,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2143,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "28-s5",
    "actor": "Peter Tonagh",
    "actor_aliases": [
     "Peter Tonagh",
     "chief executive of copyright holders Foxtel"
    ],
-   "text": "The recent court ruling mandating that internet service providers block specific copyright-infringing websites represents a significant advancement in the fight against digital piracy. This legal order not only restricts access to these platforms but also serves as a powerful educational tool, reinforcing the public understanding that downloading material from such sites constitutes theft rather than a legitimate activity.",
-   "text_short": "The court ruling blocking piracy sites is a major step in combating theft and educating the public.",
+   "text": "The recent court order compelling Internet service providers to block specific piracy sites represents a significant advancement in the fight against digital theft. By legally defining access to these unauthorized platforms as an act of stealing, this ruling not only disrupts the distribution of stolen content but also serves as a powerful educational tool to clarify to the public that downloading from these sources is morally and legally wrong.",
+   "text_short": "The court order blocking piracy sites is a major step in combating digital theft and educating the public.",
    "char_start": 827,
    "char_end": 1061,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.5,
+    "rouge2_precision": 0.4706,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "28-s6",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Under the new Australian legislation requiring copyright holders to fund the process, the Federal Court has directed internet service providers to block five specific infringing websites within fifteen business days. These blocked domains must be replaced with landing pages displaying an 'access denied' message and a notice stating that the sites facilitate copyright infringement, a measure designed to enforce the law while compensating rights holders for the costs of implementation.",
-   "text_short": "New Australian law requires ISPs to block five copyright sites within 15 days at the cost of rights holders.",
-   "char_start": 1061,
-   "char_end": 1561,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0556,
-    "paraphrased": false,
-    "in_text": "no",
     "actor_correct": "yes"
    }
   }
@@ -202,6 +126,7 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.5-9b",
   "model_reported": "qwen/qwen3.5-9b",
-  "paraphrase": false
+  "paraphrase": false,
+  "narrator_statements": false
  }
 }

@@ -1,45 +1,4 @@
 {
- "10c7e22050ee74d5ff062bfd68c59b7c24e0c81133d0174fd10852f52931fcac": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Fred von Lohmann\": [\"Panned the court for lacking a clear inducement test, arguing it would discourage innovators unsure of their project's legality.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502869,
-  "id": "chatcmpl-9gkotgou3jm4rnf3bkc15l",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 35,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 760,
-   "prompt_tokens_details": null,
-   "total_tokens": 795
-  }
- },
  "11769d4ff9edcc903f30ba18b66c33a022e6d70ca9ca75f3135bc716bfc0f03b": {
   "choices": [
    {
@@ -49,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"U.S. Supreme Court\", \"other\": [\"the court\", \"the Justices\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 0, \"segments\": [0, 6]}, {\"cue\": 5, \"segments\": [5, 6]}]}, {\"main\": \"Justice David Souter\", \"other\": [], \"kind\": \"person\", \"passages\": [{\"cue\": 8, \"segments\": [9, 12]}]}, {\"main\": \"Fred von Lohmann\", \"other\": [\"senior staff attorney for the EFF\"], \"kind\": \"person\", \"passages\": [{\"cue\": 22, \"segments\": [22, 25]}, {\"cue\": 23, \"segments\": [23, 25]}]}]}",
+     "content": "{\"sources\": [{\"main\": \"U.S. Supreme Court\", \"other\": [\"the court\", \"the Justices\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 0, \"segments\": [0, 6]}, {\"cue\": 5, \"segments\": [5, 6]}]}, {\"main\": \"Justice David Souter\", \"other\": [\"Justice Souter\"], \"kind\": \"person\", \"passages\": [{\"cue\": 8, \"segments\": [9, 12]}]}, {\"main\": \"Fred von Lohmann\", \"other\": [\"Fred von Lohmann\"], \"kind\": \"person\", \"passages\": [{\"cue\": 22, \"segments\": [22, 25]}, {\"cue\": 23, \"segments\": [23, 25]}]}, {\"main\": \"Grokster\", \"other\": [\"Grokster, Ltd.\", \"Grokster and StreamCast\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 2, \"segments\": [2, 3]}, {\"cue\": 17, \"segments\": [17, 18]}, {\"cue\": 25, \"segments\": [25, 25]}]}, {\"main\": \"StreamCast\", \"other\": [\"StreamCast\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 17, \"segments\": [17, 18]}, {\"cue\": 25, \"segments\": [25, 25]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +17,8 @@
     }
    }
   ],
-  "created": 1796502859,
-  "id": "chatcmpl-hvdqem5to565kr17s7ghhf",
+  "created": 1796563133,
+  "id": "chatcmpl-ke15pwpoyuzw4mmkstvwi",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -68,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 177,
+   "completion_tokens": 328,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -78,10 +37,10 @@
    },
    "prompt_tokens": 980,
    "prompt_tokens_details": null,
-   "total_tokens": 1157
+   "total_tokens": 1308
   }
  },
- "1e8bf6aa54a2412af2a5f5afd409161e4d16cab46de3ab783882d311d8eba6aa": {
+ "3b3e6794621b826bf7d133f6fc2548d907199a9437356fd6c92e7f7dd29f720a": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The U.S. Supreme Court decided that internet file-sharing networks are liable for copyright infringement. This ruling means companies built to help people break the law must be held accountable for the illegal actions of their users.\"}",
+     "content": "{\"0\": {\"original\": \"One who distributes a device with the object of promoting its use to infringe\", \"rephrased\": \"Any entity that distributes a technology specifically designed to facilitate copyright violations, demonstrated by clear statements or active efforts to encourage illegal use, must be held legally responsible for the infringing actions of its users, even if the technology has legitimate applications. This ruling establishes that the intent to promote infringement, rather than just knowledge of it, is the critical factor for liability in cases involving file-sharing services.\", \"summary\": \"The ruling mandates liability for distributors who actively promote copyright infringement through their technology.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +58,8 @@
     }
    }
   ],
-  "created": 1796502882,
-  "id": "chatcmpl-rfszey5adusp9kxkeizjxi",
+  "created": 1796563144,
+  "id": "chatcmpl-lgxig7tiuqhip0plpkvza",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -109,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.5-9b",
   "usage": {
-   "completion_tokens": 51,
+   "completion_tokens": 128,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -117,299 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 198,
+   "prompt_tokens": 1726,
    "prompt_tokens_details": null,
-   "total_tokens": 249
+   "total_tokens": 1854
   }
  },
- "256f414c2ae5aeb808daef46a89222b5b585a05e0dfa1fb27cbd87b523cdcd76": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"A decision by the U.S. Supreme Court determined that internet file-sharing networks can face lawsuits for copyright infringement. This establishes that companies created to enable illegal activities must bear legal responsibility for the wrongdoings of their users.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502884,
-  "id": "chatcmpl-e8vj3oo3d860grlhw0hczgi",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 54,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 268,
-   "prompt_tokens_details": null,
-   "total_tokens": 322
-  }
- },
- "2bdd50665f51934f91e783d680d53253d7e4e3836a04ae9387ee49eee5357843": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"U.S. Supreme Court\": [\"ruled that Internet file sharing networks can be sued for copyright infringement\", \"businesses created with the purpose of letting users commit copyright violations should be held liable for the infringement\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502864,
-  "id": "chatcmpl-6oyk6th19wm0siew0e6sgr",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 44,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 770,
-   "prompt_tokens_details": null,
-   "total_tokens": 814
-  }
- },
- "354bc8198032b05d7985ef3f54e654ad57cc9b1ed422598d54a67a6c9d712a1b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502890,
-  "id": "chatcmpl-2a76uc1a3ihn51ocqzhe6",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 246,
-   "prompt_tokens_details": null,
-   "total_tokens": 261
-  }
- },
- "3fd5e0ce4b55d59dc339a3907330a9371336f34bf7f71847e546761cc761b47d": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502889,
-  "id": "chatcmpl-mjyw2l40xnrdbe5k5bd4k",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 258,
-   "prompt_tokens_details": null,
-   "total_tokens": 273
-  }
- },
- "4c41f2de95b7e514dc9cd83ef07d059bc91843a222796ebf5e42d8f215bc60f4": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Companies that make it easy to break copyright laws must be punished for the illegal actions of their users.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502888,
-  "id": "chatcmpl-a16cyb4qt8l2c69oyz6yki",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 30,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 174,
-   "prompt_tokens_details": null,
-   "total_tokens": 204
-  }
- },
- "5a86414f7bcc6b811e1e69a2033e61a0e1df30c80bf82f87f1b4550e62cf90c5": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"original\": \"Panned the court for lacking a clear inducement test, arguing it would discourag\", \"rephrased\": \"The U.S. Supreme Court's unanimous ruling that companies facilitating copyright infringement are liable for users' illegal acts, while sending a strong message against lawbreaking, lacks a clear legal test for determining inducement. This ambiguity regarding what specifically constitutes inducement could discourage innovators who are unsure whether their projects meet the necessary legal standards, even as the decision remains pending in lower courts.\", \"summary\": \"The Supreme Court's unanimous ruling on copyright inducement lacks a clear legal test, potentially discouraging innovators.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502879,
-  "id": "chatcmpl-8ayfuqpvgd6gv0orxgyxjo",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 135,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1686,
-   "prompt_tokens_details": null,
-   "total_tokens": 1821
-  }
- },
- "6996ecf6ee74ec9ece843d0eac06125ca1a4190fbe40ccea0e9f3cd0bd38153c": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502891,
-  "id": "chatcmpl-5iidei2jf092jlizueze7m",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 225,
-   "prompt_tokens_details": null,
-   "total_tokens": 240
-  }
- },
- "6e06aff9002c382b5f0094ed07fb213358edb3348aba699920771da09c9dde20": {
+ "3eeb33038e4a5c69f7c4d172e5ea8a4b10d01a6b773ebe4eed557a2a0b664b3c": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -427,8 +99,8 @@
     }
    }
   ],
-  "created": 1796502865,
-  "id": "chatcmpl-lqp20yyknilv6s861pvn",
+  "created": 1796563141,
+  "id": "chatcmpl-jyvtbevlxbj8fj5d5qmkj",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -445,217 +117,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 880,
+   "prompt_tokens": 910,
    "prompt_tokens_details": null,
-   "total_tokens": 954
+   "total_tokens": 984
   }
  },
- "76ebc1fa82f72b35c1700f1c3b38f021b5cc860e25fc013377bd29eaee225d98": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502891,
-  "id": "chatcmpl-qemfd4lrb2rou7o17zpw6r",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 265,
-   "prompt_tokens_details": null,
-   "total_tokens": 280
-  }
- },
- "93e7950cabd0fa7e9d94e94d77ed108e5edee42f1c56c3da5a7f3fb58acfabf2": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"If a company is formed solely to allow people to break copyright laws, that company must face legal consequences for the infringement. This rule holds true even if the technology can be used for legal purposes.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502887,
-  "id": "chatcmpl-cewxwgsac962nydvwftnpz",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 49,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 197,
-   "prompt_tokens_details": null,
-   "total_tokens": 246
-  }
- },
- "96fea7e084ba7bf70ed60ed4e53912f4b367be5292213170cca944602f1391c3": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"The Supreme Court's unanimous ruling sends a strong message against companies designed to violate copyright law, despite leaving the specific legal test for inducement unclear.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502867,
-  "id": "chatcmpl-7w7yvurkt1dk6goj5hpzpq",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 36,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 846,
-   "prompt_tokens_details": null,
-   "total_tokens": 882
-  }
- },
- "b58d95ea95b3401625c80393b459cd2321c45e4de45bf81f5f922ed491700082": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"The U.S. Supreme Court determined that file-sharing networks bear responsibility for copyright violations committed by their users.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502885,
-  "id": "chatcmpl-mvwlh8r87x7cphg4nk6j8",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 31,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 177,
-   "prompt_tokens_details": null,
-   "total_tokens": 208
-  }
- },
- "c4c7bb56279fed393bb48b5cb32c56f294da85b85c46c3601cd94e57691bfa0b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"ruled that Internet file sharing networks can be sued for copyright infringement\", \"rephrased\": \"The U.S. Supreme Court ruled that Internet file sharing networks can be sued for copyright infringement, establishing that businesses designed to facilitate illegal acts must face legal consequences for the violations committed by their users.\", \"summary\": \"The U.S. Supreme Court ruled that file-sharing networks are liable for user copyright infringement.\"}, \"1\": {\"original\": \"businesses created with the purpose of letting users commit copyright violations\", \"rephrased\": \"Businesses created with the specific purpose of enabling users to commit copyright violations should be held legally liable for the resulting infringement, a standard that applies regardless of whether the technology has any lawful uses.\", \"summary\": \"Businesses designed to facilitate copyright violations should be held liable for user infringement.\"}, \"2\": {\"original\": \"One who distributes a device with the object of promoting its use to infringe...\", \"rephrased\": \"Justice David Souter, writing for the U.S. Supreme Court, defined inducement liability as applying to anyone who distributes a device with the clear objective of promoting its use for copyright infringement, asserting that such distributors are responsible for third-party violations even if the device itself has legitimate functions.\", \"summary\": \"Justice Souter defined inducement liability as responsibility for third-party infringement when a device is distributed with the intent to promote illegal use.\"}, \"3\": {\"original\": \"The Supreme Court's unanimous ruling sends a strong message against companies...\", \"rephrased\": \"While the U.S. Supreme Court's unanimous decision sends a powerful message condemning companies designed to violate copyright law, the lack of a clear legal test for inducement risks discouraging innovators who are unsure whether their projects might inadvertently cross the line into illegality.\", \"summary\": \"The Supreme Court's unanimous ruling sends a strong anti-infringement message but lacks a clear legal test for inducement.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502870,
-  "id": "chatcmpl-d9afbcol8hi5n66umeb05g",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 404,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1893,
-   "prompt_tokens_details": null,
-   "total_tokens": 2297
-  }
- },
- "d9296d35856ac7d3ecadf84075a4ef4c684702dd1ba2d64e6a25c7b6c4fbd95d": {
+ "acf9d84f5e02d07a4e332ee0146f9e701258c03df875a84e42ea17ec67400b59": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -673,8 +140,8 @@
     }
    }
   ],
-  "created": 1796502890,
-  "id": "chatcmpl-i8k5hmra3flvjpmmocp93g",
+  "created": 1796563147,
+  "id": "chatcmpl-guqvze708gl653m5oof8og",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -691,9 +158,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 255,
+   "prompt_tokens": 228,
    "prompt_tokens_details": null,
-   "total_tokens": 270
+   "total_tokens": 243
   }
  },
  "ebdb418f70aecd813a889ad02625c04fcda49e03012b14b60a430b978e4537db": {
@@ -714,8 +181,8 @@
     }
    }
   ],
-  "created": 1796502863,
-  "id": "chatcmpl-szw9ernnrc8a8di0fwyna",
+  "created": 1796563140,
+  "id": "chatcmpl-u0ir69j7jtjv8csajdexb",
   "metadata": null,
   "model": "qwen/qwen3.5-9b",
   "moderation": null,
@@ -735,47 +202,6 @@
    "prompt_tokens": 608,
    "prompt_tokens_details": null,
    "total_tokens": 669
-  }
- },
- "f916d42244e5bb32793719cdcad097539818cf989a8d3a3c368d8069dae5e2b5": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"A decision by the U.S. Supreme Court established that file-sharing networks must answer for copyright infringement done by users.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796502886,
-  "id": "chatcmpl-3hevmq4i2g9ey3klyur6kr",
-  "metadata": null,
-  "model": "qwen/qwen3.5-9b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.5-9b",
-  "usage": {
-   "completion_tokens": 33,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 227,
-   "prompt_tokens_details": null,
-   "total_tokens": 260
   }
  }
 }

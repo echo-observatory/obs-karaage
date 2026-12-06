@@ -58,97 +58,59 @@
  "statements": [
   {
    "id": "5-s1",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "State and federal authorities in California, Italy, and New York have initiated legal action against Sony BMG, alleging that the company's digital rights management software embedded in music discs contains hidden rootkit technology. This software, which automatically installs upon purchase, creates security vulnerabilities in users' computers and secretly tracks listening habits, prompting claims of unfair competition and consumer protection violations. These lawsuits argue that the aggressive enforcement of copy protection infringes upon user privacy and computer security, establishing a legal precedent for challenging such restrictive digital media strategies.",
-   "text_short": "Authorities in multiple jurisdictions are suing Sony BMG over security risks and privacy violations caused by hidden rootkit software in music discs.",
-   "char_start": 0,
-   "char_end": 969,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.1932,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "5-s2",
    "actor": "Sony BMG Music Entertainment Vice President",
    "actor_aliases": [
     "Sony BMG Music Entertainment Vice President"
    ],
-   "text": "The Sony BMG Music Entertainment Vice President argues that the general public lacks sufficient technical knowledge to understand the severity of the rootkit issue, suggesting that consumers should not be concerned about the hidden software compromising their computer security. This stance minimizes the potential risks posed by the digital rights management system, framing the controversy as a matter of technical obscurity rather than a critical threat to user safety or privacy rights.",
-   "text_short": "A Sony executive dismisses public concern over rootkit security risks by claiming consumers lack the technical knowledge to understand the threat.",
+   "text": "The widespread lack of public awareness regarding rootkit technology suggests that consumers currently lack the necessary knowledge to recognize the severe security risks posed by hidden software in music discs. Consequently, the industry must prioritize educating the public about these vulnerabilities to ensure users can make informed decisions about the digital products they purchase.",
+   "text_short": "Lack of public awareness about rootkit risks necessitates industry-led consumer education.",
    "char_start": 969,
    "char_end": 1212,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.0282,
+    "rouge2_precision": 0.0,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "uncertain"
+    "actor_correct": "no"
    }
   },
   {
-   "id": "5-s3",
+   "id": "5-s2",
    "actor": "Mark Russinovich",
    "actor_aliases": [
     "Mark Russinovich"
    ],
-   "text": "The removal tools provided to fix the security vulnerabilities are distributed exclusively through ActiveX applications, a technology widely regarded by security experts as dangerous due to its high execution privileges on host computers. This delivery method creates a significant barrier for users attempting to protect their systems, as relying on such high-risk software to remove the malicious rootkit components contradicts standard cybersecurity best practices and may inadvertently expose users to further security threats.",
-   "text_short": "The provided uninstallation tools rely on a high-risk technology that security experts advise against, creating a dangerous paradox for users trying to fix the software vulnerabilities.",
+   "text": "The removal tools provided to fix the security flaws in music discs rely on ActiveX technology, which security experts warn against using because it grants dangerous levels of control over a computer. This dependency creates a significant barrier for users trying to protect their systems, as the very solution to the problem introduces new and potentially more severe security vulnerabilities.",
+   "text_short": "Removal tools rely on insecure ActiveX technology, creating new security risks.",
    "char_start": 1212,
    "char_end": 1418,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1507,
+    "rouge2_precision": 0.0169,
     "paraphrased": false,
     "in_text": "no",
-    "actor_correct": "uncertain"
+    "actor_correct": "no"
    }
   },
   {
-   "id": "5-s4",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "Sony BMG's digital rights management software secretly transmits user data to the company's servers every time a music disc is played, a behavior that remains completely undisclosed in the provided license agreement. This hidden surveillance capability, combined with the undisclosed presence of the rootkit, raises serious ethical concerns about informed consent and consumer trust, as users are effectively monitored without their knowledge or explicit permission.",
-   "text_short": "Sony BMG's software secretly tracks users without disclosure, violating consumer trust and raising ethical concerns about privacy.",
-   "char_start": 1418,
-   "char_end": 1893,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0758,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "5-s5",
+   "id": "5-s3",
    "actor": "Thomas Hesse",
    "actor_aliases": [
     "Thomas Hesse"
    ],
-   "text": "The current landscape of digital music distribution in the United States is dominated by aggressive copy protection measures, with approximately sixty percent of Sony BMG music discs already containing these restrictions. Industry representatives indicate that this restrictive strategy is being intensified, with a specific corporate objective to ensure that one hundred percent of their upcoming releases will be protected by early 2006, a move that significantly expands the scope of the controversial rootkit technology.",
-   "text_short": "Sony BMG plans to expand its aggressive rootkit-based copy protection on US music discs to cover all releases by early 2006.",
+   "text": "The company plans to expand its aggressive digital rights management strategy so that 100 percent of its music discs in the United States will include copy protection measures by early 2006. This commitment to total control over consumer media comes despite growing legal challenges and ethical concerns from activists and artists regarding the software's invasive tracking capabilities.",
+   "text_short": "Company plans to make all music discs use invasive copy protection by 2006.",
    "char_start": 1893,
    "char_end": 2047,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1905,
+    "rouge2_precision": 0.1579,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   }
  ],
@@ -175,6 +137,7 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.5-9b",
   "model_reported": "qwen/qwen3.5-9b",
-  "paraphrase": true
+  "paraphrase": true,
+  "narrator_statements": false
  }
 }

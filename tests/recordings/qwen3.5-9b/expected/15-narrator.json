@@ -1,0 +1,234 @@
+{
+ "document_id": "15",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 1194,
+ "text_sha256": "01ae3fa28f5449d93958c0c64275ec955d1a7678d584222994b135886253e066",
+ "main_point": "A Swedish court sentenced four administrators of The Pirate Bay to prison and damages for copyright infringement, but the site's operators claim the ruling is a media stunt and refuse to pay the damages while planning to appeal.",
+ "main_point_method": "single",
+ "actors": [
+  {
+   "canonical_name": "The Stockholm district court",
+   "aliases": [
+    "the court",
+    "a statement released by the court"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     337,
+     575
+    ]
+   ]
+  },
+  {
+   "canonical_name": "TPB",
+   "aliases": [
+    "The Pirate Bay",
+    "it",
+    "us",
+    "a spokesman for TPB",
+    "The spokesman"
+   ],
+   "kind": "organisation",
+   "spans": [
+    [
+     575,
+     901
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Investigators",
+   "aliases": [],
+   "kind": "person",
+   "spans": [
+    [
+     1097,
+     1194
+    ]
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "15-s1",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Four people who run the file-sharing website The Pirate Bay in Sweden were found guilty by the Stockholm district court. They received prison terms of one year or more for helping with copyright violations. This decision proves that the site's operators can be held legally responsible, even while the site continues to function.",
+   "text_short": "A Swedish court sentenced four The Pirate Bay administrators to prison for copyright infringement.",
+   "char_start": 0,
+   "char_end": 337,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2308,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s2",
+   "actor": "TPB",
+   "actor_aliases": [
+    "TPB",
+    "The Pirate Bay",
+    "it",
+    "us",
+    "a spokesman for TPB",
+    "The spokesman"
+   ],
+   "text": "The operators of The Pirate Bay characterize the recent Swedish court ruling as a media stunt designed to generate publicity, arguing that the trial serves no practical purpose beyond entertainment value for the press.",
+   "text_short": "The Pirate Bay operators dismissed the court ruling as a media stunt.",
+   "char_start": 337,
+   "char_end": 901,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0909,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s3",
+   "actor": "TPB",
+   "actor_aliases": [
+    "TPB",
+    "The Pirate Bay",
+    "it",
+    "us",
+    "a spokesman for TPB",
+    "The spokesman"
+   ],
+   "text": "The administrators of The Pirate Bay assert that the prison sentences and legal findings will have no impact on the site's functionality, their personal lives, or the future of file-sharing technology, maintaining that the legal outcome is purely symbolic.",
+   "text_short": "The Pirate Bay operators claimed the ruling would not affect the site or file sharing.",
+   "char_start": 337,
+   "char_end": 901,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2143,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s4",
+   "actor": "TPB",
+   "actor_aliases": [
+    "TPB",
+    "The Pirate Bay",
+    "it",
+    "us",
+    "a spokesman for TPB",
+    "The spokesman"
+   ],
+   "text": "The leadership of The Pirate Bay has declared an absolute refusal to pay the US$3.5 million in damages ordered by the Swedish court, stating that the site lacks the financial capacity and the legal willingness to comply with the compensation order.",
+   "text_short": "The Pirate Bay operators refused to pay the court-ordered damages.",
+   "char_start": 337,
+   "char_end": 901,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s5",
+   "actor": "The Stockholm district court",
+   "actor_aliases": [
+    "The Stockholm district court",
+    "the court",
+    "a statement released by the court"
+   ],
+   "text": "The Stockholm district court in Sweden has determined that four administrators of the file-sharing site The Pirate Bay are guilty of being accessories to copyright infringement, a verdict that establishes legal liability for the operators despite their ongoing denial of wrongdoing.",
+   "text_short": "A Swedish court ruled four The Pirate Bay administrators guilty of copyright infringement.",
+   "char_start": 337,
+   "char_end": 901,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.122,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "15-s6",
+   "actor": "The Stockholm district court",
+   "actor_aliases": [
+    "The Stockholm district court",
+    "the court",
+    "a statement released by the court"
+   ],
+   "text": "The Stockholm district court in Sweden has ordered the four convicted administrators of The Pirate Bay to serve a minimum of one year in prison each, imposing a penalty that the site's operators argue is disproportionate to the actual harm caused by their actions.",
+   "text_short": "A Swedish court handed down a one-year prison sentence to the four administrators who were found guilty.",
+   "char_start": 337,
+   "char_end": 901,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1765,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s7",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The legal proceedings against The Pirate Bay, which were initiated by major music and film studios including Sony, Warner Bros., and Columbia Pictures, concluded on March 2 after a two-week trial that examined the tracking of over 30 specific copyrighted works hosted on the site.",
+   "text_short": "Major studios filed a trial against The Pirate Bay. The case lasted two weeks and concluded on March 2.",
+   "char_start": 901,
+   "char_end": 1115,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2778,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  }
+ ],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.5-9b",
+  "profile_settings": {
+   "name": "qwen3.5-9b",
+   "description": "Qwen3.5 9B on LM Studio, MLX 4-bit, with reasoning off. Default profile; the prompts were written for this model.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.5-9b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.5-9b",
+  "model_reported": "qwen/qwen3.5-9b",
+  "paraphrase": true,
+  "narrator_statements": true
+ }
+}

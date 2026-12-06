@@ -62,59 +62,21 @@
  "statements": [
   {
    "id": "3-s1",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "While the MGM v. Grokster case moves forward in the US Supreme Court, activists from the Electronic Frontier Foundation (EFF) presented Betamax tapes to Jack Valenti. Valenti once served as the head of the Motion Picture Association of America (MPAA). This action underscores a stark irony regarding Valenti's previous remarks made before Congress. Back then, he stated that VCR technology posed a severe risk to the film industry. However, the Supreme Court ultimately determined that possessing this technology was legal.",
-   "text_short": "EFF protesters handed Betamax tapes to MPAA president Jack Valenti to highlight the hypocrisy of his past support for outlawing VCRs.",
-   "char_start": 0,
-   "char_end": 1458,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.3,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "3-s2",
    "actor": "US Constitution",
    "actor_aliases": [
     "US Constitution"
    ],
-   "text": "The US Constitution's original text states: 'To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;' This legal framework shows that copyright law aims to move public knowledge forward by giving creators short-term exclusive rights, not permanent monopolies over their works.",
-   "text_short": "To encourage advancement, the initial version of the US Constitution provides writers and creators with sole ownership for a set duration.",
+   "text": "The US Constitution's original text explicitly states that copyright laws are designed to promote the progress of science and useful arts by granting authors and inventors exclusive rights to their writings and discoveries for limited times, rather than to grant absolute property rights that would stifle innovation.",
+   "text_short": "The US Constitution frames copyright as a limited tool to promote progress through exclusive author rights.",
    "char_start": 1458,
    "char_end": 1702,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2881,
-    "paraphrased": true,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "3-s3",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The original Constitution text gives writers and creators a temporary monopoly on their works and inventions. This rule aims to advance scientific knowledge and practical skills.",
-   "text_short": "To advance progress, the original Constitution text gives writers and creators a temporary monopoly on their work.",
-   "char_start": 1702,
-   "char_end": 1876,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.0,
-    "paraphrased": true,
+    "rouge2_precision": 0.2128,
+    "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   }
  ],
@@ -141,6 +103,7 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.5-9b",
   "model_reported": "qwen/qwen3.5-9b",
-  "paraphrase": true
+  "paraphrase": true,
+  "narrator_statements": false
  }
 }
