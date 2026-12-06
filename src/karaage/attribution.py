@@ -55,11 +55,11 @@ MAX_ALIASES = 10
 ACTOR_KINDS = ["person", "organisation", "document", "unknown"]
 
 SYSTEM_PROMPT_ATTRIBUTION = """\
-You analyze a text to identify who or what is the declared source of information in each segment. A source is a person, an organization, or a document.
+You analyze a text to identify who said or wrote what. A source is a person, an organization, or a document whose words the text reports, quoted or paraphrased.
 
 The text is divided into numbered segments. For each source, you list the passages containing what they said, each with its cue.
 
-For each passage, first give its cue: the segment where the text names the source or signals their words, such as "X said", "according to Y" or "Z noted". Then give the segments that hold the source's own words: they do not include the cue's segment, unless the cue and the words share one segment.
+For each passage, first give its cue: the segment where the text signals that the source said or wrote these words, such as "X said", "according to Y" or "Z noted". Text that only describes what someone does, makes or is (a show, a video, a decision, a role) is not their words: it belongs to the text's author, even when it names them. A passage runs as long as the source's words continue, over several sentences if need be, even where they are not signalled again. Then give the segments that hold the source's own words: they do not include the cue's segment, unless the cue and the words share one segment.
 
 Example: in `[5] The deal will close by March, [6] she confirmed.` — the cue is segment 6, and the passage's segments are [5, 5].
 
@@ -75,7 +75,6 @@ Rules:
 - Do not include the base author/narrator.
 - "other" lists names and descriptions only, never pronouns such as "I", "we", "she", "they" or "our".
 - Prefer a human as the source when one is named. When no human is named but a document, study, or report is identified, use that as the "main" name.
-- All quoted or reported text must be attributed to a source. Use context to infer the source when not explicitly named.
 - Ranges are inclusive: [3, 5] covers segments 3, 4, and 5. A single segment is [n, n].
 - If a source's statements appear in non-contiguous parts, list each contiguous block as a separate passage.
 """
