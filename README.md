@@ -217,7 +217,7 @@ On an Apple M5 Pro laptop with LM Studio, the default profile takes about 12 sec
 ## Output
 
 Each document's output is a JSON object, described by the JSON Schema [`src/karaage/schemas/output.schema.json`](src/karaage/schemas/output.schema.json). Every field is always present; empty lists and `null` stand for absent values.
-[`tests/recordings/qwen3.5-9b/expected/19.json`](tests/recordings/qwen3.5-9b/expected/19.json) is an example, without the provenance fields that change from run to run.
+[`tests/recordings/qwen3.5-9b/expected/26.json`](tests/recordings/qwen3.5-9b/expected/26.json) is an example, without the provenance fields that change from run to run.
 
 | Field | Content |
 | --- | --- |
@@ -289,17 +289,17 @@ Releases are made by [`.github/workflows/release.yml`](.github/workflows/release
 uv run pytest
 ```
 
-The tests need the models (`uv run karaage download-models`) but no LLM: they replay LLM responses recorded on the test dataset, stored in `tests/recordings/`, and compare each article's output with the recorded one. GitHub Actions runs them on every pull request.
+The tests need the models (`uv run karaage download-models`) but no LLM: they replay LLM responses recorded on seven short articles of the test dataset, stored in `tests/recordings/`, and compare each article's output with the recorded one. They check that a change to the code doesn't change the outputs unexpectedly; the quality of the outputs is measured by the evals (`echo-observatory/evals`). GitHub Actions runs them on every pull request.
 
 Recording and replaying belong to the test suite, which reads `KARAAGE_LLM_MODE` from the shell. `karaage run` and `karaage.setup()` always call the LLM, whatever the environment or a `.env` file says.
 
-After a change to prompts, schemas, output limits or the default profile, record again, with the profile's model loaded in LM Studio. It takes about 40 minutes:
+After a change to prompts, schemas, output limits or the default profile, record again, with the profile's model loaded in LM Studio. It takes a few minutes:
 
 ```bash
 KARAAGE_LLM_MODE=record uv run pytest tests/test_articles.py
 ```
 
-Each article's responses are in one file, `tests/recordings/qwen3.5-9b/<id>.json`, rewritten from scratch when the article is recorded again; `"tests/test_articles.py::test_article[30]"` records article 30 alone.
+Each article's responses are in one file, `tests/recordings/qwen3.5-9b/<id>.json`, rewritten from scratch when the article is recorded again; `"tests/test_articles.py::test_article[26]"` records article 26 alone.
 Then check the changed outputs in `tests/recordings/qwen3.5-9b/expected/` before committing them. A change to the method is also checked by a human on the HTML reports of the test articles.
 
 A change to the output alone, which sends no new request to the LLM, needs no recording: `KARAAGE_UPDATE_EXPECTED=1 uv run pytest tests/test_articles.py` rewrites the expected outputs from a replay.

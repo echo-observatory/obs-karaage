@@ -11,6 +11,10 @@ from karaage.output import output_schema
 
 DATASET = Path(__file__).parent.parent / "data" / "test-datasets" / "wikinews-piracy-30" / "articles.jsonl"
 ARTICLE_IDS = range(1, 31)   # the 30 articles of the test dataset
+# The articles whose LLM responses are recorded: short ones, so that recording again stays quick.
+# Together they cover each rejection reason, actors with and without a kind, and the articles run
+# without paraphrasing. Quality is measured by the evals, not by these tests.
+RECORDED_IDS = [3, 4, 5, 15, 22, 26, 28]
 PROFILE = "qwen3.5-9b"
 RECORDINGS = Path(__file__).parent / "recordings"
 EXPECTED = RECORDINGS / PROFILE / "expected"

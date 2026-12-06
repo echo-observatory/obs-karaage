@@ -234,6 +234,19 @@ def test_a_range_whose_answer_cant_be_used_is_split(monkeypatch, error):
     assert "Split after an unusable answer" in html and "Segments 0–7, split at segment 4" in html
 
 
+def test_a_text_longer_than_the_context_is_split_before_any_call(monkeypatch):
+    segments = sentences(200)
+    prompt = attribution.build_prompt(attribution.format_segments_range(segments, 0, 199))
+    whole = attribution.estimate_tokens(attribution.SYSTEM_PROMPT_ATTRIBUTION + prompt) + attribution.RESERVED_TOKENS_ATTRIBUTION
+    calls = stub(monkeypatch, cut_off(), longer_than=200, context_tokens=whole - 1)   # no answer fails
+    splits = []
+    result = attribution.run_attribution(segments, 0, 199, splits)
+    assert len(calls) == 2 and sum(calls) == 200   # each half in one call
+    assert splits == []   # only splits after an unusable answer are listed for the report
+    actor, = result.actors   # the halves' actors are merged by name
+    assert actor.canonical_name == "Ann" and len(actor.segments) == 2
+
+
 def test_a_range_that_cant_be_split_still_fails(monkeypatch):
     calls = stub(monkeypatch, cut_off())
     with pytest.raises(ValueError, match="cut off"):
