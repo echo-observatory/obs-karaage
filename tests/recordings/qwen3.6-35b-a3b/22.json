@@ -1,5 +1,5 @@
 {
- "138a98ee9efc34b70724f7bb5e08c96ce4dec6469789c3af93752b904a97573b": {
+ "0ba3ad5d2fad39cbfc616752b176b3d5f71e0a6e54f7b75132f47e1ee915645f": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"U.S. District Court in Massachusetts\": [\"Indicted Swartz for wire fraud, computer fraud, unlawfully obtaining information, and recklessly damaging a protected computer after he downloaded two-thirds of JSTOR material via a script on MIT's network.\"]}",
+     "content": "{\"U.S. District Court in Massachusetts\": [\"Swartz is accused of sneaking a laptop into MIT, hooking it up as a guest on the MIT network, and running a script to download files from JSTOR. He has been bailed on a $100,000 unsecured bond after pleading not guilty to all charges.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796650006,
-  "id": "chatcmpl-xg7cenmalnq08b4bapejo33",
+  "created": 1796663429,
+  "id": "chatcmpl-anmn5sh20bkne9n8dbhaz",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 53,
+   "completion_tokens": 74,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 929,
+   "prompt_tokens": 1018,
    "prompt_tokens_details": null,
-   "total_tokens": 982
+   "total_tokens": 1092
   }
  },
- "4a1752d4ccf9f2f91b6a6f8d46abac772ae1a3856bc5aa61ad38f6c59cf8abdb": {
+ "392cd69f9fc24048f5288e0f6d437574331ee9c3c0caab37ccc46428f8d8dc0c": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"0\": {\"original\": \"Swartz is accused of sneaking a laptop into MIT, hooking it up as a guest on the\", \"rephrased\": \"The U.S. District Court in Massachusetts has indicted Aaron Swartz for allegedly bypassing institutional security by connecting a laptop to the MIT network and using automated scripts to mass-download academic journals from JSTOR, resulting in a $100,000 bail and not-guilty plea. This legal action underscores the severe criminal penalties applied to digital access violations, framing the act of downloading publicly available scholarly work as a serious federal offense rather than a technical error.\", \"summary\": \"Federal prosecutors charged Aaron Swartz with criminal fraud for mass-downloading JSTOR articles, treating digital access as a serious crime.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796650009,
-  "id": "chatcmpl-2n5hosmndz0yamy80udzra",
+  "created": 1796663430,
+  "id": "chatcmpl-ihkrdn4kwd2vfjfe16n3n",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -68,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 162,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -76,9 +76,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 274,
+   "prompt_tokens": 1689,
    "prompt_tokens_details": null,
-   "total_tokens": 289
+   "total_tokens": 1851
   }
  },
  "a64eb2e5832f6147aa3c35f9a19803226985f0dbe120e762a0cd792abe7e7c74": {
@@ -99,8 +99,8 @@
     }
    }
   ],
-  "created": 1796650003,
-  "id": "chatcmpl-96zsnu1lrc7b6oynqlli5i",
+  "created": 1796663427,
+  "id": "chatcmpl-3xhcwkbszxfq7ihguf818",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -140,8 +140,8 @@
     }
    }
   ],
-  "created": 1796650005,
-  "id": "chatcmpl-5f3nf06rq1u8eurk0e69lf",
+  "created": 1796663428,
+  "id": "chatcmpl-1j20lzkw8xiqs4dp1i0nwh",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -163,7 +163,7 @@
    "total_tokens": 617
   }
  },
- "ffd068274142e853062dc8583567eb6f4e8b89ee82d970e59d551654e269ec6c": {
+ "f55c6ac41c8b5ec982e51a337b8ce2befdcc548d48c14a9776c997a15e8d8130": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Indicted Swartz for wire fraud, computer fraud, unlawfully obtaining information\", \"rephrased\": \"The U.S. District Court in Massachusetts has indicted Aaron Swartz with wire fraud, computer fraud, and unlawfully obtaining information after he used a script on MIT's network to download two-thirds of the content from the academic repository JSTOR. This legal action underscores the severe consequences faced by individuals who challenge restrictive academic publishing models, framing the unauthorized mass download of scholarly articles as a criminal act rather than an act of open access advocacy.\", \"summary\": \"Massachusetts court indicts Swartz for downloading JSTOR content, criminalizing open access efforts.\"}}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +181,8 @@
     }
    }
   ],
-  "created": 1796650007,
-  "id": "chatcmpl-448cgo91vdn1wg2v3rei42",
+  "created": 1796663433,
+  "id": "chatcmpl-wt7o4090rwdlp2q5fudh5",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -191,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 143,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,9 +199,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1668,
+   "prompt_tokens": 280,
    "prompt_tokens_details": null,
-   "total_tokens": 1811
+   "total_tokens": 295
   }
  }
 }
