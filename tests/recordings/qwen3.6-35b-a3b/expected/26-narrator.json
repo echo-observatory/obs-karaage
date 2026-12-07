@@ -10,10 +10,7 @@
  "actors": [
   {
    "canonical_name": "UK's Open Rights Group (ORG)",
-   "aliases": [
-    "Open Rights Group",
-    "ORG"
-   ],
+   "aliases": [],
    "kind": "organisation",
    "spans": [
     [
@@ -25,8 +22,7 @@
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
-    "The Guardian's technology editor",
-    "Arthur"
+    "The Guardian's technology editor"
    ],
    "kind": "person",
    "spans": [
@@ -74,7 +70,7 @@
    "kind": "organisation",
    "spans": [
     [
-     2967,
+     2992,
      3229
     ]
    ]
@@ -87,16 +83,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against only 39, demonstrates that sustained public pressure and activist mobilization can successfully block secretive trade deals. The UK’s Open Rights Group highlights that this victory forces European Trade Commissioner Karel de Gucht to await a European Court of Justice ruling before proceeding, while the agreement’s vague wording and lack of transparency sparked massive opposition, including a two-million-signature petition, proving that such deals cannot survive the internet’s tidal wave of scrutiny.",
-   "text_short": "Activists and the general public worked together to stop the Anti-Counterfeiting Trade Agreement from passing in the European Parliament.",
+   "text": "The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against only 39, confirms that secretive trade deals threatening internet freedom cannot survive public scrutiny. The Guardian’s technology editor Charles Arthur attributes this outcome to the agreement’s vague wording and the secrecy surrounding its drafting, which ignited a massive online resistance that rendered the deal politically untenable regardless of its stated goals regarding counterfeit goods.",
+   "text_short": "The European Parliament's rejection of ACTA validates that secrecy and vagueness in trade deals inevitably trigger public resistance and defeat.",
    "char_start": 0,
-   "char_end": 1569,
-   "valid": true,
-   "rejection_reason": null,
+   "char_end": 2009,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.3,
-    "paraphrased": true,
-    "in_text": "yes",
+    "rouge2_precision": 0.2535,
+    "paraphrased": false,
+    "in_text": "uncertain",
     "actor_correct": "yes"
    }
   },
@@ -106,14 +102,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The European Parliament’s rejection of the Anti-Counterfeiting Trade Agreement by a margin of 478 to 39 marks a significant victory for digital rights, driven by widespread public opposition to the deal’s secrecy and vague provisions. The secrecy surrounding negotiations under both the Bush and Obama administrations, which denied access to most documents under national security claims, fueled this backlash, as protesters feared the agreement would enable internet censorship, curtail freedom of speech, and negatively impact access to medicines and crop seeds.",
-   "text_short": "The European Parliament rejected the Anti-Counterfeiting Trade Agreement, marking a victory for digital rights against secrecy and vague provisions.",
-   "char_start": 1569,
-   "char_end": 2558,
+   "text": "The European Parliament’s overwhelming rejection of the Anti-Counterfeiting Trade Agreement demonstrates that public opposition to secrecy and vague provisions can successfully block trade deals that threaten digital rights. Critics highlighted that the agreement’s ambiguous language risked widespread internet censorship, curtailed freedom of speech, and hindered access to medicines, while its classification as a 'Pirate Bay killer' by Wikileaks revealed its potential to force internet service providers to disclose customer data, thereby justifying the massive public backlash.",
+   "text_short": "The European Parliament's rejection of ACTA proves that public opposition to secrecy and vague provisions can successfully block trade deals threatening digital rights.",
+   "char_start": 2009,
+   "char_end": 2992,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1687,
+    "rouge2_precision": 0.0897,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
@@ -121,38 +117,19 @@
   },
   {
    "id": "26-s3",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "A coalition of nations including Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States signed the Anti-Counterfeiting Trade Agreement. Accessnow.org, a group based in the US, condemned this pact for providing the US with a structural competitive advantage over other countries. Opposition to the deal began after Wikileaks published a leaked draft. This document highlighted risks to national sovereignty and fair trade practices. The revelation fueled global resistance to the agreement's confidential negotiation methods.",
-   "text_short": "Critics argue the Anti-Counterfeiting Trade Agreement gives the US a structural competitive advantage, with opposition sparked by a leaked draft.",
-   "char_start": 2558,
-   "char_end": 2967,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.275,
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "26-s4",
    "actor": "Wikileaks",
    "actor_aliases": [
     "Wikileaks",
     "whistleblowing site"
    ],
-   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would effectively target file-sharing platforms like The Pirate Bay by forcing internet service providers to disclose customer information and likely outlawing multi-region CD and DVD players. This disclosure highlighted the agreement’s potential to severely restrict digital freedoms and consumer rights, contributing to the broader public outcry that ultimately led to its defeat in the European Parliament.",
-   "text_short": "A leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions targeting file-sharing and restricting consumer rights.",
-   "char_start": 2967,
+   "text": "The leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer.' These specific technical mandates illustrate how the agreement’s vague and secretive drafting process threatened user privacy and digital freedoms, contributing to the widespread public opposition that ultimately led to its defeat in the European Parliament.",
+   "text_short": "The leaked ACTA draft revealed provisions forcing ISP data disclosure and banning multi-region players, illustrating how secrecy threatened digital freedoms.",
+   "char_start": 2992,
    "char_end": 3229,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1571,
+    "rouge2_precision": 0.1781,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"

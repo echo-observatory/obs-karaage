@@ -216,7 +216,9 @@ This isn't needed when the source's wording may be reproduced, typically when it
 
 By default, Karaage extracts statements only for the actors that a text quotes or cites, not for its own voice (`base_author`). Their statements are often not used: the naive claim builder sets them aside by default. Skipping them saves the extraction, rephrasing, paraphrasing and validation calls they would cost. The narrator's text is still identified: it is the text in no actor's span.
 
-`--narrator-statements`, or `narrator_statements=True` in Python, asks for them. A document's own `narrator_statements` field, `true` or `false`, overrides the run's setting, so that a caller can ask for them for some documents only, such as opinion pieces. The output records the setting used in `provenance.narrator_statements`.
+The same goes for the sources the text does not name but only describes, such as "officials" or "a man". Attribution gives them the kind `unknown` (`null` in the output) and the description as their name. They stay among the actors, with their spans, but get no statements unless the narrator's are asked for.
+
+`--narrator-statements`, or `narrator_statements=True` in Python, asks for both. A document's own `narrator_statements` field, `true` or `false`, overrides the run's setting, so that a caller can ask for them for some documents only, such as opinion pieces. The output records the setting used in `provenance.narrator_statements`.
 
 Retriever data is always processed with paraphrasing on (team rule).
 

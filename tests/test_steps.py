@@ -36,6 +36,22 @@ def test_narrator_text_counts_in_the_share_gate_only_when_asked_about(monkeypatc
     assert asked == [["Ann"], ["base_author"]]
 
 
+def test_sources_only_described_are_asked_about_only_with_the_narrator(monkeypatch):
+    # "officials" (kind "unknown") has 60% of the excerpt and Ann 40%: with the narrator's
+    # statements off, neither the narrator nor "officials" is asked about, nor counts in Ann's share (#56).
+    asked = []
+    def complete_json(system, prompt, schema, **kwargs):
+        asked.append(sorted(schema["properties"]))
+        return {actor: [] for actor in schema["properties"]}
+    monkeypatch.setattr(extraction.llm, "complete_json", complete_json)
+    excerpt = {"text": "x" * 1000, "segments": [0],
+               "actor_pcts": {"officials": 60.0, "Ann": 20.0, "base_author": 20.0},
+               "actor_chars": {"officials": 600, "Ann": 200, "base_author": 200}}
+    extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=False, unknown_actors={"officials"})
+    extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=True, unknown_actors={"officials"})
+    assert asked == [["Ann"], ["officials"]]
+
+
 def fake_segments_and_excerpts(n_excerpts, chars_per_excerpt):
     segments = [{"id": i, "text": "x" * chars_per_excerpt} for i in range(n_excerpts)]
     excerpts = [{"segments": [i]} for i in range(n_excerpts)]

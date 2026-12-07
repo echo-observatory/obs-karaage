@@ -1,5 +1,5 @@
 {
- "06d4f8e18241c1d4b5516d371abf06357717bf701d758a0a2821632e07cf5638": {
+ "227e8b678a8e1b8d336fac5594b83e1addf1f8c7d747a43d12f3f0559730e077": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"in_text\": \"uncertain\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796593367,
-  "id": "chatcmpl-h7atcpoynfmpebbwmv8hes",
+  "created": 1796641599,
+  "id": "chatcmpl-2szw7jqxu57ialftwj80hd",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 16,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 465,
+   "prompt_tokens": 542,
    "prompt_tokens_details": null,
-   "total_tokens": 480
+   "total_tokens": 558
   }
  },
- "155b16435989c568075ea4bae84dd849fd494f6bdbe46c845b2916a44d2e1d72": {
+ "22843efce2160b9b273a0caa2fb1b53a29792b0786b34a3b29198b33ec1183af": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Wikileaks\": [\"Leaked draft of ACTA revealed it was a 'Pirate Bay killer' that would force ISPs to disclose customer information and likely outlaw multi-region CD/DVD players.\"]}",
+     "content": "{\"0\": {\"original\": \"ACTA was defeated in the European Parliament (478 against, 39 for), marking a\", \"rephrased\": \"The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against only 39, confirms that secretive trade deals threatening internet freedom cannot survive public scrutiny. The Guardian’s technology editor Charles Arthur attributes this outcome to the agreement’s vague wording and the secrecy surrounding its drafting, which ignited a massive online resistance that rendered the deal politically untenable regardless of its stated goals regarding counterfeit goods.\", \"summary\": \"The European Parliament's rejection of ACTA validates that secrecy and vagueness in trade deals inevitably trigger public resistance and defeat.\"}, \"1\": {\"original\": \"The European Parliament rejected ACTA (478-39) due to public opposition against\", \"rephrased\": \"The European Parliament’s overwhelming rejection of the Anti-Counterfeiting Trade Agreement demonstrates that public opposition to secrecy and vague provisions can successfully block trade deals that threaten digital rights. Critics highlighted that the agreement’s ambiguous language risked widespread internet censorship, curtailed freedom of speech, and hindered access to medicines, while its classification as a 'Pirate Bay killer' by Wikileaks revealed its potential to force internet service providers to disclose customer data, thereby justifying the massive public backlash.\", \"summary\": \"The European Parliament's rejection of ACTA proves that public opposition to secrecy and vague provisions can successfully block trade deals threatening digital rights.\"}, \"2\": {\"original\": \"The leaked ACTA draft contained a 'Pirate Bay killer' clause, forced ISPs to\", \"rephrased\": \"The leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer.' These specific technical mandates illustrate how the agreement’s vague and secretive drafting process threatened user privacy and digital freedoms, contributing to the widespread public opposition that ultimately led to its defeat in the European Parliament.\", \"summary\": \"The leaked ACTA draft revealed provisions forcing ISP data disclosure and banning multi-region players, illustrating how secrecy threatened digital freedoms.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796593353,
-  "id": "chatcmpl-90pteudme42dkefsjas2",
+  "created": 1796641593,
+  "id": "chatcmpl-tfxjzy73yod5iggr4kk2rl",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -68,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 41,
+   "completion_tokens": 460,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -76,12 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 714,
+   "prompt_tokens": 2148,
    "prompt_tokens_details": null,
-   "total_tokens": 755
+   "total_tokens": 2608
   }
  },
- "2ed1ecdd5618ff5bbc6d5eba861068d78884cf739c357599c89a8d57a1b0abb5": {
+ "5381e172810f5d972415afc237a5259e8aaef764b40c7393ec5aa2970e6c8fab": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Accessnow.org, a US-based organization, criticized the Anti-Counterfeiting Trade Agreement for giving the US a structural competitive advantage over other nations. The agreement was signed by Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States. A leaked draft published on Wikileaks sparked a campaign against the agreement. The leak revealed the deal's potential to undermine national sovereignty and fair trade practices. This exposure galvanized international opposition to the agreement's secretive negotiation process.\"}",
+     "content": "{\"base_author\": [\"The European Parliament rejected ACTA (478-39) due to public opposition against its secrecy and vague provisions, marking a victory for digital rights. Critics feared censorship, speech curtailment, and adverse impacts on medicine access. The deal, signed by eight nations including the US, was leaked by Wikileaks, revealing it as a 'Pirate Bay killer' that would force ISP disclosure of customer.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +99,8 @@
     }
    }
   ],
-  "created": 1796593363,
-  "id": "chatcmpl-3c6qesasgf6f7yj1g5uthb",
+  "created": 1796641591,
+  "id": "chatcmpl-x1il7kt4i1spu3n83m7i2",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -109,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 110,
+   "completion_tokens": 90,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -117,12 +117,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 256,
+   "prompt_tokens": 1198,
    "prompt_tokens_details": null,
-   "total_tokens": 366
+   "total_tokens": 1288
   }
  },
- "310b306bcebbf5f795f147212191b80295f1d3b1487361e62acd022d04725ea1": {
+ "6c4806c9223ce9990262583853a232170fe19ae9ceef55d94fe0f17b93237a42": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -131,7 +131,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
+     "content": "{\"Wikileaks\": [\"The leaked ACTA draft contained a 'Pirate Bay killer' clause, forced ISPs to disclose customer information, and likely outlawed multi-region CD/DVD players.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +140,8 @@
     }
    }
   ],
-  "created": 1796593368,
-  "id": "chatcmpl-cp1x28j21nrmv79h88u77",
+  "created": 1796641592,
+  "id": "chatcmpl-4yp7wri4p2yndmta2b8noi",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -150,7 +150,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 40,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -158,135 +158,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 215,
+   "prompt_tokens": 810,
    "prompt_tokens_details": null,
-   "total_tokens": 230
+   "total_tokens": 850
   }
  },
- "59a136c71d643e34b51654fe5706a0cf8a51b5122a9702cf9aa35e82c53d8763": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"The European Parliament rejected the confidential Anti-Counterfeiting Trade Agreement due to effective public pressure and activist mobilization.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593362,
-  "id": "chatcmpl-zarwcy79yojn5j9b9zxdb",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 33,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 181,
-   "prompt_tokens_details": null,
-   "total_tokens": 214
-  }
- },
- "59d1b97e2c319fb5b7ad3212a0603983fd65c1bae47876f994e89a6e95d65f5d": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"UK's Open Rights Group (ORG)\", \"other\": [\"Open Rights Group\", \"ORG\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Charles Arthur\", \"other\": [\"The Guardian's technology editor\", \"Arthur\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}, {\"cue\": 21, \"segments\": [22, 22]}]}, {\"main\": \"Sebastian Nerz\", \"other\": [\"vice-president of the Pirate Party of Germany\"], \"kind\": \"person\", \"passages\": [{\"cue\": 29, \"segments\": [29, 29]}]}, {\"main\": \"Accessnow.org\", \"other\": [\"US-based pressure group\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 35, \"segments\": [35, 35]}]}, {\"main\": \"Wikileaks\", \"other\": [\"whistleblowing site\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 38, \"segments\": [38, 39]}]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593345,
-  "id": "chatcmpl-0s547o9kqeose7hnhfux65d",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 264,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1364,
-   "prompt_tokens_details": null,
-   "total_tokens": 1628
-  }
- },
- "5cad103343ed0c6cc6a8c051a916caf1b18c103864c3c1c7c2271f22e46f55e6": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"ACTA, signed by Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the US, was criticized by Accessnow.org for giving the U.S. a structural competitive advantage. The campaign against ACTA began with a leaked draft on Wikileaks.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593352,
-  "id": "chatcmpl-orraxpg2klj4s6ouwryw8j",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 63,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 897,
-   "prompt_tokens_details": null,
-   "total_tokens": 960
-  }
- },
- "64f61753b6a4aec56dd3493a2feb98f2e9cc71796df2b97b117d850b36f1c168": {
+ "9b624c6cc885a7fefc6004c1e974d71a481610b2acdf91fd76562a9731d1010f": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -304,8 +181,8 @@
     }
    }
   ],
-  "created": 1796593367,
-  "id": "chatcmpl-rrfhpdeji6aglw55vh8kw",
+  "created": 1796641600,
+  "id": "chatcmpl-uvry68jxl9nztfqqk5np4",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -322,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 337,
+   "prompt_tokens": 345,
    "prompt_tokens_details": null,
-   "total_tokens": 352
+   "total_tokens": 360
   }
  },
- "9668d79193291b474a311094ec79463dc0ec1cf775f064a28212d357d53e2282": {
+ "a3f13c6574739f04890d311b24c279b06864e28a89d3a8deeb348b669272c9c8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -336,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"ACTA was defeated in the European Parliament (478 against, 39 for) due to public pressure and activist mobilization. The UK's Open Rights Group noted Commissioner Karel de Gucht deferred decisions pending an ECJ ruling. The agreement's vague wording and secrecy sparked massive opposition, including a 2-million-signature petition and protests, leading The Guardian's Charles Arthur to conclude it 'd\"]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -345,8 +222,8 @@
     }
    }
   ],
-  "created": 1796593349,
-  "id": "chatcmpl-69w1hn56j8geao1qn9g1ch",
+  "created": 1796641600,
+  "id": "chatcmpl-verjgt8o7ylt57dfsu90kj",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -355,7 +232,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 90,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -363,91 +240,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1053,
+   "prompt_tokens": 214,
    "prompt_tokens_details": null,
-   "total_tokens": 1143
-  }
- },
- "9ad97e96c0efe97fd791e538a51281cd1fd2e228f131386ced89ab6cd5a1d28a": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Activists and the general public worked together to stop the Anti-Counterfeiting Trade Agreement from passing in the European Parliament.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593362,
-  "id": "chatcmpl-l9py99917fm5fyo391x84d",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 35,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 233,
-   "prompt_tokens_details": null,
-   "total_tokens": 268
-  }
- },
- "b453a58881c498b89bdb50597bbdb46558093ebaf017a28a9dc24e1dd435110a": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"The European Parliament rejected ACTA (478-39) due to public opposition against its secrecy and vague provisions, marking a victory for digital rights. Secrecy during Bush and Obama administrations fueled this opposition, with protesters fearing censorship, speech curtailment, and adverse impacts on medicine and seeds.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593351,
-  "id": "chatcmpl-uf9coozx9blak32dgx1vbf",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 69,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1144,
-   "prompt_tokens_details": null,
-   "total_tokens": 1213
+   "total_tokens": 229
   }
  },
  "b6fb28590151bdc7f24a490a90bdfcd254ab3288b6386b6eec33ea2c63423039": {
@@ -468,8 +263,8 @@
     }
    }
   ],
-  "created": 1796593348,
-  "id": "chatcmpl-s8nezxvivede2jqzsfuvdj",
+  "created": 1796641589,
+  "id": "chatcmpl-4kf14e2rz9doi2n8y5cqoi",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -491,7 +286,7 @@
    "total_tokens": 981
   }
  },
- "bf1b8772a20de0fcb7940ad65d7741a2f937b6c10e92bef74151b42ef5de78c3": {
+ "bdf37a3c3abef2294b94ff151ebbb9bc70584e57e84a8910493a29529fcfa780": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -500,7 +295,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"ACTA was defeated in the European Parliament (478 against, 39 for) due to public\", \"rephrased\": \"The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against only 39, demonstrates that sustained public pressure and activist mobilization can successfully block secretive trade deals. The UK’s Open Rights Group highlights that this victory forces European Trade Commissioner Karel de Gucht to await a European Court of Justice ruling before proceeding, while the agreement’s vague wording and lack of transparency sparked massive opposition, including a two-million-signature petition, proving that such deals cannot survive the internet’s tidal wave of scrutiny.\", \"summary\": \"Public pressure and activist mobilization successfully defeated the secretive Anti-Counterfeiting Trade Agreement in the European Parliament.\"}, \"1\": {\"original\": \"The European Parliament rejected ACTA (478-39) due to public opposition against\", \"rephrased\": \"The European Parliament’s rejection of the Anti-Counterfeiting Trade Agreement by a margin of 478 to 39 marks a significant victory for digital rights, driven by widespread public opposition to the deal’s secrecy and vague provisions. The secrecy surrounding negotiations under both the Bush and Obama administrations, which denied access to most documents under national security claims, fueled this backlash, as protesters feared the agreement would enable internet censorship, curtail freedom of speech, and negatively impact access to medicines and crop seeds.\", \"summary\": \"The European Parliament rejected the Anti-Counterfeiting Trade Agreement, marking a victory for digital rights against secrecy and vague provisions.\"}, \"2\": {\"original\": \"ACTA, signed by Australia, Canada, Japan, Morocco, New Zealand, Singapore, South\", \"rephrased\": \"The Anti-Counterfeiting Trade Agreement, signed by Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States, was criticized by the US-based group Accessnow.org for granting the US a structural competitive advantage over other nations. The campaign against this agreement originated with the publication of a leaked draft on Wikileaks, which exposed the deal’s potential to undermine national sovereignty and fair trade practices, thereby galvanizing international opposition to its secretive negotiation process.\", \"summary\": \"Critics argue the Anti-Counterfeiting Trade Agreement gives the US a structural competitive advantage, with opposition sparked by a leaked draft.\"}, \"3\": {\"original\": \"Leaked draft of ACTA revealed it was a 'Pirate Bay killer' that would force ISPs\", \"rephrased\": \"A leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would effectively target file-sharing platforms like The Pirate Bay by forcing internet service providers to disclose customer information and likely outlawing multi-region CD and DVD players. This disclosure highlighted the agreement’s potential to severely restrict digital freedoms and consumer rights, contributing to the broader public outcry that ultimately led to its defeat in the European Parliament.\", \"summary\": \"A leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions targeting file-sharing and restricting consumer rights.\"}}",
+     "content": "{\"base_author\": [\"ACTA was defeated in the European Parliament (478 against, 39 for), marking a victory for digital rights. The Guardian's Charles Arthur argues the secretly-negotiated deal 'never stood a chance' due to vague wording and public opposition, noting that secrecy during drafting fueled the 'internet tidal wave' of resistance.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -509,8 +304,8 @@
     }
    }
   ],
-  "created": 1796593354,
-  "id": "chatcmpl-c7q40f3h1sipqjzebx4f",
+  "created": 1796641589,
+  "id": "chatcmpl-mxgeml74e90m0b6eo4ws6h",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -519,7 +314,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 644,
+   "completion_tokens": 74,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -527,12 +322,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 2254,
+   "prompt_tokens": 1137,
    "prompt_tokens_details": null,
-   "total_tokens": 2898
+   "total_tokens": 1211
   }
  },
- "f52b8fb79f5439788841b1483407ed95e9e9b4c9bbe287b3c7fcf85f8099f58b": {
+ "f12610eb6897ee896daedec67ed84dfa8743ad8d35c54d668adec2bcc293b808": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -541,7 +336,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"sources\": [{\"main\": \"UK's Open Rights Group (ORG)\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Charles Arthur\", \"other\": [\"The Guardian's technology editor\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}, {\"cue\": 21, \"segments\": [22, 22]}]}, {\"main\": \"Sebastian Nerz\", \"other\": [\"vice-president of the Pirate Party of Germany\"], \"kind\": \"person\", \"passages\": [{\"cue\": 29, \"segments\": [29, 29]}]}, {\"main\": \"Accessnow.org\", \"other\": [\"US-based pressure group\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 35, \"segments\": [35, 35]}]}, {\"main\": \"Wikileaks\", \"other\": [\"whistleblowing site\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 38, \"segments\": [39, 39]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -550,8 +345,8 @@
     }
    }
   ],
-  "created": 1796593368,
-  "id": "chatcmpl-loyy76gx1gg4e4hq4favym",
+  "created": 1796641585,
+  "id": "chatcmpl-57ws5fz06xuyiv10sbihd",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -560,7 +355,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 254,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -568,50 +363,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 247,
+   "prompt_tokens": 1411,
    "prompt_tokens_details": null,
-   "total_tokens": 262
-  }
- },
- "f9e8a06be20aba3f1163fb7cf877de07574d9b8bc7bb06dbaa935cef60987c1d": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"A coalition of nations including Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States signed the Anti-Counterfeiting Trade Agreement. Accessnow.org, a group based in the US, condemned this pact for providing the US with a structural competitive advantage over other countries. Opposition to the deal began after Wikileaks published a leaked draft. This document highlighted risks to national sovereignty and fair trade practices. The revelation fueled global resistance to the agreement's confidential negotiation methods.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593365,
-  "id": "chatcmpl-2sroktmv24lxbsm37hw4w",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 110,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 385,
-   "prompt_tokens_details": null,
-   "total_tokens": 495
+   "total_tokens": 1665
   }
  }
 }

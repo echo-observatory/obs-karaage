@@ -175,15 +175,21 @@ def extract_main_point(segments: list, excerpts: list, title=None, published_at=
     return result.main_point, method, summaries
 
 
-def analyze_excerpt(excerpts, excerpt_index, main_point, narrator_statements=True):
+def analyze_excerpt(excerpts, excerpt_index, main_point, narrator_statements=True, unknown_actors=frozenset()):
+    """Extract the statements of the excerpt's actors that clear both gates.
+
+    Without `narrator_statements`, neither the narrator nor the `unknown_actors` (the sources
+    the text only describes, of kind "unknown") are asked about (#56).
+    """
     excerpt = excerpts[excerpt_index]
     shares = excerpt['actor_pcts']
-    if not narrator_statements and BASE_AUTHOR in shares:
-        # The narrator isn't asked about, so its text doesn't make the others marginal: their
-        # shares are of the actors' text alone. The length gate still leaves out thin text.
+    left_out = set() if narrator_statements else ({BASE_AUTHOR} | set(unknown_actors)) & set(shares)
+    if left_out:
+        # They aren't asked about, so their text doesn't make the others marginal: the others'
+        # shares are of the remaining text alone. The length gate still leaves out thin text.
         log.debug("Excerpt %d: %s left out, since the narrator's statements weren't asked for",
-                  excerpt_index + 1, BASE_AUTHOR)
-        actors_chars = {actor: n for actor, n in excerpt['actor_chars'].items() if actor != BASE_AUTHOR}
+                  excerpt_index + 1, sorted(left_out))
+        actors_chars = {actor: n for actor, n in excerpt['actor_chars'].items() if actor not in left_out}
         total = sum(actors_chars.values())
         shares = {actor: round(n / total * 100, 1) for actor, n in actors_chars.items()} if total else {}
 
@@ -261,15 +267,17 @@ def analyze_excerpt(excerpts, excerpt_index, main_point, narrator_statements=Tru
                              parse=json.loads)
 
 
-def extract_statements(excerpts: list, main_point: str, narrator_statements: bool = True) -> tuple[list[dict], list[dict]]:
+def extract_statements(excerpts: list, main_point: str, narrator_statements: bool = True,
+                       unknown_actors=frozenset()) -> tuple[list[dict], list[dict]]:
     """Extract statements excerpt by excerpt. An excerpt that fails is skipped and
     returned in the list of errors, so that the document can be marked as partial.
-    Without `narrator_statements`, the narrator (`base_author`) is not asked about."""
+    Without `narrator_statements`, the narrator (`base_author`) and the `unknown_actors`
+    are not asked about."""
     all_statements = []
     errors = []
     for i in tqdm(range(len(excerpts)), desc="Extracting statements"):
         try:
-            result = analyze_excerpt(excerpts, i, main_point, narrator_statements)
+            result = analyze_excerpt(excerpts, i, main_point, narrator_statements, unknown_actors)
             all_statements.append({"excerpt_index": i, "statements": result})
         except Exception as e:
             errors.append({"excerpt_index": i, "error": f"{type(e).__name__}: {e}", "answer": llm.answer_of(e)})
@@ -294,8 +302,8 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
         "(up to 4 statements per actor, each capped at 200 characters). "
         "<ul>"
         "<li><b>Actor filtering (two gates).</b> Only actors who clear both a "
-        "<i>share gate</i> (≥40% of excerpt characters, not counting the narrator's when its "
-        "statements aren't asked for) and an "
+        "<i>share gate</i> (≥40% of excerpt characters, not counting the narrator's and those of "
+        "sources of kind <i>unknown</i> when the narrator's statements aren't asked for) and an "
         "<i>absolute gate</i> (≥150 characters of text) are queried. "
         "Actors below either threshold are too marginal to yield non-trivial statements.</li>"
         "<li><b>Statement types.</b> A statement can be a "
@@ -309,7 +317,8 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
            "how situations are characterised, and what causal links are asserted.</li>"
            if narrator_statements else
            "<li><b>No narrator statements.</b> The author's own voice (<i>base_author</i>) was not "
-           "asked about: its statements weren't asked for.</li>")
+           "asked about, nor the sources the text only describes (kind <i>unknown</i>): "
+           "the narrator's statements weren't asked for.</li>")
         + "</ul>"
     )
 
@@ -339,9 +348,9 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
     )
 
 def step_4_key_statements(segments, excerpts, title=None, published_at=None,
-                          narrator_statements=True) -> tuple[KeyStatements, str]:
+                          narrator_statements=True, unknown_actors=frozenset()) -> tuple[KeyStatements, str]:
     main_point, method, part_summaries = extract_main_point(segments, excerpts, title, published_at)
-    all_statements, errors = extract_statements(excerpts, main_point, narrator_statements)
+    all_statements, errors = extract_statements(excerpts, main_point, narrator_statements, unknown_actors)
     html_statements_content = key_statements_monitoring_html(all_statements, excerpts, main_point, method,
                                                              part_summaries, narrator_statements)
     return KeyStatements(all_statements, main_point, method, errors), html_statements_content

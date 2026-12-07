@@ -117,7 +117,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
     reproduced, e.g. in the public domain; never for Retriever data (README).
 
     `narrator_statements=False` (the default) extracts no statements for the text's own
-    voice (`base_author`), only for the actors it quotes or cites (#57).
+    voice (`base_author`), nor for the sources it only describes, of kind "unknown" (#57, #56).
 
     Never raises on a failing step: the output then has the status `failed`, with the error.
     """
@@ -157,7 +157,9 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
     segments,       step_html["segmentation"] = _step("segmentation", lambda: step_1_segment(text, resources.nlp))
     attribution,    step_html["attribution"]  = _step("attribution",  lambda: step_2_attribute_actors(segments))
     excerpts_list,  step_html["excerpts"]     = _step("excerpts",     lambda: step_3_excerpts(segments, attribution))
-    key_statements, step_html["extraction"]   = _step("extraction",   lambda: step_4_key_statements(segments, excerpts_list, title, published_at, narrator_statements))
+    unknown_actors = {actor.canonical_name for actor in attribution.actors if actor.kind == "unknown"} if attribution else set()
+    key_statements, step_html["extraction"]   = _step("extraction",   lambda: step_4_key_statements(segments, excerpts_list, title, published_at,
+                                                                                                  narrator_statements, unknown_actors))
     rephrased,      step_html["rephrasing"]   = _step("rephrasing",   lambda: step_5_rephrase(key_statements.statements, excerpts_list, key_statements.main_point))
     paraphrased,    step_html["paraphrasing"] = _step("paraphrasing", lambda: step_6_paraphrase(rephrased, resources.sim_model, paraphrase))
     validated,      step_html["validation"]   = _step("validation",   lambda: step_7_validate(paraphrased, check_similarity=paraphrase))

@@ -10,10 +10,7 @@
  "actors": [
   {
    "canonical_name": "UK's Open Rights Group (ORG)",
-   "aliases": [
-    "Open Rights Group",
-    "ORG"
-   ],
+   "aliases": [],
    "kind": "organisation",
    "spans": [
     [
@@ -25,8 +22,7 @@
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
-    "The Guardian's technology editor",
-    "Arthur"
+    "The Guardian's technology editor"
    ],
    "kind": "person",
    "spans": [
@@ -74,7 +70,7 @@
    "kind": "organisation",
    "spans": [
     [
-     2967,
+     2992,
      3229
     ]
    ]
@@ -85,20 +81,18 @@
    "id": "26-s1",
    "actor": "UK's Open Rights Group (ORG)",
    "actor_aliases": [
-    "UK's Open Rights Group (ORG)",
-    "Open Rights Group",
-    "ORG"
+    "UK's Open Rights Group (ORG)"
    ],
-   "text": "The European Parliament's rejection of the Anti-Counterfeiting Trade Agreement (ACTA) marks a significant victory for digital rights, yet the UK's Open Rights Group warns that the outcome remains uncertain because European Commissioner Karel de Gucht has deferred final decisions until the European Court of Justice rules on the agreement's compatibility with European law. This caution highlights that while public pressure successfully blocked the secret deal, legal ambiguities regarding its enforcement and potential impact on internet freedom persist until judicial clarification is provided.",
-   "text_short": "The Open Rights Group, based in the UK, states that the rejection of ACTA is not final until the European Court of Justice determines whether it aligns with legal standards.",
+   "text": "Although the European Parliament's rejection of the Anti-Counterfeiting Trade Agreement (ACTA) represents a major victory for digital rights, the European Commission's decision to defer further action pending a European Court of Justice ruling on the deal's legal compatibility means that the threat to internet freedom is not yet fully resolved. This caution highlights that while public mobilization successfully blocked the secret agreement, the final legal determination of its compatibility with European law remains a critical step that must be completed to ensure lasting protection for digital liberties.",
+   "text_short": "The European Commission's deferral of ACTA decisions until a court ruling means the victory for digital rights is incomplete.",
    "char_start": 0,
-   "char_end": 1569,
-   "valid": true,
-   "rejection_reason": null,
+   "char_end": 2009,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2941,
-    "paraphrased": true,
-    "in_text": "yes",
+    "rouge2_precision": 0.1667,
+    "paraphrased": false,
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
@@ -109,14 +103,14 @@
     "Wikileaks",
     "whistleblowing site"
    ],
-   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement (ACTA) exposed the deal as a 'Pirate Bay killer' that would force internet service providers to disclose customer information and likely outlaw multi-region CD and DVD players. This revelation underscores how the agreement's vague provisions threatened internet freedom by enabling surveillance and restricting consumer technology, thereby fueling the widespread public opposition that ultimately led to its rejection by the European Parliament.",
-   "text_short": "A leaked ACTA draft revealed provisions that would force ISPs to disclose customer data and ban multi-region players, threatening internet freedom.",
-   "char_start": 2967,
+   "text": "The leaked draft of the Anti-Counterfeiting Trade Agreement (ACTA) contained provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer.' These specific clauses demonstrate how the secretive trade deal threatened to impose severe restrictions on digital privacy and consumer rights, reinforcing the argument that such agreements pose a direct danger to internet freedom and must be rejected by democratic institutions.",
+   "text_short": "Leaked ACTA provisions threatening customer privacy and consumer electronics justified the European Parliament's rejection of the deal.",
+   "char_start": 2992,
    "char_end": 3229,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2394,
+    "rouge2_precision": 0.1667,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
