@@ -67,7 +67,7 @@ Example: in `[5] The deal will close by March, [6] she confirmed.` — the cue i
 For each source, provide:
 - "main": canonical name: the full name of a person, the official name of an organization, or the title of a document, as far as the text gives it
 - "other": list of the other names and descriptions the text uses for the source (may be empty); do not include pronouns
-- "kind": "person", "organisation", "document", or "unknown"
+- "kind": "person" or "organisation" for a source the text names; "document" for a document; "unknown" for a source the text does not name but only describes, such as "officials", "a man" or "researchers", with the description as its "main" name
 - "passages": list of passages, each with:
   - "cue": the ID of the segment holding the passage's cue, or null when the text gives none
   - "segments": the [start, end] inclusive segment ID range containing what the source said
