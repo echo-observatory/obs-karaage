@@ -16,7 +16,8 @@ def test_failed_excerpt_is_returned(monkeypatch):
     def failing_call(*args, **kwargs):
         raise RuntimeError("backend down")
     monkeypatch.setattr(extraction.llm, "complete_json", failing_call)
-    excerpts = [{"text": "x" * 300, "segments": [0], "actor_pcts": {"Ann": 100.0}, "actor_chars": {"Ann": 300}}]
+    excerpts = [{"text": "x" * 300, "segments": [0], "runs": [["Ann", "x" * 300]],
+                 "actor_pcts": {"Ann": 100.0}, "actor_chars": {"Ann": 300}}]
     statements, errors = extraction.extract_statements(excerpts, "main point")
     assert statements == [] and errors == [{"excerpt_index": 0, "error": "RuntimeError: backend down", "answer": None}]
 
@@ -25,17 +26,22 @@ def test_every_actor_is_asked_about_however_little_text_they_have(monkeypatch):
     # Ann has 5% of the excerpt, under 100 characters: she is asked about all the same (#66).
     # With the narrator's statements off, neither the narrator nor "officials" (kind "unknown")
     # is asked about (#56, #57).
-    asked = []
+    asked, prompts = [], []
     def complete_json(system, prompt, schema, **kwargs):
         asked.append(sorted(schema["properties"]))
+        prompts.append(prompt)
         return {actor: [] for actor in schema["properties"]}
     monkeypatch.setattr(extraction.llm, "complete_json", complete_json)
     excerpt = {"text": "x" * 1000, "segments": [0],
+               "runs": [["officials", "o" * 600], ["base_author", "b" * 350], ["Ann", "a" * 50]],
                "actor_pcts": {"officials": 60.0, "base_author": 35.0, "Ann": 5.0},
                "actor_chars": {"officials": 600, "base_author": 350, "Ann": 50}}
     extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=False, unknown_actors={"officials"})
     extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=True, unknown_actors={"officials"})
     assert asked == [["Ann"], ["Ann", "base_author", "officials"]]
+    # Each actor's words are marked in the focused excerpt (#75).
+    assert ('<words of="officials">' + "o" * 600 + '</words><words of="base_author">' + "b" * 350
+            + '</words><words of="Ann">' + "a" * 50 + "</words>") in prompts[0]
 
 
 def fake_segments_and_excerpts(n_excerpts, chars_per_excerpt):
@@ -99,7 +105,8 @@ def failing_on_an_answer(*args, **kwargs):
 
 def test_a_failed_excerpt_keeps_its_answer(monkeypatch):
     monkeypatch.setattr(extraction.llm, "complete_json", failing_on_an_answer)
-    excerpts = [{"text": "x" * 300, "segments": [0], "actor_pcts": {"Ann": 100.0}, "actor_chars": {"Ann": 300}}]
+    excerpts = [{"text": "x" * 300, "segments": [0], "runs": [["Ann", "x" * 300]],
+                 "actor_pcts": {"Ann": 100.0}, "actor_chars": {"Ann": 300}}]
     _, errors = extraction.extract_statements(excerpts, "main point")
     assert errors[0]["answer"] == ANSWER
 

@@ -87,16 +87,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The European Parliament's decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against, confirms that digital rights and democratic transparency must prevail over secretive trade negotiations that threaten internet freedom. This outcome demonstrates that public opposition to vague provisions and lack of access to draft documents can successfully block trade deals that risk censorship and the curtailment of fundamental freedoms.",
-   "text_short": "The European Parliament's rejection of ACTA affirms that digital rights and transparency must override secretive trade deals threatening internet freedom.",
+   "text": "The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against and only 39 in favor, confirms that democratic institutions will prioritize transparency and public oversight over secretive international trade deals. This outcome validates the effectiveness of sustained public pressure and activist mobilization, demonstrating that citizens can successfully challenge agreements that threaten internet freedom through vague, secret negotiations. The defeat signals a clear shift toward protecting digital rights, as the agreement’s lack of clarity regarding customs searches and copyright enforcement made it politically unsustainable.",
+   "text_short": "The European Parliament’s rejection of ACTA confirms that public pressure can defeat secretive trade deals threatening internet freedom.",
    "char_start": 0,
    "char_end": 1569,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1452,
+    "rouge2_precision": 0.1461,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -108,15 +108,15 @@
     "Open Rights Group",
     "ORG"
    ],
-   "text": "While the defeat of the Anti-Counterfeiting Trade Agreement in the European Parliament is a victory for digital rights, the European Commission must not proceed with implementation until the European Court of Justice rules on the agreement's compatibility with European law. This caution ensures that the victory for transparency and democratic oversight is not undermined by premature administrative actions that could bypass the legal scrutiny required for such a controversial trade deal.",
-   "text_short": "The European Commission must await an ECJ ruling on ACTA's legality before proceeding, ensuring the parliamentary victory for digital rights is legally sound.",
+   "text": "European trade policy must await a legal ruling from the European Court of Justice before proceeding with the Anti-Counterfeiting Trade Agreement, ensuring that any future implementation complies with existing European law. This pause, mandated by the need for legal clarity, prevents the enforcement of provisions that could infringe on civil liberties and digital rights. By deferring action, the European Commission acknowledges that the agreement’s compatibility with fundamental EU legal standards must be established before any further steps are taken.",
+   "text_short": "The European Court of Justice must issue a legal ruling before European trade policy can proceed with the Anti-Counterfeiting Trade Agreement.",
    "char_start": 0,
    "char_end": 1569,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.2639,
-    "paraphrased": false,
+    "rouge2_precision": 0.381,
+    "paraphrased": true,
     "in_text": "uncertain",
     "actor_correct": "yes"
    }
@@ -129,14 +129,14 @@
     "The Guardian's technology editor",
     "Arthur"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement failed because its vague wording created unacceptable risks, such as customs officials searching electronic devices for copyright infringement, which ignited a massive public backlash. The secret nature of the negotiations and the potential for widespread censorship ensured that the agreement could not survive the overwhelming opposition from internet users and digital rights advocates across Europe.",
-   "text_short": "ACTA's vague wording and secrecy triggered massive public opposition, ensuring its defeat by threatening internet freedom and privacy.",
+   "text": "The Anti-Counterfeiting Trade Agreement failed because its vague wording and secret negotiation process provoked an overwhelming public backlash that no political compromise could overcome. Although the deal aimed to address legitimate issues like counterfeit drugs, its potential to enable invasive customs searches for digital content made it unacceptable to internet users across Europe. The agreement’s defeat demonstrates that trade deals threatening digital freedoms will not survive public scrutiny when their provisions remain opaque and restrictive.",
+   "text_short": "The Anti-Counterfeiting Trade Agreement failed because its vague wording and secret negotiation process provoked an overwhelming public backlash.",
    "char_start": 0,
    "char_end": 1569,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1525,
+    "rouge2_precision": 0.2222,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -148,16 +148,16 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The European Parliament's rejection of the Anti-Counterfeiting Trade Agreement, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals that threatened internet freedom. The denial of public access to draft documents under both the Bush and Obama administrations fueled fears of censorship and adverse impacts on medicine, leading to a successful mobilization against the deal.",
-   "text_short": "The European Parliament's rejection of ACTA affirms that digital rights and transparency must override secretive trade deals threatening internet freedom.",
+   "text": "The secrecy surrounding the drafting of the Anti-Counterfeiting Trade Agreement, justified by national security claims from both the Bush and Obama administrations, directly fueled widespread public opposition and led to the agreement’s defeat. By withholding key documents from public view, governments undermined trust in the negotiation process, allowing activists to mobilize millions of citizens against the deal. This outcome proves that transparency is essential for democratic legitimacy, and that secret trade agreements will face insurmountable resistance when they threaten civil liberties.",
+   "text_short": "The Anti-Counterfeiting Trade Agreement was defeated because its drafting process was secret, which caused broad public resistance.",
    "char_start": 1569,
    "char_end": 2558,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.058,
-    "paraphrased": false,
-    "in_text": "no",
+    "rouge2_precision": 0.122,
+    "paraphrased": true,
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -167,54 +167,92 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement, which includes signatories such as Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea alongside the United States, provides the United States with a structural competitive advantage. This disparity, first brought to light by a Wikileaks-published leaked draft, highlights the agreement's capacity to skew international trade dynamics to benefit its main signatories.",
-   "text_short": "Other signatory nations face a structural competitive disadvantage relative to the US under the Anti-Counterfeiting Trade Agreement.",
-   "char_start": 2558,
-   "char_end": 2967,
+   "text": "The vague wording of the Anti-Counterfeiting Trade Agreement (ACTA) created widespread fear among European protesters that the deal would enable internet censorship, restrict freedom of speech, and negatively impact access to medicines and crop seeds, thereby justifying the massive public opposition that led to its rejection by the European Parliament.",
+   "text_short": "ACTA's vague wording fueled fears of censorship and harm to public health, driving the public opposition that defeated the deal.",
+   "char_start": 1569,
+   "char_end": 2558,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2712,
-    "paraphrased": true,
+    "rouge2_precision": 0.24,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "26-s6",
-   "actor": "Accessnow.org",
+   "actor": "base_author",
    "actor_aliases": [
-    "Accessnow.org",
-    "US-based pressure group"
+    "base_author"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement creates a structural competitive advantage for the United States over other participating countries, including Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea. This disparity arises from the agreement's design, which favors the economic and regulatory interests of the United States at the expense of its trading partners.",
-   "text_short": "The Anti-Counterfeiting Trade Agreement provides the US with a structural competitive advantage over other participating countries.",
+   "text": "The group of countries that signed the Anti-Counterfeiting Trade Agreement (ACTA)—including Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States—demonstrated a broad international commitment to the treaty, a commitment that was ultimately rejected by the European Parliament due to concerns over secrecy and democratic oversight.",
+   "text_short": "A broad coalition of nations signed ACTA, but the European Parliament rejected the deal due to democratic and secrecy concerns.",
    "char_start": 2558,
    "char_end": 2967,
    "valid": false,
-   "rejection_reason": "too similar to source",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.3148,
-    "paraphrased": true,
-    "in_text": "yes",
+    "rouge2_precision": 0.2353,
+    "paraphrased": false,
+    "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
    "id": "26-s7",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The campaign against the Anti-Counterfeiting Trade Agreement (ACTA) gained significant momentum after a leaked draft was published on Wikileaks, revealing the secretive nature of the negotiations and fueling the public opposition that ultimately led the European Parliament to reject the agreement.",
+   "text_short": "A leaked draft of ACTA on Wikileaks exposed its secrecy, fueling the public opposition that led to its rejection by the European Parliament.",
+   "char_start": 2558,
+   "char_end": 2967,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1364,
+    "paraphrased": false,
+    "in_text": "uncertain",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s8",
+   "actor": "Accessnow.org",
+   "actor_aliases": [
+    "Accessnow.org",
+    "US-based pressure group"
+   ],
+   "text": "The Anti-Counterfeiting Trade Agreement (ACTA) provides the United States with a structural competitive advantage over other signatory nations, a benefit that contributed to the treaty's controversial nature and the subsequent rejection by the European Parliament due to concerns over fairness and democratic oversight.",
+   "text_short": "ACTA grants the U.S. a structural competitive advantage, contributing to the democratic concerns that led to its rejection by the European Parliament.",
+   "char_start": 2558,
+   "char_end": 2967,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2727,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s9",
    "actor": "Wikileaks",
    "actor_aliases": [
     "Wikileaks",
     "whistleblowing site"
    ],
-   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would force internet service providers to disclose customer information and likely outlaw multi-region CD and DVD players, effectively targeting platforms like The Pirate Bay. These measures demonstrate how the agreement's vague wording threatens internet freedom and digital rights by enabling widespread censorship and restricting consumer access to media.",
-   "text_short": "A leaked draft of the Anti-Counterfeiting Trade Agreement reveals provisions targeting internet freedom and consumer media access.",
+   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement, published by Wikileaks, was identified as a 'Pirate Bay killer' that would compel internet service providers to disclose customer information and likely ban multi-region CD and DVD players, thereby threatening digital freedoms and user privacy.",
+   "text_short": "A leaked ACTA draft threatened digital freedoms by forcing ISP data disclosure and banning multi-region players.",
    "char_start": 2967,
    "char_end": 3229,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2459,
+    "rouge2_precision": 0.2955,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"

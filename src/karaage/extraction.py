@@ -98,10 +98,10 @@ Your task:
 Rules:
 - Focus only on the <focused_excerpt> and the specified actors.
 - <context_before> and <context_after> are only provided as context — do not extract statements from them.
-- If the actor doesn\'t make any clear statements in the excerpt, return an empty list for that actor.
+- In the <focused_excerpt>, each actor's words are marked as <words of="ACTOR">…</words>. Extract an actor's statements from their own words only. The rest of the excerpt and the context only help you understand those words: what others say about an actor, and what the text tells of what an actor does, are not that actor's statements.
+- If the actor doesn\'t make any clear statements in their words, return an empty list for that actor.
 - Account precisely for the statement(s) the actor makes, by including factual details if relevant to their argument.
-- Assume the focused excerpt is from the specified actors.
-- The actor "base_author" is a placeholder for the author of the text. Account for their voice, as they are a primary voice in the text. For base_author, extract framing choices and factual claims used to establish the article\'s narrative: the facts the author selects, how they characterise a situation, the causal links they assert. Scene-setting and background are valid statements when the author is making an editorial choice about what matters and why.
+- The actor "base_author" is a placeholder for the author of the text: their words are the text's own narration. Account for their voice, as they are a primary voice in the text. For base_author, extract framing choices and factual claims used to establish the article\'s narrative: the facts the author selects, how they characterise a situation, the causal links they assert. Scene-setting and background are valid statements when the author is making an editorial choice about what matters and why.
 - Assume the reader is informed that your key statement is from the specified actor, and don\'t mention them in the statement itself unless it\'s relevant to the content of the statement.
 - Use well-formed, everyday language.
 '''
@@ -216,7 +216,7 @@ def analyze_excerpt(excerpts, excerpt_index, main_point, narrator_statements=Tru
     actual_after  = min(CONTEXT_EXCERPTS_AFTER, len(excerpts) - 1 - excerpt_index)
 
     before_text = clean_text("".join(p['text'] for p in excerpts[excerpt_index - actual_before : excerpt_index]))
-    focus_text  = clean_text(excerpt['text'])
+    focus_text  = "".join(f'<words of="{actor}">{clean_text(text)}</words>' for actor, text in excerpt['runs'])
     after_text  = clean_text("".join(p['text'] for p in excerpts[excerpt_index + 1 : excerpt_index + 1 + actual_after]))
 
     actors_str = "".join(f"\n- {actor}" for actor in retained)
@@ -272,7 +272,8 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
         "The model extracts key statements per actor "
         "(up to 4 statements per actor, each capped at 200 characters). "
         "<ul>"
-        "<li><b>Actors.</b> Every actor of the excerpt is queried, however little text they have in it.</li>"
+        "<li><b>Actors.</b> Every actor of the excerpt is queried, however little text they have in it. "
+        "Each actor's words are marked in the excerpt, and their statements are drawn from those words only.</li>"
         "<li><b>Statement types.</b> A statement can be a "
         "<i>claim</i> (knowledge, experience, or factual), "
         "a <i>position</i> (stance, values, commitment, or framing), "

@@ -48,9 +48,18 @@ def make_excerpt(seg_ids, segments, actor_map):
         actor: round(chars / total * 100, 1)
         for actor, chars in sorted(actor_chars.items(), key=lambda x: -x[1])
     }
+    # The excerpt's text as runs of consecutive segments of one actor, [actor, text], so that
+    # extraction can show whose words are whose (#75).
+    runs = []
+    for i in seg_ids:
+        if runs and runs[-1][0] == actor_map[i]:
+            runs[-1][1] += segments[i]["text"]
+        else:
+            runs.append([actor_map[i], segments[i]["text"]])
     return {
         'text': ''.join(segments[i]["text"] for i in seg_ids),
         'segments': list(seg_ids),
+        'runs': runs,
         'actor_chars': actor_chars,
         'actor_pcts': actor_pcts,
         'hhi': hhi(actor_chars),
