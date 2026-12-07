@@ -10,7 +10,10 @@
  "actors": [
   {
    "canonical_name": "UK's Open Rights Group (ORG)",
-   "aliases": [],
+   "aliases": [
+    "Open Rights Group",
+    "ORG"
+   ],
    "kind": "organisation",
    "spans": [
     [
@@ -22,7 +25,8 @@
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
-    "The Guardian's technology editor"
+    "The Guardian's technology editor",
+    "Arthur"
    ],
    "kind": "person",
    "spans": [
@@ -70,7 +74,7 @@
    "kind": "organisation",
    "spans": [
     [
-     2992,
+     2967,
      3229
     ]
    ]
@@ -83,53 +87,134 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against only 39, confirms that secretive trade deals threatening internet freedom cannot survive public scrutiny. The Guardian’s technology editor Charles Arthur attributes this outcome to the agreement’s vague wording and the secrecy surrounding its drafting, which ignited a massive online resistance that rendered the deal politically untenable regardless of its stated goals regarding counterfeit goods.",
-   "text_short": "The European Parliament's rejection of ACTA validates that secrecy and vagueness in trade deals inevitably trigger public resistance and defeat.",
+   "text": "The European Parliament's decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against, confirms that digital rights and democratic transparency must prevail over secretive trade negotiations that threaten internet freedom. This outcome demonstrates that public opposition to vague provisions and lack of access to draft documents can successfully block trade deals that risk censorship and the curtailment of fundamental freedoms.",
+   "text_short": "The European Parliament's rejection of ACTA affirms that digital rights and transparency must override secretive trade deals threatening internet freedom.",
    "char_start": 0,
-   "char_end": 2009,
+   "char_end": 1569,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2535,
-    "paraphrased": false,
-    "in_text": "uncertain",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "26-s2",
-   "actor": "base_author",
-   "actor_aliases": [
-    "base_author"
-   ],
-   "text": "The European Parliament’s overwhelming rejection of the Anti-Counterfeiting Trade Agreement demonstrates that public opposition to secrecy and vague provisions can successfully block trade deals that threaten digital rights. Critics highlighted that the agreement’s ambiguous language risked widespread internet censorship, curtailed freedom of speech, and hindered access to medicines, while its classification as a 'Pirate Bay killer' by Wikileaks revealed its potential to force internet service providers to disclose customer data, thereby justifying the massive public backlash.",
-   "text_short": "The European Parliament's rejection of ACTA proves that public opposition to secrecy and vague provisions can successfully block trade deals threatening digital rights.",
-   "char_start": 2009,
-   "char_end": 2992,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.0897,
+    "rouge2_precision": 0.1452,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "yes"
    }
   },
   {
+   "id": "26-s2",
+   "actor": "UK's Open Rights Group (ORG)",
+   "actor_aliases": [
+    "UK's Open Rights Group (ORG)",
+    "Open Rights Group",
+    "ORG"
+   ],
+   "text": "While the defeat of the Anti-Counterfeiting Trade Agreement in the European Parliament is a victory for digital rights, the European Commission must not proceed with implementation until the European Court of Justice rules on the agreement's compatibility with European law. This caution ensures that the victory for transparency and democratic oversight is not undermined by premature administrative actions that could bypass the legal scrutiny required for such a controversial trade deal.",
+   "text_short": "The European Commission must await an ECJ ruling on ACTA's legality before proceeding, ensuring the parliamentary victory for digital rights is legally sound.",
+   "char_start": 0,
+   "char_end": 1569,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.2639,
+    "paraphrased": false,
+    "in_text": "uncertain",
+    "actor_correct": "yes"
+   }
+  },
+  {
    "id": "26-s3",
+   "actor": "Charles Arthur",
+   "actor_aliases": [
+    "Charles Arthur",
+    "The Guardian's technology editor",
+    "Arthur"
+   ],
+   "text": "The Anti-Counterfeiting Trade Agreement failed because its vague wording created unacceptable risks, such as customs officials searching electronic devices for copyright infringement, which ignited a massive public backlash. The secret nature of the negotiations and the potential for widespread censorship ensured that the agreement could not survive the overwhelming opposition from internet users and digital rights advocates across Europe.",
+   "text_short": "ACTA's vague wording and secrecy triggered massive public opposition, ensuring its defeat by threatening internet freedom and privacy.",
+   "char_start": 0,
+   "char_end": 1569,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1525,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s4",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The European Parliament's rejection of the Anti-Counterfeiting Trade Agreement, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals that threatened internet freedom. The denial of public access to draft documents under both the Bush and Obama administrations fueled fears of censorship and adverse impacts on medicine, leading to a successful mobilization against the deal.",
+   "text_short": "The European Parliament's rejection of ACTA affirms that digital rights and transparency must override secretive trade deals threatening internet freedom.",
+   "char_start": 1569,
+   "char_end": 2558,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.058,
+    "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s5",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The Anti-Counterfeiting Trade Agreement, which includes signatories such as Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea alongside the United States, provides the United States with a structural competitive advantage. This disparity, first brought to light by a Wikileaks-published leaked draft, highlights the agreement's capacity to skew international trade dynamics to benefit its main signatories.",
+   "text_short": "Other signatory nations face a structural competitive disadvantage relative to the US under the Anti-Counterfeiting Trade Agreement.",
+   "char_start": 2558,
+   "char_end": 2967,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2712,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s6",
+   "actor": "Accessnow.org",
+   "actor_aliases": [
+    "Accessnow.org",
+    "US-based pressure group"
+   ],
+   "text": "The Anti-Counterfeiting Trade Agreement creates a structural competitive advantage for the United States over other participating countries, including Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea. This disparity arises from the agreement's design, which favors the economic and regulatory interests of the United States at the expense of its trading partners.",
+   "text_short": "The Anti-Counterfeiting Trade Agreement provides the US with a structural competitive advantage over other participating countries.",
+   "char_start": 2558,
+   "char_end": 2967,
+   "valid": false,
+   "rejection_reason": "too similar to source",
+   "diagnostics": {
+    "rouge2_precision": 0.3148,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s7",
    "actor": "Wikileaks",
    "actor_aliases": [
     "Wikileaks",
     "whistleblowing site"
    ],
-   "text": "The leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer.' These specific technical mandates illustrate how the agreement’s vague and secretive drafting process threatened user privacy and digital freedoms, contributing to the widespread public opposition that ultimately led to its defeat in the European Parliament.",
-   "text_short": "The leaked ACTA draft revealed provisions forcing ISP data disclosure and banning multi-region players, illustrating how secrecy threatened digital freedoms.",
-   "char_start": 2992,
+   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would force internet service providers to disclose customer information and likely outlaw multi-region CD and DVD players, effectively targeting platforms like The Pirate Bay. These measures demonstrate how the agreement's vague wording threatens internet freedom and digital rights by enabling widespread censorship and restricting consumer access to media.",
+   "text_short": "A leaked draft of the Anti-Counterfeiting Trade Agreement reveals provisions targeting internet freedom and consumer media access.",
+   "char_start": 2967,
    "char_end": 3229,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1781,
+    "rouge2_precision": 0.2459,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"

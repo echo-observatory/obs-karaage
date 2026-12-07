@@ -21,35 +21,21 @@ def test_failed_excerpt_is_returned(monkeypatch):
     assert statements == [] and errors == [{"excerpt_index": 0, "error": "RuntimeError: backend down", "answer": None}]
 
 
-def test_narrator_text_counts_in_the_share_gate_only_when_asked_about(monkeypatch):
-    # Ann has 20% of the excerpt, the rest is the narrator's: with the narrator's statements off,
-    # her share is of the actors' text alone, so she is asked about (#57).
-    asked = []
-    def complete_json(system, prompt, schema, **kwargs):
-        asked.append(sorted(schema["properties"]))
-        return {actor: [] for actor in schema["properties"]}
-    monkeypatch.setattr(extraction.llm, "complete_json", complete_json)
-    excerpt = {"text": "x" * 1000, "segments": [0], "actor_pcts": {"base_author": 80.0, "Ann": 20.0},
-               "actor_chars": {"base_author": 800, "Ann": 200}}
-    extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=False)
-    extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=True)
-    assert asked == [["Ann"], ["base_author"]]
-
-
-def test_sources_only_described_are_asked_about_only_with_the_narrator(monkeypatch):
-    # "officials" (kind "unknown") has 60% of the excerpt and Ann 40%: with the narrator's
-    # statements off, neither the narrator nor "officials" is asked about, nor counts in Ann's share (#56).
+def test_every_actor_is_asked_about_however_little_text_they_have(monkeypatch):
+    # Ann has 5% of the excerpt, under 100 characters: she is asked about all the same (#66).
+    # With the narrator's statements off, neither the narrator nor "officials" (kind "unknown")
+    # is asked about (#56, #57).
     asked = []
     def complete_json(system, prompt, schema, **kwargs):
         asked.append(sorted(schema["properties"]))
         return {actor: [] for actor in schema["properties"]}
     monkeypatch.setattr(extraction.llm, "complete_json", complete_json)
     excerpt = {"text": "x" * 1000, "segments": [0],
-               "actor_pcts": {"officials": 60.0, "Ann": 20.0, "base_author": 20.0},
-               "actor_chars": {"officials": 600, "Ann": 200, "base_author": 200}}
+               "actor_pcts": {"officials": 60.0, "base_author": 35.0, "Ann": 5.0},
+               "actor_chars": {"officials": 600, "base_author": 350, "Ann": 50}}
     extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=False, unknown_actors={"officials"})
     extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=True, unknown_actors={"officials"})
-    assert asked == [["Ann"], ["officials"]]
+    assert asked == [["Ann"], ["Ann", "base_author", "officials"]]
 
 
 def fake_segments_and_excerpts(n_excerpts, chars_per_excerpt):

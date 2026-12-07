@@ -73,7 +73,7 @@
     "Stockholm district court",
     "a statement released by the court"
    ],
-   "text": "Four people were convicted by the Stockholm district court of aiding copyright violations. Each received a one-year prison sentence. This ruling established that administrators of file-sharing websites can face criminal charges for allowing users to access protected material without permission.",
+   "text": "Four people were convicted by the Stockholm district court of aiding copyright violations. Each received a one-year prison sentence. This ruling applied current intellectual property laws to those who help with illegal file sharing.",
    "text_short": "Stockholm court sentences four individuals to one year for copyright infringement.",
    "char_start": 337,
    "char_end": 575,
@@ -92,14 +92,72 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site dismisses the verdict as mere theater and vows to continue operations while appealing, asserting that the legal judgment does not threaten the platform's existence or its file-sharing services.",
-   "text_short": "Pirate Bay dismisses Swedish court verdict as theater and vows to continue operations.",
+   "text": "Four people were convicted by the Stockholm district court of aiding and abetting copyright infringement. Each received a one-year prison sentence. This ruling shows that legal authorities will pursue charges against those who facilitate the unlawful sharing of copyrighted media.",
+   "text_short": "Stockholm court sentences four individuals to one year for copyright infringement.",
+   "char_start": 337,
+   "char_end": 575,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.3,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s4",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Although a Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, the site dismisses the verdict as mere theater and vows to continue operations while appealing, asserting that the legal judgment does not threaten the platform's ongoing functionality or its commitment to file sharing.",
+   "text_short": "Pirate Bay dismisses Swedish court sentencing as theater and vows to continue operations.",
    "char_start": 575,
    "char_end": 1097,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0208,
+    "rouge2_precision": 0.04,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s5",
+   "actor": "a spokesman for TPB",
+   "actor_aliases": [
+    "a spokesman for TPB",
+    "TPB"
+   ],
+   "text": "The file-sharing platform The Pirate Bay will continue its operations and ignore the recent Swedish court verdict, dismissing the prison sentences and multi-million dollar damages as mere media theater. The site’s representatives assert that neither the platform nor its administrators will be affected, refuse to pay the imposed fines, and intend to appeal the ruling, maintaining that file sharing remains unaffected by the legal proceedings.",
+   "text_short": "The Pirate Bay dismisses Swedish copyright convictions as media theater, refuses to pay fines, and vows to continue operations while appealing.",
+   "char_start": 575,
+   "char_end": 1097,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0896,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s6",
+   "actor": "Investigators",
+   "actor_aliases": [
+    "Investigators"
+   ],
+   "text": "Swedish authorities tracked at least 33 specific films and songs posted on The Pirate Bay to establish evidence of copyright infringement, leading to the conviction of four site administrators. This targeted investigation provided the factual basis for the court’s ruling that the administrators acted as accessories to copyright breaches, resulting in prison sentences and significant financial penalties for the defendants.",
+   "text_short": "Swedish authorities tracked 33 specific copyrighted works on The Pirate Bay to secure convictions against four administrators for copyright infringement.",
+   "char_start": 1097,
+   "char_end": 1194,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1333,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

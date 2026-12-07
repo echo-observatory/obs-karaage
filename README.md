@@ -193,7 +193,7 @@ Karaage logs what happens inside a run with Python's `logging` module, one logge
 - **Segmentation:** the forced boundaries, the number of coarse segments, and the sentences benepar failed on, which stay unsplit.
 - **Attribution:** the estimated size of each part of the text, where it is split to fit the context, and the actors' ranges before and after range resolution.
 - **Excerpts:** the weighted HHI before and after hill-climbing, and the number of moves.
-- **Extraction:** for each excerpt, the actors queried, and those left out by the share and length thresholds.
+- **Extraction:** for each excerpt, the actors queried, and those left out when the narrator's statements aren't asked for.
 - **Paraphrasing:** the cosine and ROUGE-2 of each attempt.
 
 `karaage run --verbose` turns on every Karaage logger, on stderr. In Python:

@@ -24,14 +24,14 @@
   {
    "canonical_name": "Jack Valenti",
    "aliases": [
-    "president of the Motion Picture Association of America",
+    "until recently the president of the Motion Picture Association of America",
     "MPAA"
    ],
    "kind": "person",
    "spans": [
     [
-     713,
-     847
+     658,
+     957
     ]
    ]
   },
@@ -44,8 +44,8 @@
    "kind": "person",
    "spans": [
     [
-     1269,
-     1669
+     1154,
+     1458
     ]
    ]
   }
@@ -58,14 +58,14 @@
     "Annalee Newitz",
     "EFF Media Coordinator"
    ],
-   "text": "When the president of the Motion Picture Association of America arrived at the Supreme Court to oppose file-sharing technologies, protesters from the Electronic Frontier Foundation asked him to sign a Betamax tape, a gesture that underscored the irony of his historical opposition to video recorders while he now fights digital distribution. This act serves as a stark reminder of how technology evolves faster than regulation, forcing industry leaders to confront the same disruptive potential they once condemned, thereby highlighting the persistent tension between established media interests and emerging digital tools.",
-   "text_short": "Protesters highlighted the irony of the MPAA head signing a Betamax tape, contrasting his past opposition to VCRs with current file-sharing debates.",
+   "text": "When the Electronic Frontier Foundation asked former MPAA president Jack Valenti to sign a Betamax tape during Supreme Court protests, his compliance underscored the stark irony of his 1982 condemnation of VCR technology against today's digital file-sharing debates. This act serves as a historical mirror, contrasting the initial fear of new media formats with the current legal battles over digital distribution, suggesting that technological resistance often precedes eventual acceptance.",
+   "text_short": "EFF protesters used Jack Valenti's past opposition to VCRs to highlight the irony of current file-sharing legal battles.",
    "char_start": 297,
-   "char_end": 515,
+   "char_end": 658,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1,
+    "rouge2_precision": 0.0526,
     "paraphrased": false,
     "in_text": "no",
     "actor_correct": "no"
@@ -73,23 +73,44 @@
   },
   {
    "id": "3-s2",
+   "actor": "Jack Valenti",
+   "actor_aliases": [
+    "Jack Valenti",
+    "until recently the president of the Motion Picture Association of America",
+    "MPAA"
+   ],
+   "text": "In 1982, former MPAA president Jack Valenti characterized the VCR as a catastrophic threat to American film producers and the public, comparing it to a serial killer. This extreme condemnation reflected the film industry's initial fear that new recording technology would destroy their business model, a sentiment that parallels current anxieties regarding digital file-sharing platforms like Grokster.",
+   "text_short": "Jack Valenti's 1982 comparison of VCRs to a serial killer illustrates the film industry's historical fear of new recording technology.",
+   "char_start": 658,
+   "char_end": 957,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.0517,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "3-s3",
    "actor": "Sheryl Crow",
    "actor_aliases": [
     "Sheryl Crow",
     "Recording Artists' Coalition spokesperson",
     "professional singer"
    ],
-   "text": "Unlike Betamax technology, which produced copies of measurably inferior quality, modern file-sharing software like Grokster enables the distribution of millions of perfect digital copies, creating a unique threat to intellectual property. To address this, the exclusive rights of authors and inventors must be strictly enforced under the Constitution to promote the progress of science and useful arts, ensuring that creators are protected against the scale and precision of modern digital piracy.",
-   "text_short": "Modern file-sharing allows perfect mass distribution, requiring strict enforcement of authors' constitutional rights to protect intellectual property.",
-   "char_start": 1269,
-   "char_end": 1669,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "text": "Sheryl Crow, speaking for the Recording Artists' Coalition, distinguishes the current Grokster file-sharing case from the 1982 Betamax ruling by noting that digital copies are perfect and infinitely distributable, unlike the inferior analog copies of the past. She argues that this technological shift necessitates a strict interpretation of the US Constitution's copyright clause, which grants exclusive rights to authors to promote progress, implying that current laws must adapt to prevent the mass distribution of perfect digital copies.",
+   "text_short": "Sheryl Crow argues that perfect digital copies from Grokster require stricter constitutional copyright enforcement than analog Betamax copies.",
+   "char_start": 957,
+   "char_end": 1876,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.169,
+    "rouge2_precision": 0.141,
     "paraphrased": false,
-    "in_text": "uncertain",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   }
  ],
