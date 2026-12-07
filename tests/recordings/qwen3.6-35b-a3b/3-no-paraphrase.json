@@ -1,5 +1,5 @@
 {
- "1d60012ef81a4c032d4b51ee751ae0efbd2e9f321d03ccead1f4956b48466aef": {
+ "0c4a3e0a80ba333a3646dc8188067648c2460a1b3b72e51aca638adc3c629d92": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Sheryl Crow\": [\"With Betamax, a second copy was of measurably inferior quality, whereas with Grokster, one could distribute millions of perfectly reproduced copies.\"]}",
+     "content": "{\"Sheryl Crow\": [\"Betamax produced inferior copies, but Grokster allows distribution of millions of perfect copies. She cites a truncated copyright clause to argue for authors' exclusive rights.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796593313,
-  "id": "chatcmpl-oq8pkrv20380ba65bboijzk",
+  "created": 1796641549,
+  "id": "chatcmpl-4lekk0gtu2wfjmd62gxeqs",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 38,
+   "completion_tokens": 40,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 936,
+   "prompt_tokens": 890,
    "prompt_tokens_details": null,
-   "total_tokens": 974
+   "total_tokens": 930
   }
  },
- "37f2e220c7307bdb391c625650183a97c8b0866e798411d0d8df19f23ce8b6ca": {
+ "2cfd89334c30bdb17363e7b4b5f859f733246828654cbfa0565de5eb0dce2ac8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Asked Jack Valenti to sign a Betamax tape, which he did, highlighting the irony\", \"rephrased\": \"When Electronic Frontier Foundation media coordinator Annalee Newitz asked former MPAA president Jack Valenti to sign a Betamax tape during Supreme Court protests, his compliance underscored the stark irony of his 1982 condemnation of VCR technology against today's digital file-sharing disputes. This act serves as a tangible reminder that the legal and cultural battles over new media distribution technologies remain unresolved, despite the passage of time and the shift from analog to digital formats.\", \"summary\": \"Annalee Newitz's request for Jack Valenti to sign a Betamax tape highlights the irony of his past opposition to VCRs versus current file-sharing debates.\"}, \"1\": {\"original\": \"With Betamax, a second copy was of measurably inferior quality, whereas with Gro\", \"rephrased\": \"Recording Artists' Coalition spokesperson Sheryl Crow argues that the technological distinction between analog and digital copying is critical to understanding current copyright law: while Betamax produced measurably inferior second copies, file-sharing software like Grokster enables the distribution of millions of perfect reproductions. This qualitative difference in copying capability must be factored into the Supreme Court's assessment of liability for distributors of peer-to-peer software, as it fundamentally alters the potential harm to copyright holders compared to the Betamax era.\", \"summary\": \"Sheryl Crow argues that the perfect quality of digital copies via Grokster, unlike inferior analog Betamax copies, must be considered in Supreme Court liability assessments.\"}}",
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,90 +58,8 @@
     }
    }
   ],
-  "created": 1796593313,
-  "id": "chatcmpl-bvmlgxssg2ns7rr5wmsxb",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 334,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1813,
-   "prompt_tokens_details": null,
-   "total_tokens": 2147
-  }
- },
- "4bbe1c070bd0424ae4ab5c04773fb83579891143fdc388f3fb37412f2243bd64": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Seth Schoen\", \"other\": [], \"kind\": \"person\", \"passages\": []}, {\"main\": \"Annalee Newitz\", \"other\": [\"EFF Media Coordinator\"], \"kind\": \"person\", \"passages\": [{\"cue\": 3, \"segments\": [3, 3]}]}, {\"main\": \"Jack Valenti\", \"other\": [\"president of the Motion Picture Association of America\", \"MPAA\"], \"kind\": \"person\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Sheryl Crow\", \"other\": [\"Recording Artists' Coalition spokesperson\", \"professional singer\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593308,
-  "id": "chatcmpl-d20ykgpbmm8wnxwimtxxzj",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 177,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1059,
-   "prompt_tokens_details": null,
-   "total_tokens": 1236
-  }
- },
- "630efe56c02fd62b2b5e189d247f0633bfcd4acb8bc6b6b42886c5d929a2576c": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593318,
-  "id": "chatcmpl-wqw4b21tr7ainf3huzzsu",
+  "created": 1796641554,
+  "id": "chatcmpl-7q85uqb7v59f5di9ppgfq",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -158,9 +76,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 376,
+   "prompt_tokens": 219,
    "prompt_tokens_details": null,
-   "total_tokens": 391
+   "total_tokens": 234
+  }
+ },
+ "42ca4cd5a34cf400f645b2278c86853c347b3cdc3923d9e2ed3020386907a642": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"uncertain\", \"actor_correct\": \"no\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796641555,
+  "id": "chatcmpl-2bvhv2n42ckquqmgqyjuv",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 16,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 241,
+   "prompt_tokens_details": null,
+   "total_tokens": 257
   }
  },
  "6593d0898d32263bab21d67090b79aa399d59d864428d0a8f97442057192d478": {
@@ -181,8 +140,8 @@
     }
    }
   ],
-  "created": 1796593311,
-  "id": "chatcmpl-3dsr66blgldberlogckj26",
+  "created": 1796641547,
+  "id": "chatcmpl-pf20zw483rgepe68nu63b",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -204,48 +163,7 @@
    "total_tokens": 702
   }
  },
- "7472efcaf2aa803255c83ed515c4f610c712b1db56bb1396c98b6a3f19f711d0": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796593318,
-  "id": "chatcmpl-7l446brrslp39kkde8i1",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 222,
-   "prompt_tokens_details": null,
-   "total_tokens": 237
-  }
- },
- "f3a53e75e81e63cee7fcb77fdfac17fcbd285f12504b4710299a4e24b6811b5e": {
+ "a7b3f1ef9dffe6d6f5cac4cdb06e74650e0065d8d72b925bd1bfa79c1ba7f32b": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -263,8 +181,8 @@
     }
    }
   ],
-  "created": 1796593312,
-  "id": "chatcmpl-5w8sa7rnjltx0y9fsgow4",
+  "created": 1796641548,
+  "id": "chatcmpl-b2pw4tbklxijla0uzfzi7",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -281,9 +199,91 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 911,
+   "prompt_tokens": 873,
    "prompt_tokens_details": null,
-   "total_tokens": 953
+   "total_tokens": 915
+  }
+ },
+ "b1033e19f8ea09b2c7fb33e15f0a31459a7b2f977b1df00184514191c1467d78": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"sources\": [{\"main\": \"Seth Schoen\", \"other\": [], \"kind\": \"person\", \"passages\": []}, {\"main\": \"Annalee Newitz\", \"other\": [\"EFF Media Coordinator\"], \"kind\": \"person\", \"passages\": [{\"cue\": 3, \"segments\": [3, 3]}]}, {\"main\": \"Jack Valenti\", \"other\": [\"president of the Motion Picture Association of America\", \"MPAA\"], \"kind\": \"person\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Sheryl Crow\", \"other\": [\"Recording Artists' Coalition spokesperson\", \"professional singer\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}, {\"cue\": 17, \"segments\": [18, 18]}]}]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796641544,
+  "id": "chatcmpl-b53n7xarefmtgqa7rghpko",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 195,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1106,
+   "prompt_tokens_details": null,
+   "total_tokens": 1301
+  }
+ },
+ "ff33f35efcd94ce06cb50b74c578053eeb7cb9d96e858430bd3f884a346e2bcc": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"Asked Jack Valenti to sign a Betamax tape, which he did, highlighting the irony\", \"rephrased\": \"When the president of the Motion Picture Association of America arrived at the Supreme Court to oppose file-sharing technologies, protesters from the Electronic Frontier Foundation asked him to sign a Betamax tape, a gesture that underscored the irony of his historical opposition to video recorders while he now fights digital distribution. This act serves as a stark reminder of how technology evolves faster than regulation, forcing industry leaders to confront the same disruptive potential they once condemned, thereby highlighting the persistent tension between established media interests and emerging digital tools.\", \"summary\": \"Protesters highlighted the irony of the MPAA head signing a Betamax tape, contrasting his past opposition to VCRs with current file-sharing debates.\"}, \"1\": {\"original\": \"Betamax produced inferior copies, but Grokster allows distribution of millions\", \"rephrased\": \"Unlike Betamax technology, which produced copies of measurably inferior quality, modern file-sharing software like Grokster enables the distribution of millions of perfect digital copies, creating a unique threat to intellectual property. To address this, the exclusive rights of authors and inventors must be strictly enforced under the Constitution to promote the progress of science and useful arts, ensuring that creators are protected against the scale and precision of modern digital piracy.\", \"summary\": \"Modern file-sharing allows perfect mass distribution, requiring strict enforcement of authors' constitutional rights to protect intellectual property.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796641550,
+  "id": "chatcmpl-r4ho2qbs8ka805ipwgscd6",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 312,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1836,
+   "prompt_tokens_details": null,
+   "total_tokens": 2148
   }
  }
 }

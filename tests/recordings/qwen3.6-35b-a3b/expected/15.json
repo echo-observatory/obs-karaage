@@ -2,12 +2,7 @@
  "document_id": "15",
  "status": "ok",
  "errors": [],
- "warnings": [
-  {
-   "code": "actor-name-not-in-text",
-   "message": "The actor name \"TPB spokesman\" does not occur in the text."
-  }
- ],
+ "warnings": [],
  "text_length": 1194,
  "text_sha256": "01ae3fa28f5449d93958c0c64275ec955d1a7678d584222994b135886253e066",
  "main_point": "A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site dismisses the verdict as mere theater and vows to continue operations while appealing.",
@@ -16,7 +11,7 @@
   {
    "canonical_name": "Stockholm district court",
    "aliases": [
-    "the court"
+    "a statement released by the court"
    ],
    "kind": "organisation",
    "spans": [
@@ -27,12 +22,11 @@
    ]
   },
   {
-   "canonical_name": "TPB spokesman",
+   "canonical_name": "a spokesman for TPB",
    "aliases": [
-    "a spokesman for TPB",
-    "The spokesman"
+    "TPB"
    ],
-   "kind": "person",
+   "kind": "organisation",
    "spans": [
     [
      679,
@@ -41,25 +35,12 @@
    ]
   },
   {
-   "canonical_name": "TPB",
-   "aliases": [],
-   "kind": "organisation",
-   "spans": [
-    [
-     604,
-     679
-    ]
-   ]
-  },
-  {
    "canonical_name": "Investigators",
-   "aliases": [
-    "authorities"
-   ],
-   "kind": "organisation",
+   "aliases": [],
+   "kind": null,
    "spans": [
     [
-     1115,
+     1097,
      1194
     ]
    ]
@@ -71,18 +52,18 @@
    "actor": "Stockholm district court",
    "actor_aliases": [
     "Stockholm district court",
-    "the court"
+    "a statement released by the court"
    ],
-   "text": "The Stockholm district court has convicted four administrators of The Pirate Bay of being accessories to copyright infringement, sentencing each to one year in prison and ordering them to pay substantial damages. This legal judgment serves as a formal condemnation of the file-sharing platform's operations, establishing a legal precedent that facilitates access to copyrighted material constitutes a criminal offense, regardless of the site's claim that the proceedings are merely theatrical.",
-   "text_short": "A Swedish court sentenced four Pirate Bay administrators to prison for copyright infringement, treating file-sharing access as a criminal act.",
+   "text": "A Swedish court has convicted four administrators of The Pirate Bay of being accessories to copyright infringement, sentencing each to one year in prison and imposing substantial financial damages. This legal judgment serves as a formal condemnation of the platform's role in facilitating unauthorized distribution of copyrighted material, establishing a precedent that operating such services carries significant criminal liability regardless of the site's operational continuity.",
+   "text_short": "A Swedish court sentenced four Pirate Bay administrators to prison for copyright infringement, establishing criminal liability for file-sharing operators.",
    "char_start": 337,
-   "char_end": 1115,
-   "valid": true,
-   "rejection_reason": null,
+   "char_end": 575,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1389,
+    "rouge2_precision": 0.0758,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "uncertain",
     "actor_correct": "yes"
    }
   }
