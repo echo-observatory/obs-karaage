@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796641492,
-  "id": "chatcmpl-q6e2vsvpu49lk0a79wnrg",
+  "created": 1796649960,
+  "id": "chatcmpl-f2dqjkmf1mhm5jxqv0uhom",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -40,7 +40,130 @@
    "total_tokens": 1219
   }
  },
- "0b4db44cce21fe20f72ac6e818e8518b41e71328373ece05ed942d76b2edc991": {
+ "185a642e5a1012a295dbd183a4791f9da9b65a8fca8af7f1062b2aa9d19856bc": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Companies established to enable copyright breaches face legal responsibility for the resulting violations.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796649972,
+  "id": "chatcmpl-wed1arq44xfai4slsdin7c",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 24,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 174,
+   "prompt_tokens_details": null,
+   "total_tokens": 198
+  }
+ },
+ "1f77d7dbb39270c08ae30eed4f4795f2eadcb1724b48fd3108ed5b72d72a8b30": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Legal responsibility for third-party copyright violations falls on companies that distribute devices with the clear goal of encouraging illegal use, as shown by explicit statements or actions taken to support such activity. This outcome holds true even if the device can be used for legal purposes. The decision clarifies that distributors become liable when they actively promote illegal behavior, rather than simply distributing the device while knowing that others might infringe on copyrights.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796649970,
+  "id": "chatcmpl-tfzrstacrcfsyxzxa9e8c",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 91,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 234,
+   "prompt_tokens_details": null,
+   "total_tokens": 325
+  }
+ },
+ "8c02d159439ffaf0eedfd06f8c892fae7ac06fb67e70883c417377df0ee391b6": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"Distributors who promote infringement via clear expression or affirmative steps\", \"rephrased\": \"Companies that distribute devices with the explicit intent of promoting copyright infringement, demonstrated through clear expression or affirmative steps taken to foster such illegal use, are legally liable for the resulting third-party infringement, regardless of whether the device has any lawful applications. This ruling establishes that active encouragement of illegal activity, going beyond mere distribution with knowledge of third-party actions, creates liability for the distributors involved.\", \"summary\": \"Distributors actively encouraging copyright infringement are liable for resulting illegal acts, regardless of lawful uses.\"}, \"1\": {\"original\": \"Businesses created to let users commit copyright violations are held liable\", \"rephrased\": \"Businesses established with the primary purpose of enabling users to commit copyright violations are held legally liable for that infringement. This principle ensures that entities designed to facilitate illegal copying cannot escape responsibility simply because their technology might also have legitimate uses, thereby targeting the specific intent behind the business model.\", \"summary\": \"Businesses created to facilitate copyright violations are held liable for the resulting infringement.\"}, \"2\": {\"original\": \"The court failed to provide a clear test for inducement, which will discourage\", \"rephrased\": \"The Supreme Court's failure to provide a clear legal test for what constitutes inducement of infringement will discourage innovators who are uncertain about the legality of their projects. While this lack of clarity creates uncertainty for developers, the decision remains optimistic for specific defendants like Grokster and StreamCast, who still have opportunities to argue their cases in lower courts.\", \"summary\": \"The lack of a clear legal test for inducement discourages innovators, though specific defendants retain hope in lower courts.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796649965,
+  "id": "chatcmpl-6u3zffhdrq0e2goflbh1t",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 357,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1777,
+   "prompt_tokens_details": null,
+   "total_tokens": 2134
+  }
+ },
+ "8c5851a3432ab011fd4b819fee1c97c672ccc47fdd1e5ed6c98ede0cc966ff86": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -58,8 +181,8 @@
     }
    }
   ],
-  "created": 1796641499,
-  "id": "chatcmpl-qa2nxo4fzaowxgs9xbzepk",
+  "created": 1796649973,
+  "id": "chatcmpl-ruktdmzgwpce1fiho9f2e",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -76,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 261,
+   "prompt_tokens": 329,
    "prompt_tokens_details": null,
-   "total_tokens": 276
+   "total_tokens": 344
   }
  },
- "3d9d93533b41aadba6be528270e017026900c58bed55e1cf42fc64be65a34371": {
+ "9c17f720bd2cba9b13a1246a0793f81a1054bf1785924b24db7455d419cdf0c8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Distributors who promote device use for copyrigh\", \"rephrased\": \"Businesses that distribute devices with the specific intent of promoting their use for copyright infringement, demonstrated by clear expression or affirmative steps to foster such illegal activity, are legally liable for the resulting third-party infringement, regardless of whether the device has lawful applications. This ruling establishes that active encouragement of illegal use, going beyond mere distribution with knowledge of third-party actions, creates liability for the resulting acts, thereby holding companies accountable for facilitating copyright violations through their business models.\", \"summary\": \"Companies actively encouraging copyright infringement via their devices are liable for resulting violations, regardless of lawful uses.\"}}",
+     "content": "{\"Fred von Lohmann\": [\"The court failed to provide a clear test for inducement, which will discourage innovators unsure of their project's legality, though he remains optimistic about his clients' chances in lower courts.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +222,8 @@
     }
    }
   ],
-  "created": 1796641495,
-  "id": "chatcmpl-nn24cvqxas9vgi9uiua6pr",
+  "created": 1796649964,
+  "id": "chatcmpl-yziwtz2v3mqmm6bij1co5j",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -109,7 +232,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 141,
+   "completion_tokens": 47,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -117,9 +240,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1656,
+   "prompt_tokens": 850,
    "prompt_tokens_details": null,
-   "total_tokens": 1797
+   "total_tokens": 897
   }
  },
  "c1611f27ae893019cfe643c2cda8a64e7206ece5524826f7f0da976bb669074b": {
@@ -140,8 +263,8 @@
     }
    }
   ],
-  "created": 1796641494,
-  "id": "chatcmpl-oxw16o2nkxg7mwro1ha60c",
+  "created": 1796649962,
+  "id": "chatcmpl-bvd00gwl1hlhimijm3v0xf",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -163,7 +286,7 @@
    "total_tokens": 657
   }
  },
- "d9df39050afa07a5635b4455aec5f4bab1f385a6215bd3268268b8437b6203dd": {
+ "db34e84dd0fd0f6342a78abc2aafda660b0086f315ec0ae9a72366084d5b898b": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +295,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Justice David Souter\": [\"Distributors who promote device use for copyright infringement via clear expression or affirmative steps are liable for resulting third-party infringement, regardless of lawful uses.\"]}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +304,8 @@
     }
    }
   ],
-  "created": 1796641494,
-  "id": "chatcmpl-b0sf5lxpnh7bkamjk6s7zq",
+  "created": 1796649972,
+  "id": "chatcmpl-ucaixiiwmfri279uam7fw",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -191,7 +314,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 38,
+   "completion_tokens": 15,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,12 +322,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 930,
+   "prompt_tokens": 261,
    "prompt_tokens_details": null,
-   "total_tokens": 968
+   "total_tokens": 276
   }
  },
- "f5ea78f2f3da7847dcc6538b2ae2fa87d13784aebd6d6158d551e760103e02c9": {
+ "dec79e9ea9d829f565cc96522b525773b418de1a42d82657c79388b8248a54c3": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -213,7 +336,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Companies face legal responsibility for third-party copyright violations if they distribute devices with the explicit goal of encouraging illegal use. This liability applies even if the devices have legitimate uses, provided the company takes clear actions or makes statements that promote such infringement. The decision clarifies that simply distributing devices while knowing about potential misuse is not enough to create liability; instead, active promotion of illegal activity through business practices establishes accountability for facilitating copyright breaches.\"}",
+     "content": "{\"Justice David Souter\": [\"Distributors who promote infringement via clear expression or affirmative steps are liable for resulting third-party acts, regardless of lawful uses.\"], \"U.S. Supreme Court\": [\"Businesses created to let users commit copyright violations are held liable for that infringement.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -222,8 +345,8 @@
     }
    }
   ],
-  "created": 1796641498,
-  "id": "chatcmpl-ywmbqzf6sbiexba2em3i1n",
+  "created": 1796649963,
+  "id": "chatcmpl-2d9098gcwkwc512gpff6pq",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -232,7 +355,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 94,
+   "completion_tokens": 59,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -240,9 +363,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 249,
+   "prompt_tokens": 937,
    "prompt_tokens_details": null,
-   "total_tokens": 343
+   "total_tokens": 996
+  }
+ },
+ "e055614d7f4c1a31677e089bc67ffc80999fc6c0e84ab42c3dadee56af292ab3": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796649972,
+  "id": "chatcmpl-on758joudq07pki8y7ebvr",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 257,
+   "prompt_tokens_details": null,
+   "total_tokens": 272
   }
  }
 }

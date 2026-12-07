@@ -53,15 +53,55 @@
    "actor_aliases": [
     "Justice David Souter"
    ],
-   "text": "Companies face legal responsibility for third-party copyright violations if they distribute devices with the explicit goal of encouraging illegal use. This liability applies even if the devices have legitimate uses, provided the company takes clear actions or makes statements that promote such infringement. The decision clarifies that simply distributing devices while knowing about potential misuse is not enough to create liability; instead, active promotion of illegal activity through business practices establishes accountability for facilitating copyright breaches.",
-   "text_short": "Companies actively encouraging copyright infringement via their devices are liable for resulting violations, regardless of lawful uses.",
+   "text": "Legal responsibility for third-party copyright violations falls on companies that distribute devices with the clear goal of encouraging illegal use, as shown by explicit statements or actions taken to support such activity. This outcome holds true even if the device can be used for legal purposes. The decision clarifies that distributors become liable when they actively promote illegal behavior, rather than simply distributing the device while knowing that others might infringe on copyrights.",
+   "text_short": "Distributors actively encouraging copyright infringement are liable for resulting illegal acts, regardless of lawful uses.",
    "char_start": 328,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1875,
+    "rouge2_precision": 0.2143,
     "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "4-s2",
+   "actor": "U.S. Supreme Court",
+   "actor_aliases": [
+    "U.S. Supreme Court",
+    "the court"
+   ],
+   "text": "Businesses established with the primary purpose of enabling users to commit copyright violations are held legally liable for that infringement. This principle ensures that entities designed to facilitate illegal copying cannot escape responsibility simply because their technology might also have legitimate uses, thereby targeting the specific intent behind the business model.",
+   "text_short": "Companies established to enable copyright breaches face legal responsibility for the resulting violations.",
+   "char_start": 328,
+   "char_end": 895,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1667,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "4-s3",
+   "actor": "Fred von Lohmann",
+   "actor_aliases": [
+    "Fred von Lohmann",
+    "senior staff attorney for the EFF"
+   ],
+   "text": "The Supreme Court's failure to provide a clear legal test for what constitutes inducement of infringement will discourage innovators who are uncertain about the legality of their projects. While this lack of clarity creates uncertainty for developers, the decision remains optimistic for specific defendants like Grokster and StreamCast, who still have opportunities to argue their cases in lower courts.",
+   "text_short": "The lack of a clear legal test for inducement discourages innovators, though specific defendants retain hope in lower courts.",
+   "char_start": 895,
+   "char_end": 1707,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2542,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }

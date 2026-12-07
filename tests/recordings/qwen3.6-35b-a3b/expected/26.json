@@ -10,7 +10,10 @@
  "actors": [
   {
    "canonical_name": "UK's Open Rights Group (ORG)",
-   "aliases": [],
+   "aliases": [
+    "Open Rights Group",
+    "ORG"
+   ],
    "kind": "organisation",
    "spans": [
     [
@@ -22,7 +25,8 @@
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
-    "The Guardian's technology editor"
+    "The Guardian's technology editor",
+    "Arthur"
    ],
    "kind": "person",
    "spans": [
@@ -70,7 +74,7 @@
    "kind": "organisation",
    "spans": [
     [
-     2992,
+     2967,
      3229
     ]
    ]
@@ -81,36 +85,79 @@
    "id": "26-s1",
    "actor": "UK's Open Rights Group (ORG)",
    "actor_aliases": [
-    "UK's Open Rights Group (ORG)"
+    "UK's Open Rights Group (ORG)",
+    "Open Rights Group",
+    "ORG"
    ],
-   "text": "Although the European Parliament's rejection of the Anti-Counterfeiting Trade Agreement (ACTA) represents a major victory for digital rights, the European Commission's decision to defer further action pending a European Court of Justice ruling on the deal's legal compatibility means that the threat to internet freedom is not yet fully resolved. This caution highlights that while public mobilization successfully blocked the secret agreement, the final legal determination of its compatibility with European law remains a critical step that must be completed to ensure lasting protection for digital liberties.",
-   "text_short": "The European Commission's deferral of ACTA decisions until a court ruling means the victory for digital rights is incomplete.",
+   "text": "The UK's Open Rights Group, a digital rights organization, acknowledged the public's role in defeating the Anti-Counterfeiting Trade Agreement but warned that European Trade Commissioner Karel de Gucht has postponed decisions on the Commission's future actions until the European Court of Justice rules on the agreement's compatibility with European law. This caution highlights that while the political defeat was a victory for transparency, the legal and regulatory uncertainty remains unresolved, leaving the potential for the agreement's provisions to still impact internet freedom pending judicial review.",
+   "text_short": "Digital rights groups warn that despite ACTA's defeat, legal uncertainty persists until the European Court of Justice rules on its compatibility with EU law.",
    "char_start": 0,
-   "char_end": 2009,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "char_end": 1569,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1667,
+    "rouge2_precision": 0.2667,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "26-s2",
+   "actor": "Charles Arthur",
+   "actor_aliases": [
+    "Charles Arthur",
+    "The Guardian's technology editor",
+    "Arthur"
+   ],
+   "text": "The technology editor of The Guardian argued that the secretly negotiated Anti-Counterfeiting Trade Agreement never stood a chance against the widespread public opposition because its vague wording created unacceptable risks, such as customs officials searching travelers' electronic devices for copyright-infringing content. This analysis underscores that the agreement's lack of clarity and threat to digital privacy were the primary drivers of its rejection by the European Parliament, validating the view that secrecy and ambiguity undermine democratic legitimacy.",
+   "text_short": "The Anti-Counterfeiting Trade Agreement's vague wording and threat to digital privacy ensured its defeat by public opposition.",
+   "char_start": 0,
+   "char_end": 1569,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.2692,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s3",
+   "actor": "Accessnow.org",
+   "actor_aliases": [
+    "Accessnow.org",
+    "US-based pressure group"
+   ],
+   "text": "The US-based advocacy group Accessnow.org characterized the Anti-Counterfeiting Trade Agreement as a mechanism that grants the United States a structural competitive advantage over other signatory nations, including Australia, Canada, Japan, and South Korea. This perspective frames the trade deal not merely as a tool for combating counterfeiting, but as an instrument of economic disparity that favors US interests, thereby justifying the broad international resistance to its implementation.",
+   "text_short": "Advocacy groups argue the Anti-Counterfeiting Trade Agreement structurally advantages the US over other signatory nations.",
+   "char_start": 2558,
+   "char_end": 2967,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1884,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s4",
    "actor": "Wikileaks",
    "actor_aliases": [
     "Wikileaks",
     "whistleblowing site"
    ],
-   "text": "The leaked draft of the Anti-Counterfeiting Trade Agreement (ACTA) contained provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer.' These specific clauses demonstrate how the secretive trade deal threatened to impose severe restrictions on digital privacy and consumer rights, reinforcing the argument that such agreements pose a direct danger to internet freedom and must be rejected by democratic institutions.",
-   "text_short": "Leaked ACTA provisions threatening customer privacy and consumer electronics justified the European Parliament's rejection of the deal.",
-   "char_start": 2992,
+   "text": "An analysis of the leaked draft of the Anti-Counterfeiting Trade Agreement by Wikileaks revealed that the agreement would function as a 'Pirate Bay killer' by forcing internet service providers to disclose customer information and likely outlawing multi-region CD and DVD players. This exposure of the agreement's intrusive surveillance measures and restrictions on consumer technology fueled the massive public backlash that ultimately led to its rejection by the European Parliament.",
+   "text_short": "Leaked documents showed the Anti-Counterfeiting Trade Agreement would enforce ISP surveillance and restrict consumer technology, sparking public rejection.",
+   "char_start": 2967,
    "char_end": 3229,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1667,
+    "rouge2_precision": 0.2113,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"

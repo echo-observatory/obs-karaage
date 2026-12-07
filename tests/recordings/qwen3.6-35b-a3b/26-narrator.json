@@ -1,5 +1,5 @@
 {
- "227e8b678a8e1b8d336fac5594b83e1addf1f8c7d747a43d12f3f0559730e077": {
+ "0747e605e3a743a91f9f32c7b766b490bb0f17c18b8d7193994b787c9ed41c96": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"uncertain\", \"actor_correct\": \"yes\"}",
+     "content": "{\"rephrased_statement\": \"The Anti-Counterfeiting Trade Agreement, which includes signatories such as Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea alongside the United States, provides the United States with a structural competitive advantage. This disparity, first brought to light by a Wikileaks-published leaked draft, highlights the agreement's capacity to skew international trade dynamics to benefit its main signatories.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796641599,
-  "id": "chatcmpl-2szw7jqxu57ialftwj80hd",
+  "created": 1796650124,
+  "id": "chatcmpl-jafwwnl1oyhr5725qcdsc",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 16,
+   "completion_tokens": 89,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 542,
+   "prompt_tokens": 340,
    "prompt_tokens_details": null,
-   "total_tokens": 558
+   "total_tokens": 429
   }
  },
- "22843efce2160b9b273a0caa2fb1b53a29792b0786b34a3b29198b33ec1183af": {
+ "098676f46cb839fa378162f504d86cbdb294f4f6d59c10c496b4f1af7ffb57b5": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"ACTA was defeated in the European Parliament (478 against, 39 for), marking a\", \"rephrased\": \"The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against only 39, confirms that secretive trade deals threatening internet freedom cannot survive public scrutiny. The Guardian’s technology editor Charles Arthur attributes this outcome to the agreement’s vague wording and the secrecy surrounding its drafting, which ignited a massive online resistance that rendered the deal politically untenable regardless of its stated goals regarding counterfeit goods.\", \"summary\": \"The European Parliament's rejection of ACTA validates that secrecy and vagueness in trade deals inevitably trigger public resistance and defeat.\"}, \"1\": {\"original\": \"The European Parliament rejected ACTA (478-39) due to public opposition against\", \"rephrased\": \"The European Parliament’s overwhelming rejection of the Anti-Counterfeiting Trade Agreement demonstrates that public opposition to secrecy and vague provisions can successfully block trade deals that threaten digital rights. Critics highlighted that the agreement’s ambiguous language risked widespread internet censorship, curtailed freedom of speech, and hindered access to medicines, while its classification as a 'Pirate Bay killer' by Wikileaks revealed its potential to force internet service providers to disclose customer data, thereby justifying the massive public backlash.\", \"summary\": \"The European Parliament's rejection of ACTA proves that public opposition to secrecy and vague provisions can successfully block trade deals threatening digital rights.\"}, \"2\": {\"original\": \"The leaked ACTA draft contained a 'Pirate Bay killer' clause, forced ISPs to\", \"rephrased\": \"The leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would have forced internet service providers to disclose customer information and likely outlawed multi-region CD and DVD players, effectively acting as a 'Pirate Bay killer.' These specific technical mandates illustrate how the agreement’s vague and secretive drafting process threatened user privacy and digital freedoms, contributing to the widespread public opposition that ultimately led to its defeat in the European Parliament.\", \"summary\": \"The leaked ACTA draft revealed provisions forcing ISP data disclosure and banning multi-region players, illustrating how secrecy threatened digital freedoms.\"}}",
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,131 +58,8 @@
     }
    }
   ],
-  "created": 1796641593,
-  "id": "chatcmpl-tfxjzy73yod5iggr4kk2rl",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 460,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2148,
-   "prompt_tokens_details": null,
-   "total_tokens": 2608
-  }
- },
- "5381e172810f5d972415afc237a5259e8aaef764b40c7393ec5aa2970e6c8fab": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"The European Parliament rejected ACTA (478-39) due to public opposition against its secrecy and vague provisions, marking a victory for digital rights. Critics feared censorship, speech curtailment, and adverse impacts on medicine access. The deal, signed by eight nations including the US, was leaked by Wikileaks, revealing it as a 'Pirate Bay killer' that would force ISP disclosure of customer.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796641591,
-  "id": "chatcmpl-x1il7kt4i1spu3n83m7i2",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 90,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1198,
-   "prompt_tokens_details": null,
-   "total_tokens": 1288
-  }
- },
- "6c4806c9223ce9990262583853a232170fe19ae9ceef55d94fe0f17b93237a42": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Wikileaks\": [\"The leaked ACTA draft contained a 'Pirate Bay killer' clause, forced ISPs to disclose customer information, and likely outlawed multi-region CD/DVD players.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796641592,
-  "id": "chatcmpl-4yp7wri4p2yndmta2b8noi",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 40,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 810,
-   "prompt_tokens_details": null,
-   "total_tokens": 850
-  }
- },
- "9b624c6cc885a7fefc6004c1e974d71a481610b2acdf91fd76562a9731d1010f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796641600,
-  "id": "chatcmpl-uvry68jxl9nztfqqk5np4",
+  "created": 1796650134,
+  "id": "chatcmpl-yg4uhurg6xmntibibptq08",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -199,12 +76,94 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 345,
+   "prompt_tokens": 242,
    "prompt_tokens_details": null,
-   "total_tokens": 360
+   "total_tokens": 257
   }
  },
- "a3f13c6574739f04890d311b24c279b06864e28a89d3a8deeb348b669272c9c8": {
+ "155b16435989c568075ea4bae84dd849fd494f6bdbe46c845b2916a44d2e1d72": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Wikileaks\": [\"Leaked draft of ACTA revealed it was a 'Pirate Bay killer' that would force ISPs to disclose customer information and likely outlaw multi-region CD/DVD players.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650109,
+  "id": "chatcmpl-fdh48yzhi9j41u4b71w7jm",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 41,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 714,
+   "prompt_tokens_details": null,
+   "total_tokens": 755
+  }
+ },
+ "1d7f9efe3701051ad0879241d4131edd4c52c12fd75a79ad7d100238c8563dab": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"The Anti-Counterfeiting Trade Agreement creates a structural competitive advantage for the United States over other participating countries, including Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea. This disparity arises from the agreement's design, which favors the economic and regulatory interests of the United States at the expense of its trading partners.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650129,
+  "id": "chatcmpl-zfzr91sy72ll9a4r7j9idr",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 78,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 325,
+   "prompt_tokens_details": null,
+   "total_tokens": 403
+  }
+ },
+ "277365453aa4ee01692a38a9df315bd735efab753f7c511d8084b0f37bcbca63": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -222,8 +181,8 @@
     }
    }
   ],
-  "created": 1796641600,
-  "id": "chatcmpl-verjgt8o7ylt57dfsu90kj",
+  "created": 1796650135,
+  "id": "chatcmpl-nsjuu4lx3d8qmexwdb6yd",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -240,9 +199,501 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 214,
+   "prompt_tokens": 215,
    "prompt_tokens_details": null,
-   "total_tokens": 229
+   "total_tokens": 230
+  }
+ },
+ "28293cac52b53630edb455b01462bb285bf31eb111091314950478c69c7d6683": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Other signatory nations face a structural competitive disadvantage relative to the US under the Anti-Counterfeiting Trade Agreement.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650127,
+  "id": "chatcmpl-n0ein1bh91t56aflwzcdq",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 33,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 231,
+   "prompt_tokens_details": null,
+   "total_tokens": 264
+  }
+ },
+ "3205df6026ed2b3c989d19b468372a9c355697fc11866a42b6b052ca08a7a838": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650134,
+  "id": "chatcmpl-fpfsqcvrs351q90sl6l852",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 243,
+   "prompt_tokens_details": null,
+   "total_tokens": 258
+  }
+ },
+ "4a7fc1cc2483384bc67014a8c485b4c4e0e87efc6e19b1dd767eb4709fce0ea7": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650132,
+  "id": "chatcmpl-lqg33necdufir54hibn0c",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 464,
+   "prompt_tokens_details": null,
+   "total_tokens": 479
+  }
+ },
+ "73893281a7f3b1b136e4bab41a07f7fa4d8a12a5589d892027122bb232f98c38": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650133,
+  "id": "chatcmpl-wxrl75oaxz8euj2hfgdqg",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 462,
+   "prompt_tokens_details": null,
+   "total_tokens": 477
+  }
+ },
+ "7bc179ce3ad920c7dd78c1a583677b6e594c45826c15337b6189f51de1f111ef": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"ACTA, signed by US, Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the US, was criticized for giving the US a structural competitive advantage and traced to a Wikileaks leak.\"], \"Accessnow.org\": [\"ACTA gives the U.S. a structural competitive advantage over other countries.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650108,
+  "id": "chatcmpl-n5o08wv1q4va928wv4gd",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 74,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 902,
+   "prompt_tokens_details": null,
+   "total_tokens": 976
+  }
+ },
+ "85d2d2ab07bc71c0f31cc6accac3d62432c25b4557e09f942f601d1637b03e1d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"The European Parliament rejected ACTA (478-39) due to secrecy and vague provisions, marking a victory for digital rights. Negotiations under Bush and Obama denied public access to documents citing national security, fueling opposition. Protesters feared censorship, speech curtailment, and adverse impacts on medicine and seeds.\"], \"Sebastian Nerz\": []}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650106,
+  "id": "chatcmpl-9i2vfoj8cnnn6ha98g2tgh",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 80,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1149,
+   "prompt_tokens_details": null,
+   "total_tokens": 1229
+  }
+ },
+ "90abde1940841ba6f873bf844296e4fecf751f735070945519fe3f264b0b25a2": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"The US gains a structural competitive advantage over other participating countries through the Anti-Counterfeiting Trade Agreement.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650131,
+  "id": "chatcmpl-3i3f7gjslcqglokn7mugb",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 31,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 180,
+   "prompt_tokens_details": null,
+   "total_tokens": 211
+  }
+ },
+ "964ea591e918c23018ae690bd5c43589ac916d85f6fc71bd6ff17533ec6902f1": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650133,
+  "id": "chatcmpl-decye26xzcd4wqge5wpcku",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 336,
+   "prompt_tokens_details": null,
+   "total_tokens": 351
+  }
+ },
+ "9bed6db2f060878a11fd056ed21ad458f0d370664308e16c643fc4b9a4218d25": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"The United States gains a structural competitive advantage over other participating countries, including Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea, through the Anti-Counterfeiting Trade Agreement. This disparity arises from the agreement's design, which favors the economic and regulatory interests of the United States at the expense of its trading partners.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650128,
+  "id": "chatcmpl-g0lqv0koar5yrq2ql3qy8e",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 79,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 227,
+   "prompt_tokens_details": null,
+   "total_tokens": 306
+  }
+ },
+ "a412920d73591cb380dc3ab20b35a68ccaf574d6d139f95289b9d48a987a6294": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"The Anti-Counterfeiting Trade Agreement gives the US a structural competitive advantage over other participating countries.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650131,
+  "id": "chatcmpl-eukfzyk7jye2eawrgvhbse",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 30,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 230,
+   "prompt_tokens_details": null,
+   "total_tokens": 260
+  }
+ },
+ "b3bcc2dcabae2e1c71bebb806ad7378676bb6f0a822cdc360cf3649c2a7e22fc": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"The United States holds a structural competitive advantage over other nations under the Anti-Counterfeiting Trade Agreement. This agreement was signed by the United States, Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea. A leaked draft published by Wikileaks revealed this imbalance. The agreement may distort international trade dynamics in favor of its primary signatories.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650123,
+  "id": "chatcmpl-1mvs0a83mmpln3y6eqmu6",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 83,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 238,
+   "prompt_tokens_details": null,
+   "total_tokens": 321
+  }
+ },
+ "b4f34c3a3ac1439ded2d8b9bd3a4cc9dfda3fde42463abb5f3153b5a6e1cf1c8": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"ACTA was defeated in the European Parliament with 478 votes against, marking a\", \"rephrased\": \"The European Parliament's decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against, confirms that digital rights and democratic transparency must prevail over secretive trade negotiations that threaten internet freedom. This outcome demonstrates that public opposition to vague provisions and lack of access to draft documents can successfully block trade deals that risk censorship and the curtailment of fundamental freedoms.\", \"summary\": \"The European Parliament's rejection of ACTA affirms that digital rights and transparency must override secretive trade deals threatening internet freedom.\"}, \"1\": {\"original\": \"ORG celebrated the defeat but cautioned that European Commissioner Karel de Guch\", \"rephrased\": \"While the defeat of the Anti-Counterfeiting Trade Agreement in the European Parliament is a victory for digital rights, the European Commission must not proceed with implementation until the European Court of Justice rules on the agreement's compatibility with European law. This caution ensures that the victory for transparency and democratic oversight is not undermined by premature administrative actions that could bypass the legal scrutiny required for such a controversial trade deal.\", \"summary\": \"The European Commission must await an ECJ ruling on ACTA's legality before proceeding, ensuring the parliamentary victory for digital rights is legally sound.\"}, \"2\": {\"original\": \"Charles Arthur stated ACTA 'didn't stand a chance' due to vague wording risking\", \"rephrased\": \"The Anti-Counterfeiting Trade Agreement failed because its vague wording created unacceptable risks, such as customs officials searching electronic devices for copyright infringement, which ignited a massive public backlash. The secret nature of the negotiations and the potential for widespread censorship ensured that the agreement could not survive the overwhelming opposition from internet users and digital rights advocates across Europe.\", \"summary\": \"ACTA's vague wording and secrecy triggered massive public opposition, ensuring its defeat by threatening internet freedom and privacy.\"}, \"3\": {\"original\": \"The European Parliament rejected ACTA (478-39) due to secrecy and vague provi\", \"rephrased\": \"The European Parliament's rejection of the Anti-Counterfeiting Trade Agreement, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals that threatened internet freedom. The denial of public access to draft documents under both the Bush and Obama administrations fueled fears of censorship and adverse impacts on medicine, leading to a successful mobilization against the deal.\", \"summary\": \"The European Parliament's rejection of ACTA affirms that digital rights and transparency must override secretive trade deals threatening internet freedom.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650110,
+  "id": "chatcmpl-1oh0afr1z2objorayp2ws",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 549,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 2196,
+   "prompt_tokens_details": null,
+   "total_tokens": 2745
   }
  },
  "b6fb28590151bdc7f24a490a90bdfcd254ab3288b6386b6eec33ea2c63423039": {
@@ -263,8 +714,8 @@
     }
    }
   ],
-  "created": 1796641589,
-  "id": "chatcmpl-4kf14e2rz9doi2n8y5cqoi",
+  "created": 1796650103,
+  "id": "chatcmpl-m2ehsfovm5pzm380pccakd",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -286,7 +737,7 @@
    "total_tokens": 981
   }
  },
- "bdf37a3c3abef2294b94ff151ebbb9bc70584e57e84a8910493a29529fcfa780": {
+ "d0e75bf0f63436628a0e8db5a4952b5883b62fe5982474d0ebba034b0330e37b": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -295,7 +746,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"base_author\": [\"ACTA was defeated in the European Parliament (478 against, 39 for), marking a victory for digital rights. The Guardian's Charles Arthur argues the secretly-negotiated deal 'never stood a chance' due to vague wording and public opposition, noting that secrecy during drafting fueled the 'internet tidal wave' of resistance.\"]}",
+     "content": "{\"4\": {\"original\": \"ACTA, signed by US, Australia, Canada, Japan, Morocco, New Zeal\", \"rephrased\": \"The Anti-Counterfeiting Trade Agreement, signed by the United States, Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea, grants the United States a structural competitive advantage over other nations. This imbalance, which traces its public exposure to a leaked draft published by Wikileaks, underscores the agreement's potential to distort international trade dynamics in favor of its primary signatories.\", \"summary\": \"The Anti-Counterfeiting Trade Agreement grants the US a structural competitive advantage over other signatory nations.\"}, \"5\": {\"original\": \"ACTA gives the U.S. a structural competitive advantage over oth\", \"rephrased\": \"The Anti-Counterfeiting Trade Agreement provides the United States with a structural competitive advantage over other participating countries, including Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea. This disparity arises from the agreement's design, which favors the economic and regulatory interests of the United States at the expense of its trading partners.\", \"summary\": \"The Anti-Counterfeiting Trade Agreement provides the US with a structural competitive advantage over other participating countries.\"}, \"6\": {\"original\": \"Leaked draft of ACTA revealed it was a 'Pirate Bay killer' that\", \"rephrased\": \"A leaked draft of the Anti-Counterfeiting Trade Agreement revealed provisions that would force internet service providers to disclose customer information and likely outlaw multi-region CD and DVD players, effectively targeting platforms like The Pirate Bay. These measures demonstrate how the agreement's vague wording threatens internet freedom and digital rights by enabling widespread censorship and restricting consumer access to media.\", \"summary\": \"A leaked draft of the Anti-Counterfeiting Trade Agreement reveals provisions targeting internet freedom and consumer media access.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -304,8 +755,8 @@
     }
    }
   ],
-  "created": 1796641589,
-  "id": "chatcmpl-mxgeml74e90m0b6eo4ws6h",
+  "created": 1796650117,
+  "id": "chatcmpl-m8pn2gr221r871phhszrsg",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -314,7 +765,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 74,
+   "completion_tokens": 389,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -322,9 +773,132 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1137,
+   "prompt_tokens": 2081,
    "prompt_tokens_details": null,
-   "total_tokens": 1211
+   "total_tokens": 2470
+  }
+ },
+ "d9dada29ce5a750e40c7fcd203c1fccdc72e427c6f214ecdd4a470bc661fa807": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"ACTA was defeated in the European Parliament with 478 votes against, marking a victory for digital rights over secretive trade deals that threatened internet freedom.\"], \"UK's Open Rights Group (ORG)\": [\"ORG celebrated the defeat but cautioned that European Commissioner Karel de Gucht deferred decisions on the Commission's next steps until after an ECJ ruling on ACTA's compatibility with European law.\"], \"Charles Arthur\": [\"Charles Arthur stated ACTA 'didn't stand a chance' due to vague wording risking device searches for copyright infringement, concluding the secret deal could not survive the 'internet tidal wave' of opposition.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650104,
+  "id": "chatcmpl-y84xkbdev6eqafqz4n4vec",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 131,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1067,
+   "prompt_tokens_details": null,
+   "total_tokens": 1198
+  }
+ },
+ "e470ea4fcc0f2754bd80b0a4e994dbaf93c33a773069ceb982938eccab12879a": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"in_text\": \"uncertain\", \"actor_correct\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650133,
+  "id": "chatcmpl-g76a4ll6uwn8q1flibliv8",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 16,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 474,
+   "prompt_tokens_details": null,
+   "total_tokens": 490
+  }
+ },
+ "e7bf00932b565c17a2ae4fa3e38e3d64ee526b8e7ab1467a7ffb8a3487a934f7": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"The US holds a structural competitive advantage over other signatory nations under the Anti-Counterfeiting Trade Agreement.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796650126,
+  "id": "chatcmpl-d4afz5m9ghuasho8by8q1",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 32,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 180,
+   "prompt_tokens_details": null,
+   "total_tokens": 212
   }
  },
  "f12610eb6897ee896daedec67ed84dfa8743ad8d35c54d668adec2bcc293b808": {
@@ -336,7 +910,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"UK's Open Rights Group (ORG)\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Charles Arthur\", \"other\": [\"The Guardian's technology editor\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}, {\"cue\": 21, \"segments\": [22, 22]}]}, {\"main\": \"Sebastian Nerz\", \"other\": [\"vice-president of the Pirate Party of Germany\"], \"kind\": \"person\", \"passages\": [{\"cue\": 29, \"segments\": [29, 29]}]}, {\"main\": \"Accessnow.org\", \"other\": [\"US-based pressure group\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 35, \"segments\": [35, 35]}]}, {\"main\": \"Wikileaks\", \"other\": [\"whistleblowing site\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 38, \"segments\": [39, 39]}]}]}",
+     "content": "{\"sources\": [{\"main\": \"UK's Open Rights Group (ORG)\", \"other\": [\"Open Rights Group\", \"ORG\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Charles Arthur\", \"other\": [\"The Guardian's technology editor\", \"Arthur\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}, {\"cue\": 21, \"segments\": [22, 22]}]}, {\"main\": \"Sebastian Nerz\", \"other\": [\"vice-president of the Pirate Party of Germany\"], \"kind\": \"person\", \"passages\": [{\"cue\": 29, \"segments\": [29, 29]}]}, {\"main\": \"Accessnow.org\", \"other\": [\"US-based pressure group\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 35, \"segments\": [35, 35]}]}, {\"main\": \"Wikileaks\", \"other\": [\"whistleblowing site\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 38, \"segments\": [38, 39]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -345,8 +919,8 @@
     }
    }
   ],
-  "created": 1796641585,
-  "id": "chatcmpl-57ws5fz06xuyiv10sbihd",
+  "created": 1796650099,
+  "id": "chatcmpl-t426ebuc3kpmsqfstfwz6j",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -355,7 +929,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 254,
+   "completion_tokens": 264,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -365,7 +939,7 @@
    },
    "prompt_tokens": 1411,
    "prompt_tokens_details": null,
-   "total_tokens": 1665
+   "total_tokens": 1675
   }
  }
 }

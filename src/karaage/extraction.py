@@ -63,10 +63,6 @@ class PartSummary(BaseModel):
 # Step-level configuration
 statement_target_length = 200
 statement_max_length = 400
-# Which actors of an excerpt are queried: those with at least this share of its characters...
-ACTOR_MIN_SHARE = 40.0
-# ... and at least this many characters.
-ACTOR_MIN_CHARS = 150
 # The text's own voice, queried only when the narrator's statements are asked for (#57).
 BASE_AUTHOR = "base_author"
 # How many excerpts on each side are given as context.
@@ -176,44 +172,19 @@ def extract_main_point(segments: list, excerpts: list, title=None, published_at=
 
 
 def analyze_excerpt(excerpts, excerpt_index, main_point, narrator_statements=True, unknown_actors=frozenset()):
-    """Extract the statements of the excerpt's actors that clear both gates.
+    """Extract the statements of each actor of the excerpt.
 
     Without `narrator_statements`, neither the narrator nor the `unknown_actors` (the sources
     the text only describes, of kind "unknown") are asked about (#56).
     """
     excerpt = excerpts[excerpt_index]
-    shares = excerpt['actor_pcts']
-    left_out = set() if narrator_statements else ({BASE_AUTHOR} | set(unknown_actors)) & set(shares)
-    if left_out:
-        # They aren't asked about, so their text doesn't make the others marginal: the others'
-        # shares are of the remaining text alone. The length gate still leaves out thin text.
-        log.debug("Excerpt %d: %s left out, since the narrator's statements weren't asked for",
-                  excerpt_index + 1, sorted(left_out))
-        actors_chars = {actor: n for actor, n in excerpt['actor_chars'].items() if actor not in left_out}
-        total = sum(actors_chars.values())
-        shares = {actor: round(n / total * 100, 1) for actor, n in actors_chars.items()} if total else {}
-
-    # First gate: percentage share. Actors below this threshold are so marginal
-    # in the excerpt (e.g. a single attribution tag) that asking about them
-    # produces noise rather than signal.
-    retained = [actor for actor, pct in shares.items()
-                if pct >= ACTOR_MIN_SHARE]
-    by_share = [actor for actor in shares if actor not in retained]
-
-    # Second gate: absolute character count. An actor can clear the percentage
-    # threshold yet still contribute very little text in absolute terms — this
-    # happens in short excerpts where even 40% is only a sentence fragment or a
-    # connective phrase. Below ACTOR_MIN_CHARS there is simply not enough
-    # material for a meaningful statement, so we skip those actors entirely
-    # rather than sending thin content to the model.
-    by_length = [actor for actor in retained if excerpt['actor_chars'][actor] < ACTOR_MIN_CHARS]
-    retained = [actor for actor in retained if actor not in by_length]
-    log.debug("Excerpt %d: queried %s; left out by share (under %s%%) %s; left out by length (under %d characters) %s",
-              excerpt_index + 1, retained, ACTOR_MIN_SHARE,
-              [f"{a}: {shares[a]}%" for a in by_share], ACTOR_MIN_CHARS,
-              [f"{a}: {excerpt['actor_chars'][a]}" for a in by_length])
-
-    # If no actors survive both gates, there is nothing to extract.
+    # Every actor is asked about, however little text they have in the excerpt: leaving out
+    # those with under 40% of it or under 150 characters cost a third of the named speakers
+    # their statements, for no gain in precision (#66).
+    left_out = set() if narrator_statements else {BASE_AUTHOR} | set(unknown_actors)
+    retained = [actor for actor in excerpt['actor_pcts'] if actor not in left_out]
+    log.debug("Excerpt %d: queried %s; left out, since the narrator's statements weren't asked for: %s",
+              excerpt_index + 1, retained, sorted(set(excerpt['actor_pcts']) & left_out))
     if not retained:
         return {}
 
@@ -301,11 +272,7 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
         "The model extracts key statements per actor "
         "(up to 4 statements per actor, each capped at 200 characters). "
         "<ul>"
-        "<li><b>Actor filtering (two gates).</b> Only actors who clear both a "
-        "<i>share gate</i> (≥40% of excerpt characters, not counting the narrator's and those of "
-        "sources of kind <i>unknown</i> when the narrator's statements aren't asked for) and an "
-        "<i>absolute gate</i> (≥150 characters of text) are queried. "
-        "Actors below either threshold are too marginal to yield non-trivial statements.</li>"
+        "<li><b>Actors.</b> Every actor of the excerpt is queried, however little text they have in it.</li>"
         "<li><b>Statement types.</b> A statement can be a "
         "<i>claim</i> (knowledge, experience, or factual), "
         "a <i>position</i> (stance, values, commitment, or framing), "

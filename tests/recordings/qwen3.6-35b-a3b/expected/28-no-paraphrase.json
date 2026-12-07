@@ -5,14 +5,12 @@
  "warnings": [],
  "text_length": 1561,
  "text_sha256": "c7c3c5162f91e97e261f3473094142731f9883634ecda0c2d0a2ba9f6ce8c525",
- "main_point": "The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal precedent in combating online piracy and protecting intellectual property rights.",
+ "main_point": "The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal precedent that empowers rights holders to combat piracy while sparking debate over the balance between intellectual property protection and internet access.",
  "main_point_method": "single",
  "actors": [
   {
    "canonical_name": "Peter Tonagh",
-   "aliases": [
-    "the chief executive of copyright holders Foxtel"
-   ],
+   "aliases": [],
    "kind": "person",
    "spans": [
     [
@@ -23,9 +21,7 @@
   },
   {
    "canonical_name": "Graham Bruke",
-   "aliases": [
-    "co-executive of the other copyright holder in the case, Village Roadshow"
-   ],
+   "aliases": [],
    "kind": "person",
    "spans": [
     [
@@ -40,17 +36,35 @@
    "id": "28-s1",
    "actor": "Peter Tonagh",
    "actor_aliases": [
-    "Peter Tonagh",
-    "the chief executive of copyright holders Foxtel"
+    "Peter Tonagh"
    ],
-   "text": "The Australian Federal Court's order for Internet service providers to block five major copyright-infringing websites represents a decisive legal measure to directly combat online piracy. This ruling serves a dual purpose by enforcing technical blocks while simultaneously educating the public that accessing content through these platforms constitutes theft, thereby establishing a clear moral and legal boundary against unauthorized distribution.",
-   "text_short": "The court's order to block piracy sites combats theft and educates the public that such access is illegal.",
+   "text": "The Australian Federal Court’s order requiring internet service providers to block five major copyright-infringing websites, including Pirate Bay and SolarMovie, represents a decisive legal mechanism for directly combating digital piracy. This ruling serves a dual purpose by not only restricting access to illegal content but also educating the public that accessing such material constitutes theft, thereby reinforcing the legal and ethical boundaries of intellectual property rights in the digital sphere.",
+   "text_short": "Court-ordered ISP blocks of piracy sites combat theft and educate the public that such access is illegal.",
    "char_start": 0,
    "char_end": 1561,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2333,
+    "rouge2_precision": 0.2254,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "28-s2",
+   "actor": "Graham Bruke",
+   "actor_aliases": [
+    "Graham Bruke"
+   ],
+   "text": "Individuals who distribute or access copyrighted material through unauthorized channels are characterized as leeches and thieves, with their actions compared to the distribution of illegal drugs. This harsh moral framing underscores the severity with which rights holders view copyright infringement, treating it not merely as a civil dispute but as a criminal act that harms the creative economy and society at large, justifying aggressive legal countermeasures.",
+   "text_short": "Copyright infringement is morally equated to drug trafficking and theft, justifying aggressive legal countermeasures.",
+   "char_start": 0,
+   "char_end": 1561,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0923,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
