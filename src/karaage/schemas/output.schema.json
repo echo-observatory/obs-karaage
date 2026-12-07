@@ -9,7 +9,7 @@
     "document_id": {"type": "string", "minLength": 1, "description": "Id of the input document. Integer ids are written as strings."},
     "status": {"enum": ["ok", "partial", "failed"], "description": "ok: every step ran without error. partial: every step ran, but some excerpts or statements failed and are listed in errors, so statements may be missing. failed: a step failed as a whole, and there are no actors, statements or main point."},
     "errors": {"type": "array", "items": {"$ref": "#/$defs/error"}, "description": "What failed, in step order. Empty when the status is ok."},
-    "warnings": {"type": "array", "items": {"$ref": "#/$defs/warning"}, "description": "Input that looks wrong. Warnings never stop the run."},
+    "warnings": {"type": "array", "items": {"$ref": "#/$defs/warning"}, "description": "Input or results that look wrong. Warnings never stop the run."},
     "text_length": {"type": "integer", "minimum": 0, "description": "Length of the text."},
     "text_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the UTF-8 text, so that a later change to the text can be detected."},
     "main_point": {"type": ["string", "null"], "description": "One sentence stating the central argument of the text."},
@@ -79,7 +79,7 @@
       "additionalProperties": false,
       "required": ["code", "message"],
       "properties": {
-        "code": {"enum": ["text-not-nfc", "text-has-carriage-return", "text-not-english"], "description": "text-not-nfc: the text is not in Unicode NFC. text-has-carriage-return: it contains \\r. text-not-english: too few of its words are common English words."},
+        "code": {"enum": ["text-not-nfc", "text-has-carriage-return", "text-not-english", "actor-name-not-in-text"], "description": "text-not-nfc: the text is not in Unicode NFC. text-has-carriage-return: it contains \\r. text-not-english: too few of its words are common English words. actor-name-not-in-text: an actor's canonical name does not occur in the text, ignoring case and spacing."},
         "message": {"type": "string"}
       }
     },

@@ -67,6 +67,23 @@ def text_warnings(text: str) -> list[dict]:
     return warnings
 
 
+def flat_name(name: str) -> str:
+    """A name as compared with the text: lowercased, spaces collapsed, typographic apostrophes made plain."""
+    return " ".join(name.lower().replace("\u2019", "'").replace("\u2018", "'").split())
+
+
+def actor_warnings(text: str, actors: list) -> list[dict]:
+    """Warnings about actors whose canonical name does not occur in the text (#54).
+
+    Case, spacing and the form of apostrophes are ignored. The name is kept as the model gave it:
+    the warning only flags it, for a reader or for reconciliation downstream.
+    """
+    flat_text = flat_name(text)
+    return [{"code": "actor-name-not-in-text",
+             "message": f"The actor name \"{actor.canonical_name}\" does not occur in the text."}
+            for actor in actors if flat_name(actor.canonical_name) not in flat_text]
+
+
 def snapshot_kind(kind):
     """The snapshot specification's actor kinds: person, organisation, or null for anything else."""
     return kind if kind in ("person", "organisation") else None
@@ -153,6 +170,7 @@ def build_output(
     excerpt_errors: the excerpts whose extraction failed ({"excerpt_index", "error"}).
     statements: the statements as validated by step 7.
     """
+    warnings = text_warnings(text)
     if failure:
         status, errors = "failed", [failure]
         actors, statements_out, main_point, main_point_method = [], [], None, None
@@ -162,6 +180,7 @@ def build_output(
         errors += statement_errors(statements, document_id)
         status = "partial" if errors else "ok"
         actor_list = attribution.actors
+        warnings += actor_warnings(text, actor_list)
         actors = [
             {"canonical_name": actor.canonical_name, "aliases": list(actor.aliases), "kind": snapshot_kind(actor.kind),
              "spans": actor_spans(actor, segments)}
@@ -175,7 +194,7 @@ def build_output(
         "document_id": document_id,
         "status": status,
         "errors": errors,
-        "warnings": text_warnings(text),
+        "warnings": warnings,
         "text_length": len(text),
         "text_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
         "main_point": main_point,

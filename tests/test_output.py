@@ -95,6 +95,21 @@ def test_ok_output():
         "doc-7-s2", ["base_author"], False, "not found in source text")
 
 
+def test_actor_names_not_in_the_text_are_flagged():
+    actors = AttributionResult(actors=[
+        Actor(canonical_name="Jane Doe", aliases=[], kind="person", segments=[[1, 1]]),
+        Actor(canonical_name="JANE  doe", aliases=[], kind="person", segments=[]),        # case and spacing ignored
+        Actor(canonical_name="Jane K. Doe", aliases=["Jane Doe"], kind="person", segments=[]),
+    ])
+    data = output(attribution=actors)
+    assert data["status"] == "ok"
+    assert data["warnings"] == [{"code": "actor-name-not-in-text",
+                                 "message": 'The actor name "Jane K. Doe" does not occur in the text.'}]
+    assert [a["canonical_name"] for a in data["actors"]] == ["Jane Doe", "JANE  doe", "Jane K. Doe"]   # kept as given
+    assert output(attribution=actors, failure={"step": "extraction", "excerpt": None, "statement": None,
+                                               "message": "boom", "answer": None})["warnings"] == []
+
+
 def test_actor_spans_are_sorted_and_clipped_to_the_segments():
     segments = [{"id": i, "text": "abcd", "start": 4 * i, "end": 4 * i + 4} for i in range(5)]
     def spans(ranges):
