@@ -3,7 +3,7 @@
 Karaage infers attributable statements from English news articles. Each statement comes with the actor who made it, a rephrased version that stands alone, and the excerpt of the text it comes from.
 It is the "Infer statements" step of the Observatory pipeline; see the `pipeline` repo for how the components fit together.
 
-**Status:** the latest release is 1.6.0. Releases start at 1.1.0, the first of Karaage as a versioned package. Each release is on GitHub, with its package, a requirements file of the exact dependency versions it was tested with, and a reference run on the test articles whose responses the tests record.
+**Status:** the latest release is 1.7.0. Releases start at 1.1.0, the first of Karaage as a versioned package. Each release is on GitHub, with its package, a requirements file of the exact dependency versions it was tested with, and a reference run on the test articles whose responses the tests record.
 
 ## Quick start
 
