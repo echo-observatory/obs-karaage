@@ -24,8 +24,11 @@ What the step is for, and why its rules are as they are (#81):
 - **No attribution inside the statement:** only to avoid "X says X says Y". Attribution is
   carried by the metadata.
 - **Fidelity:** the seed is fleshed out with context, not with claims. The first rule says so;
-  without it, the typology and the backdrop led the model to add conclusions, evaluations and
-  recommendations to most statements, and to raise what the actor held possible to a certainty.
+  without it, even with no length target, the model added conclusions, evaluations or
+  recommendations to about a third of the statements, and raised what the actor held possible
+  to a certainty.
+- **No reasoning:** LM Studio can't combine it with an answer format; without one, reasoning
+  added more claims, from world knowledge and the main point, and took 40 times longer (#81).
 - **Length:** no target. Sizes are evened out by claim inference downstream; a length target
   made the model pad statements with claims of its own. Only a statement growing far too
   long is to avoid.
