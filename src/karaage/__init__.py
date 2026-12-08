@@ -155,7 +155,8 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
 
     step_html = {}
     segments,       step_html["segmentation"] = _step("segmentation", lambda: step_1_segment(text, resources.nlp))
-    attribution,    step_html["attribution"]  = _step("attribution",  lambda: step_2_attribute_actors(segments))
+    attribution_splits = []
+    attribution,    step_html["attribution"]  = _step("attribution",  lambda: step_2_attribute_actors(segments, attribution_splits))
     excerpts_list,  step_html["excerpts"]     = _step("excerpts",     lambda: step_3_excerpts(segments, attribution))
     unknown_actors = {actor.canonical_name for actor in attribution.actors if actor.kind == "unknown"} if attribution else set()
     key_statements, step_html["extraction"]   = _step("extraction",   lambda: step_4_key_statements(segments, excerpts_list, title, published_at,
@@ -183,6 +184,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
         statements=validated,
         main_point=key_statements.main_point if key_statements else None,
         main_point_method=key_statements.main_point_method if key_statements else None,
+        attribution_splits=attribution_splits,
         provenance=provenance,
     )
     html_report = build_report(data, step_html, failure=failure, steps_run=step_seconds, attribution=attribution)

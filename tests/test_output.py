@@ -3,7 +3,7 @@
 import jsonschema
 
 from karaage.attribution import Actor, AttributionResult
-from karaage.output import actor_spans, build_output, output_schema, text_warnings
+from karaage.output import actor_spans, build_output, output_schema, output_splits, text_warnings
 from karaage.paraphrasing import record_final_versions
 
 # Invented texts on the same subject, written for these tests.
@@ -66,7 +66,8 @@ def statement(n, actor="Jane Doe", **fields):
 
 def output(**overrides):
     args = dict(failure=None, excerpt_errors=[], segments=SEGMENTS, attribution=ACTORS, statements=[],
-                main_point="A school will open.", main_point_method="single", provenance=PROVENANCE)
+                main_point="A school will open.", main_point_method="single", attribution_splits=[],
+                provenance=PROVENANCE)
     args.update(overrides)
     if args["statements"]:   # their final versions, as step 6 records them
         args["statements"] = record_final_versions([dict(s) for s in args["statements"]])
@@ -108,6 +109,25 @@ def test_actor_names_not_in_the_text_are_flagged():
     assert [a["canonical_name"] for a in data["actors"]] == ["Jane Doe", "JANE  doe", "Jane K. Doe"]   # kept as given
     assert output(attribution=actors, failure={"step": "extraction", "excerpt": None, "statement": None,
                                                "message": "boom", "answer": None})["warnings"] == []
+
+
+def test_attribution_splits_are_given_by_where_the_text_was_cut():
+    segments = [{"id": i, "text": "abcd", "start": 4 * i, "end": 4 * i + 4} for i in range(8)]
+    splits = [   # in the order run_attribution makes them: the whole text first, then its parts
+        {"reason": "context", "start": 0, "end": 7, "mid": 3, "error": None},
+        {"reason": "unusable-answer", "start": 4, "end": 7, "mid": 5, "error": "ValueError: cut off"},
+        {"reason": "context", "start": 0, "end": 3, "mid": 1, "error": None},
+    ]
+    assert output_splits(splits, segments) == [
+        {"reason": "context", "char_offset": 8, "error": None},
+        {"reason": "context", "char_offset": 16, "error": None},
+        {"reason": "unusable-answer", "char_offset": 24, "error": "ValueError: cut off"},
+    ]
+    one_split = [{"reason": "context", "start": 0, "end": 1, "mid": 0, "error": None}]
+    assert output(attribution_splits=one_split)["attribution_splits"] == [
+        {"reason": "context", "char_offset": 17, "error": None}]
+    assert output(attribution_splits=one_split, failure={"step": "extraction", "excerpt": None, "statement": None,
+                                                         "message": "boom", "answer": None})["attribution_splits"] == []
 
 
 def test_actor_spans_are_sorted_and_clipped_to_the_segments():

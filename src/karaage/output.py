@@ -136,6 +136,13 @@ def actor_spans(actor, segments: list) -> list[list[int]]:
     return sorted(spans)
 
 
+def output_splits(splits: list, segments: list) -> list[dict]:
+    """The splits that attribution made (`run_attribution`), as the output gives them: by where
+    the cut falls in the text, the start of the second part."""
+    return sorted(({"reason": s["reason"], "char_offset": segments[s["mid"] + 1]["start"], "error": s["error"]}
+                   for s in splits), key=lambda split: split["char_offset"])
+
+
 def statement_errors(statements: list, document_id: str) -> list[dict]:
     """Statements whose rephrasing batch or validation call failed."""
     errors = []
@@ -161,6 +168,7 @@ def build_output(
     statements: list | None,
     main_point: str | None,
     main_point_method: str | None,
+    attribution_splits: list,
     provenance: dict,
 ) -> dict:
     """The output of one document (docs/design-1.1.0.md, section 6.3).
@@ -169,11 +177,12 @@ def build_output(
     is then `failed`, and the results of the steps that ran are left out.
     excerpt_errors: the excerpts whose extraction failed ({"excerpt_index", "error"}).
     statements: the statements as validated by step 7.
+    attribution_splits: the splits made by attribution (`run_attribution`).
     """
     warnings = text_warnings(text)
     if failure:
         status, errors = "failed", [failure]
-        actors, statements_out, main_point, main_point_method = [], [], None, None
+        actors, statements_out, main_point, main_point_method, splits_out = [], [], None, None, []
     else:
         errors = [error("extraction", e["error"], excerpt=e["excerpt_index"] + 1, answer=e.get("answer"))
                   for e in excerpt_errors]
@@ -190,6 +199,7 @@ def build_output(
         aliases_by_actor["base_author"] = ["base_author"]
         segments_by_id = {seg["id"]: seg for seg in segments}
         statements_out = [build_statement(s, document_id, segments_by_id, aliases_by_actor) for s in statements]
+        splits_out = output_splits(attribution_splits, segments)
     return {
         "document_id": document_id,
         "status": status,
@@ -199,6 +209,7 @@ def build_output(
         "text_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
         "main_point": main_point,
         "main_point_method": main_point_method,
+        "attribution_splits": splits_out,
         "actors": actors,
         "statements": statements_out,
         "provenance": provenance,

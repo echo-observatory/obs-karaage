@@ -203,8 +203,9 @@ def run_attribution(segments: list, start: int, end: int,
                     splits: list | None = None, depth: int = 0) -> AttributionResult:
     """Attribute segments [start, end], splitting them in two when the prompt is estimated
     not to fit the active profile's context, or when the answer can't be used (`split_may_help`),
-    up to MAX_SPLIT_DEPTH times. Splits made after an unusable answer are added to `splits`,
-    for the report; `depth` counts them on the way to this part."""
+    up to MAX_SPLIT_DEPTH times. Every split is added to `splits`, for the output and the report:
+    its reason (`context` or `unusable-answer`), the part it cut, the last segment of the first
+    half, and the error after an unusable answer. `depth` counts the latter on the way to this part."""
     if splits is None:
         splits = []
     max_context_tokens = llm.context_tokens()
@@ -221,6 +222,7 @@ def run_attribution(segments: list, start: int, end: int,
         mid = find_split(segments, start, end)
         log.debug("Segments [%d–%d]: ~%s tokens estimated, over the context of %s: splitting at segment %d",
                   start, end, f"{estimated:,}", f"{max_context_tokens:,}", mid)
+        splits.append({"reason": "context", "start": start, "end": end, "mid": mid, "error": None})
         return attribute_halves(mid, depth)
 
     log.debug("Segments [%d–%d]: ~%s tokens estimated, attributed in one call", start, end, f"{estimated:,}")
@@ -240,7 +242,7 @@ def run_attribution(segments: list, start: int, end: int,
         mid = find_split(segments, start, end)
         message = f"{type(e).__name__}: {e}".splitlines()[0]
         print(f"  ⚠️  Attribution of segments [{start}–{end}] failed ({message}); splitting at segment {mid}.")
-        splits.append({"start": start, "end": end, "mid": mid, "error": message})
+        splits.append({"reason": "unusable-answer", "start": start, "end": end, "mid": mid, "error": message})
         return attribute_halves(mid, depth + 1)
     return normalize_answer(answer)
 
@@ -553,8 +555,10 @@ def extract_actor_attribution(segments: list, splits: list | None = None) -> Att
     return resolved
 
 
-def step_2_attribute_actors(segments: list) -> tuple[AttributionResult, str]:
-    splits = []   # made after an unusable answer, shown in the report
+def step_2_attribute_actors(segments: list, splits: list | None = None) -> tuple[AttributionResult, str]:
+    """Attribute the text. The splits made on the way are added to `splits`, for the output."""
+    if splits is None:
+        splits = []
     attribution = extract_actor_attribution(segments, splits)
 
     n = len(attribution.actors)
@@ -628,7 +632,7 @@ def attribution_monitoring_html(
 ) -> str:
     """Return attribution_content for the monitoring report.
 
-    `splits` lists the splits made after an unusable answer (`run_attribution`).
+    `splits` lists the splits made on the way (`run_attribution`).
     """
     method_description = (
         f"The fine-grained segments are sent to an LLM (<strong>{model}</strong>) "
@@ -659,10 +663,12 @@ def attribution_monitoring_html(
     if splits:
         items = "".join(
             f"<li>Segments {s['start']}–{s['end']}, split at segment {s['mid']}: "
-            f"<code>{html_lib.escape(s['error'])}</code></li>"
+            + ("too long for the context" if s["reason"] == "context"
+               else f"unusable answer, <code>{html_lib.escape(s['error'])}</code>")
+            + "</li>"
             for s in splits
         )
-        splits_html = (f"\n<p><mark><strong>Split after an unusable answer:</strong></mark></p>"
+        splits_html = (f"\n<p><mark><strong>Attributed in parts:</strong></mark></p>"
                        f"\n<ul>{items}</ul>\n")
 
     attribution_content = f"""
