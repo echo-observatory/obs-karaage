@@ -8,7 +8,7 @@ def test_validation_after_failed_rephrasing_batch():
     # A failed rephrasing batch leaves its statements without a rephrased text;
     # validation used to raise KeyError: 'summary' and fail the whole document.
     statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0,
-                   "rephrasing_error": "timeout"}]
+                   "batch": 0, "context_span": [0, 0], "rephrasing_error": "timeout"}]
     validated = apply_validation_filter(run_validation(statements, []))   # no LLM call is made
     assert [(s["valid"], s["invalid_reason"]) for s in validated] == [(False, "rephrasing error")]
 
@@ -116,7 +116,7 @@ def test_each_statement_of_a_failed_rephrasing_batch_keeps_the_answer(monkeypatc
     monkeypatch.setattr(rephrasing.llm, "complete_model", failing_on_an_answer)
     monkeypatch.setattr(rephrasing.llm, "context_tokens", lambda: 8000)
     statements = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0} for n in range(3)]
-    monkeypatch.setattr(rephrasing, "make_batch_prompt", lambda batch, excerpts, main_point: "prompt")
+    monkeypatch.setattr(rephrasing, "make_batch_prompt", lambda *args: "prompt")
     result = rephrasing.rephrase_statements(statements, [], "main point")
     assert [s["rephrasing_answer"] for s in result] == [ANSWER] * 3
     assert all(s["rephrasing_error"].startswith("ValueError: The answer was cut off") for s in result)
@@ -125,7 +125,8 @@ def test_each_statement_of_a_failed_rephrasing_batch_keeps_the_answer(monkeypatc
 def test_a_failed_validation_keeps_its_answer(monkeypatch):
     monkeypatch.setattr(validation.llm, "complete_model", failing_on_an_answer)
     monkeypatch.setattr(validation.llm, "context_tokens", lambda: 8000)
-    statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0, "final_text": "T."}]
+    statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0, "final_text": "T.",
+                   "batch": 0, "context_span": [0, 0]}]
     assert run_validation(statements, [{"text": "P"}])[0]["validation_answer"] == ANSWER
 
 
@@ -138,15 +139,16 @@ def test_each_step_sends_the_output_limit_of_its_schema(monkeypatch):
         raise RuntimeError("stop here")
     for module in (rephrasing, paraphrasing, validation):
         monkeypatch.setattr(module.llm, "complete_model", recording_call)
-    monkeypatch.setattr(rephrasing, "make_batch_prompt", lambda batch, excerpts, main_point: "prompt")
+    monkeypatch.setattr(rephrasing, "make_batch_prompt", lambda *args: "prompt")
+    monkeypatch.setattr(rephrasing.llm, "context_tokens", lambda: 8000)
 
     statements = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0} for n in range(7)]
     rephrasing.rephrase_statements(statements, [], "main point")
     assert sent == [4 * 400, 3 * 400]   # batches of 4 and 3 statements
 
     sent.clear()
-    rephrased = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0, "final_text": "T."}
-                 for n in range(7)]
+    rephrased = [{**{k: v for k, v in s.items() if not k.startswith("rephrasing_")}, "final_text": "T."}
+                 for s in statements]
     run_validation(rephrased, [{"text": "P"}])
     assert sent == [4 * 100, 3 * 100]   # the same batches
 
@@ -168,7 +170,8 @@ def test_validation_checks_the_final_text_with_the_rephrasing_context(monkeypatc
     monkeypatch.setattr(validation.llm, "complete_model", complete_model)
     excerpts = [{"text": f"Excerpt {i}."} for i in range(12)]
     statements = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 5,
-                   "final_text": f"Final text {n}."} for n in range(5)]
+                   "final_text": f"Final text {n}.", "batch": n // 4,
+                   "context_span": [5 - EXCERPT_CONTEXT_OFFSET, 5 + EXCERPT_CONTEXT_OFFSET]} for n in range(5)]
     statements[4] = {**statements[4], "rephrasing_error": "ValueError: cut off"}   # the second batch failed
     validated = run_validation(statements, excerpts)
     assert len(prompts) == 1   # one call for the first batch, none for the failed one
@@ -181,7 +184,36 @@ def test_validation_checks_the_final_text_with_the_rephrasing_context(monkeypatc
 def test_each_statement_of_a_failed_validation_batch_keeps_the_error(monkeypatch):
     monkeypatch.setattr(validation.llm, "complete_model", failing_on_an_answer)
     statements = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0,
-                   "final_text": "T."} for n in range(3)]
+                   "final_text": "T.", "batch": 0, "context_span": [0, 0]} for n in range(3)]
     validated = apply_validation_filter(run_validation(statements, [{"text": "P"}]))
     assert [(s["valid"], s["invalid_reason"], s["validation_answer"]) for s in validated] == [
         (False, "validation error", ANSWER)] * 3
+
+
+def plan(monkeypatch, excerpt_indexes, budget_for):
+    """Plan the batches of statements from the given excerpts, out of 20 excerpts of 400 characters,
+    with a context of `budget_for(needed)` tokens, where `needed(batch, offset)` estimates a batch's call."""
+    monkeypatch.setattr(rephrasing, "SYSTEM_PROMPT_REPHRASING", "")
+    excerpts = [{"text": f"{i:02d}" + "x" * 398} for i in range(20)]
+    statements = [{"id": n, "actor": "Ann", "statement": "S", "excerpt_index": e} for n, e in enumerate(excerpt_indexes)]
+
+    def needed(batch, offset):
+        span = rephrasing.context_span(batch, len(excerpts), offset)
+        prompt = rephrasing.make_batch_prompt(batch, excerpts, "main point", span)
+        return rephrasing.estimate_tokens(prompt) + rephrasing.MAX_TOKENS_PER_STATEMENT * len(batch)
+    monkeypatch.setattr(rephrasing.llm, "context_tokens", lambda: budget_for(statements, needed))
+    return [([s["id"] for s in batch], span) for batch, span in rephrasing.plan_batches(statements, excerpts, "main point")]
+
+
+def test_a_batch_that_fits_keeps_its_whole_context(monkeypatch):
+    assert plan(monkeypatch, [5, 6], lambda st, needed: needed(st, 3)) == [([0, 1], [2, 9])]
+
+
+def test_a_batch_too_long_for_the_context_gets_a_narrower_context(monkeypatch):
+    assert plan(monkeypatch, [5, 6], lambda st, needed: needed(st, 1)) == [([0, 1], [4, 7])]
+
+
+def test_a_batch_too_long_even_without_context_is_split(monkeypatch):
+    # Statements far apart: the batch's own span holds every excerpt between them.
+    budget = lambda st, needed: max(needed([st[0]], 3), needed([st[1]], 3))
+    assert plan(monkeypatch, [2, 17], budget) == [([0], [0, 5]), ([1], [14, 19])]

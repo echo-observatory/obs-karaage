@@ -4,7 +4,7 @@ from pydantic import BaseModel, create_model
 from typing import Literal
 from karaage import llm
 from karaage.paraphrasing import ROUGE2_THRESHOLD
-from karaage.rephrasing import batch_context, batches_of
+from karaage.rephrasing import excerpts_in
 
 # Output limit per statement of a batch: its answer is its id and two enum values, under 40 tokens.
 # A model caught in a loop then fails within that, not after the whole context (#49).
@@ -37,17 +37,21 @@ def make_batch_prompt(batch, excerpts: list) -> str:
     items = {str(s["id"]): {"excerpt_id": s["excerpt_index"], "actor": s["actor"], "statement": s["final_text"]}
              for s in batch}
     return "\n\n".join([
-        f"<excerpts>{json.dumps(batch_context(batch, excerpts), ensure_ascii=False, indent=2)}</excerpts>",
+        f"<excerpts>{json.dumps(excerpts_in(batch[0]['context_span'], excerpts), ensure_ascii=False, indent=2)}</excerpts>",
         f"<statements>{json.dumps(items, ensure_ascii=False, indent=2)}</statements>",
     ])
 
 
 def run_validation(statements: list, excerpts: list) -> list[dict]:
     """Ask whether each statement is grounded in the text and rightly attributed, in the batches
-    of rephrasing, with the same context (#82): the statement may take context from it."""
+    of rephrasing, with the same context (#82): the statement may take context from it. Each
+    statement carries its batch and context span from rephrasing."""
     validated = []
     failed_ids = []
-    for batch in batches_of(statements):
+    batches = {}
+    for s in statements:
+        batches.setdefault(s["batch"], []).append(s)
+    for batch in batches.values():
         # A failed rephrasing batch leaves nothing to validate: validate_statement rejects
         # its statements as rephrasing errors.
         to_check = [s for s in batch if "rephrasing_error" not in s]

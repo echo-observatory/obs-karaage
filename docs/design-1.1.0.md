@@ -201,6 +201,8 @@ Attribution's answer grows with the text, so a long text can have an answer that
 - *Reason:* in the evals, 7 documents failed as a whole on an attribution answer cut off by the token limit: long answers with many actors and ranges, not loops.
 - Every split, for the context or after an unusable answer, is printed, shown in the report's attribution section, and listed in the output's `attribution_splits` (#58). A split is where attribution is weakest: a pronoun or a short name can't be linked to an actor named on the other side of the cut. Splits are not warnings, which are about the input (section 6.3).
 
+Rephrasing sends each batch of statements with the excerpts from three before its first statement's to three after its last one's, and validation sends the same. In a long text, consecutive statements can come from excerpts far apart, and the prompt can then exceed the context: a 400 on `wikinews-piracy-30/30` in 2.0.0's tests. So each batch is planned to fit the context, by the same estimate as attribution's: its context narrows first, down to its own excerpts, then the batch is split in two. Prompts that fit are unchanged.
+
 ## 5. Input
 
 The Python API keeps its current shape:
