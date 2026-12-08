@@ -1,8 +1,12 @@
 import json
+import logging
 import html as html_lib
 from tqdm import tqdm
 from pydantic import BaseModel, Field, create_model
 from karaage import llm
+from karaage.attribution import estimate_tokens
+
+log = logging.getLogger(__name__)
 
 # Step-level configuration
 BATCH_SIZE = 4                # Statements per batch
@@ -75,23 +79,53 @@ def make_batch_schema(batch):
     return create_model("RephrasedStatementBatch", **fields)
 
 
-def batches_of(statements: list) -> list[list]:
-    """The statements in batches of BATCH_SIZE, as rephrasing and validation send them."""
-    return [statements[i:i + BATCH_SIZE] for i in range(0, len(statements), BATCH_SIZE)]
+def context_span(batch, n_excerpts: int, offset: int = EXCERPT_CONTEXT_OFFSET) -> list[int]:
+    """The first and last excerpt a batch is sent with: from `offset` excerpts before its
+    first statement's to `offset` after its last one's."""
+    return [max(0, min(s['excerpt_index'] for s in batch) - offset),
+            min(n_excerpts - 1, max(s['excerpt_index'] for s in batch) + offset)]
 
 
-def batch_context(batch, excerpts: list) -> list[dict]:
-    """The excerpts a batch is sent with: those of its statements, and EXCERPT_CONTEXT_OFFSET
-    more on each side, as {"id", "text"}."""
-    min_e = min(s['excerpt_index'] for s in batch)
-    max_e = max(s['excerpt_index'] for s in batch)
-    start_e = max(0, min_e - EXCERPT_CONTEXT_OFFSET)
-    end_e = min(len(excerpts) - 1, max_e + EXCERPT_CONTEXT_OFFSET)
-    return [{"id": i, "text": excerpts[i]['text']} for i in range(start_e, end_e + 1)]
+def excerpts_in(span: list[int], excerpts: list) -> list[dict]:
+    """The excerpts of a context span, as {"id", "text"}."""
+    return [{"id": i, "text": excerpts[i]['text']} for i in range(span[0], span[1] + 1)]
 
 
-def make_batch_prompt(batch, excerpts: list, main_point: str) -> str:
-    context_excerpts = batch_context(batch, excerpts)
+def plan_batches(statements: list, excerpts: list, main_point: str) -> list[tuple[list, list[int]]]:
+    """The batches that rephrasing sends, each with its context span; validation sends the same.
+
+    Batches of BATCH_SIZE statements, with EXCERPT_CONTEXT_OFFSET excerpts of context on each side.
+    When the prompt is estimated not to fit the active profile's context, with the answer's
+    output limit, the context narrows, down to the batch's own excerpts; then the batch is split
+    in two. In a long text, consecutive statements can come from excerpts far apart, and the
+    excerpts between them are all sent.
+    """
+    budget = llm.context_tokens()
+
+    def fits(batch, span):
+        prompt = SYSTEM_PROMPT_REPHRASING + make_batch_prompt(batch, excerpts, main_point, span)
+        return estimate_tokens(prompt) + MAX_TOKENS_PER_STATEMENT * len(batch) <= budget
+
+    def plan(batch):
+        for offset in range(EXCERPT_CONTEXT_OFFSET, -1, -1):
+            span = context_span(batch, len(excerpts), offset)
+            if fits(batch, span):
+                if offset < EXCERPT_CONTEXT_OFFSET:
+                    log.debug("Statements %s: context narrowed to %d excerpts on each side, to fit the context",
+                              [s['id'] for s in batch], offset)
+                return [(batch, span)]
+        if len(batch) > 1:
+            log.debug("Statements %s: too long for the context, split in two", [s['id'] for s in batch])
+            half = len(batch) // 2
+            return plan(batch[:half]) + plan(batch[half:])
+        return [(batch, context_span(batch, len(excerpts), 0))]   # sent as it is: the call may fail
+
+    batches = [statements[i:i + BATCH_SIZE] for i in range(0, len(statements), BATCH_SIZE)]
+    return [planned for batch in batches for planned in plan(batch)]
+
+
+def make_batch_prompt(batch, excerpts: list, main_point: str, span: list[int]) -> str:
+    context_excerpts = excerpts_in(span, excerpts)
     items = {str(s["id"]): {"excerpt_id": s["excerpt_index"], "actor": s["actor"], "statement": s["statement"]} for s in batch}
     return "\n\n".join([
         f"<task>\nFor each item: copy the first {ECHO_PREFIX_LENGTH} characters of its statement field verbatim into 'original', then write the rephrasing into 'rephrased'. Process each item independently, keyed by its id (as a string). Use the excerpt_id to locate the statement within the provided excerpts.\n</task>",
@@ -122,8 +156,13 @@ def build_statements(all_statements: list, excerpts: list) -> list[dict]:
 
 
 def rephrase_statements(statements: list, excerpts: list, main_point: str) -> list[dict]:
-    for batch in tqdm(batches_of(statements), desc="Rephrasing batches"):
-        user_prompt = make_batch_prompt(batch, excerpts, main_point)
+    """Rephrase the statements in the batches of `plan_batches`. Each statement records its
+    batch and the batch's context span, for validation."""
+    for number, (batch, span) in enumerate(tqdm(plan_batches(statements, excerpts, main_point),
+                                                desc="Rephrasing batches")):
+        for s in batch:
+            s['batch'], s['context_span'] = number, span
+        user_prompt = make_batch_prompt(batch, excerpts, main_point, span)
         try:
             schema = make_batch_schema(batch)
             result = llm.complete_model(SYSTEM_PROMPT_REPHRASING, user_prompt, schema,
@@ -157,7 +196,8 @@ def rephrasing_monitoring_html(statements: list, main_point: str) -> str:
         "the batch's excerpt range) and the article's central claim as anchor. "
         "We want small batches to mitigate cross-contamination between batch items, "
         "but we also need batches because loading the prompt is resource-intensive "
-        "on a per-claim basis.</li>"
+        "on a per-claim basis. When a batch's prompt would not fit the model's context, "
+        "its context narrows, then the batch is split in two.</li>"
         f"<li><b>Echo-prefix guard.</b> The model is asked to copy the first {ECHO_PREFIX_LENGTH} characters of "
         "each original statement verbatim before rephrasing. "
         "We use it as simple anchoring: mitigate model confusion about which statement is being rephrased.</li>"
