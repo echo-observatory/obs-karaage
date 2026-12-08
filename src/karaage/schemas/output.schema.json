@@ -4,7 +4,7 @@
   "description": "What karaage.run() returns for one document, and karaage.save() writes as <id>.json (docs/design-1.1.0.md, section 6). Every field is present; empty lists and null stand for absent values. Offsets and lengths count Unicode code points, like Python str indices.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["document_id", "status", "errors", "warnings", "text_length", "text_sha256", "main_point", "main_point_method", "actors", "statements", "provenance"],
+  "required": ["document_id", "status", "errors", "warnings", "text_length", "text_sha256", "main_point", "main_point_method", "attribution_splits", "actors", "statements", "provenance"],
   "properties": {
     "document_id": {"type": "string", "minLength": 1, "description": "Id of the input document. Integer ids are written as strings."},
     "status": {"enum": ["ok", "partial", "failed"], "description": "ok: every step ran without error. partial: every step ran, but some excerpts or statements failed and are listed in errors, so statements may be missing. failed: a step failed as a whole, and there are no actors, statements or main point."},
@@ -14,6 +14,7 @@
     "text_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the UTF-8 text, so that a later change to the text can be detected."},
     "main_point": {"type": ["string", "null"], "description": "One sentence stating the central argument of the text."},
     "main_point_method": {"enum": ["single", "chunked", null], "description": "single: from the whole text in one call. chunked: the text did not fit the context, so its parts were summarised and the summaries combined."},
+    "attribution_splits": {"type": "array", "items": {"$ref": "#/$defs/attribution_split"}, "description": "Where attribution cut the text in parts, each attributed on its own, with the actors merged by name, in text order. Empty when the text was attributed in one call, and when the document failed. Near a cut, a pronoun or a short name may not be linked to an actor named in the other part."},
     "actors": {"type": "array", "items": {"$ref": "#/$defs/actor"}, "description": "The actors the text quotes or cites, as found by attribution. base_author, the text's own voice, is not listed."},
     "statements": {"type": "array", "items": {"$ref": "#/$defs/statement"}, "description": "Every extracted statement, in extraction order (by excerpt, then actor), rejected ones included."},
     "provenance": {"$ref": "#/$defs/provenance"}
@@ -41,10 +42,20 @@
     },
     {
       "if": {"properties": {"status": {"const": "failed"}}},
-      "then": {"properties": {"errors": {"minItems": 1}, "main_point": {"const": null}, "main_point_method": {"const": null}, "actors": {"maxItems": 0}, "statements": {"maxItems": 0}}}
+      "then": {"properties": {"errors": {"minItems": 1}, "main_point": {"const": null}, "main_point_method": {"const": null}, "attribution_splits": {"maxItems": 0}, "actors": {"maxItems": 0}, "statements": {"maxItems": 0}}}
     }
   ],
   "$defs": {
+    "attribution_split": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reason", "char_offset", "error"],
+      "properties": {
+        "reason": {"enum": ["context", "unusable-answer"], "description": "context: the part would not fit the model's context. unusable-answer: the answer for the part could not be used (cut off, empty or invalid), or the backend refused the request as invalid."},
+        "char_offset": {"type": "integer", "minimum": 0, "description": "Where the second part starts in the text."},
+        "error": {"type": ["string", "null"], "description": "The error of the unusable answer; null for a split for the context."}
+      }
+    },
     "step": {"enum": ["segmentation", "attribution", "excerpts", "extraction", "rephrasing", "paraphrasing", "validation"]},
     "error": {
       "type": "object",

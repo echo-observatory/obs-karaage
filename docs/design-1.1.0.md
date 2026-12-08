@@ -199,7 +199,7 @@ Two problems in the pre-1.1.0 code that this resolves:
 
 Attribution's answer grows with the text, so a long text can have an answer that the token limit cuts off. When the answer is cut off, empty or not valid JSON, or when the backend refuses the request as invalid (HTTP 400, e.g. a prompt longer than the context), attribution splits the segments in two at a sentence end and attributes each half, as it does when the prompt is estimated not to fit (#48). A part that still fails after three such splits, or a single segment, fails the step: a model that fails at every size, such as one caught in a loop, would otherwise cost about two calls per segment. Other errors (403, 429, connection) are raised as they are: a smaller request would not help.
 - *Reason:* in the evals, 7 documents failed as a whole on an attribution answer cut off by the token limit: long answers with many actors and ranges, not loops.
-- A split is printed and shown in the report's attribution section, not in the output: warnings are about the input (section 6.3).
+- Every split, for the context or after an unusable answer, is printed, shown in the report's attribution section, and listed in the output's `attribution_splits` (#58). A split is where attribution is weakest: a pronoun or a short name can't be linked to an actor named on the other side of the cut. Splits are not warnings, which are about the input (section 6.3).
 
 ## 5. Input
 
@@ -255,6 +255,7 @@ The JSON Schema of the output lives in `src/karaage/schemas/` and is the referen
   "text_sha256": "…",
   "main_point": "…",
   "main_point_method": "single",
+  "attribution_splits": [],
   "actors": [
     {"canonical_name": "Jane Doe", "aliases": ["Doe", "the spokesperson"], "kind": "person",
      "spans": [[812, 1040], [1310, 1520]]}
@@ -302,6 +303,7 @@ The JSON Schema of the output lives in `src/karaage/schemas/` and is the referen
   - `text-has-carriage-return`: it contains `\r`;
   - `text-not-english`: it does not look like English. Fewer than 15% of its words are frequent English function words, against 25% to 40% in the test articles. Texts under 20 words are not checked.
 - **`main_point_method`:** `single` or `chunked`.
+- **`attribution_splits`:** where attribution cut the text, in text order: `{"reason", "char_offset", "error"}`, with the reason `context` or `unusable-answer`, the offset where the second part starts, and the error of an unusable answer. Empty when the text was attributed in one call, and for a failed document.
 - **Statement ids:**
   - written `<document_id>-s<n>`, with `n` counted from 1 in extraction order (by excerpt, then actor);
   - rejected statements included, so ids don't depend on validation;

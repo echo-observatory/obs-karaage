@@ -246,10 +246,10 @@ def test_a_range_whose_answer_cant_be_used_is_split(monkeypatch, error):
     result = attribution.run_attribution(sentences(8), 0, 7, splits)
     assert calls == [8, 5, 3]   # split after segment 4, the middle
     assert [(a.canonical_name, a.segments) for a in result.actors] == [("Ann", [[0, 4], [5, 7]])]
-    assert [(s["start"], s["end"], s["mid"]) for s in splits] == [(0, 7, 4)]
+    assert [(s["reason"], s["start"], s["end"], s["mid"]) for s in splits] == [("unusable-answer", 0, 7, 4)]
     assert splits[0]["error"].startswith(type(error).__name__)
     html = attribution.attribution_monitoring_html(result, sentences(8), "model", splits)
-    assert "Split after an unusable answer" in html and "Segments 0–7, split at segment 4" in html
+    assert "Attributed in parts" in html and "Segments 0–7, split at segment 4: unusable answer" in html
 
 
 def test_a_text_longer_than_the_context_is_split_before_any_call(monkeypatch):
@@ -260,7 +260,9 @@ def test_a_text_longer_than_the_context_is_split_before_any_call(monkeypatch):
     splits = []
     result = attribution.run_attribution(segments, 0, 199, splits)
     assert len(calls) == 2 and sum(calls) == 200   # each half in one call
-    assert splits == []   # only splits after an unusable answer are listed for the report
+    assert [(s["reason"], s["start"], s["end"], s["error"]) for s in splits] == [("context", 0, 199, None)]
+    html = attribution.attribution_monitoring_html(result, segments, "model", splits)
+    assert f"Segments 0–199, split at segment {splits[0]['mid']}: too long for the context" in html
     actor, = result.actors   # the halves' actors are merged by name
     assert actor.canonical_name == "Ann" and len(actor.segments) == 2
 
