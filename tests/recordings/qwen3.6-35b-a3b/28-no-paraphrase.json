@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796663496,
-  "id": "chatcmpl-xv262np4g8jqb5u22g1z",
+  "created": 1796723485,
+  "id": "chatcmpl-7ddmc21lujm1l1r3t8slk5",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -40,7 +40,7 @@
    "total_tokens": 1148
   }
  },
- "54d69bf0d2a7b44f298c56a4fb267d57ed2d1a316e36c05aa3eda38fec2b240c": {
+ "40028547c9d9fe022c936c9772c34960746846979daef4408fef07cb00ff8798": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"Peter Tonagh\": [\"This judgment is a major step in combating piracy and educating the public that accessing content through these sites is theft.\"], \"Graham Bruke\": [\"People who pirate copyrighted material are 'leeches and thieves' and should be compared to heroin sellers.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,49 +58,8 @@
     }
    }
   ],
-  "created": 1796663504,
-  "id": "chatcmpl-3gkcqt54zqdp3z6y45upxe",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 475,
-   "prompt_tokens_details": null,
-   "total_tokens": 490
-  }
- },
- "96cae71b524471ec13db228afcc3a248d1b10a97f64b111e874d1f7da0699214": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Peter Tonagh\": [\"The judgment is a major step in combating piracy and educating the public that accessing content through these sites is theft.\"], \"Graham Bruke\": [\"People who pirate copyrighted material are 'leeches and thieves' and should be compared to heroin sellers.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663499,
-  "id": "chatcmpl-cwkjcoe6qhpqp9tt59914",
+  "created": 1796723487,
+  "id": "chatcmpl-o83yzx11a9jcr5z0lj9u9q",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -117,9 +76,91 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1015,
+   "prompt_tokens": 1003,
    "prompt_tokens_details": null,
-   "total_tokens": 1074
+   "total_tokens": 1062
+  }
+ },
+ "793be67dcc365eb9ec5f33afd1acb84d3dc813537f598f69bb297e2d52a328f4": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"This judgment is a major step in combating piracy and educating the public that\", \"rephrased\": \"The Australian Federal Court's order for Internet service providers to block five major copyright-infringing websites represents a critical measure for directly combating online piracy and educating the public that accessing content through these platforms constitutes theft, thereby reinforcing the legal and ethical boundaries of digital content consumption.\"}, \"1\": {\"original\": \"People who pirate copyrighted material are 'leeches and thieves' and should be\", \"rephrased\": \"Individuals who pirate copyrighted material are characterized as leeches and thieves, warranting a comparison to heroin sellers, which underscores the severe moral and societal harm caused by unauthorized distribution of protected content and justifies the aggressive legal actions taken by copyright holders like Foxtel and Village Roadshow to suppress such activities.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796723488,
+  "id": "chatcmpl-wsl74i1n3s91e5aui3mqmx",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 178,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1560,
+   "prompt_tokens_details": null,
+   "total_tokens": 1738
+  }
+ },
+ "b1d34a95f1dc8317e05dcef43ad90513c4ffc1f2a08386910f202b5fd4c8e62a": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796723491,
+  "id": "chatcmpl-mhx0dlv0eavv0qiudru78",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 35,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 753,
+   "prompt_tokens_details": null,
+   "total_tokens": 788
   }
  },
  "c59396cec59e9bed774698bdc5070fcb5d838626cccbd6fcbd6eaeedf3406fcc": {
@@ -131,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"main_point\": \"The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal precedent that empowers rights holders to combat piracy while sparking debate over the balance between intellectual property protection and internet access.\"}",
+     "content": "{\"main_point\": \"The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal precedent in combating online piracy and protecting intellectual property rights.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +181,8 @@
     }
    }
   ],
-  "created": 1796663498,
-  "id": "chatcmpl-oldm5a9m6fdkvutr2m598h",
+  "created": 1796723486,
+  "id": "chatcmpl-e8qe5aso54reecky4ame",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -150,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 51,
+   "completion_tokens": 39,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -160,89 +201,7 @@
    },
    "prompt_tokens": 587,
    "prompt_tokens_details": null,
-   "total_tokens": 638
-  }
- },
- "d91f6e548b84401b333094274f9461863035c7453fa7229f642b615d3955cf75": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663504,
-  "id": "chatcmpl-veysuvu2ly95rh5bt2wdk7",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 476,
-   "prompt_tokens_details": null,
-   "total_tokens": 491
-  }
- },
- "f11aac97b590139bd354ee105eaedb2c9e40dd5dfe5ba17bcd4be463a3c1839b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"The judgment is a major step in combating piracy and educating the public that\", \"rephrased\": \"The Australian Federal Court’s order requiring internet service providers to block five major copyright-infringing websites, including Pirate Bay and SolarMovie, represents a decisive legal mechanism for directly combating digital piracy. This ruling serves a dual purpose by not only restricting access to illegal content but also educating the public that accessing such material constitutes theft, thereby reinforcing the legal and ethical boundaries of intellectual property rights in the digital sphere.\", \"summary\": \"Court-ordered ISP blocks of piracy sites combat theft and educate the public that accessing such content is illegal.\"}, \"1\": {\"original\": \"People who pirate copyrighted material are 'leeches and thieves' and should be\", \"rephrased\": \"Individuals who distribute or access copyrighted material through unauthorized channels are engaging in behavior equivalent to that of leeches and thieves, warranting a moral and legal comparison to serious criminals such as heroin sellers. This harsh characterization underscores the severity with which rights holders view digital piracy, framing it not merely as a civil infringement but as a predatory act that demands strict enforcement and social condemnation to protect creative industries.\", \"summary\": \"Digital pirates are morally equivalent to leeches and thieves, comparable to heroin sellers, justifying strict enforcement.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663500,
-  "id": "chatcmpl-02jjaor9mes2adf8mug3s6d",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 273,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1646,
-   "prompt_tokens_details": null,
-   "total_tokens": 1919
+   "total_tokens": 626
   }
  }
 }

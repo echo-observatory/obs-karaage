@@ -28,17 +28,16 @@
    "actor_aliases": [
     "U.S. District Court in Massachusetts"
    ],
-   "text": "The U.S. District Court in Massachusetts has indicted Aaron Swartz for allegedly bypassing institutional security by connecting a laptop to the MIT network and using automated scripts to mass-download academic journals from JSTOR, resulting in a $100,000 bail and not-guilty plea. This legal action underscores the severe criminal penalties applied to digital access violations, framing the act of downloading publicly available scholarly work as a serious federal offense rather than a technical error.",
-   "text_short": "Federal prosecutors charged Aaron Swartz with criminal fraud for mass-downloading JSTOR articles, treating digital access as a serious crime.",
+   "text": "The U.S. District Court in Massachusetts has indicted Aaron Swartz for allegedly bypassing institutional security by connecting a laptop to the MIT network and using automated scripts to download a substantial portion of JSTOR’s academic archives, resulting in a $100,000 bail and felony charges that underscore the severe legal risks associated with challenging restrictive academic publishing models.",
    "char_start": 513,
    "char_end": 1001,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2105,
+    "rouge2_precision": 0.2373,
     "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   }
  ],

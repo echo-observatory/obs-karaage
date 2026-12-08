@@ -57,7 +57,6 @@ FIELDS = {
          {"minimum": 1}),
         ("char_start", "integer", True, "Start of the source excerpt, 0-based, inclusive, in code points.", {"minimum": 0}),
         ("char_end", "integer", True, "End of the source excerpt, exclusive, in code points.", {"minimum": 1}),
-        ("text_short", "string", False, "A shorter version of the statement, in English.", {}),
         ("raw_actor_aliases", "array", False,
          "Names given to the speaker by statement inference, before reconciliation (JSON array).", {}),
         ("inference_profile", "string", True, "Flex: the Karaage profile that inferred the statement.", {}),
@@ -152,7 +151,7 @@ def test_outputs_make_a_valid_snapshot(tmp_path, articles, run_article, resource
             "text": s["text"], "inferred_at": provenance["inferred_at"],
             "inference_tool": provenance["tool"], "inference_version": provenance["version"],
             "source_text_length": data["text_length"], "char_start": s["char_start"], "char_end": s["char_end"],
-            "text_short": s["text_short"], "raw_actor_aliases": json.dumps(s["actor_aliases"], ensure_ascii=False),
+            "raw_actor_aliases": json.dumps(s["actor_aliases"], ensure_ascii=False),
             "inference_profile": provenance["profile"],
         } for s in data["statements"] if s["valid"]]   # the bundle builder drops rejected statements
 

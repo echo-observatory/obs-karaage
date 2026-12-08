@@ -139,7 +139,7 @@ def test_debug_logs(articles, resources, caplog):
     prompt, answer = attribution_call.split("\n--- user prompt ---\n")[1].split("\n--- answer ---\n")
     assert "[0] " + articles[15]["text"][:20] in prompt   # the text, as numbered segments
     assert json.loads(answer)["sources"]
-    assert {"MainPoint: ", "ExcerptAnalysis: ", "StatementValidation: "} <= {m.split(":")[0] + ": " for m in calls}
+    assert {"MainPoint: ", "ExcerptAnalysis: ", "StatementValidationBatch: "} <= {m.split(":")[0] + ": " for m in calls}
     logged = {r.name for r in caplog.records}
     assert {"karaage.segmentation", "karaage.attribution", "karaage.excerpts", "karaage.extraction"} <= logged
     assert any(r.getMessage().startswith("Ranges after range resolution:") for r in caplog.records)

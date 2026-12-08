@@ -30,9 +30,9 @@ Karaage runs seven steps on each text, one module each in `src/karaage/`:
 2. **Attribution:** an LLM assigns the segments to the actors quoted or cited in the text. Segments in the text's own voice go to `base_author`.
 3. **Excerpts:** groups consecutive segments into excerpts of about 2,000 characters at most, each dominated by one actor where possible.
 4. **Extraction:** an LLM states the main point of the text, then extracts up to four statements per actor and excerpt. The text's own voice gets statements only when they are asked for (see [Narrator's statements](#narrators-statements)).
-5. **Rephrasing:** an LLM rewrites each statement so that it stands alone, plus a one-sentence version.
+5. **Rephrasing:** an LLM rewrites each statement so that it stands alone.
 6. **Paraphrasing:** statements too close to the source wording are paraphrased again, with an embedding check that the meaning is kept. It can be turned off (see [Paraphrasing](#paraphrasing)).
-7. **Validation:** an LLM checks that each statement is in its excerpt and attributed to the right actor. Statements that fail are kept in the output, marked as rejected.
+7. **Validation:** an LLM checks that each statement, as rephrased, is in the text and attributed to the right actor. It sees the excerpts that rephrasing saw. Statements that fail are kept in the output, marked as rejected.
 
 Karaage never modifies the text: all offsets point into the text as given.
 
@@ -248,7 +248,7 @@ Each document's output is a JSON object, described by the JSON Schema [`src/kara
 Each statement has:
 - `id`: `<document_id>-s<n>`, numbered from 1 in extraction order;
 - `actor`: the actor's canonical name, or `base_author` for the text's own voice, only when the narrator's statements were asked for. `actor_aliases` lists the canonical name, then the aliases;
-- `text`: the statement, rephrased to stand alone. `text_short`: a one-sentence version. Both are `null` if rephrasing failed;
+- `text`: the statement, rephrased to stand alone, or `null` if rephrasing failed. Karaage writes no shorter version since 2.0.0 (#82);
 - `char_start` and `char_end`: the offsets of the excerpt the statement comes from, in code points, end excluded;
 - `valid` and `rejection_reason`: `validation error`, `rephrasing error`, `too similar to source`, `not found in source text` or `wrong actor attribution`;
 - `diagnostics`: the ROUGE-2 precision against the excerpt, whether the statement was paraphrased, and the validator's answers.
@@ -268,7 +268,7 @@ Karaage outputs are meant to go into snapshot bundles (specification 1.0, in `ob
 | --- | --- |
 | `id` | `statements[].id` |
 | `source_document_id` | `document_id` |
-| `text`, `text_short` | `statements[].text`, `statements[].text_short` |
+| `text` | `statements[].text` |
 | `char_start`, `char_end` | `statements[].char_start`, `statements[].char_end` |
 | `source_text_length` | `text_length` |
 | `raw_actor_aliases` | `statements[].actor_aliases` |

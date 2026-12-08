@@ -8,20 +8,17 @@ from karaage import llm
 BATCH_SIZE = 4                # Statements per batch
 EXCERPT_CONTEXT_OFFSET = 3    # Extra excerpts before/after the batch's excerpt range
 ECHO_PREFIX_LENGTH = 80       # Characters of the original statement echoed back for cross-contamination detection
-SHORT_LENGTH_TARGET = 150     # Soft character target for the single-sentence headline version, communicated in the prompt
 RESTATED_LENGTH_MAX = 800     # Hard character limit enforced via JSON schema
-SHORT_LENGTH_MAX = 300        # Hard character limit for the single-sentence short version
-# Output limit per statement of a batch: the longest answer the schema allows, 1,180 characters
-# of text plus the JSON around them, takes fewer than 512 tokens even at 2.5 characters per token.
+# Output limit per statement of a batch: the longest answer the schema allows, 880 characters
+# of text plus the JSON around them, takes fewer than 400 tokens even at 2.5 characters per token.
 # A model caught in a loop then fails within that, not after the whole context (#49).
-MAX_TOKENS_PER_STATEMENT = 512
+MAX_TOKENS_PER_STATEMENT = 400
 
 
 SYSTEM_PROMPT_REPHRASING = f'''You are a journalist-analyst.
 
 Your task:
 Rephrase the statement made by the specified actor in the source text so that it is fully understandable even in the absence of the original context.
-After writing the rephrased version, distill it into a self-contained, single-sentence summary capturing the essence of the statement.
 
 You will be provided indications about where in the full text the statement is located, who the actor is, and what the article's central claim is.
 
@@ -59,7 +56,6 @@ Rules:
 
 - Aim for 2–3 sentences for the rephrasing. Prioritize self-containment over brevity — include enough geographic, institutional, and situational context for the statement to be fully understood in isolation. The hard upper limit is {RESTATED_LENGTH_MAX} characters; do not sacrifice context to stay short.
 
-- For the summary, aim for one sentence capturing the essence of the rephrased statement, with the same rules: self-contained but not attributed to anyone. The hard upper limit is {SHORT_LENGTH_TARGET} characters.
 
 - Use well-formed, everyday language.
 '''
@@ -72,7 +68,6 @@ class StatementResult(BaseModel):
     # the input, the model has drifted to a neighbouring statement.
     original: str = Field(description=f"First {ECHO_PREFIX_LENGTH} characters of the original statement, copied verbatim.", max_length=ECHO_PREFIX_LENGTH)
     rephrased: str = Field(description="Self-contained rephrasing of the statement.", max_length=RESTATED_LENGTH_MAX)
-    summary: str = Field(description="Single-sentence summary of the rephrased statement.", max_length=SHORT_LENGTH_MAX)
 
 
 def make_batch_schema(batch):
@@ -80,13 +75,23 @@ def make_batch_schema(batch):
     return create_model("RephrasedStatementBatch", **fields)
 
 
-def make_batch_prompt(batch, excerpts: list, main_point: str) -> str:
-    n_excerpts = len(excerpts)
+def batches_of(statements: list) -> list[list]:
+    """The statements in batches of BATCH_SIZE, as rephrasing and validation send them."""
+    return [statements[i:i + BATCH_SIZE] for i in range(0, len(statements), BATCH_SIZE)]
+
+
+def batch_context(batch, excerpts: list) -> list[dict]:
+    """The excerpts a batch is sent with: those of its statements, and EXCERPT_CONTEXT_OFFSET
+    more on each side, as {"id", "text"}."""
     min_e = min(s['excerpt_index'] for s in batch)
     max_e = max(s['excerpt_index'] for s in batch)
     start_e = max(0, min_e - EXCERPT_CONTEXT_OFFSET)
-    end_e = min(n_excerpts - 1, max_e + EXCERPT_CONTEXT_OFFSET)
-    context_excerpts = [{"id": i, "text": excerpts[i]['text']} for i in range(start_e, end_e + 1)]
+    end_e = min(len(excerpts) - 1, max_e + EXCERPT_CONTEXT_OFFSET)
+    return [{"id": i, "text": excerpts[i]['text']} for i in range(start_e, end_e + 1)]
+
+
+def make_batch_prompt(batch, excerpts: list, main_point: str) -> str:
+    context_excerpts = batch_context(batch, excerpts)
     items = {str(s["id"]): {"excerpt_id": s["excerpt_index"], "actor": s["actor"], "statement": s["statement"]} for s in batch}
     return "\n\n".join([
         f"<task>\nFor each item: copy the first {ECHO_PREFIX_LENGTH} characters of its statement field verbatim into 'original', then write the rephrasing into 'rephrased'. Process each item independently, keyed by its id (as a string). Use the excerpt_id to locate the statement within the provided excerpts.\n</task>",
@@ -117,8 +122,7 @@ def build_statements(all_statements: list, excerpts: list) -> list[dict]:
 
 
 def rephrase_statements(statements: list, excerpts: list, main_point: str) -> list[dict]:
-    batches = [statements[i:i+BATCH_SIZE] for i in range(0, len(statements), BATCH_SIZE)]
-    for batch in tqdm(batches, desc="Rephrasing batches"):
+    for batch in tqdm(batches_of(statements), desc="Rephrasing batches"):
         user_prompt = make_batch_prompt(batch, excerpts, main_point)
         try:
             schema = make_batch_schema(batch)
@@ -127,7 +131,6 @@ def rephrase_statements(statements: list, excerpts: list, main_point: str) -> li
             rephrased = result.model_dump()
             for s in batch:
                 s['rephrased_statement'] = rephrased[str(s["id"])]["rephrased"]
-                s['summary'] = rephrased[str(s["id"])]["summary"]
         except Exception as e:
             for s in batch:
                 s['rephrasing_error'] = f"{type(e).__name__}: {e}"
@@ -148,7 +151,6 @@ def rephrasing_monitoring_html(statements: list, main_point: str) -> str:
     method_description = (
         "The raw statements extracted in step 4 are rephrased into self-contained, assertive sentences "
         "that can be understood in isolation, without reference to the original article. "
-        "They are then distilled into single-sentence summaries capturing their essence. "
         "<ul>"
         f"<li><b>Batch processing.</b> Statements are sent to the LLM in batches of {BATCH_SIZE}, "
         f"each batch accompanied by a window of excerpt context ({EXCERPT_CONTEXT_OFFSET} excerpts before and after "
@@ -174,16 +176,13 @@ def rephrasing_monitoring_html(statements: list, main_point: str) -> str:
     for entry in statements:
         if 'rephrased_statement' in entry:
             rephrased = html_lib.escape(entry['rephrased_statement'])
-            summary = html_lib.escape(entry['summary'])
         else:
             error = html_lib.escape(entry.get('rephrasing_error', 'unknown error'))
             rephrased = f'<em style="color:red">[ERROR: {error}]</em>'
-            summary = f''
         content_parts.append(
             f"<p><code>{entry['id']}</code> "
             f"<strong>{html_lib.escape(entry['statement'])}</strong><br>"
             f"<code>Rephrased:</code> {rephrased}<br>"
-            f"<code>Summary:</code> {summary}<br>"
             f"— {html_lib.escape(entry['actor'])}</p>"
         )
     return (

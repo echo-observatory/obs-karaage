@@ -5,7 +5,6 @@ from tqdm import tqdm
 from pydantic import BaseModel, Field
 from sentence_transformers import util
 from karaage import llm
-from karaage.rephrasing import SHORT_LENGTH_MAX
 
 log = logging.getLogger(__name__)
 
@@ -37,13 +36,6 @@ class ParaphraseResult(BaseModel):
     )
 
 
-class ParaphraseSummaryResult(BaseModel):
-    rephrased_statement: str = Field(
-        description="Rewritten summary with different vocabulary and structure, identical meaning.",
-        max_length=SHORT_LENGTH_MAX,
-    )
-
-
 def tokenize(text):
     return re.findall(r'\b\w+\b', text.lower())
 
@@ -65,8 +57,6 @@ def compute_rouge2_scores(statements: list) -> list[dict]:
     for s in statements:
         if 'rephrased_statement' in s:
             s['rouge2_rephrased'] = round(rouge2_precision(s['rephrased_statement'], s['excerpt']), 4)
-        if 'summary' in s:
-            s['rouge2_summary'] = round(rouge2_precision(s['summary'], s['excerpt']), 4)
     return statements
 
 
@@ -126,50 +116,29 @@ def _paraphrase_text(text, initial_rouge2, excerpt, sim_model, schema, label="A 
 
 
 def paraphrase_statements(statements: list, sim_model) -> list[dict]:
-    """Paraphrase each version, long or short, whose ROUGE-2 precision is above the threshold."""
-    flagged = [
-        s for s in statements
-        if s.get('rouge2_rephrased', 0) > ROUGE2_THRESHOLD or s.get('rouge2_summary', 0) > ROUGE2_THRESHOLD
-    ]
+    """Paraphrase each rephrased statement whose ROUGE-2 precision is above the threshold."""
+    flagged = [s for s in statements if s.get('rouge2_rephrased', 0) > ROUGE2_THRESHOLD]
     for s in tqdm(flagged, desc="Paraphrasing statements"):
-        if s.get('rouge2_rephrased', 0) > ROUGE2_THRESHOLD:
-            candidate, cosine, rouge2 = _paraphrase_text(
-                s['rephrased_statement'], s['rouge2_rephrased'], s['excerpt'], sim_model, ParaphraseResult,
-                f"Statement {s['id']}, long text",
-            )
-            s['paraphrased_statement'] = candidate
-            s['paraphrased_rouge2_rephrased'] = round(rouge2, 4)
-            s['paraphrased_cosine_rephrased'] = round(cosine, 4)
-        if s.get('rouge2_summary', 0) > ROUGE2_THRESHOLD:
-            candidate, cosine, rouge2 = _paraphrase_text(
-                s['summary'], s['rouge2_summary'], s['excerpt'], sim_model, ParaphraseSummaryResult,
-                f"Statement {s['id']}, short text",
-            )
-            s['paraphrased_summary'] = candidate
-            s['paraphrased_rouge2_summary'] = round(rouge2, 4)
-            s['paraphrased_cosine_summary'] = round(cosine, 4)
+        candidate, cosine, rouge2 = _paraphrase_text(
+            s['rephrased_statement'], s['rouge2_rephrased'], s['excerpt'], sim_model, ParaphraseResult,
+            f"Statement {s['id']}",
+        )
+        s['paraphrased_statement'] = candidate
+        s['paraphrased_rouge2_rephrased'] = round(rouge2, 4)
+        s['paraphrased_cosine_rephrased'] = round(cosine, 4)
     return statements
 
 
 def record_final_versions(statements: list) -> list[dict]:
-    """Record each statement's paraphrasing flags and its final versions, which validation and
-    the output read: `final_text`, `final_text_short`, and `final_rouge2`, the higher ROUGE-2
-    precision of the two (None for a statement whose rephrasing failed). The versions from
-    before paraphrasing stay, for the report."""
+    """Record whether each statement was paraphrased, and its final version, which validation and
+    the output read: `final_text` and its ROUGE-2 precision, `final_rouge2` (None for a statement
+    whose rephrasing failed). The version from before paraphrasing stays, for the report."""
     for s in statements:
-        s['rephrased_paraphrased'] = 'paraphrased_statement' in s
-        s['summary_paraphrased'] = 'paraphrased_summary' in s
-        s['paraphrased'] = s['rephrased_paraphrased'] or s['summary_paraphrased']
-        if s['rephrased_paraphrased']:
-            s['final_text'], rouge2_long = s['paraphrased_statement'], s['paraphrased_rouge2_rephrased']
+        s['paraphrased'] = 'paraphrased_statement' in s
+        if s['paraphrased']:
+            s['final_text'], s['final_rouge2'] = s['paraphrased_statement'], s['paraphrased_rouge2_rephrased']
         else:
-            s['final_text'], rouge2_long = s.get('rephrased_statement'), s.get('rouge2_rephrased')
-        if s['summary_paraphrased']:
-            s['final_text_short'], rouge2_short = s['paraphrased_summary'], s['paraphrased_rouge2_summary']
-        else:
-            s['final_text_short'], rouge2_short = s.get('summary'), s.get('rouge2_summary')
-        scores = [score for score in (rouge2_long, rouge2_short) if score is not None]
-        s['final_rouge2'] = max(scores) if scores else None
+            s['final_text'], s['final_rouge2'] = s.get('rephrased_statement'), s.get('rouge2_rephrased')
     return statements
 
 
@@ -189,8 +158,7 @@ def step_6_paraphrase(rephrased_statements, sim_model, enabled=True):
 
 def paraphrasing_off_html(statements: list) -> str:
     """Return paraphrasing_content for the monitoring report of a run without paraphrasing."""
-    above = sum(1 for s in statements
-                if max(s.get('rouge2_rephrased', 0), s.get('rouge2_summary', 0)) > ROUGE2_THRESHOLD)
+    above = sum(1 for s in statements if s.get('rouge2_rephrased', 0) > ROUGE2_THRESHOLD)
     return (
         "<p><em>Paraphrasing was turned off for this run. Statements keep the wording of the rephrasing step, "
         "and validation does not reject those too close to their excerpt's wording. "
@@ -202,19 +170,17 @@ def paraphrasing_monitoring_html(statements: list) -> str:
     """Return paraphrasing_content for the monitoring report."""
     embedding_model_name = llm.active().profile.embedding_model
     method_description = (
-        "Rephrased statements or summaries that borrow too much wording from the source excerpt are "
+        "Rephrased statements that borrow too much wording from the source excerpt are "
         "rewritten a second time through an adversarial paraphrasing loop designed to "
         "maximise lexical distance while preserving meaning. "
         "<ul>"
         "<li><b>ROUGE-2 precision screening.</b> For every statement the bigram overlap with its source "
-        "excerpt is computed separately for the long rephrased version and for the single-sentence summary. "
-        "A statement is flagged if either score exceeds the threshold (ROUGE-2 precision &gt; 0.30). "
-        "Each version that exceeds the threshold is then paraphrased independently; versions below it are "
-        "passed through unchanged. "
+        "excerpt is computed. A statement is paraphrased if it exceeds the threshold "
+        "(ROUGE-2 precision &gt; 0.30); statements below it are passed through unchanged. "
         "This metric is chosen because it works for comparing a short text (the statement) "
         "to a long one (the excerpt).</li>"
         f"<li><b>Adversarial paraphrasing loop (up to {MAX_ITERATIONS} iterations).</b> The LLM is asked to "
-        "rewrite the flagged version using entirely different vocabulary and sentence structure "
+        "rewrite the flagged statement using entirely different vocabulary and sentence structure "
         "while preserving every fact, number, proper noun, and the exact same meaning. "
         "Each candidate is evaluated against two criteria: "
         f"(1) <i>cosine similarity</i> ≥ 0.75 (semantic fidelity, measured with "
@@ -238,34 +204,18 @@ def paraphrasing_monitoring_html(statements: list) -> str:
         if 'rephrased_statement' in entry:
             rephrased = html_lib.escape(entry['rephrased_statement'])
             r2_rep = html_lib.escape(str(entry.get('rouge2_rephrased', '')))
-            summary = html_lib.escape(entry['summary'])
-            r2_sum = html_lib.escape(str(entry.get('rouge2_summary', '')))
             section += (
                 f"{rephrased}<br>"
-                f"<small><code>ROUGE-2 (long): {r2_rep}</code></small>"
+                f"<small><code>ROUGE-2: {r2_rep}</code></small>"
             )
-            if entry.get('rephrased_paraphrased'):
+            if entry.get('paraphrased'):
                 para = html_lib.escape(entry['paraphrased_statement'])
                 para_r2 = html_lib.escape(str(entry['paraphrased_rouge2_rephrased']))
                 para_cos = html_lib.escape(str(entry['paraphrased_cosine_rephrased']))
                 section += (
                     f"</p><p style='margin-top: 0px; padding-left: 2em; color: steelblue'>"
-                    f"<strong>&gt; Adversarial paraphrase (long):</strong><br>{para}<br>"
+                    f"<strong>&gt; Adversarial paraphrase:</strong><br>{para}<br>"
                     f"<small><code>ROUGE-2: {para_r2}, Cosine: {para_cos}</code></small>"
-                )
-            section += (
-                f"</p><p style='margin-top: 0px'>"
-                f"<em>Summary:</em> {summary}<br>"
-                f"<small><code>ROUGE-2 (summary): {r2_sum}</code></small>"
-            )
-            if entry.get('summary_paraphrased'):
-                para_s = html_lib.escape(entry['paraphrased_summary'])
-                para_r2_s = html_lib.escape(str(entry['paraphrased_rouge2_summary']))
-                para_cos_s = html_lib.escape(str(entry['paraphrased_cosine_summary']))
-                section += (
-                    f"</p><p style='margin-top: 0px; padding-left: 2em; color: steelblue'>"
-                    f"<strong>&gt; Adversarial paraphrase (summary):</strong><br>{para_s}<br>"
-                    f"<small><code>ROUGE-2: {para_r2_s}, Cosine: {para_cos_s}</code></small>"
                 )
         else:
             error = html_lib.escape(entry.get('rephrasing_error', 'unknown error'))

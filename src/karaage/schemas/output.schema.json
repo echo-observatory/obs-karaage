@@ -112,13 +112,12 @@
     "statement": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "actor", "actor_aliases", "text", "text_short", "char_start", "char_end", "valid", "rejection_reason", "diagnostics"],
+      "required": ["id", "actor", "actor_aliases", "text", "char_start", "char_end", "valid", "rejection_reason", "diagnostics"],
       "properties": {
         "id": {"type": "string", "pattern": "^.+-s[1-9][0-9]*$", "description": "<document_id>-s<n>, with n counted from 1 in extraction order, rejected statements included."},
         "actor": {"type": "string", "minLength": 1, "description": "The actor's canonical_name, or base_author for the text's own voice."},
         "actor_aliases": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "description": "The canonical name followed by the aliases; [\"base_author\"] for base_author."},
         "text": {"type": ["string", "null"], "description": "The statement, rephrased to stand alone, and paraphrased when too close to the source wording. Null when rephrasing failed."},
-        "text_short": {"type": ["string", "null"], "description": "A one-sentence version of the statement. Null when rephrasing failed."},
         "char_start": {"type": "integer", "minimum": 0, "description": "Start of the excerpt the statement comes from, inclusive."},
         "char_end": {"type": "integer", "minimum": 1, "description": "End of that excerpt, exclusive."},
         "valid": {"type": "boolean", "description": "Whether the statement passed validation."},
@@ -128,8 +127,8 @@
           "additionalProperties": false,
           "required": ["rouge2_precision", "paraphrased", "in_text", "actor_correct"],
           "properties": {
-            "rouge2_precision": {"type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "The higher ROUGE-2 precision of text and text_short against the excerpt; above 0.3 means too close to the source wording. Null when rephrasing failed."},
-            "paraphrased": {"type": "boolean", "description": "Whether text or text_short was paraphrased to move away from the source wording."},
+            "rouge2_precision": {"type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "The ROUGE-2 precision of text against the excerpt; above 0.3 means too close to the source wording. Null when rephrasing failed."},
+            "paraphrased": {"type": "boolean", "description": "Whether text was paraphrased to move away from the source wording."},
             "in_text": {"enum": ["yes", "uncertain", "no", null], "description": "The validator's answer: is the statement in the excerpt? Null when not validated."},
             "actor_correct": {"enum": ["yes", "uncertain", "no", null], "description": "The validator's answer: is the actor right? Null when not validated."}
           }

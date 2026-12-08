@@ -106,7 +106,6 @@ def build_statement(s: dict, document_id: str, segments_by_id: dict, aliases_by_
         "actor": s["actor"],
         "actor_aliases": aliases_by_actor.get(s["actor"], [s["actor"]]),
         "text": s["final_text"] or None,
-        "text_short": s["final_text_short"] or None,
         # The excerpt's offsets (docs/design-1.1.0.md, section 3.2).
         "char_start": segments_by_id[min(s["segments"])]["start"],
         "char_end": segments_by_id[max(s["segments"])]["end"],
