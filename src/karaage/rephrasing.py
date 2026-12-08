@@ -23,6 +23,9 @@ What the step is for, and why its rules are as they are (#81):
   someone not involved in the situation.
 - **No attribution inside the statement:** only to avoid "X says X says Y". Attribution is
   carried by the metadata.
+- **Fidelity:** the seed is fleshed out with context, not with claims. The first rule says so;
+  without it, the typology and the backdrop led the model to add conclusions, evaluations and
+  recommendations to most statements, and to raise what the actor held possible to a certainty.
 - **Length:** no target. Sizes are evened out by claim inference downstream; a length target
   made the model pad statements with claims of its own. Only a statement growing far too
   long is to avoid.
@@ -59,6 +62,9 @@ You will be provided indications about where in the full text the statement is l
 Actor statements are made by an actor. The actor is either cited in the article, or the actor is the author of the article.
 
 Rules:
+- The statement contains only what the actor's own words in their excerpt express. The context needed to understand it (who and what is meant, where, when, what a reference points to) may come from any of the excerpts. Add no conclusion, evaluation, cause, consequence or recommendation that the actor does not express; keep the actor's strength of claim: what they say may happen stays possible, and a goal stays a goal; and do not join two things the actor says by a cause or a purpose that the actor does not state.
+  Context taken from the excerpts is not an addition: always name what the statement is about (the country, organisation, project, plan, event or study) when the excerpts say it.
+
 - Rewrite the actor statement so that the source text's central claim is naturally present as a backdrop — as a shared reality that the actor's statement assumes, confirms, qualifies, challenges or draws conclusions from.
   The actor's stance toward the central claim should emerge naturally from the content and framing of the statement itself.
   Where it fits naturally, the source of the central claim may be named directly in the statement — for instance when an actor is explicitly reacting to or distancing themselves from it.
@@ -81,17 +87,15 @@ Rules:
   Instead, these should be replaced with more specific descriptions that make the statement understandable on its own terms.
 
 - Write the statement as if it were the actor's own position or claim, in an assertive style rendered in third person.
-  Use modal verbs like "will", "should", or "must" to convey the actor's stance.
   The output must never contain first-person pronouns: "I", "we", "our", "us", "my", "me". Replace them with the relevant third-person subject (e.g. "Denmark", "the sector", "the farming industry", "the government").
 
 - Never attribute the statement to anyone inside the text. Do not name the actor, their role, or their institution — not even in passing. Do not use attribution phrases of any kind: "X argues that", "X states that", "according to X", "she contends", "the council asserts", "he warns", "she emphasizes", and all similar constructions. Attribution is handled exclusively through metadata. The statement must read as a direct assertion of the position — not as a report of someone holding it.
   Wrong: "Anna Berg, spokesperson for the farmers' association, warns that the proposed limits on nitrogen use will push small farms out of business."
-  Right: "The proposed limits on nitrogen use in agriculture will push small farms out of business, a cost that must be weighed against the expected gains for water quality."
+  Right: "The proposed limits on nitrogen use in agriculture will push small farms out of business."
 
-- Aim for 2–3 sentences for the rephrasing. Prioritize self-containment over brevity — include enough geographic, institutional, and situational context for the statement to be fully understood in isolation. The hard upper limit is {RESTATED_LENGTH_MAX} characters; do not sacrifice context to stay short.
+- Make the statement no longer than it needs to be to stand on its own.
 
-
-- Use well-formed, everyday language.
+- Use well-formed, everyday language, in your own wording rather than the excerpt's; keep names, figures and quoted terms.
 '''
 
 
@@ -232,6 +236,7 @@ def rephrasing_monitoring_html(statements: list, main_point: str) -> str:
         "each original statement verbatim before rephrasing. "
         "We use it as simple anchoring: mitigate model confusion about which statement is being rephrased.</li>"
         "<li><b>Rephrasing rules.</b> The model rewrites each statement so that: "
+        "(0) it holds only what the actor's own words express, with the context needed to understand it, and no conclusion, evaluation, cause, consequence or recommendation of its own; "
         "(1) the central claim functions as an implicit backdrop (or explicit backdrop where the actor reacts to it directly); "
         "(2) relevant dimensions are surfaced — whether the actor identifies a problem, proposes a solution, "
         "contributes expertise, assigns blame, adopts a problem frame, or expresses values; "
