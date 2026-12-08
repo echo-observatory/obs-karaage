@@ -70,7 +70,7 @@ def sent_request(settings, profile):
 
 
 def test_shipped_profiles():
-    assert shipped_profiles() == ["qwen3.5-9b", "qwen3.5-9b-openrouter", "qwen3.6-35b-a3b", "qwen3.8-27b"]
+    assert shipped_profiles() == ["qwen3.5-9b", "qwen3.5-9b-openrouter", "qwen3.6-35b-a3b", "qwen3.8-27b", "qwen4-35b-a3b"]
     local = load_profile("qwen3.5-9b")
     assert (local.label, local.context_tokens, local.temperature, local.seed) == ("qwen3.5-9b", 8000, 0.0, None)
     assert local.to_dict()["backends"] == {"lmstudio": {

@@ -100,6 +100,7 @@ A profile fixes the model, the backend and build it runs on, and how it is drive
 | Profile | Runs | For |
 | --- | --- | --- |
 | `qwen3.6-35b-a3b` (default) | Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off: a mixture-of-experts model, fast, and more accurate than Qwen3.5 9B in the attribution eval | any data |
+| `qwen4-35b-a3b` | Qwen4 35B-A3B on LM Studio, MLX 4-bit, with reasoning off: the successor of the default's model, less accurate in the attribution eval with prompts tuned for Qwen3.6, and about twice as slow | any data |
 | `qwen3.8-27b` | Qwen3.8 27B on LM Studio, MLX 4-bit, with reasoning off: the most precise attribution in the attribution eval, about nine times slower than the default | any data |
 | `qwen3.5-9b` | Qwen3.5 9B on LM Studio, MLX 4-bit, with reasoning off: the default up to 1.5.0 | any data |
 | `qwen3.5-9b-openrouter` | Qwen3.5 9B with the same settings on OpenRouter, from bf16 providers only | public data only (team rule above) |
