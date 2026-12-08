@@ -163,7 +163,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
                                                                                                   narrator_statements, unknown_actors))
     rephrased,      step_html["rephrasing"]   = _step("rephrasing",   lambda: step_5_rephrase(key_statements.statements, excerpts_list, key_statements.main_point))
     paraphrased,    step_html["paraphrasing"] = _step("paraphrasing", lambda: step_6_paraphrase(rephrased, resources.sim_model, paraphrase))
-    validated,      step_html["validation"]   = _step("validation",   lambda: step_7_validate(paraphrased, check_similarity=paraphrase))
+    validated,      step_html["validation"]   = _step("validation",   lambda: step_7_validate(paraphrased, excerpts_list, check_similarity=paraphrase))
 
     provenance = {
         "tool": TOOL,

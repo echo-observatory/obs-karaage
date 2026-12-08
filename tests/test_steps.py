@@ -5,10 +5,11 @@ from karaage.validation import apply_validation_filter, run_validation
 
 
 def test_validation_after_failed_rephrasing_batch():
-    # A failed rephrasing batch leaves its statements without a summary;
+    # A failed rephrasing batch leaves its statements without a rephrased text;
     # validation used to raise KeyError: 'summary' and fail the whole document.
-    statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "rephrasing_error": "timeout"}]
-    validated = apply_validation_filter(run_validation(statements))   # no LLM call is made
+    statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0,
+                   "rephrasing_error": "timeout"}]
+    validated = apply_validation_filter(run_validation(statements, []))   # no LLM call is made
     assert [(s["valid"], s["invalid_reason"]) for s in validated] == [(False, "rephrasing error")]
 
 
@@ -84,7 +85,7 @@ def test_paraphrasing_off():
     from karaage import paraphrasing
     from karaage.validation import validate_statement
     close = {"id": 0, "actor": "Ann", "excerpt": "the deal will close by March",
-             "rephrased_statement": "The deal will close by March.", "summary": "The deal closes in March."}
+             "rephrased_statement": "The deal will close by March."}
     statements, html = paraphrasing.step_6_paraphrase([dict(close)], sim_model=None, enabled=False)
     s = statements[0]   # scored, but nothing paraphrased: the model is never called
     assert s["rouge2_rephrased"] > paraphrasing.ROUGE2_THRESHOLD and s["paraphrased"] is False
@@ -124,8 +125,8 @@ def test_each_statement_of_a_failed_rephrasing_batch_keeps_the_answer(monkeypatc
 def test_a_failed_validation_keeps_its_answer(monkeypatch):
     monkeypatch.setattr(validation.llm, "complete_model", failing_on_an_answer)
     monkeypatch.setattr(validation.llm, "context_tokens", lambda: 8000)
-    statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "final_text_short": "A summary."}]
-    assert run_validation(statements)[0]["validation_answer"] == ANSWER
+    statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0, "final_text": "T."}]
+    assert run_validation(statements, [{"text": "P"}])[0]["validation_answer"] == ANSWER
 
 
 def test_each_step_sends_the_output_limit_of_its_schema(monkeypatch):
@@ -141,11 +142,13 @@ def test_each_step_sends_the_output_limit_of_its_schema(monkeypatch):
 
     statements = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0} for n in range(7)]
     rephrasing.rephrase_statements(statements, [], "main point")
-    assert sent == [4 * 512, 3 * 512]   # batches of 4 and 3 statements
+    assert sent == [4 * 400, 3 * 400]   # batches of 4 and 3 statements
 
     sent.clear()
-    run_validation([{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "final_text_short": "A summary."}])
-    assert sent == [200]
+    rephrased = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0, "final_text": "T."}
+                 for n in range(7)]
+    run_validation(rephrased, [{"text": "P"}])
+    assert sent == [4 * 100, 3 * 100]   # the same batches
 
     sent.clear()
     try:
@@ -153,3 +156,32 @@ def test_each_step_sends_the_output_limit_of_its_schema(monkeypatch):
     except RuntimeError:
         pass
     assert sent == [1000]
+
+
+def test_validation_checks_the_final_text_with_the_rephrasing_context(monkeypatch):
+    # The statement as the output gives it, in rephrasing's batches, with the same excerpts (#82).
+    from karaage.rephrasing import EXCERPT_CONTEXT_OFFSET
+    prompts = []
+    def complete_model(system, user, model_cls, **kwargs):
+        prompts.append(user)
+        return model_cls(**{name: {"in_text": "yes", "actor_correct": "no"} for name in model_cls.model_fields})
+    monkeypatch.setattr(validation.llm, "complete_model", complete_model)
+    excerpts = [{"text": f"Excerpt {i}."} for i in range(12)]
+    statements = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 5,
+                   "final_text": f"Final text {n}."} for n in range(5)]
+    statements[4] = {**statements[4], "rephrasing_error": "ValueError: cut off"}   # the second batch failed
+    validated = run_validation(statements, excerpts)
+    assert len(prompts) == 1   # one call for the first batch, none for the failed one
+    assert all(f"Final text {n}." in prompts[0] for n in range(4))
+    shown = {i for i in range(12) if f"Excerpt {i}." in prompts[0]}
+    assert shown == set(range(5 - EXCERPT_CONTEXT_OFFSET, 6 + EXCERPT_CONTEXT_OFFSET))
+    assert [(s["in_text"], s["actor_correct"]) for s in validated] == [("yes", "no")] * 4 + [(None, None)]
+
+
+def test_each_statement_of_a_failed_validation_batch_keeps_the_error(monkeypatch):
+    monkeypatch.setattr(validation.llm, "complete_model", failing_on_an_answer)
+    statements = [{"id": n, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0,
+                   "final_text": "T."} for n in range(3)]
+    validated = apply_validation_filter(run_validation(statements, [{"text": "P"}]))
+    assert [(s["valid"], s["invalid_reason"], s["validation_answer"]) for s in validated] == [
+        (False, "validation error", ANSWER)] * 3

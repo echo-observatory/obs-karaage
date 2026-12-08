@@ -1,86 +1,4 @@
 {
- "0530017d84eb8bc715f76473435685d9ebdd045d3a4714cb0bb0103d82f5740b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"no\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663558,
-  "id": "chatcmpl-jo7gttly4jd21ou1qnlcw5",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 212,
-   "prompt_tokens_details": null,
-   "total_tokens": 227
-  }
- },
- "09b7105d1eb0ebc2afc5c78237cb8c96e5a1db3487e81dce1907d39781e90f94": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"uncertain\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663557,
-  "id": "chatcmpl-8jwiltu5lbpijdrcve9zqh",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 16,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 248,
-   "prompt_tokens_details": null,
-   "total_tokens": 264
-  }
- },
  "0cc320b44c72c4c9bc06b80154fcbf017006f2b7bddd6a90659c489611c194da": {
   "choices": [
    {
@@ -99,8 +17,8 @@
     }
    }
   ],
-  "created": 1796663535,
-  "id": "chatcmpl-ciklmr86t07mwjyd57v5ug",
+  "created": 1796723522,
+  "id": "chatcmpl-no41wtr9q5kjyqdxl9md9",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -122,7 +40,7 @@
    "total_tokens": 835
   }
  },
- "48b370f3635e5f9ac793bc5801d185d5c622049e41b83b14ecf2b49d4a1bfd65": {
+ "4093c68d209cac8ccf6922e79d21d68c39e10b23d076b85b82f6a639848a5c92": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -131,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"8\": {\"original\": \"Their analysis concluded one part of the document was \\\"a 'Pirate Bay killer'  \\\",\", \"rephrased\": \"A leaked draft of the Anti-Counterfeiting Trade Agreement, published by Wikileaks, was identified as a 'Pirate Bay killer' that would compel internet service providers to disclose customer information and likely ban multi-region CD and DVD players, thereby threatening digital freedoms and user privacy.\", \"summary\": \"A leaked ACTA draft threatened digital freedoms by forcing ISP data disclosure and banning multi-region players.\"}}",
+     "content": "{\"8\": {\"original\": \"The leaked ACTA draft was a 'Pirate Bay killer' that would force ISPs to\", \"rephrased\": \"The leaked draft of the Anti-Counterfeiting Trade Agreement functions as a 'Pirate Bay killer' by compelling internet service providers to disclose customer information and likely outlawing multi-region CD and DVD players, thereby threatening the infrastructure of digital freedom and user privacy across the signatory nations.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +58,8 @@
     }
    }
   ],
-  "created": 1796663551,
-  "id": "chatcmpl-jcbpcabvp6apemga2q326",
+  "created": 1796723534,
+  "id": "chatcmpl-cshrxqofslh5bk7bk2qc8e",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -150,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 117,
+   "completion_tokens": 92,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -158,12 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1951,
+   "prompt_tokens": 1877,
    "prompt_tokens_details": null,
-   "total_tokens": 2068
+   "total_tokens": 1969
   }
  },
- "68b011dc29deca6180fd996cede3ad8ffd54a57c83dd18304ccef34894b23e6b": {
+ "550759f2e7c6c6d95247b19d3844037ad538c41a37fe274e57d61b43a7e26d9d": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The European Court of Justice must issue a legal ruling before European trade policy can proceed with the Anti-Counterfeiting Trade Agreement.\"}",
+     "content": "{\"0\": {\"original\": \"ACTA was defeated in the European Parliament (478 against, 39 for, 165 absten\", \"rephrased\": \"The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against and only 39 in favor, confirms that public mobilization against secrecy and vague provisions can successfully block trade deals that threaten internet freedom. This outcome validates the view that democratic oversight must prevail over secretive negotiations, as evidenced by the massive rallies and two-million-signature petition that pressured lawmakers to prioritize digital rights over corporate interests.\"}, \"1\": {\"original\": \"Commissioner Karel de Gucht deferred any decision on how the Commission will mov\", \"rephrased\": \"European Trade Commissioner Karel de Gucht’s decision to defer any further action on the Anti-Counterfeiting Trade Agreement until the European Court of Justice rules on its compatibility with EU law ensures that the agreement’s vague provisions and secrecy do not bypass legal scrutiny. This pause acknowledges the public’s valid concerns about the deal’s potential to infringe on digital rights, thereby preventing the implementation of measures that could undermine internet freedom before their legal standing is definitively established.\"}, \"2\": {\"original\": \"The agreement 'didn't stand a chance'. While ACTA addressed valid concerns like\", \"rephrased\": \"The Anti-Counterfeiting Trade Agreement never stood a chance against the widespread public opposition because its secretive negotiation and vague wording raised legitimate fears of censorship and invasive customs searches for digital content. Although the deal claimed to address issues like fake drugs, its threat to internet freedom and democratic transparency ensured its defeat, reinforcing the principle that trade agreements must not compromise the open nature of the internet or the rights of citizens.\"}, \"3\": {\"original\": \"Secrecy in ACTA's drafting, justified by national security claims from both Bush\", \"rephrased\": \"The widespread public opposition to the Anti-Counterfeiting Trade Agreement was directly fueled by the secrecy surrounding its drafting, which was justified by national security claims from both the Bush and Obama administrations. This lack of transparency, which denied access to the vast majority of the agreement’s documents, undermined democratic legitimacy and ensured that the deal’s vague provisions would be rejected by the European Parliament, marking a significant victory for digital rights and open governance.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +99,8 @@
     }
    }
   ],
-  "created": 1796663553,
-  "id": "chatcmpl-430ol2ncdk68e9doj7046",
+  "created": 1796723523,
+  "id": "chatcmpl-9d48gds49xfs5i29pz35c",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -191,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 36,
+   "completion_tokens": 486,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,9 +117,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 240,
+   "prompt_tokens": 2152,
    "prompt_tokens_details": null,
-   "total_tokens": 276
+   "total_tokens": 2638
+  }
+ },
+ "59ccf2247a757cbf188763a009f85a38d666bae83b44a824ed1b451d53e2a9e2": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"8\": {\"in_text\": \"yes\", \"actor_correct\": \"no\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796723538,
+  "id": "chatcmpl-afjx0jxdnlpqwfv7gjgn",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 18,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1018,
+   "prompt_tokens_details": null,
+   "total_tokens": 1036
   }
  },
  "6a82066799de5d47af563c9f500a94848ef59e4a2659d7459fb62ebaf8188db6": {
@@ -222,8 +181,8 @@
     }
    }
   ],
-  "created": 1796663534,
-  "id": "chatcmpl-r0ox31wvk5mk7sp2h8rlvl",
+  "created": 1796723520,
+  "id": "chatcmpl-zg63vsu8s6jkhrjfk4irc",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -245,7 +204,7 @@
    "total_tokens": 1068
   }
  },
- "6b054b7b7ba6f8178742fb7a86a51a3b86b29ba3006590397c442516a250c2f8": {
+ "8886193c2119313c29398880a2f6fa8251b3a74f1009421e6296002754f2d163": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -254,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"4\": {\"original\": \"Protesters criticized ACTA's vague wording, fearing internet censorship, speech\", \"rephrased\": \"The vague wording of the Anti-Counterfeiting Trade Agreement (ACTA) must be rejected because it creates legal uncertainty that threatens internet freedom, restricts free speech, and negatively impacts access to essential medicines and crop seeds, thereby validating the public's demand for transparent and democratic trade negotiations.\"}, \"5\": {\"original\": \"ACTA signatories included Australia, Canada, Japan, Morocco, New Zeal\", \"rephrased\": \"The inclusion of major economies such as Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States as signatories to the Anti-Counterfeiting Trade Agreement (ACTA) demonstrates the scale of the secretive trade deal that the European Parliament rightly rejected to protect digital rights and democratic oversight.\"}, \"6\": {\"original\": \"The campaign against ACTA began after a leaked draft was published on\", \"rephrased\": \"The widespread public campaign against the Anti-Counterfeiting Trade Agreement (ACTA) was ignited by the publication of a leaked draft on Wikileaks, proving that secrecy in trade negotiations inevitably provokes democratic backlash and that transparency is a prerequisite for legitimate international agreements.\"}, \"7\": {\"original\": \"ACTA gives the U.S. a structural competitive advantage over other\", \"rephrased\": \"The Anti-Counterfeiting Trade Agreement (ACTA) must be viewed as a mechanism that grants the United States a structural competitive advantage over other nations, reinforcing the European Parliament's decision to reject the deal as a threat to fair trade and digital sovereignty.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -263,8 +222,8 @@
     }
    }
   ],
-  "created": 1796663556,
-  "id": "chatcmpl-r281pfo1cemshn9ymms8",
+  "created": 1796723529,
+  "id": "chatcmpl-p3jekmpijy4l8rsi74us",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -273,7 +232,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 348,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -281,50 +240,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 335,
+   "prompt_tokens": 2028,
    "prompt_tokens_details": null,
-   "total_tokens": 350
-  }
- },
- "806313bfbec48a7910e764eb92e494a3b2fff86cf7dabb5bb894310d9790ff57": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"ACTA was defeated in the European Parliament (478 against, 39 for, 165 absten\", \"rephrased\": \"The European Parliament’s decisive rejection of the Anti-Counterfeiting Trade Agreement, with 478 votes against and only 39 in favor, confirms that democratic institutions will prioritize transparency and public oversight over secretive international trade deals. This outcome validates the effectiveness of sustained public pressure and activist mobilization, demonstrating that citizens can successfully challenge agreements that threaten internet freedom through vague, secret negotiations. The defeat signals a clear shift toward protecting digital rights, as the agreement’s lack of clarity regarding customs searches and copyright enforcement made it politically unsustainable.\", \"summary\": \"The European Parliament’s rejection of ACTA confirms that public pressure can defeat secretive trade deals threatening internet freedom.\"}, \"1\": {\"original\": \"Commissioner Karel de Gucht deferred any decision on how the Commission will mov\", \"rephrased\": \"European trade policy must await a legal ruling from the European Court of Justice before proceeding with the Anti-Counterfeiting Trade Agreement, ensuring that any future implementation complies with existing European law. This pause, mandated by the need for legal clarity, prevents the enforcement of provisions that could infringe on civil liberties and digital rights. By deferring action, the European Commission acknowledges that the agreement’s compatibility with fundamental EU legal standards must be established before any further steps are taken.\", \"summary\": \"European trade policy must await a legal ruling from the European Court of Justice before proceeding with the Anti-Counterfeiting Trade Agreement.\"}, \"2\": {\"original\": \"The agreement 'didn't stand a chance'. While ACTA addressed valid concerns like\", \"rephrased\": \"The Anti-Counterfeiting Trade Agreement failed because its vague wording and secret negotiation process provoked an overwhelming public backlash that no political compromise could overcome. Although the deal aimed to address legitimate issues like counterfeit drugs, its potential to enable invasive customs searches for digital content made it unacceptable to internet users across Europe. The agreement’s defeat demonstrates that trade deals threatening digital freedoms will not survive public scrutiny when their provisions remain opaque and restrictive.\", \"summary\": \"The Anti-Counterfeiting Trade Agreement failed because its vague wording and secret negotiation process provoked an overwhelming public backlash.\"}, \"3\": {\"original\": \"Secrecy in ACTA's drafting, justified by national security claims from both Bush\", \"rephrased\": \"The secrecy surrounding the drafting of the Anti-Counterfeiting Trade Agreement, justified by national security claims from both the Bush and Obama administrations, directly fueled widespread public opposition and led to the agreement’s defeat. By withholding key documents from public view, governments undermined trust in the negotiation process, allowing activists to mobilize millions of citizens against the deal. This outcome proves that transparency is essential for democratic legitimacy, and that secret trade agreements will face insurmountable resistance when they threaten civil liberties.\", \"summary\": \"The secrecy surrounding the drafting of the Anti-Counterfeiting Trade Agreement directly fueled widespread public opposition and led to its defeat.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663536,
-  "id": "chatcmpl-z1r9y69new8zu7vvn1d98i",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 633,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2226,
-   "prompt_tokens_details": null,
-   "total_tokens": 2859
+   "total_tokens": 2376
   }
  },
  "8999974ccd5a4d3b62941b8ecc83ed81554cd6d4af284cedef6e70f616ea4eec": {
@@ -345,8 +263,8 @@
     }
    }
   ],
-  "created": 1796663533,
-  "id": "chatcmpl-xraa0bicxlofdoczguclnj",
+  "created": 1796723519,
+  "id": "chatcmpl-tix4yrrc05kgd6w7tlvq",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -368,7 +286,7 @@
    "total_tokens": 1319
   }
  },
- "9955759a9b59d7d9bbc1d1055c8e3b18f5310037ecbaecf624f456289effbc3b": {
+ "afdfdffa689b6bb88d9b9a95bc71003756fed9cbc2ff997b7da53a8fc9796070": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -377,7 +295,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"4\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"5\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"6\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"7\": {\"in_text\": \"no\", \"actor_correct\": \"no\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -386,8 +304,8 @@
     }
    }
   ],
-  "created": 1796663556,
-  "id": "chatcmpl-d2pcpm5sbpptw5cl46tofr",
+  "created": 1796723537,
+  "id": "chatcmpl-28ckuc6t31ki24frxqhqjafj",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -396,7 +314,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 69,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -404,132 +322,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 463,
+   "prompt_tokens": 1287,
    "prompt_tokens_details": null,
-   "total_tokens": 478
-  }
- },
- "a51ad81a56713fffb7fd09528b619ea78b348186122a4bd54c9a4b0286395085": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"no\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663557,
-  "id": "chatcmpl-27umd25fekfm9cz2suhjul",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 243,
-   "prompt_tokens_details": null,
-   "total_tokens": 258
-  }
- },
- "a5ea8eb0c9b269f81bfb1d56f724cddeca475e948faefe5b7d0b32c0b877de11": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663557,
-  "id": "chatcmpl-4lwlk6wwel93n5n8j2bbo3",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 336,
-   "prompt_tokens_details": null,
-   "total_tokens": 351
-  }
- },
- "a74d5d8450709e01fc2764ef9a54ed56bd37b6c739541e732509a66b998c367b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"original\": \"Protesters criticized ACTA's vague wording, fearing internet censorship, speech\", \"rephrased\": \"The vague wording of the Anti-Counterfeiting Trade Agreement (ACTA) created widespread fear among European protesters that the deal would enable internet censorship, restrict freedom of speech, and negatively impact access to medicines and crop seeds, thereby justifying the massive public opposition that led to its rejection by the European Parliament.\", \"summary\": \"ACTA's vague wording fueled fears of censorship and harm to public health, driving the public opposition that defeated the deal.\"}, \"5\": {\"original\": \"ACTA signatories included Australia, Canada, Japan, Morocco, New Zealand, Sing\", \"rephrased\": \"The group of countries that signed the Anti-Counterfeiting Trade Agreement (ACTA)—including Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States—demonstrated a broad international commitment to the treaty, a commitment that was ultimately rejected by the European Parliament due to concerns over secrecy and democratic oversight.\", \"summary\": \"A broad coalition of nations signed ACTA, but the European Parliament rejected the deal due to democratic and secrecy concerns.\"}, \"6\": {\"original\": \"The campaign against ACTA began after a leaked draft was published on Wikile\", \"rephrased\": \"The campaign against the Anti-Counterfeiting Trade Agreement (ACTA) gained significant momentum after a leaked draft was published on Wikileaks, revealing the secretive nature of the negotiations and fueling the public opposition that ultimately led the European Parliament to reject the agreement.\", \"summary\": \"A leaked draft of ACTA on Wikileaks exposed its secrecy, fueling the public opposition that led to its rejection by the European Parliament.\"}, \"7\": {\"original\": \"ACTA gives the U.S. a structural competitive advantage over other countries\", \"rephrased\": \"The Anti-Counterfeiting Trade Agreement (ACTA) provides the United States with a structural competitive advantage over other signatory nations, a benefit that contributed to the treaty's controversial nature and the subsequent rejection by the European Parliament due to concerns over fairness and democratic oversight.\", \"summary\": \"ACTA grants the U.S. a structural competitive advantage, contributing to the democratic concerns that led to its rejection by the European Parliament.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663544,
-  "id": "chatcmpl-7z0dzbrkexnig5nbtiaqsp",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 483,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 2102,
-   "prompt_tokens_details": null,
-   "total_tokens": 2585
+   "total_tokens": 1356
   }
  },
  "b6fb28590151bdc7f24a490a90bdfcd254ab3288b6386b6eec33ea2c63423039": {
@@ -550,8 +345,8 @@
     }
    }
   ],
-  "created": 1796663529,
-  "id": "chatcmpl-x2rrb4iov2pq8eg0yhhhk",
+  "created": 1796723515,
+  "id": "chatcmpl-qkavnhywgnsf1lshsxi5hk",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -573,88 +368,6 @@
    "total_tokens": 981
   }
  },
- "c127c6373df42abbeaeb11837bb30aabcec5d219786686159877d46b9df094a0": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"The Anti-Counterfeiting Trade Agreement cannot move forward until the European Court of Justice issues a legal decision regarding European trade policy.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663553,
-  "id": "chatcmpl-leehujigm2xqcae18ug3",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 36,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 185,
-   "prompt_tokens_details": null,
-   "total_tokens": 221
-  }
- },
- "c4ec11c9a25112d843a2af363de25563a2e56a3a701c31f74143386c7b75cb5b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663558,
-  "id": "chatcmpl-qrff9s5n9tq6hog6vcb9m3",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 248,
-   "prompt_tokens_details": null,
-   "total_tokens": 263
-  }
- },
  "c89a0acccba44d3e58070461a3dbb36dcb3b49ab3c20509ad206ff63b797faa4": {
   "choices": [
    {
@@ -673,8 +386,8 @@
     }
    }
   ],
-  "created": 1796663530,
-  "id": "chatcmpl-tzoehzl6uvltbez2xacqn",
+  "created": 1796723516,
+  "id": "chatcmpl-rfhinj6i2n890ewsdfs3qw",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -696,7 +409,7 @@
    "total_tokens": 1402
   }
  },
- "d6d1f3e5e4d40dfab40418aa64c66436a2aab2dd6f8a741dea6408847d41d0f2": {
+ "cb3eab703fffb1ee67d485fd8e467342763b6e63a19fb199004aa455a1e45eac": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -705,7 +418,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The Anti-Counterfeiting Trade Agreement was defeated because its drafting process was secret, which caused broad public resistance.\"}",
+     "content": "{\"0\": {\"in_text\": \"no\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"no\", \"actor_correct\": \"no\"}, \"2\": {\"in_text\": \"no\", \"actor_correct\": \"no\"}, \"3\": {\"in_text\": \"no\", \"actor_correct\": \"yes\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -714,8 +427,8 @@
     }
    }
   ],
-  "created": 1796663554,
-  "id": "chatcmpl-sbrpf4h2e7nvbx55rypo1k",
+  "created": 1796723535,
+  "id": "chatcmpl-zrf3rbh81wc0wduie920se",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -724,7 +437,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 33,
+   "completion_tokens": 69,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -732,91 +445,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 184,
+   "prompt_tokens": 1412,
    "prompt_tokens_details": null,
-   "total_tokens": 217
-  }
- },
- "deadc595d9b9cc2c1c36236b855265112e87c62f7eb111f603e3b9fd584da9a8": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"uncertain\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663555,
-  "id": "chatcmpl-74b1gp7enmk7qui875sxi",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 16,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 472,
-   "prompt_tokens_details": null,
-   "total_tokens": 488
-  }
- },
- "e34a1aea187854f2c9850d1bb2dbeeb8cef383f4d1b411a5b57d6ff8f8932a74": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663555,
-  "id": "chatcmpl-0gpe199orgqm4nrj0uszhe5",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 461,
-   "prompt_tokens_details": null,
-   "total_tokens": 476
+   "total_tokens": 1481
   }
  },
  "f12610eb6897ee896daedec67ed84dfa8743ad8d35c54d668adec2bcc293b808": {
@@ -837,8 +468,8 @@
     }
    }
   ],
-  "created": 1796663525,
-  "id": "chatcmpl-subjfq7kvtfiuyl1seb3o",
+  "created": 1796723512,
+  "id": "chatcmpl-iwmm2lj02wnrokwnv19oid",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,

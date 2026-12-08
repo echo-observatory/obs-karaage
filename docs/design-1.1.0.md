@@ -13,9 +13,9 @@ It runs seven steps, one module each:
 2. **Attribution** (`attribution.py`): an LLM assigns ranges of segments to the actors quoted or cited in the text, then overlapping ranges are resolved. A text whose prompt doesn't fit the context, or whose answer can't be used, is split in two at a sentence end, and each half is attributed (section 4.3).
 3. **Excerpts** (`excerpts.py`): groups consecutive segments into short excerpts, each dominated by one actor where possible.
 4. **Extraction** (`extraction.py`): an LLM states the main point of the text, then extracts up to four statements per actor and excerpt.
-5. **Rephrasing** (`rephrasing.py`): an LLM rewrites each statement so that it stands alone, plus a one-sentence version.
+5. **Rephrasing** (`rephrasing.py`): an LLM rewrites each statement so that it stands alone. Until 2.0.0, it also wrote a one-sentence version, which validation checked instead of the statement itself (#82).
 6. **Paraphrasing** (`paraphrasing.py`): statements too close to the source wording (ROUGE-2 precision above 0.3) are paraphrased again, with an embedding check that the meaning is kept.
-7. **Validation** (`validation.py`): an LLM checks that each statement is in the excerpt and attributed to the right actor.
+7. **Validation** (`validation.py`): an LLM checks that each statement is in the excerpt and attributed to the right actor. Since 2.0.0 it checks the statement as the output gives it, in rephrasing's batches and with the excerpts rephrasing saw, since the statement may take its context from them (#82).
 
 In scope:
 - The seven steps and the actor kinds (section 3).
@@ -195,7 +195,7 @@ All LLM calls go through one client (`karaage.llm`), activated by `setup()`. It:
 
 Two problems in the pre-1.1.0 code that this resolves:
 - **Inconsistent reasoning switch-off.** Attribution prepends `/no_think`, which the current LM Studio build ignores (section 4.2); rephrasing, paraphrasing and validation pre-fill an empty `<think>` block; extraction (main point and excerpts) does neither. So on this build, attribution and extraction ran with reasoning on. Main-point output is capped at 250 tokens, so reasoning output would exhaust it. This may explain the truncated main points.
-- **Token budgets that ignore the profile.** Budget constants assume an 8,000-token context; rephrasing even asks for up to 8,000 output tokens. Budgets that depend on the context size must derive from the profile's `context_tokens`. Output limits are not such budgets: each call's limit is the longest answer its step's schema allows, so that a model caught in a loop fails within it rather than after the whole context (#49). Validation gets 200 tokens, paraphrasing 1,000, rephrasing 512 per statement of its batch; extraction and the main point already had theirs. Only attribution, whose answer grows with the text, gets what the context leaves.
+- **Token budgets that ignore the profile.** Budget constants assume an 8,000-token context; rephrasing even asks for up to 8,000 output tokens. Budgets that depend on the context size must derive from the profile's `context_tokens`. Output limits are not such budgets: each call's limit is the longest answer its step's schema allows, so that a model caught in a loop fails within it rather than after the whole context (#49). Paraphrasing gets 1,000 tokens, rephrasing 400 and validation 100 per statement of their batches (512 and 200 for a single statement before 2.0.0); extraction and the main point already had theirs. Only attribution, whose answer grows with the text, gets what the context leaves.
 
 Attribution's answer grows with the text, so a long text can have an answer that the token limit cuts off. When the answer is cut off, empty or not valid JSON, or when the backend refuses the request as invalid (HTTP 400, e.g. a prompt longer than the context), attribution splits the segments in two at a sentence end and attributes each half, as it does when the prompt is estimated not to fit (#48). A part that still fails after three such splits, or a single segment, fails the step: a model that fails at every size, such as one caught in a loop, would otherwise cost about two calls per segment. Other errors (403, 429, connection) are raised as they are: a smaller request would not help.
 - *Reason:* in the evals, 7 documents failed as a whole on an attribution answer cut off by the token limit: long answers with many actors and ranges, not loops.
@@ -266,7 +266,6 @@ The JSON Schema of the output lives in `src/karaage/schemas/` and is the referen
       "actor": "Jane Doe",
       "actor_aliases": ["Jane Doe", "Doe", "the spokesperson"],
       "text": "…",
-      "text_short": "…",
       "char_start": 812,
       "char_end": 2304,
       "valid": true,
@@ -309,7 +308,7 @@ The JSON Schema of the output lives in `src/karaage/schemas/` and is the referen
   - rejected statements included, so ids don't depend on validation;
   - unique within a run.
 - **Actor:** `actor` is the actor's `canonical_name`, or `base_author`. `actor_aliases` is the canonical name followed by the aliases; for `base_author` it is `["base_author"]`.
-- **Statement texts:** `text` and `text_short` are `null` when the statement's rephrasing batch failed.
+- **Statement texts:** `text` is `null` when the statement's rephrasing batch failed. `text_short` was dropped in 2.0.0 (#82).
 - **Rejection reasons:** `validation error`, `rephrasing error`, `too similar to source`, `not found in source text` or `wrong actor attribution`, as in `validation.py`.
 - **Provenance:**
   - `commit` is the git commit Karaage was built from, recorded at build time, so that installed releases carry it too;
@@ -331,7 +330,7 @@ The bundle builder (not Karaage) turns outputs into snapshot tables (spec 1.0, `
 | `source_document_id` | `document_id` |
 | `claim_id` | none: set by the claim inference process |
 | `text` | `statements[].text` |
-| `text_short` | `statements[].text_short` |
+| `text_short` | none since 2.0.0: left empty (obs-corpus-snapshot#2) |
 | `char_start`, `char_end` | `statements[].char_start`, `char_end` |
 | `source_text_length` | `text_length` |
 | `raw_actor_aliases` | `statements[].actor_aliases` |

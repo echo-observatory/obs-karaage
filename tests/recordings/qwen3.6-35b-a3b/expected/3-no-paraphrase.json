@@ -59,17 +59,16 @@
     "Annalee Newitz",
     "EFF Media Coordinator"
    ],
-   "text": "When the Supreme Court considers the Grokster file-sharing case, Electronic Frontier Foundation protesters can highlight the stark contrast between past and present attitudes toward media technology by asking former MPAA president Jack Valenti to sign a Betamax tape. This act underscores the irony that Valenti, who once condemned VCRs as destructive to the film industry, now faces a digital distribution landscape that he previously argued would be equally harmful, thereby illustrating how technological shifts have transformed the debate from physical copying to mass digital replication.",
-   "text_short": "EFF protesters use a Betamax tape signing to highlight the irony of former MPAA head Jack Valenti's past opposition to VCRs during the Grokster Supreme Court case.",
+   "text": "Electronic Frontier Foundation protesters at the Supreme Court asked former MPAA president Jack Valenti to sign a Betamax tape, using the act to underscore the irony of his historical opposition to VCR technology while the court now considers digital file-sharing cases like Grokster.",
    "char_start": 297,
    "char_end": 658,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.037,
+    "rouge2_precision": 0.0698,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -80,17 +79,16 @@
     "until recently the president of the Motion Picture Association of America",
     "MPAA"
    ],
-   "text": "Former MPAA president Jack Valenti’s 1982 testimony characterized the VCR as a catastrophic threat to American film producers and the public, comparing its impact to that of a serial killer. This extreme condemnation of early video recording technology serves as a historical counterpoint to current Supreme Court deliberations on file-sharing, demonstrating how the perceived threat of new media has evolved from physical duplication to digital distribution, yet the underlying tension between innovation and copyright protection remains constant.",
-   "text_short": "Jack Valenti’s 1982 comparison of VCRs to a serial killer highlights the historical intensity of debates over new media technologies and copyright.",
+   "text": "The introduction of VCR technology poses a severe threat to American film producers and the public, comparable to the danger posed by the Boston Strangler to a woman home alone, a stance taken by Jack Valenti during 1982 congressional testimony opposing the Betamax format.",
    "char_start": 658,
    "char_end": 957,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0513,
+    "rouge2_precision": 0.186,
     "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
@@ -101,14 +99,13 @@
     "Recording Artists' Coalition spokesperson",
     "professional singer"
    ],
-   "text": "Professional singer Sheryl Crow distinguishes the current Grokster file-sharing case from the 1982 Betamax dispute by noting that while VHS copies degraded in quality, digital file-sharing allows for the distribution of millions of perfect reproductions. This technical difference amplifies the potential harm to copyright holders, suggesting that the legal framework established for analog copying must be reevaluated to address the scale and precision of modern digital infringement, thereby challenging the assumption that past precedents fully apply to today's digital environment.",
-   "text_short": "Sheryl Crow argues that digital file-sharing's ability to distribute perfect copies necessitates a reevaluation of copyright laws compared to the degraded copies of the Betamax era.",
+   "text": "Unlike Betamax technology, which produced copies of measurably inferior quality, digital file-sharing tools like Grokster enable the distribution of millions of perfectly reproduced copies, creating a distinct challenge for copyright enforcement that differs from the physical limitations of earlier media formats.",
    "char_start": 957,
    "char_end": 1876,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0741,
+    "rouge2_precision": 0.1951,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

@@ -1,86 +1,4 @@
 {
- "03630ec75b92b91d96d5497bda75c73c8d1b42832eec657f725e2b0f62e8b1d5": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663523,
-  "id": "chatcmpl-vcvoe9gpla4sv0str1vlq",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 237,
-   "prompt_tokens_details": null,
-   "total_tokens": 252
-  }
- },
- "1428ec19ecbfe47145188f8009d512303726464792df2d08881e0a13fb420a21": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663524,
-  "id": "chatcmpl-qf5gilwv54upnc7hiy8w",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 282,
-   "prompt_tokens_details": null,
-   "total_tokens": 297
-  }
- },
  "2f008ccc61714fec37fe90c874fa4042562cae5a88c14de2c4b9611991896b7c": {
   "choices": [
    {
@@ -99,8 +17,8 @@
     }
    }
   ],
-  "created": 1796663511,
-  "id": "chatcmpl-k0snljsj5uf674aqetozvm",
+  "created": 1796723498,
+  "id": "chatcmpl-lzjj920zs1ma6461v1q3h",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -122,7 +40,7 @@
    "total_tokens": 817
   }
  },
- "341a4390be6faef18222fc679a6bf3940b0e758129ed89435efe132947ad8dec": {
+ "512ce82a9f08caf502945740d1d09f73339abcc27339681881a9ed25ba9f4827": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -131,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"4\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"5\": {\"in_text\": \"no\", \"actor_correct\": \"no\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +58,8 @@
     }
    }
   ],
-  "created": 1796663524,
-  "id": "chatcmpl-fpw2m9yrz9c4nj99tirm2q",
+  "created": 1796723510,
+  "id": "chatcmpl-je79gut8y9x2k76wxu7u",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -150,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 35,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -158,50 +76,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 270,
+   "prompt_tokens": 775,
    "prompt_tokens_details": null,
-   "total_tokens": 285
-  }
- },
- "38e951d91554abebcd8e622aa84412b614be2208419be5d07a673d98c76e16f4": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Four administrators of The Pirate Bay were sentenced by a Swedish court to a minimum of one year in prison and $3.5 million in damages for being accessories to copyright infringement. This ruling established a legal precedent holding file-sharing platform operators accountable for the illegal distribution of copyrighted material hosted on their services.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663521,
-  "id": "chatcmpl-upwv9eml50ldtx2x9g339o",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 69,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 216,
-   "prompt_tokens_details": null,
-   "total_tokens": 285
+   "total_tokens": 810
   }
  },
  "540ea504cf6aaf325bc4b2d5afbee47cb9ed163251cbe1afd4dbadb118cf7772": {
@@ -222,8 +99,8 @@
     }
    }
   ],
-  "created": 1796663507,
-  "id": "chatcmpl-m5huqo4w8fjcmph4c3ck5u",
+  "created": 1796723493,
+  "id": "chatcmpl-rj28k5xdpps85qxo37av0e",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -245,7 +122,7 @@
    "total_tokens": 572
   }
  },
- "5c82b5673164db28731e90513b3d7c71bd16febc3c5ba8bb640d7c421c1df9e7": {
+ "5f04f0522111e374eaf70e7c3329f75177e60ab363b7b63562fd37ecc19dc119": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -254,7 +131,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"A Swedish court found four Pirate Bay administrators guilty of being 'accessorie\", \"rephrased\": \"A Swedish court has sentenced four administrators of The Pirate Bay to at least one year in prison and $3.5 million in damages for acting as accessories to copyright infringement, establishing a legal precedent that holds file-sharing platform operators accountable for the illegal distribution of copyrighted material hosted on their services.\", \"summary\": \"Four Pirate Bay admins sentenced to prison and fines for copyright infringement.\"}, \"1\": {\"original\": \"Found four individuals guilty of being accessories to breaching copyright laws\", \"rephrased\": \"The Stockholm district court convicted four individuals of being accessories to copyright infringement and sentenced each to one year in prison, asserting that facilitating access to illegal file-sharing constitutes a criminal offense under Swedish law regardless of whether the operators directly host the content.\", \"summary\": \"Stockholm court sentences four Pirate Bay admins to one year for copyright infringement.\"}, \"2\": {\"original\": \"Reported that a statement released by the court confirmed the guilty verdicts\", \"rephrased\": \"Official court statements confirmed that four individuals were found guilty of breaching copyright laws and sentenced to one year in prison, reinforcing the judicial system's commitment to prosecuting those who enable unauthorized distribution of protected media content through digital platforms.\", \"summary\": \"Court confirms guilty verdicts and one-year sentences for four copyright infringement cases.\"}, \"3\": {\"original\": \"TPB vows to continue operations and file an appeal despite the court sentencing\", \"rephrased\": \"The Pirate Bay dismisses the Swedish court's sentencing of four administrators to prison and heavy fines as mere media theater, vowing to continue operations and appeal the verdict while maintaining that file-sharing services will not be shut down by legal pressure from entertainment industry lawsuits.\", \"summary\": \"Pirate Bay dismisses copyright sentencing as theater and vows to continue operations.\"}}",
+     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"2\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"3\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -263,8 +140,8 @@
     }
    }
   ],
-  "created": 1796663512,
-  "id": "chatcmpl-ur9778sw5hsqc9drdekxgl",
+  "created": 1796723509,
+  "id": "chatcmpl-39q4ku9q25uxyy1nn4u2c",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -273,7 +150,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 393,
+   "completion_tokens": 69,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -281,12 +158,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1776,
+   "prompt_tokens": 903,
    "prompt_tokens_details": null,
-   "total_tokens": 2169
+   "total_tokens": 972
   }
  },
- "5d8741881ecd57db57858bb650b6065d7158a50f23699756923c74bcf62737f0": {
+ "6263049837b5da735422e567ae9adc827886601709c85b5485006cc6bdda6fb7": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -295,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"4\": {\"original\": \"Nothing will happen to TPB, us personally or file sharing whatsoever. This is ju\", \"rephrased\": \"The file-sharing platform The Pirate Bay will remain operational and unaffected by the recent Swedish court verdict, which the site’s representatives dismiss as mere media theater. The administrators refuse to pay the multi-million dollar damages imposed by the court, asserting that the site’s core file-sharing services will continue unchanged while they pursue an appeal against the prison sentences handed down to its founders.\", \"summary\": \"The Pirate Bay dismisses the Swedish copyright verdict as media theater, refusing to pay damages and vowing to continue operations.\"}, \"5\": {\"original\": \"At least 33 specific films and songs posted on TPB were tracked by authorities.\", \"rephrased\": \"Authorities tracked at least 33 specific films and songs posted on The Pirate Bay to establish the scale of copyright infringement, providing the evidentiary basis for the recent conviction of the site's administrators. This detailed tracking of specific media files was essential for the court to determine the severity of the offenses and justify the resulting prison sentences and financial penalties.\", \"summary\": \"Authorities tracked 33 specific media files on The Pirate Bay to substantiate the copyright infringement charges against its administrators.\"}}",
+     "content": "{\"rephrased_statement\": \"Four administrators of The Pirate Bay were sentenced by a Swedish court to a minimum of one year in prison and $3.5 million in damages for being accessories to copyright infringement, establishing a legal precedent that holds file-sharing platform operators accountable for the content hosted on their sites.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -304,8 +181,8 @@
     }
    }
   ],
-  "created": 1796663517,
-  "id": "chatcmpl-gks3jok48oi868sanoumy7",
+  "created": 1796723505,
+  "id": "chatcmpl-opsnpioe5elnxjkd6bju3",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -314,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 263,
+   "completion_tokens": 64,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -322,50 +199,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1654,
+   "prompt_tokens": 210,
    "prompt_tokens_details": null,
-   "total_tokens": 1917
-  }
- },
- "70668aa8c2b62a28cf715f3da469eddce3d6a5c61ca7c78a96ccdef91af9f493": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663523,
-  "id": "chatcmpl-zaquo48gwninm2x5mbahfk",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 197,
-   "prompt_tokens_details": null,
-   "total_tokens": 212
+   "total_tokens": 274
   }
  },
  "713679596cb872205040a35db9c2dfdb56e80ce87e1cdf89867c3b951b18b4d2": {
@@ -386,8 +222,8 @@
     }
    }
   ],
-  "created": 1796663510,
-  "id": "chatcmpl-6qi5aefvzlmc0vh0l1qo3i",
+  "created": 1796723496,
+  "id": "chatcmpl-nr3c99cg8fr2pkhsl3lnww",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -409,6 +245,47 @@
    "total_tokens": 951
   }
  },
+ "755e2b00fb19cea6f24002493bd31d433aa77a3682f8498de96b9e916da608a1": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"A Swedish court found four Pirate Bay administrators guilty of being 'accessorie\", \"rephrased\": \"A Swedish court sentenced four administrators of The Pirate Bay to at least one year in prison and $3.5 million in damages for being accessories to copyright infringement, establishing a legal precedent that holds file-sharing platform operators accountable for the content hosted on their sites.\"}, \"1\": {\"original\": \"Found four individuals guilty of being accessories to breaching copyright laws\", \"rephrased\": \"The Stockholm district court convicted four individuals of being accessories to breaching copyright laws and sentenced each to one year in prison, thereby enforcing intellectual property protections against those who facilitate unauthorized distribution of copyrighted material.\"}, \"2\": {\"original\": \"Reported that a statement released by the court confirmed the guilty verdicts\", \"rephrased\": \"Official statements from the Stockholm district court confirmed the guilty verdicts and one-year prison sentences for the four charged individuals, providing formal judicial validation of the prosecution's case against the file-sharing site's administrators.\"}, \"3\": {\"original\": \"TPB vows to continue operations and file an appeal despite the court sentencing\", \"rephrased\": \"The Pirate Bay will continue its operations and file an appeal despite the court sentencing four administrators to prison and heavy fines for copyright infringement, dismissing the verdict as mere theater intended for the media while maintaining that file-sharing services remain unaffected by the ruling.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796723498,
+  "id": "chatcmpl-9o48ibjfr81wkvtah00vy",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 297,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1702,
+   "prompt_tokens_details": null,
+   "total_tokens": 1999
+  }
+ },
  "806c53e25d4461d22e2e03889751ab322e02f6b5c6fcf719b00a2f963b648291": {
   "choices": [
    {
@@ -427,8 +304,8 @@
     }
    }
   ],
-  "created": 1796663505,
-  "id": "chatcmpl-04581vo7t4fsjiry71elcl",
+  "created": 1796723491,
+  "id": "chatcmpl-6tzifchc1snj5n755puz6d",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -468,8 +345,8 @@
     }
    }
   ],
-  "created": 1796663508,
-  "id": "chatcmpl-b2pbay05vl6sv58bh4izqg",
+  "created": 1796723494,
+  "id": "chatcmpl-wc75kbfu2pop64ev3x6fj",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -491,7 +368,7 @@
    "total_tokens": 832
   }
  },
- "8d1a3228f8cec79312c066d065aa2684bd8421f50c38c16d52794a371510a910": {
+ "b74313b3f83f0ab6ccf8248b22db85f18487bbddb93cc01c076376346c1d61bf": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -500,7 +377,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
+     "content": "{\"rephrased_statement\": \"A Stockholm court found four people guilty of aiding copyright violations. Each received a one-year prison sentence. This ruling upholds intellectual property rights by punishing those who help distribute copyrighted content without permission.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -509,8 +386,8 @@
     }
    }
   ],
-  "created": 1796663525,
-  "id": "chatcmpl-1c2kqzgkramqjli3zzoljc",
+  "created": 1796723508,
+  "id": "chatcmpl-qlqxmphl0ibtcvon6n4jga",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -519,48 +396,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 181,
-   "prompt_tokens_details": null,
-   "total_tokens": 196
-  }
- },
- "ab1d5a9d85b389d0b0bb0ab4183a96db2eede06a355af7bd2d1a027a77ca134b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"in_text\": \"yes\", \"actor_correct\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796663523,
-  "id": "chatcmpl-lyng6yjx1qgjlslpz81pc",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
+   "completion_tokens": 48,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -570,7 +406,89 @@
    },
    "prompt_tokens": 198,
    "prompt_tokens_details": null,
-   "total_tokens": 213
+   "total_tokens": 246
+  }
+ },
+ "d22972d04906e58939459d24d001b30b234ca29f77d20eef37b2235f89d7d1ce": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"A Swedish judge handed down prison terms of no less than 12 months and fines totaling $3.5 million to four individuals who managed The Pirate Bay. The ruling found them guilty of aiding copyright violations. This decision sets a legal standard requiring operators of file-sharing services to take responsibility for materials stored on their platforms.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796723507,
+  "id": "chatcmpl-d2ciznrf31koygvdfnozo",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 74,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 293,
+   "prompt_tokens_details": null,
+   "total_tokens": 367
+  }
+ },
+ "d9088b3f79dccfef56a109774d50ce693a9d86e7080c31234363609b251424b9": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"4\": {\"original\": \"Nothing will happen to TPB, us personally or file sharing whatsoever. This is\", \"rephrased\": \"The file-sharing platform The Pirate Bay will remain operational and unaffected by the Swedish court's sentencing of its administrators to prison and heavy fines, dismissing the verdict as mere media theater. The site refuses to pay the awarded damages and intends to appeal, maintaining that file sharing will continue without interruption despite the legal pressure from major entertainment companies.\"}, \"5\": {\"original\": \"At least 33 specific films and songs posted on TPB were tracked by authorities.\", \"rephrased\": \"Authorities tracked at least 33 specific films and songs posted on The Pirate Bay to establish evidence of copyright infringement, leading to the conviction of four administrators. This targeted investigation formed the basis for the Swedish court's ruling that sentenced the individuals to prison and significant financial penalties for their role in facilitating access to copyrighted material.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796723502,
+  "id": "chatcmpl-vj76a9x1qd3e014gsn1p",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 194,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1580,
+   "prompt_tokens_details": null,
+   "total_tokens": 1774
   }
  },
  "e2ae0ca55720eea3e9eb821d6965874d98328e2dcb874e4b018ab93aad21e042": {
@@ -591,8 +509,8 @@
     }
    }
   ],
-  "created": 1796663509,
-  "id": "chatcmpl-4fpxe0rmisj4rdlp4bsxdb",
+  "created": 1796723495,
+  "id": "chatcmpl-gcm08kvlnwoe5h62dwkt4a",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,

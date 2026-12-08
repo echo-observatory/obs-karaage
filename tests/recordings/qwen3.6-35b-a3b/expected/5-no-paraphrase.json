@@ -88,17 +88,16 @@
    "actor_aliases": [
     "California"
    ],
-   "text": "Legal proceedings initiated in California argue that Sony BMG’s digital rights management software, which installs a hidden rootkit on Windows computers, violates state consumer protection and computer spyware laws. The litigation asserts that the deceptive installation process and the resulting security vulnerabilities constitute unfair competition, demanding legal accountability for the undisclosed risks imposed on users.",
-   "text_short": "California lawsuits argue Sony BMG's hidden DRM software violates state consumer protection and spyware laws.",
+   "text": "The November 1 lawsuit in California asserts that Sony BMG's digital rights management software violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law by secretly installing a rootkit that creates security vulnerabilities on users' Windows computers.",
    "char_start": 471,
    "char_end": 680,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1333,
+    "rouge2_precision": 0.4348,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -107,14 +106,13 @@
    "actor_aliases": [
     "Sony BMG Music Entertainment Vice President"
    ],
-   "text": "A Sony BMG executive argues that the average consumer’s lack of technical knowledge regarding rootkits means they should not be concerned about the security risks posed by the company’s digital rights management software. This position suggests that user awareness is a prerequisite for valid concern, implying that the hidden nature of the software does not constitute a harm if users are unaware of its existence.",
-   "text_short": "A Sony executive argues consumers should not care about hidden rootkits due to their lack of technical awareness.",
+   "text": "Most consumers do not understand what a rootkit is, so they should not be concerned about its presence, according to a Sony BMG Music Entertainment Vice President who defends the company's deceptive digital rights management practices as harmless.",
    "char_start": 680,
    "char_end": 1212,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1176,
+    "rouge2_precision": 0.2895,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -126,17 +124,16 @@
    "actor_aliases": [
     "New York"
    ],
-   "text": "Legal action planned in New York seeks to secure financial restitution for consumers across the United States who were affected by Sony BMG’s digital rights management software. This lawsuit aims to address the widespread impact of the deceptive installation practices and security vulnerabilities, extending the scope of legal recourse beyond state-specific claims to a national level.",
-   "text_short": "A planned New York lawsuit seeks nationwide financial restitution for consumers affected by Sony BMG's DRM software.",
+   "text": "The upcoming lawsuit in New York seeks nationwide consumer restitution for the harms caused by Sony BMG's deceptive digital rights management software, which installs hidden rootkits that compromise computer security without explicit user consent.",
    "char_start": 680,
    "char_end": 1212,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2353,
+    "rouge2_precision": 0.2059,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -147,16 +144,15 @@
     "the CEO of First 4 Internet",
     "the company that created the software"
    ],
-   "text": "The creator of Sony BMG’s digital rights management software characterizes the program as benign content, dismissing concerns about its hidden rootkit and security implications. This assertion attempts to frame the software as harmless despite its ability to create vulnerabilities in user systems and its undisclosed installation methods, contradicting security experts' warnings about the risks involved.",
-   "text_short": "The software creator dismisses security concerns by characterizing Sony BMG's DRM as benign content.",
+   "text": "The software developed by First 4 Internet constitutes benign content, a claim made by CEO Mathew Gilliat-Smith that contradicts security experts' warnings about the hidden rootkit's ability to create vulnerabilities and expose users to trojan horse attacks.",
    "char_start": 680,
    "char_end": 1212,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2143,
+    "rouge2_precision": 0.1842,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   },
@@ -167,16 +163,15 @@
     "Thomas Hesse",
     "of Sony BMG"
    ],
-   "text": "Sony BMG has implemented copy protection measures on 60 percent of its CDs released in the United States and intends to extend this practice to 100 percent of its US catalog by early 2006, prioritizing strict digital rights management over consumer transparency regarding hidden software components.",
-   "text_short": "Sony BMG plans to apply copy protection to all US CDs by early 2006, expanding its current 60 percent coverage.",
+   "text": "Sony BMG has implemented copy protection on 60 percent of its US CDs and aims to apply it to 100 percent by early 2006, a strategy that prioritizes strict digital rights management over consumer transparency and security, thereby justifying the installation of hidden rootkit software that violates consumer protection laws and sparks class action lawsuits.",
    "char_start": 1826,
    "char_end": 2047,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.3111,
+    "rouge2_precision": 0.1481,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   }
