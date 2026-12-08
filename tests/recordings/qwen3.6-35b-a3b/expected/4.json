@@ -12,7 +12,8 @@
   {
    "canonical_name": "U.S. Supreme Court",
    "aliases": [
-    "the court"
+    "the court",
+    "the Justices"
    ],
    "kind": "organisation",
    "spans": [
@@ -54,13 +55,13 @@
    "actor_aliases": [
     "Justice David Souter"
    ],
-   "text": "Legal responsibility for third-party actions falls on entities that distribute devices with the clear intent to encourage copyright violations, whether through explicit statements or affirmative actions. This outcome holds true even if the device serves legitimate purposes. The decision clarifies that liability for user infringement arises from active promotion of illegal use, which exceeds simple distribution coupled with awareness of potential third-party actions.",
+   "text": "Legal responsibility for third-party copyright infringement falls on entities that distribute devices with the specific intent of encouraging such violations. This intent is shown through clear statements or active measures that go beyond simply distributing the device while knowing about third-party actions. These entities are liable regardless of whether the device has legitimate uses.",
    "char_start": 328,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0781,
+    "rouge2_precision": 0.1091,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -71,16 +72,17 @@
    "actor": "U.S. Supreme Court",
    "actor_aliases": [
     "U.S. Supreme Court",
-    "the court"
+    "the court",
+    "the Justices"
    ],
-   "text": "Businesses established with the primary purpose of enabling users to commit copyright violations must be held legally liable for that infringement. This principle ensures that companies designed to facilitate illegal copying cannot escape responsibility simply because their technology might also have legitimate applications, thereby closing loopholes for bad-faith business models.",
+   "text": "Companies created to help users break copyright rules face legal consequences for those violations.",
    "char_start": 328,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.12,
-    "paraphrased": false,
+    "rouge2_precision": 0.0,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -92,14 +94,14 @@
     "Fred von Lohmann",
     "senior staff attorney for the EFF"
    ],
-   "text": "The Supreme Court's failure to provide a clear legal test for what constitutes inducement will discourage innovators who are unsure of their project's legality. By leaving specific legal standards to lower courts, the ruling creates uncertainty for technology developers, potentially stifling innovation among those who cannot clearly determine whether their business models will be deemed to actively encourage copyright infringement.",
+   "text": "Innovators may be deterred from pursuing uncertain projects due to the court's lack of a definitive legal standard for determining copyright infringement inducement.",
    "char_start": 895,
    "char_end": 1707,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2459,
-    "paraphrased": false,
+    "rouge2_precision": 0.1304,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }

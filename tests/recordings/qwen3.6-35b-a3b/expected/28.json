@@ -5,13 +5,15 @@
  "warnings": [],
  "text_length": 1561,
  "text_sha256": "c7c3c5162f91e97e261f3473094142731f9883634ecda0c2d0a2ba9f6ce8c525",
- "main_point": "The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal precedent that empowers rights holders to combat piracy while sparking debate over the balance between intellectual property protection and internet access.",
+ "main_point": "The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal precedent that empowers rights holders to combat piracy while sparking debate over the balance between intellectual property enforcement and internet access.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
   {
    "canonical_name": "Peter Tonagh",
-   "aliases": [],
+   "aliases": [
+    "the chief executive of copyright holders Foxtel"
+   ],
    "kind": "person",
    "spans": [
     [
@@ -22,7 +24,9 @@
   },
   {
    "canonical_name": "Graham Bruke",
-   "aliases": [],
+   "aliases": [
+    "co-executive of the other copyright holder in the case, Village Roadshow"
+   ],
    "kind": "person",
    "spans": [
     [
@@ -37,16 +41,17 @@
    "id": "28-s1",
    "actor": "Peter Tonagh",
    "actor_aliases": [
-    "Peter Tonagh"
+    "Peter Tonagh",
+    "the chief executive of copyright holders Foxtel"
    ],
-   "text": "The Australian Federal Court's order for Internet service providers to block five major copyright-infringing websites represents a decisive legal measure to combat digital piracy and educate the public that accessing content through these platforms constitutes theft, thereby reinforcing the rights of content holders like Foxtel to enforce intellectual property protections.",
+   "text": "The Australian Federal Court mandated that internet service providers block five prominent websites involved in copyright infringement, such as Pirate Bay and SolarMovie. This ruling establishes a crucial legal precedent. It directly addresses piracy and informs the public that using these sites to access content is theft.",
    "char_start": 0,
    "char_end": 1561,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2745,
-    "paraphrased": false,
+    "rouge2_precision": 0.2609,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -55,18 +60,19 @@
    "id": "28-s2",
    "actor": "Graham Bruke",
    "actor_aliases": [
-    "Graham Bruke"
+    "Graham Bruke",
+    "co-executive of the other copyright holder in the case, Village Roadshow"
    ],
-   "text": "Individuals who pirate copyrighted material are characterized as leeches and thieves, comparable to heroin sellers, a stance that underscores the severity of intellectual property violations and justifies the aggressive legal actions taken by rights holders like Village Roadshow to block access to infringing sites such as Pirate Bay and SolarMovie.",
+   "text": "Individuals who pirate copyrighted material are characterized as leeches and thieves, comparable to heroin sellers, reflecting the stance of copyright holders Foxtel and Village Roadshow who initiated the legal action to block these websites.",
    "char_start": 0,
    "char_end": 1561,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.2449,
-    "paraphrased": false,
+    "rouge2_precision": 0.4242,
+    "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   }
  ],

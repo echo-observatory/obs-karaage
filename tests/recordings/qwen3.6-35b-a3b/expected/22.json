@@ -5,18 +5,31 @@
  "warnings": [],
  "text_length": 1640,
  "text_sha256": "304e2cebefdff49a89687195d4aadc4fdb8952f81acc921b87fe2b0bf11d0aa5",
- "main_point": "Aaron Swartz's arrest for downloading JSTOR articles highlights the conflict between open access advocates and restrictive academic publishing, raising stakes for digital rights and free information.",
+ "main_point": "Aaron Swartz, a prominent open-source advocate, faces severe criminal charges for downloading academic journals from JSTOR, sparking a backlash where supporters illegally distribute public domain papers to protest the prosecution.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
   {
-   "canonical_name": "U.S. District Court in Massachusetts",
+   "canonical_name": "indictment",
    "aliases": [],
-   "kind": "organisation",
+   "kind": null,
    "spans": [
     [
      513,
-     1001
+     913
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Greg Maxwell",
+   "aliases": [
+    "a contributor to Wikipedia and Wikimedia Commons"
+   ],
+   "kind": "person",
+   "spans": [
+    [
+     1288,
+     1640
     ]
    ]
   }
@@ -24,19 +37,38 @@
  "statements": [
   {
    "id": "22-s1",
-   "actor": "U.S. District Court in Massachusetts",
+   "actor": "indictment",
    "actor_aliases": [
-    "U.S. District Court in Massachusetts"
+    "indictment"
    ],
-   "text": "The U.S. District Court in Massachusetts has indicted Aaron Swartz for allegedly bypassing institutional security by connecting a laptop to the MIT network and using automated scripts to download a substantial portion of JSTOR’s academic archives, resulting in a $100,000 bail and felony charges that underscore the severe legal risks associated with challenging restrictive academic publishing models.",
+   "text": "After Aaron Swartz plugged a laptop into the MIT network inside a computer lab and utilized a script to retrieve JSTOR documents, he handed back the storage device. Although JSTOR chose not to file a civil lawsuit, the U.S. District Court in Massachusetts brought criminal charges against him.",
    "char_start": 513,
-   "char_end": 1001,
+   "char_end": 913,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2373,
-    "paraphrased": false,
+    "rouge2_precision": 0.2917,
+    "paraphrased": true,
     "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "22-s2",
+   "actor": "Greg Maxwell",
+   "actor_aliases": [
+    "Greg Maxwell",
+    "a contributor to Wikipedia and Wikimedia Commons"
+   ],
+   "text": "In response to the legal charges against Aaron Swartz, Greg Maxwell released a file on The Pirate Bay. The file weighed 33 gigabytes and included academic articles from the Philosophical Transactions of the Royal Society. These documents, which entered the public domain prior to 1923, were previously accessible only through paid subscriptions to JSTOR. Maxwell’s decision to distribute these materials functioned as a direct objection to the legal proceedings.",
+   "char_start": 1288,
+   "char_end": 1640,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.1739,
+    "paraphrased": true,
+    "in_text": "uncertain",
     "actor_correct": "yes"
    }
   }

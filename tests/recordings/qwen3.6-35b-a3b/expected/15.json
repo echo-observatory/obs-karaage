@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 1194,
  "text_sha256": "01ae3fa28f5449d93958c0c64275ec955d1a7678d584222994b135886253e066",
- "main_point": "A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site dismisses the verdict as mere theater and vows to continue operations while appealing.",
+ "main_point": "A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site’s operators dismiss the verdict as mere theater, insisting the platform will remain operational and appeal the ruling.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
@@ -55,16 +55,16 @@
     "Stockholm district court",
     "a statement released by the court"
    ],
-   "text": "The Stockholm district court has convicted four administrators of The Pirate Bay of being accessories to copyright infringement, sentencing each to one year in prison and ordering them to pay substantial damages. This legal judgment establishes a formal precedent for holding file-sharing platform operators accountable for facilitating unauthorized distribution of copyrighted material, thereby imposing significant personal and financial penalties on those responsible for maintaining the site's infrastructure.",
+   "text": "Four people were convicted by the Stockholm district court of aiding and abetting copyright infringement, and each received a one-year prison sentence.",
    "char_start": 337,
    "char_end": 575,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1324,
-    "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
+    "rouge2_precision": 0.2273,
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
@@ -74,13 +74,13 @@
     "a spokesman for TPB",
     "TPB"
    ],
-   "text": "The file-sharing platform The Pirate Bay will continue its operations regardless of the recent Swedish court verdict, dismissing the sentencing of its administrators as mere media theater. The site maintains that it will not pay the imposed damages and will appeal the decision, asserting that the legal proceedings do not threaten the availability of file-sharing services or the personal safety of its operators, thereby rejecting the court's attempt to dismantle the platform through punitive measures.",
+   "text": "The file-sharing site The Pirate Bay will remain operational and unaffected by the verdict, dismissing the court's ruling as mere media theater and refusing to pay the imposed damages.",
    "char_start": 575,
    "char_end": 1097,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1039,
+    "rouge2_precision": 0.0667,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

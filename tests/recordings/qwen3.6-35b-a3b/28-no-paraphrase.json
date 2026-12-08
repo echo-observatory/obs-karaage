@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Peter Tonagh\", \"other\": [], \"kind\": \"person\", \"passages\": [{\"cue\": 14, \"segments\": [15, 16]}]}, {\"main\": \"Graham Bruke\", \"other\": [], \"kind\": \"person\", \"passages\": [{\"cue\": 17, \"segments\": [18, 19]}]}]}",
+     "content": "{\"sources\": [{\"main\": \"Peter Tonagh\", \"other\": [\"the chief executive of copyright holders Foxtel\"], \"kind\": \"person\", \"passages\": [{\"cue\": 14, \"segments\": [15, 16]}]}, {\"main\": \"Graham Bruke\", \"other\": [\"co-executive of the other copyright holder in the case, Village Roadshow\"], \"kind\": \"person\", \"passages\": [{\"cue\": 17, \"segments\": [18, 19]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796723485,
-  "id": "chatcmpl-7ddmc21lujm1l1r3t8slk5",
+  "created": 1796768164,
+  "id": "chatcmpl-ac4fkjjvuhognquq5df8h6",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 88,
+   "completion_tokens": 114,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -37,10 +37,10 @@
    },
    "prompt_tokens": 1060,
    "prompt_tokens_details": null,
-   "total_tokens": 1148
+   "total_tokens": 1174
   }
  },
- "40028547c9d9fe022c936c9772c34960746846979daef4408fef07cb00ff8798": {
+ "4c43d7778b284a375c0700c48558c4db7a08a2be4ef9a8fabffbb6a180237837": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Peter Tonagh\": [\"This judgment is a major step in combating piracy and educating the public that accessing content through these sites is theft.\"], \"Graham Bruke\": [\"People who pirate copyrighted material are 'leeches and thieves' and should be compared to heroin sellers.\"]}",
+     "content": "{\"Peter Tonagh\": [\"The judgment is a major step in combating piracy and educating the public that accessing content through these sites is theft.\"], \"Graham Bruke\": [\"People who pirate copyrighted material are 'leeches and thieves' and should be compared to heroin sellers.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796723487,
-  "id": "chatcmpl-o83yzx11a9jcr5z0lj9u9q",
+  "created": 1796768166,
+  "id": "chatcmpl-aho1vwa8u1vhpphgwpuilv",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -76,53 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1003,
+   "prompt_tokens": 1015,
    "prompt_tokens_details": null,
-   "total_tokens": 1062
+   "total_tokens": 1074
   }
  },
- "793be67dcc365eb9ec5f33afd1acb84d3dc813537f598f69bb297e2d52a328f4": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"This judgment is a major step in combating piracy and educating the public that\", \"rephrased\": \"The Australian Federal Court's order for Internet service providers to block five major copyright-infringing websites represents a critical measure for directly combating online piracy and educating the public that accessing content through these platforms constitutes theft, thereby reinforcing the legal and ethical boundaries of digital content consumption.\"}, \"1\": {\"original\": \"People who pirate copyrighted material are 'leeches and thieves' and should be\", \"rephrased\": \"Individuals who pirate copyrighted material are characterized as leeches and thieves, warranting a comparison to heroin sellers, which underscores the severe moral and societal harm caused by unauthorized distribution of protected content and justifies the aggressive legal actions taken by copyright holders like Foxtel and Village Roadshow to suppress such activities.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796723488,
-  "id": "chatcmpl-wsl74i1n3s91e5aui3mqmx",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 178,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1560,
-   "prompt_tokens_details": null,
-   "total_tokens": 1738
-  }
- },
- "b1d34a95f1dc8317e05dcef43ad90513c4ffc1f2a08386910f202b5fd4c8e62a": {
+ "6ddf084cda7e49007b219ecf45680096e7aee2177872f951cc472e249162446e": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -140,8 +99,8 @@
     }
    }
   ],
-  "created": 1796723491,
-  "id": "chatcmpl-mhx0dlv0eavv0qiudru78",
+  "created": 1796768170,
+  "id": "chatcmpl-s93wwprlcx13c8wc1qtft",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -158,9 +117,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 753,
+   "prompt_tokens": 732,
    "prompt_tokens_details": null,
-   "total_tokens": 788
+   "total_tokens": 767
+  }
+ },
+ "94359c68eed7e82c5bcb9a490c5ae20db224e6e1da3283805752d1d2ef71339a": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"The judgment is a major step in combating piracy and educating the public that\", \"rephrased\": \"The Australian Federal Court's order requiring internet service providers to block five major copyright-infringing websites, including Pirate Bay and SolarMovie, represents a significant legal precedent that directly combats piracy and educates the public that accessing content through these sites constitutes theft.\"}, \"1\": {\"original\": \"People who pirate copyrighted material are 'leeches and thieves' and should be\", \"rephrased\": \"Individuals who pirate copyrighted material are characterized as leeches and thieves, comparable to heroin sellers, reflecting the stance of copyright holders Foxtel and Village Roadshow who initiated the legal action to block these websites.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796768167,
+  "id": "chatcmpl-68gs4o8hc8n7y2imzqat34",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 157,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1658,
+   "prompt_tokens_details": null,
+   "total_tokens": 1815
   }
  },
  "c59396cec59e9bed774698bdc5070fcb5d838626cccbd6fcbd6eaeedf3406fcc": {
@@ -172,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"main_point\": \"The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal precedent in combating online piracy and protecting intellectual property rights.\"}",
+     "content": "{\"main_point\": \"The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal precedent that empowers rights holders to combat piracy while sparking debate over the balance between intellectual property enforcement and internet access.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +181,8 @@
     }
    }
   ],
-  "created": 1796723486,
-  "id": "chatcmpl-e8qe5aso54reecky4ame",
+  "created": 1796768166,
+  "id": "chatcmpl-uziurqpijxinfm4y1mnd4n",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -191,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 39,
+   "completion_tokens": 51,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -201,7 +201,7 @@
    },
    "prompt_tokens": 587,
    "prompt_tokens_details": null,
-   "total_tokens": 626
+   "total_tokens": 638
   }
  }
 }

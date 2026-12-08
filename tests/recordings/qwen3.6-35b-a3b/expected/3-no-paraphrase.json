@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 1876,
  "text_sha256": "6424340432b09d20bbcaedd31df34fabb5efb6fbe7c013f34fc1d7a565eb25e1",
- "main_point": "As the Supreme Court weighs the Grokster file-sharing case, EFF protesters ironically had MPAA's Jack Valenti sign Betamax tapes, highlighting the stark contrast between his 1982 condemnation of VCRs and today's digital distribution challenges.",
+ "main_point": "As the Supreme Court weighs the Grokster file-sharing case, EFF protesters ironically had MPAA’s Jack Valenti sign Betamax tapes, highlighting the stark contrast between his 1982 condemnation of VCRs and today’s digital distribution challenges.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
@@ -31,8 +31,8 @@
    "kind": "person",
    "spans": [
     [
-     658,
-     957
+     713,
+     847
     ]
    ]
   },
@@ -45,7 +45,7 @@
    "kind": "person",
    "spans": [
     [
-     1154,
+     1269,
      1458
     ]
    ]
@@ -59,13 +59,13 @@
     "Annalee Newitz",
     "EFF Media Coordinator"
    ],
-   "text": "Electronic Frontier Foundation protesters at the Supreme Court asked former MPAA president Jack Valenti to sign a Betamax tape, using the act to underscore the irony of his historical opposition to VCR technology while the court now considers digital file-sharing cases like Grokster.",
+   "text": "EFF Media Coordinator Annalee Newitz asked Jack Valenti, the former president of the Motion Picture Association of America, to sign a Betamax tape while he was arriving at the US Supreme Court for the MGM v. Grokster hearing.",
    "char_start": 297,
-   "char_end": 658,
+   "char_end": 515,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0698,
+    "rouge2_precision": 0.3784,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -73,19 +73,19 @@
   },
   {
    "id": "3-s2",
-   "actor": "Jack Valenti",
+   "actor": "Sheryl Crow",
    "actor_aliases": [
-    "Jack Valenti",
-    "until recently the president of the Motion Picture Association of America",
-    "MPAA"
+    "Sheryl Crow",
+    "Recording Artists' Coalition spokesperson",
+    "professional singer"
    ],
-   "text": "The introduction of VCR technology poses a severe threat to American film producers and the public, comparable to the danger posed by the Boston Strangler to a woman home alone, a stance taken by Jack Valenti during 1982 congressional testimony opposing the Betamax format.",
-   "char_start": 658,
-   "char_end": 957,
+   "text": "Recording Artists' Coalition spokesperson Sheryl Crow highlights that Betamax technology produced copies of measurably inferior quality, whereas the Grokster file-sharing software allows for the distribution of millions of perfectly reproduced digital copies.",
+   "char_start": 515,
+   "char_end": 1458,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.186,
+    "rouge2_precision": 0.3438,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -93,19 +93,19 @@
   },
   {
    "id": "3-s3",
-   "actor": "Sheryl Crow",
+   "actor": "Jack Valenti",
    "actor_aliases": [
-    "Sheryl Crow",
-    "Recording Artists' Coalition spokesperson",
-    "professional singer"
+    "Jack Valenti",
+    "until recently the president of the Motion Picture Association of America",
+    "MPAA"
    ],
-   "text": "Unlike Betamax technology, which produced copies of measurably inferior quality, digital file-sharing tools like Grokster enable the distribution of millions of perfectly reproduced copies, creating a distinct challenge for copyright enforcement that differs from the physical limitations of earlier media formats.",
-   "char_start": 957,
-   "char_end": 1876,
+   "text": "In 1982 testimony before the US Congress opposing Sony's Betamax video cassette recorder, Jack Valenti stated that the VCR was to the American film producer and the American public as the Boston strangler was to the woman home alone.",
+   "char_start": 515,
+   "char_end": 1458,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1951,
+    "rouge2_precision": 0.6667,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
