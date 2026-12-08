@@ -1,3 +1,33 @@
+"""Step 5: rephrase each extracted statement so that it is understandable in isolation.
+
+What the step is for, and why its rules are as they are (#81):
+
+- **The extracted statement is a seed.** Extraction works excerpt by excerpt, so that the
+  statements cover the whole text instead of summing it up in a few claims at the level of
+  the document, too general to be useful. Rephrasing fleshes the seed out in its context,
+  the excerpts around it, into a statement that stands on its own.
+- **Backdrop.** A statement is placed as a contribution to a topic. When it is far from the
+  topic, because the document covers several things, several facets of the topic or takes
+  detours, the context to add is how this statement ties to the topic, or to an argument
+  that someone (byline, quoted actor or source) makes about it. Statements unrelated to the
+  topic should go, which can be done after this step. The backdrop is now the article's
+  main point, which is irrelevant when an off-topic article gets through; it is to come from
+  a corpus anchor, a text defining the topic, possibly combined with the main point.
+- **Typology of claims** (a problem, a solution, expertise, blame, a problem frame, values):
+  it nudges the model to make explicit the context that is useful sociologically. It can also
+  lead the model to add what the actor didn't say: the two are to be balanced. The typology
+  itself is expected to change.
+- **Self-contained:** the core of the step. Where a statement isn't, that's where to act.
+- **As the actor's own position:** for self-containment and homogeneity. Narrative framing is
+  removed, so that each statement reads as stated as a fact, from the point of view of
+  someone not involved in the situation.
+- **No attribution inside the statement:** only to avoid "X says X says Y". Attribution is
+  carried by the metadata.
+- **Length:** no target. Sizes are evened out by claim inference downstream; a length target
+  made the model pad statements with claims of its own. Only a statement growing far too
+  long is to avoid.
+"""
+
 import json
 import logging
 import html as html_lib
