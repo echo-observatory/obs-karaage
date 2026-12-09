@@ -54,13 +54,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "A judicial body in Sweden handed down a ruling that imposed a prison term of no less than 12 months, alongside a financial penalty of $3.5 million, on four people who operated The Pirate Bay. The charges stemmed from their role as accessories to copyright infringement.",
+   "text": "Four individuals who managed The Pirate Bay were ordered by a court in Sweden to serve a minimum of one year behind bars and pay $3.5 million in compensation for aiding copyright violations.",
    "char_start": 0,
    "char_end": 337,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1739,
+    "rouge2_precision": 0.2105,
+    "rouge2_precision_all": 0.303,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -79,7 +80,8 @@
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2273,
+    "rouge2_precision": 0.125,
+    "rouge2_precision_all": 0.2273,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
@@ -91,14 +93,15 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Four people received one-year prison terms after being found guilty of violating copyright regulations, a decision that the Stockholm district court has now confirmed.",
+   "text": "The Stockholm district court confirmed the guilty verdicts and one-year prison sentences for the four individuals charged with breaching copyright laws.",
    "char_start": 337,
    "char_end": 575,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.25,
-    "paraphrased": true,
+    "rouge2_precision": 0.2857,
+    "rouge2_precision_all": 0.4286,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -115,7 +118,8 @@
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1,
+    "rouge2_precision": 0.125,
+    "rouge2_precision_all": 0.1,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -134,7 +138,8 @@
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0526,
+    "rouge2_precision": 0.0625,
+    "rouge2_precision_all": 0.0526,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -152,7 +157,8 @@
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2963,
+    "rouge2_precision": 0.2632,
+    "rouge2_precision_all": 0.2963,
     "paraphrased": false,
     "in_text": "uncertain",
     "actor_correct": "yes"

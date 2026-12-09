@@ -87,16 +87,17 @@
    "actor_aliases": [
     "California"
    ],
-   "text": "Sony BMG's music discs contain DRM that breaks three specific laws: the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.",
+   "text": "The DRM software installed on Sony BMG music discs violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.",
    "char_start": 471,
    "char_end": 680,
-   "valid": false,
-   "rejection_reason": "too similar to source",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.5862,
-    "paraphrased": true,
+    "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.6667,
+    "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -111,7 +112,8 @@
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.0811,
+    "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.0811,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
@@ -124,13 +126,14 @@
     "Mathew Gilliat-Smith",
     "the CEO of First 4 Internet"
    ],
-   "text": "The programs embedded in Sony BMG audio discs do not pose a threat.",
+   "text": "The software on Sony BMG music discs is harmless content.",
    "char_start": 680,
    "char_end": 969,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0833,
+    "rouge2_precision": 0.2,
+    "rouge2_precision_all": 0.3333,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -148,10 +151,11 @@
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.069,
+    "rouge2_precision": 0.0833,
+    "rouge2_precision_all": 0.069,
     "paraphrased": true,
     "in_text": "no",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -161,14 +165,15 @@
     "Thomas Hesse",
     "of Sony BMG"
    ],
-   "text": "As of now, 60% of Sony BMG CDs distributed in the US feature copy protection. The company plans to extend this technology to all its US releases by early 2006.",
+   "text": "Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with the company aiming to apply this technology to 100 percent of its US releases by early 2006.",
    "char_start": 1893,
    "char_end": 2047,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2414,
-    "paraphrased": true,
+    "rouge2_precision": 0.2353,
+    "rouge2_precision_all": 0.4848,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }

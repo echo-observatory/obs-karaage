@@ -97,7 +97,8 @@
    "valid": false,
    "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.4615,
+    "rouge2_precision": 0.3846,
+    "rouge2_precision_all": 0.4615,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -118,7 +119,8 @@
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1163,
+    "rouge2_precision": 0.0526,
+    "rouge2_precision_all": 0.1163,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -131,16 +133,17 @@
     "Accessnow.org",
     "US-based pressure group"
    ],
-   "text": "The United States enjoys a structural competitive advantage over other signatories of the Anti-Counterfeiting Trade Agreement, including Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea.",
+   "text": "Among the signatories of the Anti-Counterfeiting Trade Agreement, which are Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States, the United States holds a structural competitive advantage over the other countries.",
    "char_start": 2558,
    "char_end": 2967,
    "valid": false,
    "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.5556,
+    "rouge2_precision": 0.4167,
+    "rouge2_precision_all": 0.6,
     "paraphrased": true,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
@@ -156,7 +159,8 @@
    "valid": false,
    "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.3939,
+    "rouge2_precision": 0.3636,
+    "rouge2_precision_all": 0.3939,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"

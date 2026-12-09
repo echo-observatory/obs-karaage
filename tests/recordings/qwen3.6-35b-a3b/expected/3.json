@@ -59,14 +59,15 @@
     "Annalee Newitz",
     "EFF Media Coordinator"
    ],
-   "text": "Annalee Newitz, who serves as the Media Coordinator for EFF, asked Jack Valenti, the former president of the Motion Picture Association of America, to sign a Betamax tape as he arrived at the US Supreme Court for the MGM v. Grokster hearing.",
+   "text": "EFF Media Coordinator Annalee Newitz asked Jack Valenti, the former president of the Motion Picture Association of America, to sign a Betamax tape while he was arriving at the US Supreme Court for the MGM v. Grokster hearing.",
    "char_start": 297,
    "char_end": 515,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2683,
-    "paraphrased": true,
+    "rouge2_precision": 0.1818,
+    "rouge2_precision_all": 0.3784,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -79,16 +80,17 @@
     "Recording Artists' Coalition spokesperson",
     "professional singer"
    ],
-   "text": "Sheryl Crow, who serves as the spokesperson for the Recording Artists' Coalition, points out that Betamax technology created copies of significantly lower quality. In contrast, Grokster file-sharing software enables the distribution of millions of digital copies that are exact reproductions.",
+   "text": "Recording Artists' Coalition spokesperson Sheryl Crow highlights that Betamax technology produced copies of measurably inferior quality, whereas the Grokster file-sharing software allows for the distribution of millions of perfectly reproduced digital copies.",
    "char_start": 515,
    "char_end": 1458,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2,
-    "paraphrased": true,
+    "rouge2_precision": 0.25,
+    "rouge2_precision_all": 0.3438,
+    "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -102,10 +104,11 @@
    "text": "During 1982 hearings before the US Congress, Jack Valenti argued against Sony's Betamax video cassette recorder. He compared the VCR's impact on American film producers and the public to the Boston Strangler's threat to women living alone.",
    "char_start": 515,
    "char_end": 1458,
-   "valid": false,
-   "rejection_reason": "too similar to source",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.3077,
+    "rouge2_precision": 0.2273,
+    "rouge2_precision_all": 0.3077,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"

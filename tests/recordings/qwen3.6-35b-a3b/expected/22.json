@@ -41,13 +41,14 @@
    "actor_aliases": [
     "indictment"
    ],
-   "text": "After Aaron Swartz plugged a laptop into the MIT network inside a computer lab and utilized a script to retrieve JSTOR documents, he handed back the storage device. Although JSTOR chose not to file a civil lawsuit, the U.S. District Court in Massachusetts brought criminal charges against him.",
+   "text": "After Aaron Swartz plugged a laptop into the MIT network inside a computer lab and utilized a script to retrieve JSTOR documents, he handed back the storage device. Although JSTOR chose not to file a civil lawsuit, the U.S. District Court in Massachusetts proceeded with criminal charges against him.",
    "char_start": 513,
    "char_end": 913,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2917,
+    "rouge2_precision": 0.1875,
+    "rouge2_precision_all": 0.2857,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -60,15 +61,16 @@
     "Greg Maxwell",
     "a contributor to Wikipedia and Wikimedia Commons"
    ],
-   "text": "In response to the legal charges against Aaron Swartz, Greg Maxwell released a file on The Pirate Bay. The file weighed 33 gigabytes and included academic articles from the Philosophical Transactions of the Royal Society. These documents, which entered the public domain prior to 1923, were previously accessible only through paid subscriptions to JSTOR. Maxwell’s decision to distribute these materials functioned as a direct objection to the legal proceedings.",
+   "text": "After Aaron Swartz was indicted, Greg Maxwell uploaded a torrent to The Pirate Bay. This torrent contained 33 gigabytes of public domain papers from the Philosophical Transactions of the Royal Society. These papers were published before 1923. They had previously been available only at a cost from JSTOR. Maxwell’s action served as a protest against the prosecution.",
    "char_start": 1288,
    "char_end": 1640,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1739,
+    "rouge2_precision": 0.25,
+    "rouge2_precision_all": 0.3509,
     "paraphrased": true,
-    "in_text": "uncertain",
+    "in_text": "no",
     "actor_correct": "yes"
    }
   }
