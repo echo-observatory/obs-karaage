@@ -18,6 +18,9 @@ ROUGE2_THRESHOLD = 0.3
 # percentages, quantities), or as a proper noun or a number. Bigrams holding one count neither as
 # shared nor in the total. The precision over all words is reported too, as `rouge2_precision_all`.
 NAME_OR_FIGURE_POS = {"PROPN", "NUM"}
+# Nor may a statement copy MAX_COPIED_WORDS ordinary words or more in a row from its excerpt, names
+# and figures not counted: the most direct evidence that statements are never quotes (#91).
+MAX_COPIED_WORDS = 8
 # The components that tag entities and parts of speech; the parsers are not needed.
 _TAGGING_ONLY = ("parser", "benepar", "lemmatizer")
 TARGET_COSINE = 0.75
@@ -89,61 +92,90 @@ class PhrasingOverlap:
         excerpt_bigrams = set(zip(excerpt_words, excerpt_words[1:]))
         return sum(1 for b in counted if b in excerpt_bigrams) / len(counted)
 
+    def copied_run(self, text, excerpt) -> tuple[int, str]:
+        """The longest stretch of `text` copied word for word from `excerpt`: how many ordinary words
+        it holds (names and figures not counted), and the stretch itself."""
+        words = self.words(text)
+        source = " " + " ".join(w for w, _ in self.words(excerpt)) + " "
+        best, i = (0, ""), 0
+        while i < len(words):
+            end = None
+            for j in range(i + 1, len(words) + 1):
+                if " " + " ".join(w for w, _ in words[i:j]) + " " not in source:
+                    break
+                end = j
+            if end is None:
+                i += 1
+                continue
+            ordinary = sum(1 for _, fact in words[i:end] if not fact)
+            if ordinary > best[0]:
+                best = (ordinary, " ".join(w for w, _ in words[i:end]))
+            i = end
+        return best
+
+    def measure(self, text, excerpt) -> dict:
+        """Both measures that decide, and the precision over all words, which is reported only."""
+        run, stretch = self.copied_run(text, excerpt)
+        return {"rouge2": round(self(text, excerpt), 4), "rouge2_all": round(rouge2_precision(text, excerpt), 4),
+                "copied_run": run, "copied_stretch": stretch}
+
+
+def too_close(m: dict) -> bool:
+    """Whether a text measured by `PhrasingOverlap.measure` is too close to its source (#91)."""
+    return m["rouge2"] > ROUGE2_THRESHOLD or m["copied_run"] >= MAX_COPIED_WORDS
+
 
 def compute_rouge2_scores(statements: list, overlap: PhrasingOverlap) -> list[dict]:
-    """Score each rephrased statement: `rouge2_rephrased` without names and figures, which decides,
-    and `rouge2_rephrased_all` over all words."""
+    """Measure each rephrased statement against its excerpt, as `rephrased_overlap`."""
     for s in statements:
         if 'rephrased_statement' in s:
-            s['rouge2_rephrased'] = round(overlap(s['rephrased_statement'], s['excerpt']), 4)
-            s['rouge2_rephrased_all'] = round(rouge2_precision(s['rephrased_statement'], s['excerpt']), 4)
+            s['rephrased_overlap'] = overlap.measure(s['rephrased_statement'], s['excerpt'])
     return statements
 
 
-def get_metrics(source, candidate, excerpt, sim_model, overlap: PhrasingOverlap):
+def cosine_similarity(source, candidate, sim_model) -> float:
     emb1 = sim_model.encode(source, convert_to_tensor=True)
     emb2 = sim_model.encode(candidate, convert_to_tensor=True)
-    cosine = util.cos_sim(emb1, emb2).item()
-    rouge2 = overlap(candidate, excerpt)
-    return cosine, rouge2
+    return util.cos_sim(emb1, emb2).item()
 
 
-def _paraphrase_text(text, initial_rouge2, excerpt, sim_model, overlap, schema, label="A text"):
-    """Paraphrase `text`; `label` names it in the debug log."""
-    best_candidate = text
-    best_rouge2 = initial_rouge2
-    best_cosine = 1.0
-
+def _paraphrase_text(text, initial, excerpt, sim_model, overlap, schema, label="A text"):
+    """Paraphrase `text`, measured `initial` against `excerpt`, until it is no longer too close to the
+    source and keeps its meaning (cosine). Returns the candidate, its cosine and its measures; when no
+    attempt succeeds, the one least close to the source. `label` names it in the debug log."""
+    best = (text, 1.0, initial)
     prompt = (
         "Rewrite this statement using completely different vocabulary and sentence "
         f"structure, while preserving every fact and the exact same meaning:\n\n{text}"
     )
 
+    def closeness(m):
+        return (too_close(m), m["copied_run"] >= MAX_COPIED_WORDS, m["rouge2"])
+
     for i in range(MAX_ITERATIONS):
         result = llm.complete_model(PARAPHRASE_SYSTEM, prompt, schema, max_tokens=MAX_TOKENS)
         candidate = result.rephrased_statement
-        cosine, rouge2 = get_metrics(text, candidate, excerpt, sim_model, overlap)
-
-        status = "ok" if cosine >= TARGET_COSINE and rouge2 < ROUGE2_THRESHOLD else "fail"
-        log.debug("%s (ROUGE-2 %.4f), attempt %d: cosine %.3f, ROUGE-2 %.4f, %s",
-                  label, initial_rouge2, i + 1, cosine, rouge2, status)
-
-        if rouge2 < best_rouge2:
-            best_candidate = candidate
-            best_rouge2 = rouge2
-            best_cosine = cosine
-
-        if cosine >= TARGET_COSINE and rouge2 < ROUGE2_THRESHOLD:
-            return candidate, cosine, rouge2
+        cosine = cosine_similarity(text, candidate, sim_model)
+        m = overlap.measure(candidate, excerpt)
+        ok = cosine >= TARGET_COSINE and not too_close(m)
+        log.debug("%s (ROUGE-2 %.4f, copied run %d), attempt %d: cosine %.3f, ROUGE-2 %.4f, copied run %d, %s",
+                  label, initial["rouge2"], initial["copied_run"], i + 1, cosine, m["rouge2"], m["copied_run"],
+                  "ok" if ok else "fail")
+        if ok:
+            return candidate, cosine, m
+        if closeness(m) < closeness(best[2]):
+            best = (candidate, cosine, m)
 
         feedback = []
         if cosine < TARGET_COSINE:
             feedback.append("The meaning has drifted. Preserve all the original facts and framing exactly.")
-        if rouge2 >= ROUGE2_THRESHOLD:
+        if m["rouge2"] > ROUGE2_THRESHOLD:
             feedback.append(
-                f"Too many phrases are shared with the source text ({rouge2:.0%} bigram overlap). "
+                f"Too many phrases are shared with the source text ({m['rouge2']:.0%} bigram overlap). "
                 "Use entirely different sentence structures and word choices."
             )
+        if m["copied_run"] >= MAX_COPIED_WORDS:
+            feedback.append(f'It copies the source word for word: "{m["copied_stretch"]}". Reword this passage.')
 
         prompt = (
             f"Your last attempt failed. Feedback: {' '.join(feedback)}\n\n"
@@ -152,37 +184,33 @@ def _paraphrase_text(text, initial_rouge2, excerpt, sim_model, overlap, schema, 
             "Try again with a fresh approach."
         )
 
-    return best_candidate, best_cosine, best_rouge2
+    return best
 
 
 def paraphrase_statements(statements: list, sim_model, overlap: PhrasingOverlap) -> list[dict]:
-    """Paraphrase each rephrased statement whose ROUGE-2 precision is above the threshold."""
-    flagged = [s for s in statements if s.get('rouge2_rephrased', 0) > ROUGE2_THRESHOLD]
+    """Paraphrase each rephrased statement too close to its excerpt (`too_close`)."""
+    flagged = [s for s in statements if 'rephrased_overlap' in s and too_close(s['rephrased_overlap'])]
     for s in tqdm(flagged, desc="Paraphrasing statements"):
-        candidate, cosine, rouge2 = _paraphrase_text(
-            s['rephrased_statement'], s['rouge2_rephrased'], s['excerpt'], sim_model, overlap, ParaphraseResult,
+        candidate, cosine, m = _paraphrase_text(
+            s['rephrased_statement'], s['rephrased_overlap'], s['excerpt'], sim_model, overlap, ParaphraseResult,
             f"Statement {s['id']}",
         )
         s['paraphrased_statement'] = candidate
-        s['paraphrased_rouge2_rephrased'] = round(rouge2, 4)
-        s['paraphrased_rouge2_all'] = round(rouge2_precision(candidate, s['excerpt']), 4)
+        s['paraphrased_overlap'] = m
         s['paraphrased_cosine_rephrased'] = round(cosine, 4)
     return statements
 
 
 def record_final_versions(statements: list) -> list[dict]:
     """Record whether each statement was paraphrased, and its final version, which validation and
-    the output read: `final_text` and its ROUGE-2 precision, `final_rouge2` without names and figures
-    and `final_rouge2_all` over all words (None for a statement whose rephrasing failed). The version
-    from before paraphrasing stays, for the report."""
+    the output read: `final_text` and its measures against the excerpt, `final_overlap` (None for a
+    statement whose rephrasing failed). The version from before paraphrasing stays, for the report."""
     for s in statements:
         s['paraphrased'] = 'paraphrased_statement' in s
         if s['paraphrased']:
-            s['final_text'], s['final_rouge2'] = s['paraphrased_statement'], s['paraphrased_rouge2_rephrased']
-            s['final_rouge2_all'] = s['paraphrased_rouge2_all']
+            s['final_text'], s['final_overlap'] = s['paraphrased_statement'], s['paraphrased_overlap']
         else:
-            s['final_text'], s['final_rouge2'] = s.get('rephrased_statement'), s.get('rouge2_rephrased')
-            s['final_rouge2_all'] = s.get('rouge2_rephrased_all')
+            s['final_text'], s['final_overlap'] = s.get('rephrased_statement'), s.get('rephrased_overlap')
     return statements
 
 
@@ -202,46 +230,89 @@ def step_6_paraphrase(rephrased_statements, sim_model, nlp, enabled=True):
     return statements, html
 
 
+MEASURES_HTML = (
+    "<p>Statements must never be quotes of their source. Each one is measured against its excerpt in two ways, "
+    "and is <b>too close to the source</b> when either measure crosses its threshold:</p>"
+    "<ul>"
+    "<li><b>Shared word pairs</b> (ROUGE-2 precision): the share of the statement's pairs of consecutive words "
+    f"that also occur in the excerpt. Too close above {ROUGE2_THRESHOLD:.2f}.</li>"
+    "<li><b>Longest copied stretch</b>: the most words the statement copies in a row from the excerpt. "
+    f"Too close at {MAX_COPIED_WORDS} words or more.</li>"
+    "</ul>"
+    "<p>Both leave out names and figures: words that spaCy (<code>en_core_web_md</code>) tags as part of a named "
+    "entity (people, organisations, places, nationalities, laws, works, events, products, dates, times, numbers, "
+    "amounts, percentages, quantities), as a proper noun or as a number. They are facts, which can't be reworded; "
+    "the measures are about the source's phrasing. Shared word pairs over all words, names and figures included, "
+    "are reported too, but don't decide.</p>"
+)
+
+
+def _measures(m: dict | None) -> str:
+    if not m:
+        return ""
+    stretch = f" (“{html_lib.escape(m['copied_stretch'])}”)" if m["copied_run"] else ""
+    return (f"shared word pairs {m['rouge2']:.2f} (all words: {m['rouge2_all']:.2f}), "
+            f"longest copied stretch {m['copied_run']} ordinary word{'s' if m['copied_run'] != 1 else ''}{stretch}")
+
+
+def _summary_html(statements: list, paraphrasing_on: bool) -> str:
+    """The distance of each statement's final version from its excerpt, in one table."""
+    measured = [s for s in statements if s.get('final_overlap')]
+    if not measured:
+        return "<p><em>No statement to measure.</em></p>"
+    close = [s for s in measured if too_close(s['final_overlap'])]
+    paraphrased = sum(1 for s in measured if s.get('paraphrased'))
+    rows = []
+    for s in measured:
+        m = s['final_overlap']
+        flag = "<b style='color:red'>too close</b>" if too_close(m) else "ok"
+        rows.append(
+            f"<tr><td><code>{s['id']}</code></td><td>{m['rouge2']:.2f}</td><td>{m['rouge2_all']:.2f}</td>"
+            f"<td>{m['copied_run']}</td><td>{'yes' if s.get('paraphrased') else 'no'}</td><td>{flag}</td></tr>"
+        )
+    if not close:
+        verdict = "none is still too close."
+    else:
+        one = len(close) == 1
+        verdict = (f"{len(close)} {'is' if one else 'are'} still too close"
+                   + ((", and validation rejects it." if one else ", and validation rejects them.") if paraphrasing_on
+                      else ("; with paraphrasing off, it is kept." if one else "; with paraphrasing off, they are kept.")))
+    return (
+        f"<p><b>Distance from the source.</b> {len(measured)} statement{'s' if len(measured) != 1 else ''} measured, "
+        f"{paraphrased} paraphrased; in their final version, {verdict} "
+        f"Highest shared word pairs: {max(s['final_overlap']['rouge2'] for s in measured):.2f}. "
+        f"Longest copied stretch: {max(s['final_overlap']['copied_run'] for s in measured)} ordinary words.</p>"
+        "<table><tr><th>Statement</th><th>Shared word pairs</th><th>All words</th>"
+        "<th>Longest copied stretch (ordinary words)</th><th>Paraphrased</th><th></th></tr>"
+        + "".join(rows) + "</table>"
+    )
+
+
 def paraphrasing_off_html(statements: list) -> str:
     """Return paraphrasing_content for the monitoring report of a run without paraphrasing."""
-    above = sum(1 for s in statements if s.get('rouge2_rephrased', 0) > ROUGE2_THRESHOLD)
     return (
         "<p><em>Paraphrasing was turned off for this run. Statements keep the wording of the rephrasing step, "
-        "and validation does not reject those too close to their excerpt's wording. "
-        f"{above} statement{'s' if above != 1 else ''} of {len(statements)} "
-        f"{'are' if above != 1 else 'is'} above the threshold (ROUGE-2 precision &gt; {ROUGE2_THRESHOLD:.2f}, "
-        "not counting names and figures).</em></p>"
+        "and validation does not reject those too close to their excerpt. They are still measured.</em></p>"
+        f"\n<article><h3>Method</h3>{MEASURES_HTML}</article>\n"
+        + _summary_html(statements, paraphrasing_on=False)
     )
+
 
 def paraphrasing_monitoring_html(statements: list) -> str:
     """Return paraphrasing_content for the monitoring report."""
     embedding_model_name = llm.active().profile.embedding_model
     method_description = (
-        "Rephrased statements that borrow too much wording from the source excerpt are "
-        "rewritten a second time through an adversarial paraphrasing loop designed to "
-        "maximise lexical distance while preserving meaning. "
-        "<ul>"
-        "<li><b>ROUGE-2 precision screening.</b> For every statement the bigram overlap with its source "
-        "excerpt is computed, not counting bigrams that hold a name or a figure: a word that spaCy tags as part of "
-        "a named entity (people, organisations, places, laws, works, dates, numbers, amounts…), a proper noun or a number. "
-        "The measure is about the source's phrasing, and names and figures can't be reworded. "
-        "A statement is paraphrased if it exceeds the threshold "
-        "(ROUGE-2 precision &gt; 0.30); statements below it are passed through unchanged. "
-        "This metric is chosen because it works for comparing a short text (the statement) "
-        "to a long one (the excerpt).</li>"
-        f"<li><b>Adversarial paraphrasing loop (up to {MAX_ITERATIONS} iterations).</b> The LLM is asked to "
-        "rewrite the flagged statement using entirely different vocabulary and sentence structure "
-        "while preserving every fact, number, proper noun, and the exact same meaning. "
-        "Each candidate is evaluated against two criteria: "
-        f"(1) <i>cosine similarity</i> ≥ 0.75 (semantic fidelity, measured with "
-        f"<code>{embedding_model_name}</code>); "
-        "(2) <i>ROUGE-2 precision</i> &lt; 0.30 (sufficient lexical distance from the excerpt). "
-        "If a candidate fails, targeted feedback is returned to the model "
-        "(“meaning has drifted” or “too many shared phrases”) and the loop retries. "
-        "If no iteration meets both criteria, the candidate with the lowest ROUGE-2 is kept.</li>"
-        "</ul>"
+        MEASURES_HTML
+        + "<p>A statement too close to the source after rephrasing is <b>paraphrased</b>, in up to "
+        f"{MAX_ITERATIONS} attempts. The LLM is asked to rewrite it with different vocabulary and sentence structure "
+        "while keeping every fact, number and proper noun, and the exact same meaning. An attempt succeeds when it is "
+        "no longer too close and its meaning holds: cosine similarity to the rephrased statement of at least "
+        f"{TARGET_COSINE:.2f}, measured with <code>{embedding_model_name}</code>. A failed attempt gets feedback "
+        "(the meaning has drifted, too many shared word pairs, or the stretch it copies) and the loop retries. "
+        "If no attempt succeeds, the one least close to the source is kept. Validation then rejects the statements "
+        "that are still too close (“too similar to source”).</p>"
     )
-    content_parts = []
+    content_parts = [_summary_html(statements, paraphrasing_on=True)]
     current_excerpt_id = -1
     for entry in statements:
         if entry['excerpt_index'] != current_excerpt_id:
@@ -252,22 +323,16 @@ def paraphrasing_monitoring_html(statements: list) -> str:
             )
         section = f"<p><code>{entry['id']}</code> "
         if 'rephrased_statement' in entry:
-            rephrased = html_lib.escape(entry['rephrased_statement'])
-            r2_rep = html_lib.escape(str(entry.get('rouge2_rephrased', '')))
-            r2_all = html_lib.escape(str(entry.get('rouge2_rephrased_all', '')))
             section += (
-                f"{rephrased}<br>"
-                f"<small><code>ROUGE-2: {r2_rep} (all words: {r2_all})</code></small>"
+                f"{html_lib.escape(entry['rephrased_statement'])}<br>"
+                f"<small>{_measures(entry.get('rephrased_overlap'))}</small>"
             )
             if entry.get('paraphrased'):
-                para = html_lib.escape(entry['paraphrased_statement'])
-                para_r2 = html_lib.escape(str(entry['paraphrased_rouge2_rephrased']))
-                para_r2_all = html_lib.escape(str(entry['paraphrased_rouge2_all']))
                 para_cos = html_lib.escape(str(entry['paraphrased_cosine_rephrased']))
                 section += (
                     f"</p><p style='margin-top: 0px; padding-left: 2em; color: steelblue'>"
-                    f"<strong>&gt; Adversarial paraphrase:</strong><br>{para}<br>"
-                    f"<small><code>ROUGE-2: {para_r2} (all words: {para_r2_all}), Cosine: {para_cos}</code></small>"
+                    f"<strong>&gt; Paraphrase:</strong><br>{html_lib.escape(entry['paraphrased_statement'])}<br>"
+                    f"<small>{_measures(entry.get('paraphrased_overlap'))}, cosine {para_cos}</small>"
                 )
         else:
             error = html_lib.escape(entry.get('rephrasing_error', 'unknown error'))

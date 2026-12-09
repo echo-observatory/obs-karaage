@@ -10,12 +10,12 @@
  "attribution_splits": [],
  "actors": [
   {
-   "canonical_name": "indictment",
+   "canonical_name": "U.S. District Court in Massachusetts",
    "aliases": [],
-   "kind": null,
+   "kind": "organisation",
    "spans": [
     [
-     513,
+     847,
      913
     ]
    ]
@@ -37,18 +37,19 @@
  "statements": [
   {
    "id": "22-s1",
-   "actor": "indictment",
+   "actor": "U.S. District Court in Massachusetts",
    "actor_aliases": [
-    "indictment"
+    "U.S. District Court in Massachusetts"
    ],
-   "text": "After Aaron Swartz plugged a laptop into the MIT network inside a computer lab and utilized a script to retrieve JSTOR documents, he handed back the storage device. Although JSTOR chose not to file a civil lawsuit, the U.S. District Court in Massachusetts proceeded with criminal charges against him.",
-   "char_start": 513,
-   "char_end": 913,
+   "text": "The U.S. District Court in Massachusetts brought charges against Aaron Swartz for wire fraud, computer fraud, illegally acquiring information, and negligently harming a protected computer. These charges followed his use of a script on the MIT network to download two-thirds of the content from the academic journal repository JSTOR.",
+   "char_start": 0,
+   "char_end": 1288,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1875,
-    "rouge2_precision_all": 0.2857,
+    "rouge2_precision": 0.2812,
+    "rouge2_precision_all": 0.44,
+    "longest_copied_run": 4,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -61,16 +62,17 @@
     "Greg Maxwell",
     "a contributor to Wikipedia and Wikimedia Commons"
    ],
-   "text": "After Aaron Swartz was indicted, Greg Maxwell uploaded a torrent to The Pirate Bay. This torrent contained 33 gigabytes of public domain papers from the Philosophical Transactions of the Royal Society. These papers were published before 1923. They had previously been available only at a cost from JSTOR. Maxwell’s action served as a protest against the prosecution.",
+   "text": "A torrent containing 33 gigabytes of public domain papers from the Philosophical Transactions of the Royal Society, published before 1923, was published on The Pirate Bay to protest the indictment of Aaron Swartz and counter the paywall imposed by JSTOR.",
    "char_start": 1288,
    "char_end": 1640,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.25,
-    "rouge2_precision_all": 0.3509,
-    "paraphrased": true,
-    "in_text": "no",
+    "rouge2_precision": 0.2105,
+    "rouge2_precision_all": 0.3846,
+    "longest_copied_run": 2,
+    "paraphrased": false,
+    "in_text": "uncertain",
     "actor_correct": "yes"
    }
   }

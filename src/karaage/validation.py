@@ -3,7 +3,7 @@ import json
 from pydantic import BaseModel, create_model
 from typing import Literal
 from karaage import llm
-from karaage.paraphrasing import ROUGE2_THRESHOLD
+from karaage.paraphrasing import too_close
 from karaage.rephrasing import excerpts_in
 
 # Output limit per statement of a batch: its answer is its id and two enum values, under 40 tokens.
@@ -83,7 +83,7 @@ def run_validation(statements: list, excerpts: list) -> list[dict]:
 # Validation criteria (applied in priority order — first match wins)
 #   0. Validation error: the LLM call itself failed
 #   1. Rephrasing error: rephrased_statement is an empty string
-#   2. Too similar to source: rephrased but ROUGE-2 precision above threshold
+#   2. Too similar to source: still too close to its excerpt after paraphrasing (paraphrasing.too_close)
 #   3. Not in text: LLM judged the statement not grounded in the excerpt
 #   4. Wrong actor: LLM judged the attribution incorrect
 
@@ -93,7 +93,7 @@ def validate_statement(s, check_similarity=True):
         return False, "validation error"
     if not s.get("rephrased_statement", "").strip():
         return False, "rephrasing error"
-    if check_similarity and (s["final_rouge2"] or 0) > ROUGE2_THRESHOLD:
+    if check_similarity and s.get("final_overlap") and too_close(s["final_overlap"]):
         return False, "too similar to source"
     if s.get("in_text") != "yes":
         return False, "not found in source text"
@@ -130,8 +130,8 @@ def validation_monitoring_html(validated_statements: list, check_similarity=True
         "The statement is checked as the output gives it, so that what rephrasing added to it is caught here.</li>"
         "<li><b>Filtering.</b> A statement is dropped if: "
         "(1) its rephrased form is empty (rephrasing error); "
-        "(2) its ROUGE-2 precision remains above 0.30 after paraphrasing "
-        "(still too close to the source); "
+        "(2) it is still too close to the source after paraphrasing: shared word pairs above 0.30, or a copied "
+        "stretch of 8 words or more, names and figures not counted (see Paraphrasing); "
         "(3) <i>in_text</i> is not “yes” (content not found or uncertain); "
         "(4) <i>actor_correct</i> is “no” (attribution judged wrong; “uncertain” passes).</li>"
         "</ul>"
