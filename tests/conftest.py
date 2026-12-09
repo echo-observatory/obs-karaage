@@ -71,8 +71,13 @@ def run_article(articles, resources):
 
 
 def comparable(data: dict) -> dict:
-    """The output without what changes between runs."""
-    return {**data, "provenance": {k: v for k, v in data["provenance"].items() if k not in VOLATILE}}
+    """The output without what changes between runs. The paraphrase's cosine comes from embeddings computed
+    on the CPU, whose last digits differ between machines: only whether there is one is compared."""
+    def statement(s):
+        cosine = s["diagnostics"].get("paraphrase_cosine")
+        return {**s, "diagnostics": {**s["diagnostics"], "paraphrase_cosine": cosine is not None}}
+    return {**data, "statements": [statement(s) for s in data["statements"]],
+            "provenance": {k: v for k, v in data["provenance"].items() if k not in VOLATILE}}
 
 
 def check_output(data: dict, text: str) -> None:

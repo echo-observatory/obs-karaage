@@ -14,7 +14,7 @@ It runs seven steps, one module each:
 3. **Excerpts** (`excerpts.py`): groups consecutive segments into short excerpts, each dominated by one actor where possible.
 4. **Extraction** (`extraction.py`): an LLM states the main point of the text, then extracts up to four statements per actor and excerpt.
 5. **Rephrasing** (`rephrasing.py`): an LLM rewrites each statement so that it stands alone. Until 2.0.0, it also wrote a one-sentence version, which validation checked instead of the statement itself (#82).
-6. **Paraphrasing** (`paraphrasing.py`): statements too close to the source wording (ROUGE-2 precision above 0.3) are paraphrased again, with an embedding check that the meaning is kept. Since 2.2.0, a statement is also too close when it copies 8 ordinary words or more in a row from its excerpt, and both measures leave out names and figures, which are facts rather than phrasing (#91).
+6. **Paraphrasing** (`paraphrasing.py`): statements too close to the source wording (ROUGE-2 precision above 0.3) are paraphrased again, with an embedding check that the meaning is kept. Since 2.2.0, a statement is also too close when it copies 8 ordinary words or more in a row from its excerpt, and both measures leave out names and figures, which are facts rather than phrasing (#91). A paraphrase is kept only if an LLM meaning check finds it claims exactly what the rephrased statement claims (#93).
 7. **Validation** (`validation.py`): an LLM checks that each statement is in the excerpt and attributed to the right actor. Since 2.0.0 it checks the statement as the output gives it, in rephrasing's batches and with the excerpts rephrasing saw, since the statement may take its context from them (#82).
 
 In scope:
@@ -272,7 +272,7 @@ The JSON Schema of the output lives in `src/karaage/schemas/` and is the referen
       "char_end": 2304,
       "valid": true,
       "rejection_reason": null,
-      "diagnostics": {"rouge2_precision": 0.12, "rouge2_precision_all": 0.25, "longest_copied_run": 3, "paraphrased": false, "in_text": "yes", "actor_correct": "yes"}
+      "diagnostics": {"rouge2_precision": 0.12, "rouge2_precision_all": 0.25, "longest_copied_run": 3, "paraphrase_cosine": null, "paraphrase_same_meaning": null, "paraphrased": false, "in_text": "yes", "actor_correct": "yes"}
     }
   ],
   "provenance": {

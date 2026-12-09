@@ -122,6 +122,62 @@ def test_a_copied_stretch_is_too_close(nlp):
     assert not too_close(overlap.measure(reworded, excerpt))
 
 
+class FakeEmbeddings:
+    """Embeddings for which every pair of texts has a cosine of 1."""
+    def encode(self, text, convert_to_tensor=True):
+        import torch
+        return torch.ones(4)
+
+
+def test_a_paraphrase_must_keep_the_meaning(nlp, monkeypatch):
+    """An attempt that changes the meaning is retried with the difference as feedback (#93)."""
+    from karaage import paraphrasing
+    excerpt = "The plan could pay for itself in a decade thanks to the savings on imported oil, the expert said."
+    rephrased = "The plan could pay for itself in a decade thanks to the savings on imported oil."
+    attempts = iter(["Cheaper oil imports will repay the scheme within ten years.",
+                     "Within ten years, lower spending on foreign fuel might cover what the scheme costs."])
+    verdicts = iter([("It presents a possibility as a fact.", "no"), ("none", "yes")])
+    prompts = []
+
+    def complete_model(system, user, model_cls, **kwargs):
+        prompts.append(user)
+        if model_cls is paraphrasing.MeaningCheck:
+            difference, same = next(verdicts)
+            return model_cls(difference=difference, same_meaning=same)
+        return model_cls(rephrased_statement=next(attempts))
+
+    monkeypatch.setattr(paraphrasing.llm, "complete_model", complete_model)
+    overlap = paraphrasing.PhrasingOverlap(nlp)
+    statement = {"id": 0, "excerpt": excerpt, "rephrased_statement": rephrased,
+                 "rephrased_overlap": overlap.measure(rephrased, excerpt)}
+    paraphrasing.paraphrase_statements([statement], FakeEmbeddings(), overlap)
+    assert statement["paraphrased_statement"].startswith("Within ten years")
+    assert statement["paraphrased_meaning"]["same_meaning"] == "yes"
+    assert "It changes what is claimed: It presents a possibility as a fact." in prompts[2]
+
+
+def test_a_statement_whose_paraphrases_all_change_the_meaning_keeps_its_rephrasing(nlp, monkeypatch):
+    from karaage import paraphrasing
+    from karaage.validation import validate_statement
+    excerpt = "The plan could pay for itself in a decade thanks to the savings on imported oil, the expert said."
+    rephrased = "The plan could pay for itself in a decade thanks to the savings on imported oil."
+
+    def complete_model(system, user, model_cls, **kwargs):
+        if model_cls is paraphrasing.MeaningCheck:
+            return model_cls(difference="It presents a possibility as a fact.", same_meaning="no")
+        return model_cls(rephrased_statement="Cheaper oil imports will repay the scheme within ten years.")
+
+    monkeypatch.setattr(paraphrasing.llm, "complete_model", complete_model)
+    overlap = paraphrasing.PhrasingOverlap(nlp)
+    statement = {"id": 0, "excerpt": excerpt, "rephrased_statement": rephrased,
+                 "rephrased_overlap": overlap.measure(rephrased, excerpt)}
+    paraphrasing.paraphrase_statements([statement], FakeEmbeddings(), overlap)
+    paraphrasing.record_final_versions([statement])
+    assert statement["paraphrase_failed"] and not statement["paraphrased"] and statement["final_text"] == rephrased
+    statement.update(in_text="yes", actor_correct="yes")
+    assert validate_statement(statement) == (False, "too similar to source")
+
+
 ANSWER = {"content": '{"a"', "finish_reason": "length", "usage": None, "provider": None}
 
 

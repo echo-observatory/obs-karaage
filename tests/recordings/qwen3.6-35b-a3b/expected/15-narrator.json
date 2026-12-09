@@ -63,6 +63,8 @@
     "rouge2_precision": 0.2105,
     "rouge2_precision_all": 0.303,
     "longest_copied_run": 3,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -75,15 +77,17 @@
     "Stockholm district court",
     "a statement released by the court"
    ],
-   "text": "Four people received a one-year prison sentence from the Stockholm district court for aiding copyright infringement.",
+   "text": "Four people were convicted by the Stockholm district court of aiding and abetting copyright infringement, and each received a one-year prison sentence.",
    "char_start": 337,
    "char_end": 575,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1,
-    "rouge2_precision_all": 0.25,
-    "longest_copied_run": 3,
+    "rouge2_precision": 0.125,
+    "rouge2_precision_all": 0.2273,
+    "longest_copied_run": 2,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
@@ -95,18 +99,20 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Stockholm district court announced that four individuals were found guilty of copyright infringement and sentenced to one year in prison.",
+   "text": "The Stockholm district court confirmed the guilty verdicts and one-year prison sentences for the four individuals charged with breaching copyright laws.",
    "char_start": 337,
    "char_end": 575,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2308,
-    "rouge2_precision_all": 0.45,
+    "rouge2_precision": 0.2857,
+    "rouge2_precision_all": 0.4286,
     "longest_copied_run": 3,
+    "paraphrase_cosine": false,
+    "paraphrase_same_meaning": null,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -115,16 +121,18 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Pirate Bay will remain operational and file sharing will not be affected despite the court ruling, which is dismissed as theater; the site refuses to pay damages and plans to appeal.",
+   "text": "The court's decision will not result in the closure of The Pirate Bay, nor will it impact file sharing activities.",
    "char_start": 575,
    "char_end": 1097,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2143,
-    "rouge2_precision_all": 0.1935,
-    "longest_copied_run": 4,
-    "paraphrased": false,
+    "rouge2_precision": 0.125,
+    "rouge2_precision_all": 0.1,
+    "longest_copied_run": 2,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -136,15 +144,17 @@
     "a spokesman for TPB",
     "TPB"
    ],
-   "text": "The file-sharing platform The Pirate Bay will remain operational and unaffected by the Swedish court's conviction of its administrators for copyright infringement, as the trial serves merely as media theater; the site refuses to pay the imposed damages and intends to appeal the ruling.",
+   "text": "The file-sharing platform The Pirate Bay will remain operational and unaffected by the Swedish court's sentencing of its administrators, dismissing the verdict as mere media theater and refusing to pay the imposed damages while preparing to appeal.",
    "char_start": 575,
    "char_end": 1097,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1282,
-    "rouge2_precision_all": 0.1111,
+    "rouge2_precision": 0.0625,
+    "rouge2_precision_all": 0.0526,
     "longest_copied_run": 2,
+    "paraphrase_cosine": false,
+    "paraphrase_same_meaning": null,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -156,17 +166,19 @@
    "actor_aliases": [
     "Investigators"
    ],
-   "text": "Authorities tracked at least 33 specific films and songs posted on The Pirate Bay, providing the evidentiary basis for the Swedish court's conviction of the site's administrators for being accessories to copyright infringement.",
+   "text": "Authorities tracked at least 33 specific films and songs posted on The Pirate Bay, providing the evidentiary basis for the copyright infringement charges against the site's administrators.",
    "char_start": 1097,
    "char_end": 1194,
    "valid": false,
    "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.2083,
-    "rouge2_precision_all": 0.2353,
+    "rouge2_precision": 0.2632,
+    "rouge2_precision_all": 0.2963,
     "longest_copied_run": 6,
+    "paraphrase_cosine": false,
+    "paraphrase_same_meaning": null,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "uncertain",
     "actor_correct": "yes"
    }
   }

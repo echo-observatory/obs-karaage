@@ -11,7 +11,10 @@
  "actors": [
   {
    "canonical_name": "UK's Open Rights Group (ORG)",
-   "aliases": [],
+   "aliases": [
+    "Open Rights Group",
+    "ORG"
+   ],
    "kind": "organisation",
    "spans": [
     [
@@ -23,7 +26,9 @@
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
-    "The Guardian's technology editor"
+    "The Guardian's technology editor",
+    "Arthur",
+    "he"
    ],
    "kind": "person",
    "spans": [
@@ -71,7 +76,7 @@
    "kind": "organisation",
    "spans": [
     [
-     2992,
+     2967,
      3229
     ]
    ]
@@ -84,15 +89,17 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The European Parliament defeated the Anti-Counterfeiting Trade Agreement (ACTA) with 478 votes against, 39 for, and 165 abstentions, a result celebrated by activist groups across Europe who attribute the outcome to mobilizing public pressure on Members of the European Parliament. The UK's Open Rights Group noted that European Commissioner for Trade Karel de Gucht deferred decisions on the Commission's next steps pending a European Court of Justice ruling on ACTA's compatibility with European law, while the agreement had previously sparked massive rallies and a petition with two million signatures, leading MEPs to display placards reading 'Hello Democracy Goodbye ACTA.'",
+   "text": "The European Parliament's rejection of the Anti-Counterfeiting Trade Agreement (ACTA) with 478 votes against, marking a victory for digital rights over secretive trade deals, was achieved through public pressure mobilized by activist groups, while European Commissioner for Trade Karel de Gucht deferred further decisions pending a European Court of Justice ruling on the agreement's compatibility with EU law.",
    "char_start": 0,
-   "char_end": 2009,
+   "char_end": 1569,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2128,
-    "rouge2_precision_all": 0.4412,
-    "longest_copied_run": 5,
+    "rouge2_precision": 0.1875,
+    "rouge2_precision_all": 0.3833,
+    "longest_copied_run": 3,
+    "paraphrase_cosine": false,
+    "paraphrase_same_meaning": null,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -100,40 +107,43 @@
   },
   {
    "id": "26-s2",
-   "actor": "UK's Open Rights Group (ORG)",
+   "actor": "base_author",
    "actor_aliases": [
-    "UK's Open Rights Group (ORG)"
+    "base_author"
    ],
-   "text": "Karel de Gucht, the European Commissioner for Trade, postponed a decision on the European Commission's next steps until the European Court of Justice issues a ruling on whether the Anti-Counterfeiting Trade Agreement complies with European law.",
+   "text": "The UK's Open Rights Group advised that the European Court of Justice must first rule on whether ACTA aligns with European law. Following this advice, European Commissioner for Trade Karel de Gucht postponed any decision on the Commission's next steps until after that ruling.",
    "char_start": 0,
-   "char_end": 2009,
+   "char_end": 1569,
    "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.1,
-    "rouge2_precision_all": 0.4865,
+    "rouge2_precision": 0.1765,
+    "rouge2_precision_all": 0.4444,
     "longest_copied_run": 2,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
     "paraphrased": true,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "no"
    }
   },
   {
    "id": "26-s3",
-   "actor": "Charles Arthur",
+   "actor": "base_author",
    "actor_aliases": [
-    "Charles Arthur",
-    "The Guardian's technology editor"
+    "base_author"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement failed to survive the massive online backlash. This outcome resulted from the pact being negotiated in secret and containing ambiguous language. These features sparked anxiety that customs officials might inspect travelers' electronic devices for copyrighted material. This fear persisted even though the agreement did address valid issues concerning counterfeit pharmaceuticals.",
+   "text": "The Guardian's technology editor, Charles Arthur, concluded that the Anti-Counterfeiting Trade Agreement, which was negotiated in secret, was doomed to fail because of its ambiguous language. This vagueness sparked concerns about device searches and digital privacy risks, leading to a massive online backlash.",
    "char_start": 0,
-   "char_end": 2009,
+   "char_end": 1569,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0816,
-    "rouge2_precision_all": 0.1111,
-    "longest_copied_run": 3,
+    "rouge2_precision": 0.0606,
+    "rouge2_precision_all": 0.2045,
+    "longest_copied_run": 4,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -141,40 +151,48 @@
   },
   {
    "id": "26-s4",
-   "actor": "base_author",
+   "actor": "UK's Open Rights Group (ORG)",
    "actor_aliases": [
-    "base_author"
+    "UK's Open Rights Group (ORG)",
+    "Open Rights Group",
+    "ORG"
    ],
-   "text": "The secrecy surrounding the drafting of the Anti-Counterfeiting Trade Agreement, justified by national security claims that kept most documents classified, fueled widespread public opposition, with protesters fearing that the agreement's vague wording would introduce internet censorship, restrict freedom of speech, and negatively impact access to medicines and crop seeds.",
-   "char_start": 2009,
-   "char_end": 2992,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "text": "Karel de Gucht, the European Commissioner for Trade, postponed a decision on the Commission's next steps until the European Court of Justice issues a ruling on whether ACTA complies with European law.",
+   "char_start": 0,
+   "char_end": 1569,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2273,
-    "rouge2_precision_all": 0.24,
-    "longest_copied_run": 6,
-    "paraphrased": false,
+    "rouge2_precision": 0.1667,
+    "rouge2_precision_all": 0.4688,
+    "longest_copied_run": 2,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
    "id": "26-s5",
-   "actor": "Accessnow.org",
+   "actor": "Charles Arthur",
    "actor_aliases": [
-    "Accessnow.org",
-    "US-based pressure group"
+    "Charles Arthur",
+    "The Guardian's technology editor",
+    "Arthur",
+    "he"
    ],
-   "text": "Accessnow.org, a US-based advocacy organization, states that the Anti-Counterfeiting Trade Agreement (ACTA) grants the United States a structural competitive advantage over other countries.",
-   "char_start": 2009,
-   "char_end": 2992,
-   "valid": false,
-   "rejection_reason": "too similar to source",
+   "text": "The Anti-Counterfeiting Trade Agreement failed to survive the massive online backlash. This outcome occurred because its unclear language created anxiety that border officials would inspect travelers' digital gadgets for material that violated copyright laws.",
+   "char_start": 0,
+   "char_end": 1569,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.6,
-    "rouge2_precision_all": 0.44,
-    "longest_copied_run": 7,
+    "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.0882,
+    "longest_copied_run": 1,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -182,23 +200,136 @@
   },
   {
    "id": "26-s6",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The public strongly opposed the Anti-Counterfeiting Trade Agreement. This reaction was driven by the secrecy used during its drafting. The Bush and Obama administrations justified this secrecy by citing national security concerns.",
+   "char_start": 1569,
+   "char_end": 2558,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0909,
+    "rouge2_precision_all": 0.0938,
+    "longest_copied_run": 3,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s7",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Demonstrators expressed concern over the Anti-Counterfeiting Trade Agreement’s unclear language and legal ambiguity. They worried that the pact would lead to broad internet censorship, restrict free speech, and hinder access to medicines and crop seeds due to its patent rules.",
+   "char_start": 1569,
+   "char_end": 2558,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1714,
+    "rouge2_precision_all": 0.1707,
+    "longest_copied_run": 6,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s8",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The Anti-Counterfeiting Trade Agreement included signatories such as Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States.",
+   "char_start": 2558,
+   "char_end": 2967,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.5714,
+    "longest_copied_run": 1,
+    "paraphrase_cosine": false,
+    "paraphrase_same_meaning": null,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s9",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "Wikileaks released a draft of the Anti-Counterfeiting Trade Agreement (ACTA), sparking the opposition movement.",
+   "char_start": 2558,
+   "char_end": 2967,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.1667,
+    "rouge2_precision_all": 0.1429,
+    "longest_copied_run": 2,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s10",
+   "actor": "Accessnow.org",
+   "actor_aliases": [
+    "Accessnow.org",
+    "US-based pressure group"
+   ],
+   "text": "The United States holds a structural competitive advantage over other countries due to the Anti-Counterfeiting Trade Agreement (ACTA).",
+   "char_start": 2558,
+   "char_end": 2967,
+   "valid": false,
+   "rejection_reason": "too similar to source",
+   "diagnostics": {
+    "rouge2_precision": 0.6667,
+    "rouge2_precision_all": 0.4444,
+    "longest_copied_run": 7,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s11",
    "actor": "Wikileaks",
    "actor_aliases": [
     "Wikileaks",
     "whistleblowing site"
    ],
-   "text": "Wikileaks released a leaked draft of the Anti-Counterfeiting Trade Agreement (ACTA). This document included rules that would have effectively destroyed the Pirate Bay. It also required internet service providers to reveal customer details. Furthermore, it probably made multi-region CD/DVD players illegal.",
-   "char_start": 2992,
+   "text": "A leaked version of the Anti-Counterfeiting Trade Agreement (ACTA) was labeled a 'Pirate Bay killer.' This label suggested the agreement would compel internet service providers to give minimal customer data disclosures. It would also probably ban multi-region CD/DVD players.",
+   "char_start": 2967,
    "char_end": 3229,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2069,
-    "rouge2_precision_all": 0.2326,
+    "rouge2_precision": 0.1724,
+    "rouge2_precision_all": 0.2683,
     "longest_copied_run": 4,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   }
  ],

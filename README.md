@@ -213,7 +213,7 @@ Statements must never quote their source, for ethical and legal reasons, and we 
 - **Shared word pairs** (ROUGE-2 precision): the share of its pairs of consecutive words that also occur in the excerpt. Too close above 0.3.
 - **Longest copied stretch:** the most words it copies in a row from the excerpt. Too close at 8 words or more.
 
-Both are about the source's phrasing, not its facts, so they leave out names and figures: words that spaCy tags as part of a named entity (people, organisations, places, nationalities, laws, works, events, products, dates, times, numbers, amounts, percentages, quantities), or as a proper noun or a number (#91). Step 6 paraphrases the statements too close to their excerpt, and validation rejects those that stay too close ("too similar to source"). Each statement reports its measures in `diagnostics`, and the HTML report shows them for every statement, with the method, under Paraphrasing.
+Both are about the source's phrasing, not its facts, so they leave out names and figures: words that spaCy tags as part of a named entity (people, organisations, places, nationalities, laws, works, events, products, dates, times, numbers, amounts, percentages, quantities), or as a proper noun or a number (#91). Step 6 paraphrases the statements too close to their excerpt, and validation rejects those that stay too close ("too similar to source"). A paraphrase is kept only if it keeps the meaning: its cosine similarity to the rephrased statement is at least 0.75, and a meaning check by the LLM finds it claims exactly the same, with the same certainty, conditions and numbers (#93). When no attempt keeps the meaning, the rephrased statement stays. Each statement reports its measures in `diagnostics`, and the HTML report shows them for every statement, with the method, under Paraphrasing.
 
 This isn't needed when the source's wording may be reproduced, typically when it is in the public domain or under a licence that allows it. `--no-paraphrase`, or `paraphrase=False` in Python, then turns off both the paraphrasing and the rejection. The similarity is still measured and reported in each statement's `diagnostics`, and the output records the setting in `provenance.paraphrase`.
 
@@ -256,7 +256,7 @@ Each statement has:
 - `text`: the statement, rephrased to stand alone, or `null` if rephrasing failed. Karaage writes no shorter version since 2.0.0 (#82);
 - `char_start` and `char_end`: the offsets of the excerpt the statement comes from, in code points, end excluded;
 - `valid` and `rejection_reason`: `validation error`, `rephrasing error`, `too similar to source`, `not found in source text` or `wrong actor attribution`;
-- `diagnostics`: the distance from the excerpt (see [Paraphrasing](#paraphrasing)): shared word pairs without names and figures (`rouge2_precision`) and over all words (`rouge2_precision_all`, reported only), and the longest copied stretch (`longest_copied_run`); whether the statement was paraphrased; and the validator's answers.
+- `diagnostics`: the distance from the excerpt (see [Paraphrasing](#paraphrasing)): shared word pairs without names and figures (`rouge2_precision`) and over all words (`rouge2_precision_all`, reported only), and the longest copied stretch (`longest_copied_run`); whether the statement was paraphrased, and if so its cosine to the rephrased statement (`paraphrase_cosine`) and the meaning check's verdict (`paraphrase_same_meaning`); and the validator's answers.
 
 **Status:**
 - `ok`: every step ran without error. A document with no statements can be `ok`.
