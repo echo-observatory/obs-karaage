@@ -167,12 +167,13 @@ def cosine_similarity(source, candidate, sim_model) -> float:
     return util.cos_sim(emb1, emb2).item()
 
 
-def _paraphrase_text(text, initial, excerpt, sim_model, overlap, schema, label="A text"):
+def _paraphrase_text(text, initial, excerpt, sim_model, overlap, schema, label="A text", attempts=None):
     """Paraphrase `text`, measured `initial` against `excerpt`. An attempt succeeds when it is no longer
     too close to the source, its cosine to `text` is at least TARGET_COSINE, and the meaning check finds
     it claims the same (#93). Returns the paraphrase, its cosine, its measures and its meaning check, or
     None when no attempt keeps the meaning: then the statement keeps its rephrased version. When some
     attempts keep the meaning but none is far enough from the source, the least close is returned.
+    Every attempt is appended to `attempts`, with its measures and the meaning check's verdict, for the report.
     `label` names the statement in the debug log."""
     best = None
     prompt = (
@@ -191,6 +192,8 @@ def _paraphrase_text(text, initial, excerpt, sim_model, overlap, schema, label="
         meaning = check_meaning(text, candidate)
         keeps_meaning = cosine >= TARGET_COSINE and meaning.same_meaning == "yes"
         ok = keeps_meaning and not too_close(m)
+        if attempts is not None:
+            attempts.append({"text": candidate, "cosine": round(cosine, 4), "overlap": m, "meaning": meaning.model_dump()})
         log.debug("%s (ROUGE-2 %.4f, copied run %d), attempt %d: cosine %.3f, same meaning %s, ROUGE-2 %.4f, "
                   "copied run %d, %s", label, initial["rouge2"], initial["copied_run"], i + 1, cosine,
                   meaning.same_meaning, m["rouge2"], m["copied_run"], "ok" if ok else "fail")
@@ -228,9 +231,10 @@ def paraphrase_statements(statements: list, sim_model, overlap: PhrasingOverlap)
     attempts all change its meaning keeps its rephrased version, marked `paraphrase_failed`."""
     flagged = [s for s in statements if 'rephrased_overlap' in s and too_close(s['rephrased_overlap'])]
     for s in tqdm(flagged, desc="Paraphrasing statements"):
+        s['paraphrase_attempts'] = []
         found = _paraphrase_text(
             s['rephrased_statement'], s['rephrased_overlap'], s['excerpt'], sim_model, overlap, ParaphraseResult,
-            f"Statement {s['id']}",
+            f"Statement {s['id']}", s['paraphrase_attempts'],
         )
         if found is None:
             s['paraphrase_failed'] = True
@@ -386,6 +390,15 @@ def paraphrasing_monitoring_html(statements: list) -> str:
             elif entry.get('paraphrase_failed'):
                 section += ("</p><p style='margin-top: 0px; padding-left: 2em; color: steelblue'>"
                             "<em>No paraphrase kept the meaning: the rephrased statement stays.</em>")
+            if entry.get('paraphrase_attempts'):
+                items = []
+                for n, a in enumerate(entry['paraphrase_attempts'], 1):
+                    verdict = ("same meaning" if a['meaning']['same_meaning'] == "yes"
+                               else f"changes the meaning: {html_lib.escape(a['meaning']['difference'])}")
+                    items.append(f"<li>{html_lib.escape(a['text'])}<br><small>{_measures(a['overlap'])}, "
+                                 f"cosine {a['cosine']}; meaning check: {verdict}</small></li>")
+                section += (f"<details style='padding-left: 2em'><summary><small>Paraphrasing attempts "
+                            f"({len(items)})</small></summary><ol>{''.join(items)}</ol></details>")
         else:
             error = html_lib.escape(entry.get('rephrasing_error', 'unknown error'))
             section += f'<em style="color:red">[ERROR: {error}]</em>'
