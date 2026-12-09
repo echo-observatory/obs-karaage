@@ -11,7 +11,9 @@
  "actors": [
   {
    "canonical_name": "Peter Tonagh",
-   "aliases": [],
+   "aliases": [
+    "the chief executive of copyright holders Foxtel"
+   ],
    "kind": "person",
    "spans": [
     [
@@ -22,7 +24,9 @@
   },
   {
    "canonical_name": "Graham Bruke",
-   "aliases": [],
+   "aliases": [
+    "co-executive of the other copyright holder in the case, Village Roadshow"
+   ],
    "kind": "person",
    "spans": [
     [
@@ -37,17 +41,20 @@
    "id": "28-s1",
    "actor": "Peter Tonagh",
    "actor_aliases": [
-    "Peter Tonagh"
+    "Peter Tonagh",
+    "the chief executive of copyright holders Foxtel"
    ],
-   "text": "The Australian Federal Court has mandated that internet service providers block five prominent websites that infringe on copyrights, such as Pirate Bay and SolarMovie. This decision marks a significant move toward directly fighting piracy. It also serves to inform the public that using these sites to access content constitutes theft.",
+   "text": "The Australian Federal Court mandated that internet service providers block five prominent websites involved in copyright infringement, such as Pirate Bay and SolarMovie. This ruling establishes a crucial legal precedent. It directly addresses piracy and informs the public that using these sites to access content is theft.",
    "char_start": 0,
    "char_end": 1561,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1316,
-    "rouge2_precision_all": 0.2245,
+    "rouge2_precision": 0.2,
+    "rouge2_precision_all": 0.2609,
     "longest_copied_run": 3,
+    "paraphrase_cosine": 0.9889,
+    "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -57,17 +64,20 @@
    "id": "28-s2",
    "actor": "Graham Bruke",
    "actor_aliases": [
-    "Graham Bruke"
+    "Graham Bruke",
+    "co-executive of the other copyright holder in the case, Village Roadshow"
    ],
-   "text": "Graham Bruke, co-executive at Village Roadshow, labeled individuals who illegally distribute copyrighted content as thieves and leeches during legal proceedings targeting prominent piracy websites.",
+   "text": "Foxtel and Village Roadshow, the copyright holders who filed the lawsuit to block these websites, describe people who pirate copyrighted material as leeches and thieves, likening them to heroin sellers.",
    "char_start": 0,
    "char_end": 1561,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.1053,
-    "rouge2_precision_all": 0.2083,
-    "longest_copied_run": 2,
+    "rouge2_precision": 0.48,
+    "rouge2_precision_all": 0.5172,
+    "longest_copied_run": 4,
+    "paraphrase_cosine": 0.9785,
+    "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "no",
     "actor_correct": "no"

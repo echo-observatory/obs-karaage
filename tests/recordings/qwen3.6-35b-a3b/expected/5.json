@@ -21,6 +21,17 @@
    ]
   },
   {
+   "canonical_name": "New York",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     680,
+     763
+    ]
+   ]
+  },
+  {
    "canonical_name": "Mathew Gilliat-Smith",
    "aliases": [
     "the CEO of First 4 Internet"
@@ -28,7 +39,7 @@
    "kind": "person",
    "spans": [
     [
-     853,
+     860,
      884
     ]
    ]
@@ -39,7 +50,7 @@
    "kind": "person",
    "spans": [
     [
-     884,
+     969,
      1212
     ]
    ]
@@ -63,7 +74,7 @@
    "kind": "person",
    "spans": [
     [
-     1826,
+     1893,
      2047
     ]
    ]
@@ -76,15 +87,17 @@
    "actor_aliases": [
     "California"
    ],
-   "text": "A lawsuit filed in California on November 1 alleges that Sony BMG's digital rights management software violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.",
+   "text": "The DRM software installed on Sony BMG music discs violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.",
    "char_start": 471,
    "char_end": 680,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.25,
-    "rouge2_precision_all": 0.6286,
-    "longest_copied_run": 3,
+    "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.6667,
+    "longest_copied_run": 2,
+    "paraphrase_cosine": null,
+    "paraphrase_same_meaning": null,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -92,22 +105,24 @@
   },
   {
    "id": "5-s2",
-   "actor": "Sony BMG Music Entertainment Vice President",
+   "actor": "New York",
    "actor_aliases": [
-    "Sony BMG Music Entertainment Vice President"
+    "New York"
    ],
-   "text": "Most consumers are unaware of what a rootkit is, so they should not be concerned about its presence in Sony BMG's music discs.",
+   "text": "A legal action is scheduled to take place in New York. This case aims to provide financial compensation to customers across the United States. These individuals were impacted by the digital rights management software developed by Sony BMG.",
    "char_start": 680,
-   "char_end": 1212,
-   "valid": true,
-   "rejection_reason": null,
+   "char_end": 969,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.2105,
-    "rouge2_precision_all": 0.2174,
-    "longest_copied_run": 5,
-    "paraphrased": false,
+    "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.0811,
+    "longest_copied_run": 1,
+    "paraphrase_cosine": 0.9591,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -117,37 +132,63 @@
     "Mathew Gilliat-Smith",
     "the CEO of First 4 Internet"
    ],
-   "text": "The digital rights management software created by First 4 Internet constitutes benign content.",
+   "text": "The software on Sony BMG music discs is harmless content.",
    "char_start": 680,
-   "char_end": 1212,
+   "char_end": 969,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1111,
-    "rouge2_precision_all": 0.25,
+    "rouge2_precision": 0.2,
+    "rouge2_precision_all": 0.3333,
     "longest_copied_run": 2,
-    "paraphrased": false,
+    "paraphrase_cosine": 0.9829,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "5-s4",
+   "actor": "Sony BMG Music Entertainment Vice President",
+   "actor_aliases": [
+    "Sony BMG Music Entertainment Vice President"
+   ],
+   "text": "The majority of individuals are unaware of the definition of a rootkit; consequently, they ought to disregard the rootkit-based DRM software that was installed on Sony BMG music discs.",
+   "char_start": 969,
+   "char_end": 1212,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.0833,
+    "rouge2_precision_all": 0.069,
+    "longest_copied_run": 2,
+    "paraphrase_cosine": 0.9784,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "5-s5",
    "actor": "Thomas Hesse",
    "actor_aliases": [
     "Thomas Hesse",
     "of Sony BMG"
    ],
-   "text": "As of now, 60% of Sony BMG CDs distributed in the US feature copy protection. The company aims to apply this technology to 100% of its US releases by early 2006.",
-   "char_start": 1826,
+   "text": "Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with the company aiming to apply this technology to 100 percent of its US releases by early 2006.",
+   "char_start": 1893,
    "char_end": 2047,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1176,
-    "rouge2_precision_all": 0.2333,
-    "longest_copied_run": 2,
-    "paraphrased": true,
+    "rouge2_precision": 0.2353,
+    "rouge2_precision_all": 0.4848,
+    "longest_copied_run": 5,
+    "paraphrase_cosine": null,
+    "paraphrase_same_meaning": null,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
