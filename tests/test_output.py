@@ -58,7 +58,7 @@ ACTORS = AttributionResult(actors=[
 
 def statement(n, actor="Jane Doe", **fields):
     s = {"id": n, "actor": actor, "statement": "S", "excerpt": TEXT, "segments": [0, 1],
-         "rephrased_statement": "The school opens in May.", "rouge2_rephrased": 0.1,
+         "rephrased_statement": "The school opens in May.", "rouge2_rephrased": 0.1, "rouge2_rephrased_all": 0.1,
          "in_text": "yes", "actor_correct": "yes", "valid": True, "invalid_reason": None}
     return {**s, **fields}
 
@@ -89,7 +89,7 @@ def test_ok_output():
         "id": "doc-7-s1", "actor": "Jane Doe", "actor_aliases": ["Jane Doe", "Doe", "the mayor"],
         "text": "The school opens in May.",
         "char_start": 0, "char_end": 60, "valid": True, "rejection_reason": None,
-        "diagnostics": {"rouge2_precision": 0.1, "paraphrased": False, "in_text": "yes", "actor_correct": "yes"},
+        "diagnostics": {"rouge2_precision": 0.1, "rouge2_precision_all": 0.1, "paraphrased": False, "in_text": "yes", "actor_correct": "yes"},
     }
     assert (rejected["id"], rejected["actor_aliases"], rejected["valid"], rejected["rejection_reason"]) == (
         "doc-7-s2", ["base_author"], False, "not found in source text")
@@ -141,7 +141,7 @@ def test_actor_spans_are_sorted_and_clipped_to_the_segments():
 
 def test_partial_output_lists_what_failed():
     rephrasing_failed = {k: v for k, v in statement(3).items()
-                         if k not in ("rephrased_statement", "rouge2_rephrased")}
+                         if k not in ("rephrased_statement", "rouge2_rephrased", "rouge2_rephrased_all")}
     data = output(
         excerpt_errors=[{"excerpt_index": 0, "error": "RuntimeError: backend down", "answer": None}],
         statements=[
@@ -158,13 +158,13 @@ def test_partial_output_lists_what_failed():
         {"step": "validation", "excerpt": None, "statement": "doc-7-s3", "message": "RuntimeError: timeout", "answer": None},
     ]
     s4 = data["statements"][1]
-    assert (s4["text"], s4["diagnostics"]["rouge2_precision"]) == (None, None)
+    assert (s4["text"], s4["diagnostics"]["rouge2_precision"], s4["diagnostics"]["rouge2_precision_all"]) == (None, None, None)
 
 
 def test_errors_keep_the_answers_they_were_raised_on():
     answer = {"content": '{"a"', "finish_reason": "length", "usage": {"completion_tokens": 8000}, "provider": "InventedCloud"}
     rephrasing_failed = {k: v for k, v in statement(3).items()
-                         if k not in ("rephrased_statement", "rouge2_rephrased")}
+                         if k not in ("rephrased_statement", "rouge2_rephrased", "rouge2_rephrased_all")}
     data = output(
         excerpt_errors=[{"excerpt_index": 0, "error": "ValueError: cut off", "answer": answer}],
         statements=[

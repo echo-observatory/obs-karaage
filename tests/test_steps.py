@@ -81,18 +81,29 @@ def test_main_point_of_a_long_text_comes_from_part_summaries(monkeypatch):
     assert method == "chunked" and len(summaries) == 5 and calls == ["PartSummary"] * 5 + ["MainPoint"]
 
 
-def test_paraphrasing_off():
+def test_paraphrasing_off(nlp):
     from karaage import paraphrasing
     from karaage.validation import validate_statement
     close = {"id": 0, "actor": "Ann", "excerpt": "the deal will close by March",
              "rephrased_statement": "The deal will close by March."}
-    statements, html = paraphrasing.step_6_paraphrase([dict(close)], sim_model=None, enabled=False)
+    statements, html = paraphrasing.step_6_paraphrase([dict(close)], sim_model=None, nlp=nlp, enabled=False)
     s = statements[0]   # scored, but nothing paraphrased: the model is never called
     assert s["rouge2_rephrased"] > paraphrasing.ROUGE2_THRESHOLD and s["paraphrased"] is False
     assert "turned off" in html and "1 statement of 1 is above the threshold" in html
     s.update(in_text="yes", actor_correct="yes")
     assert validate_statement(s) == (False, "too similar to source")
     assert validate_statement(s, check_similarity=False) == (True, None)
+
+
+def test_names_and_figures_dont_count_in_the_overlap(nlp):
+    """Only the source's phrasing counts in the ROUGE-2 precision that decides paraphrasing (#91)."""
+    from karaage.paraphrasing import PhrasingOverlap, rouge2_precision
+    overlap = PhrasingOverlap(nlp)
+    excerpt = "Jane Doe met the board of Acme Corp in Paris on 3 March 2026 to discuss the merger."
+    same_facts = "In Paris, Acme Corp and Jane Doe held a meeting on 3 March 2026 about combining the firms."
+    same_phrasing = "The board will discuss the merger, the firm said."
+    assert rouge2_precision(same_facts, excerpt) > 0.3 and overlap(same_facts, excerpt) == 0.0
+    assert overlap(same_phrasing, excerpt) > 0.3
 
 
 ANSWER = {"content": '{"a"', "finish_reason": "length", "usage": None, "provider": None}
@@ -154,7 +165,7 @@ def test_each_step_sends_the_output_limit_of_its_schema(monkeypatch):
 
     sent.clear()
     try:
-        paraphrasing._paraphrase_text("A statement.", 0.9, "An excerpt.", None, paraphrasing.ParaphraseResult)
+        paraphrasing._paraphrase_text("A statement.", 0.9, "An excerpt.", None, None, paraphrasing.ParaphraseResult)
     except RuntimeError:
         pass
     assert sent == [1000]

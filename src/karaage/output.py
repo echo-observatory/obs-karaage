@@ -113,6 +113,7 @@ def build_statement(s: dict, document_id: str, segments_by_id: dict, aliases_by_
         "rejection_reason": s["invalid_reason"],
         "diagnostics": {
             "rouge2_precision": s["final_rouge2"],
+            "rouge2_precision_all": s["final_rouge2_all"],
             "paraphrased": s["paraphrased"],
             "in_text": s.get("in_text"),
             "actor_correct": s.get("actor_correct"),

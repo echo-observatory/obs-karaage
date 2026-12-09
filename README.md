@@ -209,7 +209,9 @@ Debug logs contain the text. Keep logs of runs on other corpora out of the repo 
 
 ### Paraphrasing
 
-Statements must not reproduce their source's wording, for ethical and legal reasons. So step 6 paraphrases the statements whose wording is too close to their excerpt (ROUGE-2 precision above 0.3), and validation rejects those that stay too close ("too similar to source").
+Statements must never quote their source, for ethical and legal reasons, and we must be able to show it. So step 6 paraphrases the statements whose wording is too close to their excerpt (ROUGE-2 precision above 0.3), and validation rejects those that stay too close ("too similar to source").
+
+The measure is about the source's phrasing, not its facts: bigrams that hold a name or a figure don't count. A word is one when spaCy tags it as part of a named entity (people, organisations, places, nationalities, laws, works, events, products, dates, times, numbers, amounts, percentages, quantities), or as a proper noun or a number. Each statement reports both values, without names and figures and over all words (#91).
 
 This isn't needed when the source's wording may be reproduced, typically when it is in the public domain or under a licence that allows it. `--no-paraphrase`, or `paraphrase=False` in Python, then turns off both the paraphrasing and the rejection. The similarity is still measured and reported in each statement's `diagnostics`, and the output records the setting in `provenance.paraphrase`.
 
@@ -252,7 +254,7 @@ Each statement has:
 - `text`: the statement, rephrased to stand alone, or `null` if rephrasing failed. Karaage writes no shorter version since 2.0.0 (#82);
 - `char_start` and `char_end`: the offsets of the excerpt the statement comes from, in code points, end excluded;
 - `valid` and `rejection_reason`: `validation error`, `rephrasing error`, `too similar to source`, `not found in source text` or `wrong actor attribution`;
-- `diagnostics`: the ROUGE-2 precision against the excerpt, whether the statement was paraphrased, and the validator's answers.
+- `diagnostics`: the ROUGE-2 precision against the excerpt, without names and figures (`rouge2_precision`, which decides) and over all words (`rouge2_precision_all`), whether the statement was paraphrased, and the validator's answers.
 
 **Status:**
 - `ok`: every step ran without error. A document with no statements can be `ok`.
