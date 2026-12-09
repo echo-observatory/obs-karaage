@@ -21,17 +21,6 @@
    ]
   },
   {
-   "canonical_name": "New York",
-   "aliases": [],
-   "kind": "organisation",
-   "spans": [
-    [
-     680,
-     763
-    ]
-   ]
-  },
-  {
    "canonical_name": "Mathew Gilliat-Smith",
    "aliases": [
     "the CEO of First 4 Internet"
@@ -39,7 +28,7 @@
    "kind": "person",
    "spans": [
     [
-     860,
+     853,
      884
     ]
    ]
@@ -50,7 +39,7 @@
    "kind": "person",
    "spans": [
     [
-     969,
+     884,
      1212
     ]
    ]
@@ -74,7 +63,7 @@
    "kind": "person",
    "spans": [
     [
-     1893,
+     1826,
      2047
     ]
    ]
@@ -87,13 +76,15 @@
    "actor_aliases": [
     "California"
    ],
-   "text": "The DRM software installed on Sony BMG music discs violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.",
+   "text": "A lawsuit filed in California on November 1 alleges that Sony BMG's digital rights management software violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.",
    "char_start": 471,
    "char_end": 680,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.6667,
+    "rouge2_precision": 0.25,
+    "rouge2_precision_all": 0.6286,
+    "longest_copied_run": 3,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -101,20 +92,22 @@
   },
   {
    "id": "5-s2",
-   "actor": "New York",
+   "actor": "Sony BMG Music Entertainment Vice President",
    "actor_aliases": [
-    "New York"
+    "Sony BMG Music Entertainment Vice President"
    ],
-   "text": "The upcoming lawsuit in New York seeks restitution for consumers nationwide affected by Sony BMG's digital rights management software.",
+   "text": "Most consumers are unaware of what a rootkit is, so they should not be concerned about its presence in Sony BMG's music discs.",
    "char_start": 680,
-   "char_end": 969,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "char_end": 1212,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.4737,
+    "rouge2_precision": 0.2105,
+    "rouge2_precision_all": 0.2174,
+    "longest_copied_run": 5,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -124,13 +117,15 @@
     "Mathew Gilliat-Smith",
     "the CEO of First 4 Internet"
    ],
-   "text": "The software installed on Sony BMG music discs is benign content.",
+   "text": "The digital rights management software created by First 4 Internet constitutes benign content.",
    "char_start": 680,
-   "char_end": 969,
+   "char_end": 1212,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.5,
+    "rouge2_precision": 0.1111,
+    "rouge2_precision_all": 0.25,
+    "longest_copied_run": 2,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -138,36 +133,20 @@
   },
   {
    "id": "5-s4",
-   "actor": "Sony BMG Music Entertainment Vice President",
-   "actor_aliases": [
-    "Sony BMG Music Entertainment Vice President"
-   ],
-   "text": "Most people do not know what a rootkit is, so they should not care about the rootkit-based DRM software installed on Sony BMG music discs.",
-   "char_start": 969,
-   "char_end": 1212,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
-   "diagnostics": {
-    "rouge2_precision": 0.32,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "5-s5",
    "actor": "Thomas Hesse",
    "actor_aliases": [
     "Thomas Hesse",
     "of Sony BMG"
    ],
-   "text": "Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with the company aiming to apply this technology to 100 percent of its US releases by early 2006.",
-   "char_start": 1893,
+   "text": "Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with a target to reach 100 percent coverage by early 2006.",
+   "char_start": 1826,
    "char_end": 2047,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.4848,
+    "rouge2_precision": 0.3333,
+    "rouge2_precision_all": 0.5769,
+    "longest_copied_run": 5,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"

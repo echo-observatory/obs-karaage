@@ -125,9 +125,11 @@
         "diagnostics": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["rouge2_precision", "paraphrased", "in_text", "actor_correct"],
+          "required": ["rouge2_precision", "rouge2_precision_all", "longest_copied_run", "paraphrased", "in_text", "actor_correct"],
           "properties": {
-            "rouge2_precision": {"type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "The ROUGE-2 precision of text against the excerpt; above 0.3 means too close to the source wording. Null when rephrasing failed."},
+            "rouge2_precision": {"type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "The ROUGE-2 precision of text against the excerpt, not counting bigrams that hold a name or a figure (a named entity, a proper noun or a number); above 0.3 means too close to the source wording. Null when rephrasing failed."},
+            "longest_copied_run": {"type": ["integer", "null"], "minimum": 0, "description": "The most words that text copies in a row from the excerpt, names and figures not counted; 8 or more means too close to the source wording. Null when rephrasing failed."},
+            "rouge2_precision_all": {"type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "The ROUGE-2 precision of text against the excerpt over all words, names and figures included; reported, not used to decide. Null when rephrasing failed."},
             "paraphrased": {"type": "boolean", "description": "Whether text was paraphrased to move away from the source wording."},
             "in_text": {"enum": ["yes", "uncertain", "no", null], "description": "The validator's answer: is the statement in the excerpt? Null when not validated."},
             "actor_correct": {"enum": ["yes", "uncertain", "no", null], "description": "The validator's answer: is the actor right? Null when not validated."}

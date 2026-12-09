@@ -209,7 +209,11 @@ Debug logs contain the text. Keep logs of runs on other corpora out of the repo 
 
 ### Paraphrasing
 
-Statements must not reproduce their source's wording, for ethical and legal reasons. So step 6 paraphrases the statements whose wording is too close to their excerpt (ROUGE-2 precision above 0.3), and validation rejects those that stay too close ("too similar to source").
+Statements must never quote their source, for ethical and legal reasons, and we must be able to show it. A statement is too close to its excerpt when either of two measures crosses its threshold:
+- **Shared word pairs** (ROUGE-2 precision): the share of its pairs of consecutive words that also occur in the excerpt. Too close above 0.3.
+- **Longest copied stretch:** the most words it copies in a row from the excerpt. Too close at 8 words or more.
+
+Both are about the source's phrasing, not its facts, so they leave out names and figures: words that spaCy tags as part of a named entity (people, organisations, places, nationalities, laws, works, events, products, dates, times, numbers, amounts, percentages, quantities), or as a proper noun or a number (#91). Step 6 paraphrases the statements too close to their excerpt, and validation rejects those that stay too close ("too similar to source"). Each statement reports its measures in `diagnostics`, and the HTML report shows them for every statement, with the method, under Paraphrasing.
 
 This isn't needed when the source's wording may be reproduced, typically when it is in the public domain or under a licence that allows it. `--no-paraphrase`, or `paraphrase=False` in Python, then turns off both the paraphrasing and the rejection. The similarity is still measured and reported in each statement's `diagnostics`, and the output records the setting in `provenance.paraphrase`.
 
@@ -252,7 +256,7 @@ Each statement has:
 - `text`: the statement, rephrased to stand alone, or `null` if rephrasing failed. Karaage writes no shorter version since 2.0.0 (#82);
 - `char_start` and `char_end`: the offsets of the excerpt the statement comes from, in code points, end excluded;
 - `valid` and `rejection_reason`: `validation error`, `rephrasing error`, `too similar to source`, `not found in source text` or `wrong actor attribution`;
-- `diagnostics`: the ROUGE-2 precision against the excerpt, whether the statement was paraphrased, and the validator's answers.
+- `diagnostics`: the distance from the excerpt (see [Paraphrasing](#paraphrasing)): shared word pairs without names and figures (`rouge2_precision`) and over all words (`rouge2_precision_all`, reported only), and the longest copied stretch (`longest_copied_run`); whether the statement was paraphrased; and the validator's answers.
 
 **Status:**
 - `ok`: every step ran without error. A document with no statements can be `ok`.

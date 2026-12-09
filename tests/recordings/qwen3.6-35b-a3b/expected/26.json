@@ -11,10 +11,7 @@
  "actors": [
   {
    "canonical_name": "UK's Open Rights Group (ORG)",
-   "aliases": [
-    "Open Rights Group",
-    "ORG"
-   ],
+   "aliases": [],
    "kind": "organisation",
    "spans": [
     [
@@ -26,9 +23,7 @@
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
-    "The Guardian's technology editor",
-    "Arthur",
-    "he"
+    "The Guardian's technology editor"
    ],
    "kind": "person",
    "spans": [
@@ -76,7 +71,7 @@
    "kind": "organisation",
    "spans": [
     [
-     2967,
+     2992,
      3229
     ]
    ]
@@ -87,18 +82,18 @@
    "id": "26-s1",
    "actor": "UK's Open Rights Group (ORG)",
    "actor_aliases": [
-    "UK's Open Rights Group (ORG)",
-    "Open Rights Group",
-    "ORG"
+    "UK's Open Rights Group (ORG)"
    ],
-   "text": "Karel de Gucht, the EU Trade Commissioner, has delayed a decision on the European Commission's next steps regarding the Anti-Counterfeiting Trade Agreement until after a European Court of Justice ruling on the agreement's compatibility with European law.",
+   "text": "European Commissioner for Trade Karel de Gucht deferred decisions on the future of the Anti-Counterfeiting Trade Agreement (ACTA) until after a European Court of Justice ruling on its compatibility with European law.",
    "char_start": 0,
-   "char_end": 1569,
-   "valid": false,
-   "rejection_reason": "too similar to source",
+   "char_end": 2009,
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.4615,
-    "paraphrased": true,
+    "rouge2_precision": 0.3,
+    "rouge2_precision_all": 0.5938,
+    "longest_copied_run": 3,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -108,17 +103,17 @@
    "actor": "Charles Arthur",
    "actor_aliases": [
     "Charles Arthur",
-    "The Guardian's technology editor",
-    "Arthur",
-    "he"
+    "The Guardian's technology editor"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement, negotiated in secret, failed because of its ambiguous language. This ambiguity created fears that customs officials might inspect travelers' electronic devices for copyright violations. These concerns arose even though the pact aimed to tackle legitimate issues regarding counterfeit medications.",
+   "text": "The Anti-Counterfeiting Trade Agreement (ACTA) was doomed to fail due to intense public resistance, which was fueled by its unclear language and closed-door negotiations.",
    "char_start": 0,
-   "char_end": 1569,
+   "char_end": 2009,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1163,
+    "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.2,
+    "longest_copied_run": 1,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -131,16 +126,18 @@
     "Accessnow.org",
     "US-based pressure group"
    ],
-   "text": "The United States enjoys a structural competitive advantage over other signatories of the Anti-Counterfeiting Trade Agreement, including Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea.",
-   "char_start": 2558,
-   "char_end": 2967,
+   "text": "The United States gains a structural competitive advantage over other countries through the Anti-Counterfeiting Trade Agreement (ACTA).",
+   "char_start": 2009,
+   "char_end": 2992,
    "valid": false,
    "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.5556,
+    "rouge2_precision": 0.75,
+    "rouge2_precision_all": 0.5294,
+    "longest_copied_run": 7,
     "paraphrased": true,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
@@ -150,16 +147,18 @@
     "Wikileaks",
     "whistleblowing site"
    ],
-   "text": "According to a leaked draft, the Anti-Counterfeiting Trade Agreement would act as a 'Pirate Bay killer' by requiring internet service providers to disclose customer information and likely banning multi-region CD/DVD players.",
-   "char_start": 2967,
+   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement (ACTA) included clauses that would have effectively shut down the Pirate Bay, compelled internet service providers to reveal customer data, and probably banned multi-region CD/DVD players.",
+   "char_start": 2992,
    "char_end": 3229,
-   "valid": false,
-   "rejection_reason": "too similar to source",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.3939,
+    "rouge2_precision": 0.2609,
+    "rouge2_precision_all": 0.2778,
+    "longest_copied_run": 4,
     "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   }
  ],

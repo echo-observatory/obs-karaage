@@ -112,7 +112,9 @@ def build_statement(s: dict, document_id: str, segments_by_id: dict, aliases_by_
         "valid": s["valid"],
         "rejection_reason": s["invalid_reason"],
         "diagnostics": {
-            "rouge2_precision": s["final_rouge2"],
+            "rouge2_precision": (s.get("final_overlap") or {}).get("rouge2"),
+            "rouge2_precision_all": (s.get("final_overlap") or {}).get("rouge2_all"),
+            "longest_copied_run": (s.get("final_overlap") or {}).get("copied_run"),
             "paraphrased": s["paraphrased"],
             "in_text": s.get("in_text"),
             "actor_correct": s.get("actor_correct"),

@@ -81,18 +81,45 @@ def test_main_point_of_a_long_text_comes_from_part_summaries(monkeypatch):
     assert method == "chunked" and len(summaries) == 5 and calls == ["PartSummary"] * 5 + ["MainPoint"]
 
 
-def test_paraphrasing_off():
+def test_paraphrasing_off(nlp):
     from karaage import paraphrasing
     from karaage.validation import validate_statement
     close = {"id": 0, "actor": "Ann", "excerpt": "the deal will close by March",
              "rephrased_statement": "The deal will close by March."}
-    statements, html = paraphrasing.step_6_paraphrase([dict(close)], sim_model=None, enabled=False)
+    statements, html = paraphrasing.step_6_paraphrase([dict(close)], sim_model=None, nlp=nlp, enabled=False)
     s = statements[0]   # scored, but nothing paraphrased: the model is never called
-    assert s["rouge2_rephrased"] > paraphrasing.ROUGE2_THRESHOLD and s["paraphrased"] is False
-    assert "turned off" in html and "1 statement of 1 is above the threshold" in html
+    assert paraphrasing.too_close(s["rephrased_overlap"]) and s["paraphrased"] is False
+    assert "turned off" in html and "1 is still too close; with paraphrasing off, it is kept." in html
     s.update(in_text="yes", actor_correct="yes")
     assert validate_statement(s) == (False, "too similar to source")
     assert validate_statement(s, check_similarity=False) == (True, None)
+
+
+def test_names_and_figures_dont_count_in_the_overlap(nlp):
+    """Only the source's phrasing counts in the ROUGE-2 precision that decides paraphrasing (#91)."""
+    from karaage.paraphrasing import PhrasingOverlap, rouge2_precision
+    overlap = PhrasingOverlap(nlp)
+    excerpt = "Jane Doe met the board of Acme Corp in Paris on 3 March 2026 to discuss the merger."
+    same_facts = "In Paris, Acme Corp and Jane Doe held a meeting on 3 March 2026 about combining the firms."
+    same_phrasing = "The board will discuss the merger, the firm said."
+    assert rouge2_precision(same_facts, excerpt) > 0.3 and overlap(same_facts, excerpt) == 0.0
+    assert overlap(same_phrasing, excerpt) > 0.3
+
+
+def test_a_copied_stretch_is_too_close(nlp):
+    """A statement that copies 8 ordinary words in a row is too close, whatever its word pairs (#91)."""
+    from karaage.paraphrasing import PhrasingOverlap, too_close, MAX_COPIED_WORDS
+    overlap = PhrasingOverlap(nlp)
+    excerpt = ("Speaking on Tuesday, Jane Doe said that the new rules would make it far harder for small "
+               "farms in the valley to survive the coming winter, and asked the council to reconsider.")
+    quote = ("Jane Doe, the head of the farmers' union, warned on Tuesday that the new rules would make it "
+             "far harder for small farms to keep going, citing rising costs, falling prices, staff shortages, "
+             "late payments and the poor state of rural roads.")
+    m = overlap.measure(quote, excerpt)
+    assert m["rouge2"] <= 0.3 and m["copied_run"] >= MAX_COPIED_WORDS and too_close(m)
+    assert m["copied_stretch"].startswith("that the new rules")
+    reworded = "Rules adopted recently threaten the survival of smallholdings, according to the union head."
+    assert not too_close(overlap.measure(reworded, excerpt))
 
 
 ANSWER = {"content": '{"a"', "finish_reason": "length", "usage": None, "provider": None}
@@ -154,7 +181,8 @@ def test_each_step_sends_the_output_limit_of_its_schema(monkeypatch):
 
     sent.clear()
     try:
-        paraphrasing._paraphrase_text("A statement.", 0.9, "An excerpt.", None, paraphrasing.ParaphraseResult)
+        initial = {"rouge2": 0.9, "rouge2_all": 0.9, "copied_run": 2, "copied_stretch": "a statement"}
+        paraphrasing._paraphrase_text("A statement.", initial, "An excerpt.", None, None, paraphrasing.ParaphraseResult)
     except RuntimeError:
         pass
     assert sent == [1000]

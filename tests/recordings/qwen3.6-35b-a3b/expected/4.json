@@ -12,8 +12,7 @@
   {
    "canonical_name": "U.S. Supreme Court",
    "aliases": [
-    "the court",
-    "the Justices"
+    "the court"
    ],
    "kind": "organisation",
    "spans": [
@@ -61,7 +60,9 @@
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1091,
+    "rouge2_precision": 0.0784,
+    "rouge2_precision_all": 0.1091,
+    "longest_copied_run": 2,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -72,8 +73,7 @@
    "actor": "U.S. Supreme Court",
    "actor_aliases": [
     "U.S. Supreme Court",
-    "the court",
-    "the Justices"
+    "the court"
    ],
    "text": "Companies created to help users break copyright rules face legal consequences for those violations.",
    "char_start": 328,
@@ -82,6 +82,8 @@
    "rejection_reason": null,
    "diagnostics": {
     "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.0,
+    "longest_copied_run": 1,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -94,13 +96,15 @@
     "Fred von Lohmann",
     "senior staff attorney for the EFF"
    ],
-   "text": "Innovators may be deterred from pursuing uncertain projects due to the court's lack of a definitive legal standard for determining copyright infringement inducement.",
+   "text": "The Supreme Court did not establish a definitive legal standard for determining inducement. This lack of clarity discourages innovators, who are unsure if their projects are legal. This occurs even though the court strongly opposed companies that intended to break the law.",
    "char_start": 895,
    "char_end": 1707,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1304,
+    "rouge2_precision": 0.0789,
+    "rouge2_precision_all": 0.122,
+    "longest_copied_run": 2,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"

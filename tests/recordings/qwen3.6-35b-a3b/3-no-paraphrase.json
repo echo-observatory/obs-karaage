@@ -1,5 +1,5 @@
 {
- "4d49158302d79c6ac3ff0509469e080be6d2cefc20076bbe8b54d87c1027bca8": {
+ "4920e34a5adb110e7f7f2bcccec31032549305c06936e757314d22e5b86352e1": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Annalee Newitz\": [\"Asked Jack Valenti to sign a Betamax tape as he arrived at the courthouse.\"]}",
+     "content": "{\"0\": {\"original\": \"Asked Jack Valenti to sign a Betamax tape as he arrived at the courthouse.\", \"rephrased\": \"EFF Media Coordinator Annalee Newitz asked former MPAA president Jack Valenti to sign a Betamax tape during a protest at the US Supreme Court, where the film studio Metro Goldwyn Mayer was suing file-sharing firm Grokster over digital media copying.\"}, \"1\": {\"original\": \"The VCR is to the American film producer and the American public as the Boston\", \"rephrased\": \"In 1982 testimony before the US Congress opposing Sony's Betamax video cassette recorder standard, former MPAA president Jack Valenti characterized the technology as being to the American film producer and public as the Boston strangler is to a woman home alone.\"}, \"2\": {\"original\": \"Betamax produced inferior copies, while Grokster distributes millions of perfect\", \"rephrased\": \"Recording Artists' Coalition spokesperson Sheryl Crow contrasts Betamax technology, which produced measurably inferior second copies, with Grokster file-sharing software that distributes millions of perfect digital copies, arguing that copyright law must secure exclusive rights to authors and inventors to promote the progress of science and useful arts.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796768143,
-  "id": "chatcmpl-8dbgpy25aghdrofy4c77t",
+  "created": 1796805745,
+  "id": "chatcmpl-rbtrgz5hyllwj9sb82p7qq",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 27,
+   "completion_tokens": 259,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,9 +35,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1007,
+   "prompt_tokens": 1886,
    "prompt_tokens_details": null,
-   "total_tokens": 1034
+   "total_tokens": 2145
   }
  },
  "6593d0898d32263bab21d67090b79aa399d59d864428d0a8f97442057192d478": {
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796768143,
-  "id": "chatcmpl-r8a63cw0krnbpnum46yyg",
+  "created": 1796805742,
+  "id": "chatcmpl-ekgb87tvcsr7r5hnekqjmm",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -81,47 +81,6 @@
    "total_tokens": 702
   }
  },
- "93df354a049d4e1e98f9a6bd9d64e59deeaed74c23ba45a29734d71fcdc5a352": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"Asked Jack Valenti to sign a Betamax tape as he arrived at the courthouse.\", \"rephrased\": \"EFF Media Coordinator Annalee Newitz asked Jack Valenti, the former president of the Motion Picture Association of America, to sign a Betamax tape while he was arriving at the US Supreme Court for the MGM v. Grokster hearing.\"}, \"1\": {\"original\": \"Betamax produced measurably inferior copies, whereas Grokster allows\", \"rephrased\": \"Recording Artists' Coalition spokesperson Sheryl Crow highlights that Betamax technology produced copies of measurably inferior quality, whereas the Grokster file-sharing software allows for the distribution of millions of perfectly reproduced digital copies.\"}, \"2\": {\"original\": \"The VCR is to the American film producer and public as the Boston strangler is\", \"rephrased\": \"In 1982 testimony before the US Congress opposing Sony's Betamax video cassette recorder, Jack Valenti stated that the VCR was to the American film producer and the American public as the Boston strangler was to the woman home alone.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796768145,
-  "id": "chatcmpl-7v2zc4hwp1xgbt1lm69lbs",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 237,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1858,
-   "prompt_tokens_details": null,
-   "total_tokens": 2095
-  }
- },
  "b1033e19f8ea09b2c7fb33e15f0a31459a7b2f977b1df00184514191c1467d78": {
   "choices": [
    {
@@ -131,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Seth Schoen\", \"other\": [], \"kind\": \"person\", \"passages\": []}, {\"main\": \"Annalee Newitz\", \"other\": [\"EFF Media Coordinator\"], \"kind\": \"person\", \"passages\": [{\"cue\": 3, \"segments\": [3, 3]}]}, {\"main\": \"Jack Valenti\", \"other\": [\"until recently the president of the Motion Picture Association of America\", \"MPAA\"], \"kind\": \"person\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Sheryl Crow\", \"other\": [\"Recording Artists' Coalition spokesperson\", \"professional singer\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}]}]}",
+     "content": "{\"sources\": [{\"main\": \"Seth Schoen\", \"other\": [], \"kind\": \"person\", \"passages\": []}, {\"main\": \"Annalee Newitz\", \"other\": [\"EFF Media Coordinator\"], \"kind\": \"person\", \"passages\": [{\"cue\": 3, \"segments\": [3, 3]}]}, {\"main\": \"Jack Valenti\", \"other\": [\"president of the Motion Picture Association of America\", \"MPAA\"], \"kind\": \"person\", \"passages\": [{\"cue\": 8, \"segments\": [9, 9]}]}, {\"main\": \"Sheryl Crow\", \"other\": [\"Recording Artists' Coalition spokesperson\", \"professional singer\"], \"kind\": \"person\", \"passages\": [{\"cue\": 15, \"segments\": [16, 16]}, {\"cue\": 17, \"segments\": [18, 18]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +99,8 @@
     }
    }
   ],
-  "created": 1796768140,
-  "id": "chatcmpl-d09swndeucsg6ql1cefxwk",
+  "created": 1796805739,
+  "id": "chatcmpl-5pujtb8duq8c7s6s69w1xa",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -150,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 179,
+   "completion_tokens": 195,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -160,10 +119,10 @@
    },
    "prompt_tokens": 1106,
    "prompt_tokens_details": null,
-   "total_tokens": 1285
+   "total_tokens": 1301
   }
  },
- "e4f86dc3ab0e0a3a5de063d1359f8d32835500ea675f19c4d77ae5817001092a": {
+ "c4b1df2a455d1d3fa3019061ad2988c34d073847ea830d19638564eae82874cf": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +131,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Sheryl Crow\": [\"Betamax produced measurably inferior copies, whereas Grokster allows distribution of millions of perfect copies.\"], \"Jack Valenti\": [\"The VCR is to the American film producer and public as the Boston strangler is to the woman home alone.\"]}",
+     "content": "{\"Annalee Newitz\": [\"Asked Jack Valenti to sign a Betamax tape as he arrived at the courthouse.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +140,8 @@
     }
    }
   ],
-  "created": 1796768144,
-  "id": "chatcmpl-4pe2hzekkkuocxj0rclqog",
+  "created": 1796805743,
+  "id": "chatcmpl-6ocy1g70ovgkko8dck2xl8",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -191,7 +150,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 59,
+   "completion_tokens": 27,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,12 +158,94 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1053,
+   "prompt_tokens": 969,
    "prompt_tokens_details": null,
-   "total_tokens": 1112
+   "total_tokens": 996
   }
  },
- "f71a0435059ba584d9e483f1e39cfaba116fc364be305cce88b32babab6a59a8": {
+ "d16f0ce1ebbd3cb15421aeeddfd3c196b216aea4689c48962a5e9a78e0d79187": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Jack Valenti\": [\"The VCR is to the American film producer and the American public as the Boston strangler is to the woman home alone.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796805743,
+  "id": "chatcmpl-k7d08sh6fmcz8tfnb2czva",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 33,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 997,
+   "prompt_tokens_details": null,
+   "total_tokens": 1030
+  }
+ },
+ "e2969dbfbf805d6f1fb460eccfb7c856447146c8d3f679b08875ef72b20a6f67": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Sheryl Crow\": [\"Betamax produced inferior copies, while Grokster distributes millions of perfect copies; copyright law should secure exclusive rights to promote progress.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796805744,
+  "id": "chatcmpl-65mhmnfr5oq0aby2fiatu8p",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 34,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 975,
+   "prompt_tokens_details": null,
+   "total_tokens": 1009
+  }
+ },
+ "f3f1f3ca1940c555d85156cdf36a20e8cf5c733423df4ac24eb7aa2be7c1048e": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -222,8 +263,8 @@
     }
    }
   ],
-  "created": 1796768148,
-  "id": "chatcmpl-6fe7q0fxg46rt1jz3ut1b",
+  "created": 1796805748,
+  "id": "chatcmpl-5jjb2ietqo39zvx5u6ek0a",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -240,9 +281,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 954,
+   "prompt_tokens": 998,
    "prompt_tokens_details": null,
-   "total_tokens": 1006
+   "total_tokens": 1050
   }
  }
 }
