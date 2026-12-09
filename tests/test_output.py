@@ -90,7 +90,8 @@ def test_ok_output():
         "id": "doc-7-s1", "actor": "Jane Doe", "actor_aliases": ["Jane Doe", "Doe", "the mayor"],
         "text": "The school opens in May.",
         "char_start": 0, "char_end": 60, "valid": True, "rejection_reason": None,
-        "diagnostics": {"rouge2_precision": 0.1, "rouge2_precision_all": 0.1, "longest_copied_run": 2, "paraphrased": False, "in_text": "yes", "actor_correct": "yes"},
+        "diagnostics": {"rouge2_precision": 0.1, "rouge2_precision_all": 0.1, "longest_copied_run": 2,
+                        "paraphrase_cosine": None, "paraphrase_same_meaning": None, "paraphrased": False, "in_text": "yes", "actor_correct": "yes"},
     }
     assert (rejected["id"], rejected["actor_aliases"], rejected["valid"], rejected["rejection_reason"]) == (
         "doc-7-s2", ["base_author"], False, "not found in source text")

@@ -2,6 +2,7 @@ import logging
 import re
 import html as html_lib
 from tqdm import tqdm
+from typing import Literal
 from pydantic import BaseModel, Field
 from sentence_transformers import util
 from karaage import llm
@@ -40,6 +41,33 @@ PARAPHRASE_SYSTEM = (
     "retain these keywords as they carry precise meaning — but restructure the "
     "sentences around them rather than preserving the original phrasing."
 )
+
+
+# Whether a paraphrase keeps the meaning of the rephrased statement (#93). Embeddings and inference models
+# accept a possibility turned into a fact once everything is reworded; a narrow question to the LLM catches it.
+MEANING_CHECK_SYSTEM = (
+    "You compare a statement A with a rewrite B, which uses other words on purpose. Synonyms, near-synonyms, "
+    "a different sentence structure and small shifts in tone are expected and fine. "
+    "Answer 'no' only for a change in what is claimed that a careful reader would notice: "
+    "B presents as certain what A presents as possible, expected, hoped for or aimed at (or the reverse); "
+    "B drops or changes a condition; B changes a number, a date or a limit (for example 'as few as three' into "
+    "'at least three'); B adds or drops a fact; or B attributes the statement to someone. "
+    "Watch the verbs that carry certainty: 'could pay for itself' rewritten as 'allows it to recoup', 'would marry' "
+    "as 'plans to wed', 'aims to' as 'will', or 'may harm' as 'harms' all present a possibility as a fact. "
+    "Say first what B changes in what is claimed, or 'none', then answer."
+)
+MAX_TOKENS_MEANING = 400   # the longest answer the schema allows, with its JSON
+
+
+class MeaningCheck(BaseModel):
+    difference: str = Field(description="What B changes in what is claimed, in a few words, or 'none'.", max_length=300)
+    same_meaning: Literal["yes", "no"]
+
+
+def check_meaning(original: str, candidate: str) -> MeaningCheck:
+    """Whether `candidate` claims exactly what `original` claims (#93)."""
+    return llm.complete_model(MEANING_CHECK_SYSTEM, f"A: {original}\n\nB: {candidate}", MeaningCheck,
+                              max_tokens=MAX_TOKENS_MEANING)
 
 
 class ParaphraseResult(BaseModel):
@@ -140,10 +168,13 @@ def cosine_similarity(source, candidate, sim_model) -> float:
 
 
 def _paraphrase_text(text, initial, excerpt, sim_model, overlap, schema, label="A text"):
-    """Paraphrase `text`, measured `initial` against `excerpt`, until it is no longer too close to the
-    source and keeps its meaning (cosine). Returns the candidate, its cosine and its measures; when no
-    attempt succeeds, the one least close to the source. `label` names it in the debug log."""
-    best = (text, 1.0, initial)
+    """Paraphrase `text`, measured `initial` against `excerpt`. An attempt succeeds when it is no longer
+    too close to the source, its cosine to `text` is at least TARGET_COSINE, and the meaning check finds
+    it claims the same (#93). Returns the paraphrase, its cosine, its measures and its meaning check, or
+    None when no attempt keeps the meaning: then the statement keeps its rephrased version. When some
+    attempts keep the meaning but none is far enough from the source, the least close is returned.
+    `label` names the statement in the debug log."""
+    best = None
     prompt = (
         "Rewrite this statement using completely different vocabulary and sentence "
         f"structure, while preserving every fact and the exact same meaning:\n\n{text}"
@@ -157,18 +188,23 @@ def _paraphrase_text(text, initial, excerpt, sim_model, overlap, schema, label="
         candidate = result.rephrased_statement
         cosine = cosine_similarity(text, candidate, sim_model)
         m = overlap.measure(candidate, excerpt)
-        ok = cosine >= TARGET_COSINE and not too_close(m)
-        log.debug("%s (ROUGE-2 %.4f, copied run %d), attempt %d: cosine %.3f, ROUGE-2 %.4f, copied run %d, %s",
-                  label, initial["rouge2"], initial["copied_run"], i + 1, cosine, m["rouge2"], m["copied_run"],
-                  "ok" if ok else "fail")
+        meaning = check_meaning(text, candidate)
+        keeps_meaning = cosine >= TARGET_COSINE and meaning.same_meaning == "yes"
+        ok = keeps_meaning and not too_close(m)
+        log.debug("%s (ROUGE-2 %.4f, copied run %d), attempt %d: cosine %.3f, same meaning %s, ROUGE-2 %.4f, "
+                  "copied run %d, %s", label, initial["rouge2"], initial["copied_run"], i + 1, cosine,
+                  meaning.same_meaning, m["rouge2"], m["copied_run"], "ok" if ok else "fail")
         if ok:
-            return candidate, cosine, m
-        if closeness(m) < closeness(best[2]):
-            best = (candidate, cosine, m)
+            return candidate, cosine, m, meaning
+        if keeps_meaning and (best is None or closeness(m) < closeness(best[2])):
+            best = (candidate, cosine, m, meaning)
 
         feedback = []
         if cosine < TARGET_COSINE:
             feedback.append("The meaning has drifted. Preserve all the original facts and framing exactly.")
+        if meaning.same_meaning == "no":
+            feedback.append(f"It changes what is claimed: {meaning.difference} Keep exactly what the original "
+                            "claims, with the same certainty, conditions and numbers.")
         if m["rouge2"] > ROUGE2_THRESHOLD:
             feedback.append(
                 f"Too many phrases are shared with the source text ({m['rouge2']:.0%} bigram overlap). "
@@ -188,16 +224,22 @@ def _paraphrase_text(text, initial, excerpt, sim_model, overlap, schema, label="
 
 
 def paraphrase_statements(statements: list, sim_model, overlap: PhrasingOverlap) -> list[dict]:
-    """Paraphrase each rephrased statement too close to its excerpt (`too_close`)."""
+    """Paraphrase each rephrased statement too close to its excerpt (`too_close`). A statement whose
+    attempts all change its meaning keeps its rephrased version, marked `paraphrase_failed`."""
     flagged = [s for s in statements if 'rephrased_overlap' in s and too_close(s['rephrased_overlap'])]
     for s in tqdm(flagged, desc="Paraphrasing statements"):
-        candidate, cosine, m = _paraphrase_text(
+        found = _paraphrase_text(
             s['rephrased_statement'], s['rephrased_overlap'], s['excerpt'], sim_model, overlap, ParaphraseResult,
             f"Statement {s['id']}",
         )
+        if found is None:
+            s['paraphrase_failed'] = True
+            continue
+        candidate, cosine, m, meaning = found
         s['paraphrased_statement'] = candidate
         s['paraphrased_overlap'] = m
         s['paraphrased_cosine_rephrased'] = round(cosine, 4)
+        s['paraphrased_meaning'] = meaning.model_dump()
     return statements
 
 
@@ -268,7 +310,9 @@ def _summary_html(statements: list, paraphrasing_on: bool) -> str:
         flag = "<b style='color:red'>too close</b>" if too_close(m) else "ok"
         rows.append(
             f"<tr><td><code>{s['id']}</code></td><td>{m['rouge2']:.2f}</td><td>{m['rouge2_all']:.2f}</td>"
-            f"<td>{m['copied_run']}</td><td>{'yes' if s.get('paraphrased') else 'no'}</td><td>{flag}</td></tr>"
+            f"<td>{m['copied_run']}</td>"
+            f"<td>{'yes' if s.get('paraphrased') else 'failed: changed the meaning' if s.get('paraphrase_failed') else 'no'}</td>"
+            f"<td>{flag}</td></tr>"
         )
     if not close:
         verdict = "none is still too close."
@@ -306,11 +350,15 @@ def paraphrasing_monitoring_html(statements: list) -> str:
         + "<p>A statement too close to the source after rephrasing is <b>paraphrased</b>, in up to "
         f"{MAX_ITERATIONS} attempts. The LLM is asked to rewrite it with different vocabulary and sentence structure "
         "while keeping every fact, number and proper noun, and the exact same meaning. An attempt succeeds when it is "
-        "no longer too close and its meaning holds: cosine similarity to the rephrased statement of at least "
-        f"{TARGET_COSINE:.2f}, measured with <code>{embedding_model_name}</code>. A failed attempt gets feedback "
-        "(the meaning has drifted, too many shared word pairs, or the stretch it copies) and the loop retries. "
-        "If no attempt succeeds, the one least close to the source is kept. Validation then rejects the statements "
-        "that are still too close (“too similar to source”).</p>"
+        "no longer too close and keeps the meaning, by two checks: its cosine similarity to the rephrased statement "
+        f"is at least {TARGET_COSINE:.2f}, measured with <code>{embedding_model_name}</code>; and a <b>meaning check</b> "
+        "by the LLM finds that it claims exactly what the rephrased statement claims, with the same certainty, "
+        "conditions and numbers (a possibility must not become a fact, nor “as few as three” become “at least three”). "
+        "A failed attempt gets feedback (what the meaning check found changed, the meaning has drifted, too many shared "
+        "word pairs, or the stretch it copies) and the loop retries. If no attempt succeeds, the attempt least close to "
+        "the source among those that keep the meaning is kept; if none keeps the meaning, the rephrased statement "
+        "stays. A paraphrase that changes the meaning is never kept. Validation then rejects the statements that are "
+        "still too close (“too similar to source”).</p>"
     )
     content_parts = [_summary_html(statements, paraphrasing_on=True)]
     current_excerpt_id = -1
@@ -332,8 +380,12 @@ def paraphrasing_monitoring_html(statements: list) -> str:
                 section += (
                     f"</p><p style='margin-top: 0px; padding-left: 2em; color: steelblue'>"
                     f"<strong>&gt; Paraphrase:</strong><br>{html_lib.escape(entry['paraphrased_statement'])}<br>"
-                    f"<small>{_measures(entry.get('paraphrased_overlap'))}, cosine {para_cos}</small>"
+                    f"<small>{_measures(entry.get('paraphrased_overlap'))}, cosine {para_cos}, "
+                    "same meaning by the meaning check</small>"
                 )
+            elif entry.get('paraphrase_failed'):
+                section += ("</p><p style='margin-top: 0px; padding-left: 2em; color: steelblue'>"
+                            "<em>No paraphrase kept the meaning: the rephrased statement stays.</em>")
         else:
             error = html_lib.escape(entry.get('rephrasing_error', 'unknown error'))
             section += f'<em style="color:red">[ERROR: {error}]</em>'

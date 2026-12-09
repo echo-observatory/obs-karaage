@@ -125,10 +125,12 @@
         "diagnostics": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["rouge2_precision", "rouge2_precision_all", "longest_copied_run", "paraphrased", "in_text", "actor_correct"],
+          "required": ["rouge2_precision", "rouge2_precision_all", "longest_copied_run", "paraphrase_cosine", "paraphrase_same_meaning", "paraphrased", "in_text", "actor_correct"],
           "properties": {
             "rouge2_precision": {"type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "The ROUGE-2 precision of text against the excerpt, not counting bigrams that hold a name or a figure (a named entity, a proper noun or a number); above 0.3 means too close to the source wording. Null when rephrasing failed."},
             "longest_copied_run": {"type": ["integer", "null"], "minimum": 0, "description": "The most words that text copies in a row from the excerpt, names and figures not counted; 8 or more means too close to the source wording. Null when rephrasing failed."},
+            "paraphrase_cosine": {"type": ["number", "null"], "minimum": -1, "maximum": 1, "description": "The cosine similarity of the paraphrase to the rephrased statement, by the profile's embedding model. Null when the statement was not paraphrased."},
+            "paraphrase_same_meaning": {"enum": ["yes", null], "description": "The meaning check's verdict on the paraphrase: whether it claims exactly what the rephrased statement claims. Always yes for a paraphrase, which is kept only then; null when the statement was not paraphrased."},
             "rouge2_precision_all": {"type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "The ROUGE-2 precision of text against the excerpt over all words, names and figures included; reported, not used to decide. Null when rephrasing failed."},
             "paraphrased": {"type": "boolean", "description": "Whether text was paraphrased to move away from the source wording."},
             "in_text": {"enum": ["yes", "uncertain", "no", null], "description": "The validator's answer: is the statement in the excerpt? Null when not validated."},
