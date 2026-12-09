@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 3229,
  "text_sha256": "21ef0022bb4ca9690a0c4a5c7c82034fa3d126f67196367f57faf77d718ed1f6",
- "main_point": "The European Parliament's rejection of ACTA, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals that threatened internet freedom.",
+ "main_point": "The European Parliament's rejection of ACTA, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
@@ -27,7 +27,8 @@
    "canonical_name": "Charles Arthur",
    "aliases": [
     "The Guardian's technology editor",
-    "Arthur"
+    "Arthur",
+    "he"
    ],
    "kind": "person",
    "spans": [
@@ -90,16 +91,16 @@
     "Open Rights Group",
     "ORG"
    ],
-   "text": "Karel de Gucht, the European Commissioner for Trade, is required to postpone any choices about the Commission's subsequent actions concerning the Anti-Counterfeiting Trade Agreement. This delay must last until the European Court of Justice determines whether the agreement aligns with European law. The goal is to guarantee that the legislative process adheres to legal limits before moving forward.",
+   "text": "Karel de Gucht, the EU Trade Commissioner, has delayed a decision on the European Commission's next steps regarding the Anti-Counterfeiting Trade Agreement until after a European Court of Justice ruling on the agreement's compatibility with European law.",
    "char_start": 0,
    "char_end": 1569,
    "valid": false,
    "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.3051,
+    "rouge2_precision": 0.4615,
     "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -108,15 +109,16 @@
    "actor_aliases": [
     "Charles Arthur",
     "The Guardian's technology editor",
-    "Arthur"
+    "Arthur",
+    "he"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement was doomed by widespread online resistance. Its unclear language and closed-door negotiations endangered online liberty. These issues overshadowed legitimate worries regarding counterfeit medications. Consequently, the agreement became politically unviable, even though it had official objectives.",
+   "text": "The Anti-Counterfeiting Trade Agreement, negotiated in secret, failed because of its ambiguous language. This ambiguity created fears that customs officials might inspect travelers' electronic devices for copyright violations. These concerns arose even though the pact aimed to tackle legitimate issues regarding counterfeit medications.",
    "char_start": 0,
    "char_end": 1569,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1,
+    "rouge2_precision": 0.1163,
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -129,16 +131,16 @@
     "Accessnow.org",
     "US-based pressure group"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement grants the United States a structural competitive advantage over other signatory nations, including Australia, Canada, Japan, and South Korea, by embedding trade rules that favor U.S. intellectual property enforcement standards at the expense of global regulatory sovereignty.",
+   "text": "The United States enjoys a structural competitive advantage over other signatories of the Anti-Counterfeiting Trade Agreement, including Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea.",
    "char_start": 2558,
    "char_end": 2967,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.2619,
-    "paraphrased": false,
+    "rouge2_precision": 0.5556,
+    "paraphrased": true,
     "in_text": "no",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -148,14 +150,14 @@
     "Wikileaks",
     "whistleblowing site"
    ],
-   "text": "The leaked draft of the Anti-Counterfeiting Trade Agreement functions as a 'Pirate Bay killer' by compelling internet service providers to disclose customer information and likely outlawing multi-region CD and DVD players, thereby imposing severe restrictions on digital privacy and consumer rights across member states.",
+   "text": "According to a leaked draft, the Anti-Counterfeiting Trade Agreement would act as a 'Pirate Bay killer' by requiring internet service providers to disclose customer information and likely banning multi-region CD/DVD players.",
    "char_start": 2967,
    "char_end": 3229,
    "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.2889,
-    "paraphrased": false,
+    "rouge2_precision": 0.3939,
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
    }

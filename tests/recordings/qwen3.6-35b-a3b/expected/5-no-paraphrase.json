@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 2047,
  "text_sha256": "cdc0465e43c4c8e5016ad45842a861f9e5ffb6b3754d34c4558e240169cc5fdf",
- "main_point": "Sony BMG faces class action lawsuits for secretly installing dangerous, hidden DRM rootkits on users' computers, sparking legal, security, and ethical backlash over deceptive practices and consumer rights violations.",
+ "main_point": "Sony BMG faces class action lawsuits for secretly installing rootkit-based DRM on CDs, creating security vulnerabilities and privacy risks while misleading consumers and artists about the software's invasive nature.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
@@ -34,13 +34,12 @@
   {
    "canonical_name": "Mathew Gilliat-Smith",
    "aliases": [
-    "the CEO of First 4 Internet",
-    "the company that created the software"
+    "the CEO of First 4 Internet"
    ],
    "kind": "person",
    "spans": [
     [
-     853,
+     860,
      884
     ]
    ]
@@ -51,7 +50,7 @@
    "kind": "person",
    "spans": [
     [
-     884,
+     969,
      1212
     ]
    ]
@@ -75,7 +74,7 @@
    "kind": "person",
    "spans": [
     [
-     1826,
+     1893,
      2047
     ]
    ]
@@ -88,13 +87,13 @@
    "actor_aliases": [
     "California"
    ],
-   "text": "The November 1 lawsuit in California asserts that Sony BMG's digital rights management software violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law by secretly installing a rootkit that creates security vulnerabilities on users' Windows computers.",
+   "text": "The DRM software installed on Sony BMG music discs violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.",
    "char_start": 471,
    "char_end": 680,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.4348,
+    "rouge2_precision": 0.6667,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -102,35 +101,36 @@
   },
   {
    "id": "5-s2",
-   "actor": "Sony BMG Music Entertainment Vice President",
-   "actor_aliases": [
-    "Sony BMG Music Entertainment Vice President"
-   ],
-   "text": "Most consumers do not understand what a rootkit is, so they should not be concerned about its presence, according to a Sony BMG Music Entertainment Vice President who defends the company's deceptive digital rights management practices as harmless.",
-   "char_start": 680,
-   "char_end": 1212,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.2895,
-    "paraphrased": false,
-    "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "5-s3",
    "actor": "New York",
    "actor_aliases": [
     "New York"
    ],
-   "text": "The upcoming lawsuit in New York seeks nationwide consumer restitution for the harms caused by Sony BMG's deceptive digital rights management software, which installs hidden rootkits that compromise computer security without explicit user consent.",
+   "text": "The upcoming lawsuit in New York seeks restitution for consumers nationwide affected by Sony BMG's digital rights management software.",
    "char_start": 680,
-   "char_end": 1212,
+   "char_end": 969,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.4737,
+    "paraphrased": false,
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "5-s3",
+   "actor": "Mathew Gilliat-Smith",
+   "actor_aliases": [
+    "Mathew Gilliat-Smith",
+    "the CEO of First 4 Internet"
+   ],
+   "text": "The software installed on Sony BMG music discs is benign content.",
+   "char_start": 680,
+   "char_end": 969,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2059,
+    "rouge2_precision": 0.5,
     "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
@@ -138,22 +138,20 @@
   },
   {
    "id": "5-s4",
-   "actor": "Mathew Gilliat-Smith",
+   "actor": "Sony BMG Music Entertainment Vice President",
    "actor_aliases": [
-    "Mathew Gilliat-Smith",
-    "the CEO of First 4 Internet",
-    "the company that created the software"
+    "Sony BMG Music Entertainment Vice President"
    ],
-   "text": "The software developed by First 4 Internet constitutes benign content, a claim made by CEO Mathew Gilliat-Smith that contradicts security experts' warnings about the hidden rootkit's ability to create vulnerabilities and expose users to trojan horse attacks.",
-   "char_start": 680,
+   "text": "Most people do not know what a rootkit is, so they should not care about the rootkit-based DRM software installed on Sony BMG music discs.",
+   "char_start": 969,
    "char_end": 1212,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1842,
+    "rouge2_precision": 0.32,
     "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -163,15 +161,15 @@
     "Thomas Hesse",
     "of Sony BMG"
    ],
-   "text": "Sony BMG has implemented copy protection on 60 percent of its US CDs and aims to apply it to 100 percent by early 2006, a strategy that prioritizes strict digital rights management over consumer transparency and security, thereby justifying the installation of hidden rootkit software that violates consumer protection laws and sparks class action lawsuits.",
-   "char_start": 1826,
+   "text": "Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with the company aiming to apply this technology to 100 percent of its US releases by early 2006.",
+   "char_start": 1893,
    "char_end": 2047,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1481,
+    "rouge2_precision": 0.4848,
     "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "yes"
    }
   }

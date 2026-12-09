@@ -1,5 +1,5 @@
 {
- "47ea2e958f23b63a821be85f07b3227cce8b7b8fccb126589a6f86d2f2ebfe12": {
+ "0c29b81b19e5f77286e1d4511451897ea40bc69c6157f6e15ad4868852796bda": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"a spokesman for TPB\": [\"Nothing will happen to TPB, us personally or file sharing whatsoever. This is just a theater for the media. TPB cannot and will not pay the damages.\"]}",
+     "content": "{\"0\": {\"original\": \"Found four individuals guilty of being accessories to bre\", \"rephrased\": \"The Stockholm district court found four individuals guilty of being accessories to breaching copyright laws and sentenced each to one year in prison.\"}, \"1\": {\"original\": \"Stay calm -- Nothing will happen to TPB, us personally or\", \"rephrased\": \"The file-sharing site The Pirate Bay will remain operational and unaffected by the verdict, dismissing the court's ruling as mere media theater and refusing to pay the imposed damages.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796723419,
-  "id": "chatcmpl-6i95950xj9ogcjjo29z4v",
+  "created": 1796768092,
+  "id": "chatcmpl-xtvtu1izcx9gfd6t8y0dki",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 43,
+   "completion_tokens": 113,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,9 +35,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 873,
+   "prompt_tokens": 1680,
    "prompt_tokens_details": null,
-   "total_tokens": 916
+   "total_tokens": 1793
+  }
+ },
+ "2c9378027e345ce91983c6016a3e4a5bb16580b880f4071dcf47d3e942baae6b": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Four people were convicted by the Stockholm district court of aiding and abetting copyright infringement, and each received a one-year prison sentence.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796768094,
+  "id": "chatcmpl-z98byy8bt2azfpdci37zk",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 36,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 184,
+   "prompt_tokens_details": null,
+   "total_tokens": 220
   }
  },
  "540ea504cf6aaf325bc4b2d5afbee47cb9ed163251cbe1afd4dbadb118cf7772": {
@@ -49,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"main_point\": \"A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site dismisses the verdict as mere theater and vows to continue operations while appealing.\"}",
+     "content": "{\"main_point\": \"A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site’s operators dismiss the verdict as mere theater, insisting the platform will remain operational and appeal the ruling.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +99,8 @@
     }
    }
   ],
-  "created": 1796723417,
-  "id": "chatcmpl-bqo567sswiwyn7kegemgt9",
+  "created": 1796768090,
+  "id": "chatcmpl-toxtsyhrt8r0zeowv402sjj",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -68,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 42,
+   "completion_tokens": 47,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -78,7 +119,7 @@
    },
    "prompt_tokens": 530,
    "prompt_tokens_details": null,
-   "total_tokens": 572
+   "total_tokens": 577
   }
  },
  "806c53e25d4461d22e2e03889751ab322e02f6b5c6fcf719b00a2f963b648291": {
@@ -99,8 +140,8 @@
     }
    }
   ],
-  "created": 1796723415,
-  "id": "chatcmpl-uis7333px88n2n3dxy3wo",
+  "created": 1796768088,
+  "id": "chatcmpl-a3melnvygjk2mebex6vh2j",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -122,7 +163,7 @@
    "total_tokens": 1136
   }
  },
- "9f94257fc2091b8b44d482e281498d602168d84255a86f346b8d75d233feb193": {
+ "b6440e34a5c01a3aa8ea9dfd09121981b263a2ab11c327d26e105c43a13b6506": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -140,8 +181,8 @@
     }
    }
   ],
-  "created": 1796723418,
-  "id": "chatcmpl-mkth4hms4yqs8nu86iuvs",
+  "created": 1796768090,
+  "id": "chatcmpl-nd9vszwe8yjlvlmw01mpn",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -158,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 928,
+   "prompt_tokens": 933,
    "prompt_tokens_details": null,
-   "total_tokens": 958
+   "total_tokens": 963
   }
  },
- "a1f9c7aea010a667b859a139e29bfa07811f8f988d02f243232584c7727f560a": {
+ "b843d6555d6032254bafcf0f5a7be0dc36fa92bade87845d95b52bf478e77bd7": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Found four individuals guilty of being accessories to bre\", \"rephrased\": \"The Stockholm district court has convicted four administrators of The Pirate Bay of being accessories to copyright infringement, sentencing each to one year in prison and ordering them to pay substantial damages. This legal judgment establishes a formal precedent for holding file-sharing platform operators accountable for facilitating unauthorized distribution of copyrighted material, thereby imposing significant personal and financial penalties on those responsible for maintaining the site's infrastructure.\"}, \"1\": {\"original\": \"Nothing will happen to TPB, us personally or file sharin\", \"rephrased\": \"The file-sharing platform The Pirate Bay will continue its operations regardless of the recent Swedish court verdict, dismissing the sentencing of its administrators as mere media theater. The site maintains that it will not pay the imposed damages and will appeal the decision, asserting that the legal proceedings do not threaten the availability of file-sharing services or the personal safety of its operators, thereby rejecting the court's attempt to dismantle the platform through punitive measures.\"}}",
+     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,49 +222,8 @@
     }
    }
   ],
-  "created": 1796723420,
-  "id": "chatcmpl-iap1swzj5rrylgmq6qbue",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 211,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1586,
-   "prompt_tokens_details": null,
-   "total_tokens": 1797
-  }
- },
- "b56b652a05af1b43bcbaf50b093a7fdb2e18190097e5119eb24b400cc31ba3ab": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"in_text\": \"no\", \"actor_correct\": \"no\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796723423,
-  "id": "chatcmpl-rmyzbdyac36m7b7ltc2ja",
+  "created": 1796768094,
+  "id": "chatcmpl-1k4nzuwa17v5ee8mpzqx9c",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -240,9 +240,50 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 806,
+   "prompt_tokens": 709,
    "prompt_tokens_details": null,
-   "total_tokens": 841
+   "total_tokens": 744
+  }
+ },
+ "d1b5a272305c1263cd4be7f9220d25f666577695e5277526e62f44eaf18c18be": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"a spokesman for TPB\": [\"Stay calm -- Nothing will happen to TPB, us personally or file sharing whatsoever. This is just a theater for the media. TPB cannot and will not pay the damages.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796768091,
+  "id": "chatcmpl-lj04l2w4s0rhrz05emcaf",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 46,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 878,
+   "prompt_tokens_details": null,
+   "total_tokens": 924
   }
  }
 }

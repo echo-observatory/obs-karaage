@@ -1,5 +1,5 @@
 {
- "0ba3ad5d2fad39cbfc616752b176b3d5f71e0a6e54f7b75132f47e1ee915645f": {
+ "000268d866033cb0229b4395853e4da23dcaa910cc038bed15758101caf04e90": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"U.S. District Court in Massachusetts\": [\"Swartz is accused of sneaking a laptop into MIT, hooking it up as a guest on the MIT network, and running a script to download files from JSTOR. He has been bailed on a $100,000 unsecured bond after pleading not guilty to all charges.\"]}",
+     "content": "{\"rephrased_statement\": \"In response to the legal charges against Aaron Swartz, Greg Maxwell released a file on The Pirate Bay. The file weighed 33 gigabytes and included academic articles from the Philosophical Transactions of the Royal Society. These documents, which entered the public domain prior to 1923, were previously accessible only through paid subscriptions to JSTOR. Maxwell’s decision to distribute these materials functioned as a direct objection to the legal proceedings.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796723426,
-  "id": "chatcmpl-us7996r6tf8bx3dh0h4sr5",
+  "created": 1796768107,
+  "id": "chatcmpl-xzlxvo9mujub2clpyjpoa",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 74,
+   "completion_tokens": 99,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,9 +35,214 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1018,
+   "prompt_tokens": 329,
    "prompt_tokens_details": null,
-   "total_tokens": 1092
+   "total_tokens": 428
+  }
+ },
+ "1a94e4dd75ca933030b994c8c12aa9936abf379bff67e07f550bab024c4fd420": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"uncertain\", \"actor_correct\": \"yes\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796768108,
+  "id": "chatcmpl-z4qzd1ogrbqf5m1qxb6wd",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 36,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 872,
+   "prompt_tokens_details": null,
+   "total_tokens": 908
+  }
+ },
+ "53a45e2c64520d5c366a0060497783559a3552d417435b2f731d2946b6713344": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"0\": {\"original\": \"Swartz sneaked a laptop into MIT, connected it to the network, and used a script\", \"rephrased\": \"Aaron Swartz entered a computer lab at MIT, connected a laptop to the network, and used a script to download files from JSTOR; after returning the hard drive, JSTOR declined civil action, but the U.S. District Court in Massachusetts indicted him.\"}, \"1\": {\"original\": \"Published a torrent on The Pirate Bay containing 33Gb of public domain papers\", \"rephrased\": \"Following the indictment of Aaron Swartz, Greg Maxwell published a torrent on The Pirate Bay containing 33 gigabytes of public domain papers from the Philosophical Transactions of the Royal Society (published before 1923) that were previously only available at a cost from JSTOR, serving as a protest against the prosecution.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796768100,
+  "id": "chatcmpl-5zlp436vce596l92niqk28",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 188,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1791,
+   "prompt_tokens_details": null,
+   "total_tokens": 1979
+  }
+ },
+ "5c4b80c8dcca03746ce7f008cb7ce496f766c7b43862495414791a1d46904d99": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Aaron Swartz went into an MIT computer lab, linked a laptop to the network, and ran a script to download files from JSTOR. After he returned the hard drive, JSTOR decided not to pursue civil action, but the U.S. District Court in Massachusetts charged him.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796768103,
+  "id": "chatcmpl-21g0foeslblfkt6z8wk5t6",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 68,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 213,
+   "prompt_tokens_details": null,
+   "total_tokens": 281
+  }
+ },
+ "6f941eee06aa06135a5d138e0e7892c8aeab7283504d1d3d6c05e625748bae99": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Greg Maxwell\": [\"Published a torrent on The Pirate Bay containing 33Gb of public domain papers from the Philosophical Transactions of the Royal Society (pre-1923) to protest JSTOR's paywall after Swartz's indictment.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796768099,
+  "id": "chatcmpl-qkolgkymlvpcfianbjek1s",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 54,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 823,
+   "prompt_tokens_details": null,
+   "total_tokens": 877
+  }
+ },
+ "9a22dce08ba5e5f02b407b7069fb2a5e2647179ab65a0d2b12bfbc12f878c3ce": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"indictment\": [\"Swartz sneaked a laptop into MIT, connected it to the network, and used a script to download JSTOR files. He returned the hard drive; JSTOR declined civil action, but the U.S. District Court indicted him.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796768098,
+  "id": "chatcmpl-wqq00n0a5ef3hw8odjoge",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 57,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 941,
+   "prompt_tokens_details": null,
+   "total_tokens": 998
   }
  },
  "a64eb2e5832f6147aa3c35f9a19803226985f0dbe120e762a0cd792abe7e7c74": {
@@ -49,7 +254,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Aaron Swartz\", \"other\": [], \"kind\": \"person\", \"passages\": []}, {\"main\": \"U.S. District Court in Massachusetts\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 5, \"segments\": [5, 11]}]}]}",
+     "content": "{\"sources\": [{\"main\": \"Aaron Swartz\", \"other\": [\"a fellow at Harvard University's Center for Ethics\", \"an open source programmer\", \"involved with creating the RSS 1.0 specification\", \"more generally in the open culture movement\"], \"kind\": \"person\", \"passages\": []}, {\"main\": \"the indictment\", \"other\": [], \"kind\": \"document\", \"passages\": [{\"cue\": 5, \"segments\": [5, 9]}]}, {\"main\": \"Greg Maxwell\", \"other\": [\"a contributor to Wikipedia and Wikimedia Commons\"], \"kind\": \"person\", \"passages\": [{\"cue\": 18, \"segments\": [18, 19]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +263,8 @@
     }
    }
   ],
-  "created": 1796723424,
-  "id": "chatcmpl-bd5yfnx9ft78ebaycx4t6w",
+  "created": 1796768095,
+  "id": "chatcmpl-3j6z5w82t1n1bl4lne4cna",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -68,7 +273,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 72,
+   "completion_tokens": 152,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -78,10 +283,10 @@
    },
    "prompt_tokens": 1050,
    "prompt_tokens_details": null,
-   "total_tokens": 1122
+   "total_tokens": 1202
   }
  },
- "b2fd6ee713a9a87ed9f83d99da15ae06fe6ed46dcfc56ed0bb206fa092f4fec6": {
+ "baf89532de06914426c4870d5fb8a607f536234ad5f48cf803fa4588a52481d8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +295,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Swartz is accused of sneaking a laptop into MIT, hooking it up as a guest on the\", \"rephrased\": \"The U.S. District Court in Massachusetts has indicted Aaron Swartz for allegedly bypassing institutional security by connecting a laptop to the MIT network and using automated scripts to download a substantial portion of JSTOR’s academic archives, resulting in a $100,000 bail and felony charges that underscore the severe legal risks associated with challenging restrictive academic publishing models.\"}}",
+     "content": "{\"rephrased_statement\": \"After Aaron Swartz was indicted, Greg Maxwell uploaded a torrent to The Pirate Bay. This torrent contained 33 gigabytes of public domain papers from the Philosophical Transactions of the Royal Society. These papers were published before 1923. They had previously been available only at a cost from JSTOR. Maxwell’s action served as a protest against the prosecution.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +304,8 @@
     }
    }
   ],
-  "created": 1796723428,
-  "id": "chatcmpl-w9wsokfj23m0c27pu9e4",
+  "created": 1796768105,
+  "id": "chatcmpl-k04v4viowt0vweurzibe5e",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -109,7 +314,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 111,
+   "completion_tokens": 85,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -117,50 +322,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1615,
+   "prompt_tokens": 225,
    "prompt_tokens_details": null,
-   "total_tokens": 1726
-  }
- },
- "bc59b398ed3233ac3443e788a96345cf739e433c4d1d1944761fb999d93a0745": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796723430,
-  "id": "chatcmpl-qc7w6vc5qj5qc9tqo78dx",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 18,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 747,
-   "prompt_tokens_details": null,
-   "total_tokens": 765
+   "total_tokens": 310
   }
  },
  "ce27d10f45b00a4e58e3b1db366a06ef94ec57fde3810230b3a83fc676081b02": {
@@ -172,7 +336,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"main_point\": \"Aaron Swartz's arrest for downloading JSTOR articles highlights the conflict between open access advocates and restrictive academic publishing, raising stakes for digital rights and free information.\"}",
+     "content": "{\"main_point\": \"Aaron Swartz, a prominent open-source advocate, faces severe criminal charges for downloading academic journals from JSTOR, sparking a backlash where supporters illegally distribute public domain papers to protest the prosecution.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +345,8 @@
     }
    }
   ],
-  "created": 1796723425,
-  "id": "chatcmpl-rbpt9c1r0sislorypcmygl",
+  "created": 1796768097,
+  "id": "chatcmpl-o2tnengavfmh1kgn3qoq5v",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -191,7 +355,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 39,
+   "completion_tokens": 45,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -201,7 +365,48 @@
    },
    "prompt_tokens": 578,
    "prompt_tokens_details": null,
-   "total_tokens": 617
+   "total_tokens": 623
+  }
+ },
+ "d3f80d3620d827be9bd0956c8ecbd3e959795d827be324623cf899ab583d1257": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"After Aaron Swartz plugged a laptop into the MIT network inside a computer lab and utilized a script to retrieve JSTOR documents, he handed back the storage device. Although JSTOR chose not to file a civil lawsuit, the U.S. District Court in Massachusetts brought criminal charges against him.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796768104,
+  "id": "chatcmpl-bgs6ey152jonnbsbsqxec",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 69,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 300,
+   "prompt_tokens_details": null,
+   "total_tokens": 369
   }
  }
 }

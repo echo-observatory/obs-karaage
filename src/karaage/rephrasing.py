@@ -1,3 +1,39 @@
+"""Step 5: rephrase each extracted statement so that it is understandable in isolation.
+
+What the step is for, and why its rules are as they are (#81):
+
+- **The extracted statement is a seed.** Extraction works excerpt by excerpt, so that the
+  statements cover the whole text instead of summing it up in a few claims at the level of
+  the document, too general to be useful. Rephrasing fleshes the seed out in its context,
+  the excerpts around it, into a statement that stands on its own.
+- **Backdrop.** A statement is placed as a contribution to a topic. When it is far from the
+  topic, because the document covers several things, several facets of the topic or takes
+  detours, the context to add is how this statement ties to the topic, or to an argument
+  that someone (byline, quoted actor or source) makes about it. Statements unrelated to the
+  topic should go, which can be done after this step. The backdrop is now the article's
+  main point, which is irrelevant when an off-topic article gets through; it is to come from
+  a corpus anchor, a text defining the topic, possibly combined with the main point.
+- **Typology of claims** (a problem, a solution, expertise, blame, a problem frame, values):
+  it nudges the model to make explicit the context that is useful sociologically. It can also
+  lead the model to add what the actor didn't say: the two are to be balanced. The typology
+  itself is expected to change.
+- **Self-contained:** the core of the step. Where a statement isn't, that's where to act.
+- **As the actor's own position:** for self-containment and homogeneity. Narrative framing is
+  removed, so that each statement reads as stated as a fact, from the point of view of
+  someone not involved in the situation.
+- **No attribution inside the statement:** only to avoid "X says X says Y". Attribution is
+  carried by the metadata.
+- **Fidelity:** the seed is fleshed out with context, not with claims. The first rule says so;
+  without it, even with no length target, the model added conclusions, evaluations or
+  recommendations to about a third of the statements, and raised what the actor held possible
+  to a certainty.
+- **No reasoning:** LM Studio can't combine it with an answer format; without one, reasoning
+  added more claims, from world knowledge and the main point, and took 40 times longer (#81).
+- **Length:** no target. Sizes are evened out by claim inference downstream; a length target
+  made the model pad statements with claims of its own. Only a statement growing far too
+  long is to avoid.
+"""
+
 import json
 import logging
 import html as html_lib
@@ -29,6 +65,9 @@ You will be provided indications about where in the full text the statement is l
 Actor statements are made by an actor. The actor is either cited in the article, or the actor is the author of the article.
 
 Rules:
+- The statement contains only what the actor's own words in their excerpt express. The context needed to understand it (who and what is meant, where, when, what a reference points to) may come from any of the excerpts. Add no conclusion, evaluation, cause, consequence or recommendation that the actor does not express; keep the actor's strength of claim: what they say may happen stays possible, and a goal stays a goal; and do not join two things the actor says by a cause or a purpose that the actor does not state.
+  Context taken from the excerpts is not an addition: always name what the statement is about (the country, organisation, project, plan, event or study) when the excerpts say it.
+
 - Rewrite the actor statement so that the source text's central claim is naturally present as a backdrop — as a shared reality that the actor's statement assumes, confirms, qualifies, challenges or draws conclusions from.
   The actor's stance toward the central claim should emerge naturally from the content and framing of the statement itself.
   Where it fits naturally, the source of the central claim may be named directly in the statement — for instance when an actor is explicitly reacting to or distancing themselves from it.
@@ -51,17 +90,15 @@ Rules:
   Instead, these should be replaced with more specific descriptions that make the statement understandable on its own terms.
 
 - Write the statement as if it were the actor's own position or claim, in an assertive style rendered in third person.
-  Use modal verbs like "will", "should", or "must" to convey the actor's stance.
   The output must never contain first-person pronouns: "I", "we", "our", "us", "my", "me". Replace them with the relevant third-person subject (e.g. "Denmark", "the sector", "the farming industry", "the government").
 
 - Never attribute the statement to anyone inside the text. Do not name the actor, their role, or their institution — not even in passing. Do not use attribution phrases of any kind: "X argues that", "X states that", "according to X", "she contends", "the council asserts", "he warns", "she emphasizes", and all similar constructions. Attribution is handled exclusively through metadata. The statement must read as a direct assertion of the position — not as a report of someone holding it.
   Wrong: "Anna Berg, spokesperson for the farmers' association, warns that the proposed limits on nitrogen use will push small farms out of business."
-  Right: "The proposed limits on nitrogen use in agriculture will push small farms out of business, a cost that must be weighed against the expected gains for water quality."
+  Right: "The proposed limits on nitrogen use in agriculture will push small farms out of business."
 
-- Aim for 2–3 sentences for the rephrasing. Prioritize self-containment over brevity — include enough geographic, institutional, and situational context for the statement to be fully understood in isolation. The hard upper limit is {RESTATED_LENGTH_MAX} characters; do not sacrifice context to stay short.
+- Make the statement no longer than it needs to be to stand on its own.
 
-
-- Use well-formed, everyday language.
+- Use well-formed, everyday language, in your own wording rather than the excerpt's; keep names, figures and quoted terms.
 '''
 
 
@@ -202,6 +239,7 @@ def rephrasing_monitoring_html(statements: list, main_point: str) -> str:
         "each original statement verbatim before rephrasing. "
         "We use it as simple anchoring: mitigate model confusion about which statement is being rephrased.</li>"
         "<li><b>Rephrasing rules.</b> The model rewrites each statement so that: "
+        "(0) it holds only what the actor's own words express, with the context needed to understand it, and no conclusion, evaluation, cause, consequence or recommendation of its own; "
         "(1) the central claim functions as an implicit backdrop (or explicit backdrop where the actor reacts to it directly); "
         "(2) relevant dimensions are surfaced — whether the actor identifies a problem, proposes a solution, "
         "contributes expertise, assigns blame, adopts a problem frame, or expresses values; "
