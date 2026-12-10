@@ -3,7 +3,7 @@
 Karaage infers attributable statements from English news articles. Each statement comes with the actor who made it, a rephrased version that stands alone, and the excerpt of the text it comes from.
 It is the "Infer statements" step of the Observatory pipeline; see the `pipeline` repo for how the components fit together.
 
-**Status:** the latest release is 2.2.0. Releases start at 1.1.0, the first of Karaage as a versioned package. Each release is on GitHub, with its package, a requirements file of the exact dependency versions it was tested with, and a reference run on the test articles whose responses the tests record.
+**Status:** the latest release is 2.3.0. Releases start at 1.1.0, the first of Karaage as a versioned package. Each release is on GitHub, with its package, a requirements file of the exact dependency versions it was tested with, and a reference run on the test articles whose responses the tests record.
 
 ## Quick start
 
@@ -26,7 +26,7 @@ The run takes about 15 minutes on an Apple M5 Pro laptop. You can interrupt it a
 
 Karaage runs seven steps on each text, one module each in `src/karaage/`:
 
-1. **Segmentation:** splits the text into clause-level segments, with spaCy and benepar.
+1. **Segmentation:** splits the text into clause-level segments, with spaCy and benepar, and cuts where a speaker's words start and end: at quote marks, around cues such as "she said", and before reported clauses.
 2. **Attribution:** an LLM assigns the segments to the actors quoted or cited in the text. Segments in the text's own voice go to `base_author`.
 3. **Excerpts:** groups consecutive segments into excerpts of about 2,000 characters at most, each dominated by one actor where possible.
 4. **Extraction:** an LLM states the main point of the text, then extracts up to four statements per actor and excerpt. The text's own voice gets statements only when they are asked for (see [Narrator's statements](#narrators-statements)).
@@ -192,7 +192,7 @@ karaage.save(result, data_path="out/doc-1.json", html_path="out/doc-1.html")
 Karaage logs what happens inside a run with Python's `logging` module, one logger per module (`karaage.<module>`), at debug level. The logs are silent unless turned on:
 
 - **LLM calls** (`karaage.llm`): each call's name, user prompt, raw answer, finish reason, token usage and duration. In the test suite's replay mode, this shows a recorded article's prompts and answers without an LLM backend.
-- **Segmentation:** the forced boundaries, the number of coarse segments, and the sentences benepar failed on, which stay unsplit.
+- **Segmentation:** how the layers cut the text and why, the cuts each layer made, the forced boundaries, the number of coarse segments, and the sentences benepar failed on, which stay unsplit.
 - **Attribution:** the estimated size of each part of the text, where it is split to fit the context, and the actors' ranges before and after range resolution.
 - **Excerpts:** the weighted HHI before and after hill-climbing, and the number of moves.
 - **Extraction:** for each excerpt, the actors queried, and those left out when the narrator's statements aren't asked for.
