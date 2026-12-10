@@ -17,8 +17,8 @@ log = logging.getLogger(__name__)
 #
 # The answer gives each actor's ranges as "passages", each with its cue: the segment that
 # names the source or signals their words, such as "she said". Asking for the cue first leads
-# the model to leave it out of the range (#53). The cues are not used further: an actor keeps
-# the passages' ranges only.
+# the model to leave it out of the range (#53). An actor keeps the passages' ranges, and their
+# cues only to keep range resolution from joining two of its ranges across one of them (#76).
 
 class Actor(BaseModel):
     model_config = ConfigDict(validate_by_name=True, validate_by_alias=True)
@@ -26,14 +26,16 @@ class Actor(BaseModel):
     aliases: list[str] = Field(alias="other")
     kind: str | None = None    # one of ACTOR_KINDS
     segments: list[list[int]]  # list of [start, end] inclusive ranges
+    cues: list[int] = Field(default_factory=list, exclude=True)   # the passages' cue segments, not output
 
     @model_validator(mode="before")
     @classmethod
     def read_passages(cls, data):
-        """Read the answer's passages into the actor's ranges, dropping their cues."""
+        """Read the answer's passages into the actor's ranges and cues."""
         if isinstance(data, dict) and "passages" in data:
-            data = {**data, "segments": [passage["segments"] for passage in data.pop("passages")
-                                         if isinstance(passage, dict) and "segments" in passage]}
+            passages = [p for p in data.pop("passages") if isinstance(p, dict)]
+            data = {**data, "segments": [p["segments"] for p in passages if "segments" in p],
+                    "cues": [p["cue"] for p in passages if isinstance(p.get("cue"), int) and not isinstance(p.get("cue"), bool)]}
         return data
 
 
@@ -174,6 +176,7 @@ def merge_actors(actors: list[Actor]) -> list[Actor]:
                 aliases=list(dict.fromkeys(existing.aliases + actor.aliases)),   # keeps the order, unlike a set
                 kind=existing.kind or actor.kind,
                 segments=existing.segments + actor.segments,
+                cues=existing.cues + actor.cues,
             )
         else:
             by_name[actor.canonical_name] = actor
@@ -265,7 +268,8 @@ def normalize_answer(result: AttributionResult) -> AttributionResult:
             elif len(r) > 2:
                 ranges.extend([i, i] for i in r)
         actors.append(Actor(canonical_name=without_leading_the(actor.canonical_name, actor.kind),
-                            aliases=list(dict.fromkeys(actor.aliases)), kind=actor.kind, segments=ranges))
+                            aliases=list(dict.fromkeys(actor.aliases)), kind=actor.kind, segments=ranges,
+                            cues=actor.cues))
     return AttributionResult(actors=merge_actors(actors))
 
 
@@ -347,9 +351,11 @@ def resolve_actor_ranges(
     # ==================================================================
     # Two ranges of the same actor are merged when they overlap,
     # are adjacent (gap of 0 segments), or the character count of the
-    # gap between them is strictly less than merge_gap_threshold.
+    # gap between them is strictly less than merge_gap_threshold,
+    # unless the gap holds one of the actor's cues: in `"…" said X. "…"`,
+    # the cue between the two parts of the quote stays out (#76).
 
-    def merge_same_actor(ranges: list[list[int]]) -> list[list[int]]:
+    def merge_same_actor(ranges: list[list[int]], cues: set[int]) -> list[list[int]]:
         if not ranges:
             return []
         # Work left-to-right on a sorted copy.
@@ -365,7 +371,8 @@ def resolve_actor_ranges(
             # There is a real gap; check its character length.
             # The gap spans segments (prev[1]+1) through (cur[0]-1).
             gap_chars = char_len(prev[1] + 1, cur[0] - 1)
-            if gap_chars < merge_gap_threshold:
+            gap_has_cue = any(prev[1] < c < cur[0] for c in cues)
+            if gap_chars < merge_gap_threshold and not gap_has_cue:
                 prev[1] = max(prev[1], cur[1])
             else:
                 merged.append(cur[:])
@@ -373,7 +380,7 @@ def resolve_actor_ranges(
         return merged
 
     for i in actor_ranges:
-        actor_ranges[i] = merge_same_actor(actor_ranges[i])
+        actor_ranges[i] = merge_same_actor(actor_ranges[i], set(result.actors[i].cues))
 
     # ==================================================================
     # STAGE 2 — Cross-actor partial-overlap resolution
@@ -542,6 +549,7 @@ def resolve_actor_ranges(
                 aliases=actor.aliases,
                 kind=actor.kind,
                 segments=remaining,
+                cues=actor.cues,
             ))
     return AttributionResult(actors=new_actors)
 

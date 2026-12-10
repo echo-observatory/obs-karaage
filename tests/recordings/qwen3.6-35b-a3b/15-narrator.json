@@ -1,5 +1,5 @@
 {
- "0c2157bf04070dc9c0572131a1170da7aefc56c82e2fde47b925eb2941d745c6": {
+ "0cb66df2b839351d8243cfd587ef341ae554fe243eea6b7849c1c9f04441a2bc": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"The court's decision will not result in the closure of The Pirate Bay, nor will it impact file sharing activities.\"}",
+     "content": "{\"0\": {\"original\": \"A Swedish court found four Pirate Bay administrators guilty of being 'accessorie\", \"rephrased\": \"A Swedish court sentenced four administrators of the file-sharing site The Pirate Bay to at least one year in prison and $3.5 million in damages for being accessories to copyright infringement.\"}, \"1\": {\"original\": \"Found four individuals guilty of being accessories to breaching copyright laws\", \"rephrased\": \"The Stockholm district court sentenced four individuals to one year in prison for being accessories to breaching copyright laws.\"}, \"2\": {\"original\": \"Reported the Stockholm district court's statement finding four individuals gui\", \"rephrased\": \"The Stockholm district court found four individuals guilty of breaching copyright laws and sentenced them to one year in prison, while The Pirate Bay stated that its file-sharing operations would not be affected.\"}, \"3\": {\"original\": \"Nothing will happen to TPB, us personally or file sharing whatsoever. This i\", \"rephrased\": \"The file-sharing site The Pirate Bay will continue operations and its administrators will not be personally affected by the verdict, which is dismissed as media theater; the site refuses to pay the imposed damages and intends to appeal.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796813772,
-  "id": "chatcmpl-s40svd5qchrxurm8m7x4m",
+  "created": 1796900929,
+  "id": "chatcmpl-r1x5qjqke8l8bfphqi83rk",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 33,
+   "completion_tokens": 255,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 179,
+   "prompt_tokens": 1809,
    "prompt_tokens_details": null,
-   "total_tokens": 212
+   "total_tokens": 2064
   }
  },
- "2c9378027e345ce91983c6016a3e4a5bb16580b880f4071dcf47d3e942baae6b": {
+ "0ec427add671d0a1e2712db8d0679d5772d16978ade55d9f1b4b69b3368095a6": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"rephrased_statement\": \"Four people were convicted by the Stockholm district court of aiding and abetting copyright infringement, and each received a one-year prison sentence.\"}",
+     "content": "{\"rephrased_statement\": \"Four people were convicted by the Stockholm district court for violating copyright regulations and received one-year prison sentences. The Pirate Bay declared that its file-sharing services would remain unchanged.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796813771,
-  "id": "chatcmpl-4e0lycz1clr3jm1wodhtp6",
+  "created": 1796900936,
+  "id": "chatcmpl-ee37onkflkhxbw1cvkihj",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -68,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 36,
+   "completion_tokens": 43,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -76,12 +76,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 184,
+   "prompt_tokens": 196,
    "prompt_tokens_details": null,
-   "total_tokens": 220
+   "total_tokens": 239
   }
  },
- "31897049ef1f9a5589671829b1d586c9f64ef71032936b076bd0d79aa816477a": {
+ "1a2c803e6304795b79ab679d0ff7ff96be3ce9a7fc5ef2c67bddb1a695eebaf7": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"4\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"5\": {\"in_text\": \"uncertain\", \"actor_correct\": \"yes\"}}",
+     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"2\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"3\": {\"in_text\": \"no\", \"actor_correct\": \"no\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,377 +99,8 @@
     }
    }
   ],
-  "created": 1796813774,
-  "id": "chatcmpl-a1ob6v5mn06181bxveq9m9",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 36,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 722,
-   "prompt_tokens_details": null,
-   "total_tokens": 758
-  }
- },
- "519408492b4925c57e42254e7143d39d85c2ba658feae558f2e2d697dca6d0b9": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"difference\": \"none\", \"same_meaning\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813770,
-  "id": "chatcmpl-5cvhqw7b5axutcwsregzu",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 291,
-   "prompt_tokens_details": null,
-   "total_tokens": 306
-  }
- },
- "540ea504cf6aaf325bc4b2d5afbee47cb9ed163251cbe1afd4dbadb118cf7772": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"main_point\": \"A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site’s operators dismiss the verdict as mere theater, insisting the platform will remain operational and appeal the ruling.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813760,
-  "id": "chatcmpl-1qdcpoajgh5l627dy96gjr",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 47,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 530,
-   "prompt_tokens_details": null,
-   "total_tokens": 577
-  }
- },
- "55fa40f63b57f407f0f614f767ad5aa001a1c23b756a2bf2cd031529e83b3d62": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"difference\": \"none\", \"same_meaning\": \"yes\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813773,
-  "id": "chatcmpl-18308zdvxtc9skitmt020b",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 15,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 267,
-   "prompt_tokens_details": null,
-   "total_tokens": 282
-  }
- },
- "6304103759fd3000b0a69d616a2b1904bfeae8e277b886f74dd5403be1f4b6fe": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Investigators\": [\"At least 33 specific films and songs posted on TPB were tracked by authorities.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813764,
-  "id": "chatcmpl-pb4109glcu0i6v9ddv46q7",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 24,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 798,
-   "prompt_tokens_details": null,
-   "total_tokens": 822
-  }
- },
- "73fa3b191e0428223e58fc31a66d40936d37e748ceeb1693970030a1ac78dc68": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"rephrased_statement\": \"Four individuals who managed The Pirate Bay were ordered by a court in Sweden to serve a minimum of one year behind bars and pay $3.5 million in compensation for aiding copyright violations.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813769,
-  "id": "chatcmpl-uhvpj3lld7x63nuqupj4r",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 47,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 189,
-   "prompt_tokens_details": null,
-   "total_tokens": 236
-  }
- },
- "806c53e25d4461d22e2e03889751ab322e02f6b5c6fcf719b00a2f963b648291": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"The Stockholm district court\", \"other\": [\"a statement released by the court\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 8, \"segments\": [5, 7]}]}, {\"main\": \"a spokesman for TPB\", \"other\": [\"TPB\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 15, \"segments\": [11, 14]}]}, {\"main\": \"Investigators\", \"other\": [], \"kind\": \"unknown\", \"passages\": [{\"cue\": 23, \"segments\": [23, 24]}]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813758,
-  "id": "chatcmpl-dkuoem1h97atxntfwf50j",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 136,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1000,
-   "prompt_tokens_details": null,
-   "total_tokens": 1136
-  }
- },
- "ae57dcf620c2a40cac40de8c6a29a2d5503029393174f0d8bf5920e4649d3780": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"original\": \"Stay calm -- Nothing will happen to TPB, us personally or file sharing wha\", \"rephrased\": \"The file-sharing platform The Pirate Bay will remain operational and unaffected by the Swedish court's sentencing of its administrators, dismissing the verdict as mere media theater and refusing to pay the imposed damages while preparing to appeal.\"}, \"5\": {\"original\": \"At least 33 specific films and songs posted on TPB were tracked by authori\", \"rephrased\": \"Authorities tracked at least 33 specific films and songs posted on The Pirate Bay, providing the evidentiary basis for the copyright infringement charges against the site's administrators.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813768,
-  "id": "chatcmpl-al3obivdfz6whg8volx1w",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 143,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1664,
-   "prompt_tokens_details": null,
-   "total_tokens": 1807
-  }
- },
- "b0cccc6576309c90bfcd846346c87aff095928d021352b3809479fb5d880b749": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"A Swedish court found four Pirate Bay administrators guilty of being 'accessorie\", \"rephrased\": \"A Swedish court sentenced four Pirate Bay administrators to at least one year in prison and $3.5 million in damages for being accessories to copyright infringement.\"}, \"1\": {\"original\": \"Found four individuals guilty of being accessories to breaching copyright laws\", \"rephrased\": \"The Stockholm district court found four individuals guilty of being accessories to breaching copyright laws and sentenced each to one year in prison.\"}, \"2\": {\"original\": \"Reported the Stockholm district court's statement confirming the guilty ver\", \"rephrased\": \"The Stockholm district court confirmed the guilty verdicts and one-year prison sentences for the four individuals charged with breaching copyright laws.\"}, \"3\": {\"original\": \"TPB will not shut down and file sharing operations will not be affected des\", \"rephrased\": \"The Pirate Bay will not shut down and file sharing operations will not be affected despite the court ruling.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813764,
-  "id": "chatcmpl-cc7bhhgi1vfdhy5c0xkeqo",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 218,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1785,
-   "prompt_tokens_details": null,
-   "total_tokens": 2003
-  }
- },
- "b7c2363d1ef4bc044cef3293feed5cd8f8972b868abef2a9074165b7feeb7e3d": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"no\"}, \"2\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"3\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813773,
-  "id": "chatcmpl-ajym7e79009l03c4goso1p",
+  "created": 1796900939,
+  "id": "chatcmpl-pzkcs3pmj8eyn02jo7mfh",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -486,12 +117,381 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 824,
+   "prompt_tokens": 861,
    "prompt_tokens_details": null,
-   "total_tokens": 893
+   "total_tokens": 930
   }
  },
- "e7dff2fd0d1973548e1237d36f0e73f1806473bdb7060a4068bea2984301e010": {
+ "209673a09cd6813d212befe52ae87f80bb383d909f53841cbced16deb4343ce1": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"base_author\": [\"TPB is expected to file an appeal after a two-week trial ending March 2. The lawsuit, filed by Sony Music, Warner Bros., and Columbia Pictures, involved authorities tracking at least 33 specific films and songs posted on TPB.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900928,
+  "id": "chatcmpl-dxw4wnfh46j0ygputc8mryi",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 57,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 773,
+   "prompt_tokens_details": null,
+   "total_tokens": 830
+  }
+ },
+ "282482ce5a89384e41488ce53e93a57d26c7a93ebb9f50ec8b449d29153545c7": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"difference\": \"none\", \"same_meaning\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900939,
+  "id": "chatcmpl-2itxu13n7lclnii8oe8k3b",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 332,
+   "prompt_tokens_details": null,
+   "total_tokens": 347
+  }
+ },
+ "2f01d9a01ff34dc16919c2138aec399d6d1c904bd0fab9cb8513b6603c911fa2": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"4\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900940,
+  "id": "chatcmpl-4yfd3hvmi1gtw8dqk179i",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 18,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 667,
+   "prompt_tokens_details": null,
+   "total_tokens": 685
+  }
+ },
+ "421ed1fd74949af738e6b578b1fc52a9ccf2989dd71c0d2f23723bcbf78fb770": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"sources\": [{\"main\": \"Stockholm district court\", \"other\": [\"a statement released by the court\"], \"kind\": \"organisation\", \"passages\": [{\"cue\": 9, \"segments\": [6, 8]}]}, {\"main\": \"spokesman for TPB\", \"other\": [\"a spokesman\"], \"kind\": \"person\", \"passages\": [{\"cue\": 17, \"segments\": [13, 21]}]}]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900923,
+  "id": "chatcmpl-gdqdffup5l7iupzqwvmrs",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 98,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1020,
+   "prompt_tokens_details": null,
+   "total_tokens": 1118
+  }
+ },
+ "5ad3aee297c6f5799f3828b1ebf6a677553c0809c34c4ba6ea1fa464f901d742": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Stockholm district court\": [\"Found four individuals guilty of being accessories to breaching copyright laws and sentenced each to one year in prison.\"], \"base_author\": [\"Reported the Stockholm district court's statement finding four individuals guilty and sentencing them to one year in prison, noting TPB's claim that operations will not be affected.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900926,
+  "id": "chatcmpl-n66ul0qt1ts4l9n9f17reh",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 69,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 889,
+   "prompt_tokens_details": null,
+   "total_tokens": 958
+  }
+ },
+ "6144e7be0a1a997e8096db76ceabe96a395037c3fd0c361d7cab45d7c31f77d5": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Following a trial that concluded on March 2, The Pirate Bay is anticipated to submit an appeal. The legal action, initiated by Sony Music, Warner Bros., and Columbia Pictures, concerned the monitoring of no fewer than 33 distinct songs and movies uploaded to The Pirate Bay.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900938,
+  "id": "chatcmpl-sw7qdw5ddqjpdljuepvo",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 66,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 211,
+   "prompt_tokens_details": null,
+   "total_tokens": 277
+  }
+ },
+ "660caee5798bbf9b03c70ddc0e33ddb446c47466636e03a4e966e59212d5e9c0": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Four people received a one-year prison sentence from the Stockholm district court for aiding copyright infringement.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900935,
+  "id": "chatcmpl-v31osdqegydf0l1u14qbk",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 28,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 180,
+   "prompt_tokens_details": null,
+   "total_tokens": 208
+  }
+ },
+ "6623d5fad48889e9bbe51dd88a533e0df05476c7cf12936af2497d8b87b44467": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"main_point\": \"A Swedish court sentenced The Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site dismisses the verdict as mere theater and vows to continue operations while appealing.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900925,
+  "id": "chatcmpl-1r7ngkbl3mhwgchkvyhymp",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 42,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 550,
+   "prompt_tokens_details": null,
+   "total_tokens": 592
+  }
+ },
+ "6b66c124debf15dc5ec64886a344584d2a10bf00b41b2aa0367a3de31ff1e777": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"rephrased_statement\": \"Four operators of The Pirate Bay, a file-sharing platform, were given prison terms of no less than 12 months and ordered to pay $3.5 million in compensation by a judicial body in Sweden. The ruling found them guilty of aiding copyright violations.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900934,
+  "id": "chatcmpl-f0axqadtlsiukaymyfkibk",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 62,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 195,
+   "prompt_tokens_details": null,
+   "total_tokens": 257
+  }
+ },
+ "6fc30c9c1a3c0824ed97fe88aefb28c3a71519c26cd5fc98396175a185fdbc4c": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -509,8 +509,8 @@
     }
    }
   ],
-  "created": 1796813761,
-  "id": "chatcmpl-qvyc458dx4mdzdn9fhas9s",
+  "created": 1796900926,
+  "id": "chatcmpl-bs06xbhyswvwn1uh87itkh",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -527,94 +527,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 794,
+   "prompt_tokens": 812,
    "prompt_tokens_details": null,
-   "total_tokens": 837
+   "total_tokens": 855
   }
  },
- "ec6e89d25f640838592091b5aebea2b7f75827d692c82227df5e7297254df6bb": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"base_author\": [\"TPB will not shut down and file sharing operations will not be affected despite the ruling.\"], \"a spokesman for TPB\": [\"Stay calm -- Nothing will happen to TPB, us personally or file sharing whatsoever. This is just a theater for the media.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813763,
-  "id": "chatcmpl-bl0ecn1z37twynmb6w6gdm",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 60,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 882,
-   "prompt_tokens_details": null,
-   "total_tokens": 942
-  }
- },
- "f13177060f2705305a0679c3c35c1d66cf932693c37fc4298e9f92d38174d30f": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Stockholm district court\": [\"Found four individuals guilty of being accessories to breaching copyright laws and sentenced each to one year in prison.\"], \"base_author\": [\"Reported the Stockholm district court's statement confirming the guilty verdicts and one-year prison sentences for the four charged individuals.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813762,
-  "id": "chatcmpl-nitf42d9byp1wkckxdq792i",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 60,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 937,
-   "prompt_tokens_details": null,
-   "total_tokens": 997
-  }
- },
- "f9070c4e10c4ef166dd981e0dae66c23c87976c64940005aa64e43929f71d827": {
+ "b1c9529ea85d68e5d023e4c1d6af95239798c8922e2bf953e49458bc7f6cb667": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -632,8 +550,8 @@
     }
    }
   ],
-  "created": 1796813771,
-  "id": "chatcmpl-i1ggmv1g0pbmb54dr2cyc",
+  "created": 1796900936,
+  "id": "chatcmpl-yxlujid88iknyvqc79e30q",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -650,9 +568,173 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 275,
+   "prompt_tokens": 263,
    "prompt_tokens_details": null,
-   "total_tokens": 290
+   "total_tokens": 278
+  }
+ },
+ "beb00660d9a64f4142b83b71c8437fea4936e15a1d24808bfa4b1c6333af226d": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"4\": {\"original\": \"TPB is expected to file an appeal after a two-week trial ending March 2. The la\", \"rephrased\": \"The Pirate Bay is expected to file an appeal after a two-week trial ending March 2. The lawsuit, filed by Sony Music, Warner Bros., and Columbia Pictures, involved authorities tracking at least 33 specific films and songs posted on The Pirate Bay.\"}}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900932,
+  "id": "chatcmpl-fhsi98zs7i7rzlyrlbmhsd",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 89,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1629,
+   "prompt_tokens_details": null,
+   "total_tokens": 1718
+  }
+ },
+ "d3edead5443ce8f4e9a067b4338633ca36534f77b2fe517543ad35e50f098710": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"spokesman for TPB\": [\"Nothing will happen to TPB, us personally or file sharing whatsoever. This is just a theater for the media. TPB 'cannot and will not' pay the damages.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900928,
+  "id": "chatcmpl-0fs1kjb632c08ppriuaph3x",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 46,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 856,
+   "prompt_tokens_details": null,
+   "total_tokens": 902
+  }
+ },
+ "f13b8fc8163ea85b0342145cea8f131a61bd866feeabd58b6aad1c8e35d11239": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"difference\": \"none\", \"same_meaning\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900937,
+  "id": "chatcmpl-ywg6kaokr4eyw7awdny5",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 294,
+   "prompt_tokens_details": null,
+   "total_tokens": 309
+  }
+ },
+ "f8bea1cb05b819ea35cbd85743efa0919285412035f7fb21cb1d2d316003efc1": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"difference\": \"none\", \"same_meaning\": \"yes\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900935,
+  "id": "chatcmpl-f34av1qmoejspnuau3eet",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 15,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 312,
+   "prompt_tokens_details": null,
+   "total_tokens": 327
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "0599ed28a8e07be642c4d81ffb6ac3cb730cb757e6583d4b6758ccfa1e1c168e": {
+ "077319e7a6de6a1481a4a546e57b30554d5a35182787cad17c18426d1a2ed3a4": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"New York\": [\"The upcoming lawsuit in New York would seek restitution for consumers nationwide.\"], \"Mathew Gilliat-Smith\": [\"The software is 'benign content.'\"]}",
+     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"no\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"2\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"3\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,336 +17,8 @@
     }
    }
   ],
-  "created": 1796813741,
-  "id": "chatcmpl-59h38c1vlg8f807n2czlfh",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 37,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 861,
-   "prompt_tokens_details": null,
-   "total_tokens": 898
-  }
- },
- "2396ed284309c0859b34beef64b8bbb9afee207c0764d54c558290a2ca8cc39b": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"sources\": [{\"main\": \"California\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 7, \"segments\": [7, 8]}]}, {\"main\": \"New York\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 9, \"segments\": [9, 9]}]}, {\"main\": \"Mathew Gilliat-Smith\", \"other\": [\"the CEO of First 4 Internet\"], \"kind\": \"person\", \"passages\": [{\"cue\": 12, \"segments\": [13, 13]}]}, {\"main\": \"Sony BMG Music Entertainment Vice President\", \"other\": [], \"kind\": \"person\", \"passages\": [{\"cue\": 14, \"segments\": [15, 15]}]}, {\"main\": \"Mark Russinovich\", \"other\": [\"programmer\"], \"kind\": \"person\", \"passages\": []}, {\"main\": \"security experts\", \"other\": [], \"kind\": \"unknown\", \"passages\": [{\"cue\": 17, \"segments\": [17, 17]}]}, {\"main\": \"media rights activists\", \"other\": [], \"kind\": \"unknown\", \"passages\": []}, {\"main\": \"artists\", \"other\": [], \"kind\": \"unknown\", \"passages\": []}, {\"main\": \"Thomas Hesse\", \"other\": [\"of Sony BMG\"], \"kind\": \"person\", \"passages\": [{\"cue\": 27, \"segments\": [28, 28]}]}]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813735,
-  "id": "chatcmpl-nssss75akvivk6bwnn7orf",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 334,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1165,
-   "prompt_tokens_details": null,
-   "total_tokens": 1499
-  }
- },
- "87aec13fd850adf47394b607c220263e7ccec8714e8f07d266f58428ccb0fb9e": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"original\": \"The software violates the Consumer Legal Remedies Act, the Consumer Protection\", \"rephrased\": \"The DRM software installed on Sony BMG music discs violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.\"}, \"1\": {\"original\": \"The upcoming lawsuit in New York would seek restitution for consumers\", \"rephrased\": \"The upcoming lawsuit in New York seeks restitution for consumers nationwide affected by Sony BMG's digital rights management software.\"}, \"2\": {\"original\": \"The software is 'benign content.'\", \"rephrased\": \"The software installed on Sony BMG music discs is benign content.\"}, \"3\": {\"original\": \"Most people don't know what a rootkit is, so they shouldn't care about it.\", \"rephrased\": \"Most people do not know what a rootkit is, so they should not care about the rootkit-based DRM software installed on Sony BMG music discs.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813744,
-  "id": "chatcmpl-tgtb1rpcbwdzu21m8x0u",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 216,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1946,
-   "prompt_tokens_details": null,
-   "total_tokens": 2162
-  }
- },
- "9330b5805eb147533de511cf3e019c6bc712fa0dae824db4b383e5c9d38543dc": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Sony BMG Music Entertainment Vice President\": [\"Most people don't know what a rootkit is, so they shouldn't care about it.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813742,
-  "id": "chatcmpl-wgrj5jcmt6irotg4z1036",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 31,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 922,
-   "prompt_tokens_details": null,
-   "total_tokens": 953
-  }
- },
- "9bfb709be0066f89fb7f677531e8103a489fac9169d10ead22a584d0f221bbcd": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"Thomas Hesse\": [\"60% of Sony BMG CDs in the US have copy protection, with a goal of 100% by early 2006.\"]}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813743,
-  "id": "chatcmpl-mnkk8ut9z6bkct8qnw4s5",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 40,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 827,
-   "prompt_tokens_details": null,
-   "total_tokens": 867
-  }
- },
- "9ca37228cdfb034dacb3612a518c1ee94b2a736f6102c8bfaccc87a7d9490328": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"original\": \"60% of Sony BMG CDs in the US have copy protection, with a goal of 100% by early\", \"rephrased\": \"Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with the company aiming to apply this technology to 100 percent of its US releases by early 2006.\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813747,
-  "id": "chatcmpl-0s73rddawhjiv6jcsi4g3po",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 88,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 1630,
-   "prompt_tokens_details": null,
-   "total_tokens": 1718
-  }
- },
- "c1f14e58c637479ba80a2aba66c6c2f4c8f6b16673cbc84d025abafd2a8d0039": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"main_point\": \"Sony BMG faces class action lawsuits for secretly installing rootkit-based DRM on CDs, creating security vulnerabilities and privacy risks while misleading consumers and artists about the software's invasive nature.\"}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813740,
-  "id": "chatcmpl-5vfairapouried01u6rkr",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 42,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 688,
-   "prompt_tokens_details": null,
-   "total_tokens": 730
-  }
- },
- "c4062c9297c70d750dfe67f65f44b98d4055f90e6faacc8d1b973794dee1f9ae": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"4\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813750,
-  "id": "chatcmpl-ninqtgazlt29e2wfovkek",
-  "metadata": null,
-  "model": "qwen/qwen3.6-35b-a3b",
-  "moderation": null,
-  "object": "chat.completion",
-  "service_tier": null,
-  "stats": {},
-  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
-  "usage": {
-   "completion_tokens": 18,
-   "completion_tokens_details": {
-    "accepted_prediction_tokens": null,
-    "audio_tokens": null,
-    "reasoning_tokens": 0,
-    "rejected_prediction_tokens": null,
-    "text_tokens": null
-   },
-   "prompt_tokens": 675,
-   "prompt_tokens_details": null,
-   "total_tokens": 693
-  }
- },
- "c5c9fa9a994d9204a2a2dbca92210e29036c0ba74480d54fed4fc99ac78513ce": {
-  "choices": [
-   {
-    "finish_reason": "stop",
-    "index": 0,
-    "logprobs": null,
-    "message": {
-     "annotations": null,
-     "audio": null,
-     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"no\"}, \"2\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"3\": {\"in_text\": \"yes\", \"actor_correct\": \"no\"}}",
-     "function_call": null,
-     "reasoning_content": "",
-     "refusal": null,
-     "role": "assistant",
-     "tool_calls": []
-    }
-   }
-  ],
-  "created": 1796813749,
-  "id": "chatcmpl-m6osx5lfh7a2ku9z0gc20y",
+  "created": 1796900917,
+  "id": "chatcmpl-gvt3y108z1gke7kuvuz8e",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -363,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1012,
+   "prompt_tokens": 1009,
    "prompt_tokens_details": null,
-   "total_tokens": 1081
+   "total_tokens": 1078
   }
  },
- "dfd869cc445b81856a54cad30f4761c0d531c84e975aa227a2a8fcb072c63985": {
+ "21335c8eab8f34b37c94356804126dc5573f8ae057f94894266a284543bab72e": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -377,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"California\": [\"The software violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.\"]}",
+     "content": "{\"0\": {\"original\": \"The software violates the Consumer Legal Remedies Act, the Consumer Protection\", \"rephrased\": \"The digital rights management software installed on Sony BMG music discs violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law, as claimed in a California lawsuit filed on November 1 regarding the secret installation of vulnerable rootkit technology.\"}, \"1\": {\"original\": \"The software is 'benign content.'\", \"rephrased\": \"The digital rights management software created by First 4 Internet and installed on Sony BMG music discs constitutes benign content, despite its function of automatically installing a rootkit that creates vulnerabilities in users' Windows computers.\"}, \"2\": {\"original\": \"Most people don't even know what a rootkit is, so why should they care about it?\", \"rephrased\": \"Most consumers do not understand what a rootkit is, so they should not be concerned about the hidden files and security vulnerabilities introduced by Sony BMG's digital rights management software on their computers.\"}, \"3\": {\"original\": \"60 percent of Sony BMG CDs released in the United States currently have copy\", \"rephrased\": \"Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with the company aiming to apply these measures to 100 percent of releases by early 2006.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -386,8 +58,8 @@
     }
    }
   ],
-  "created": 1796813740,
-  "id": "chatcmpl-6usagebebmqb3zra28pid",
+  "created": 1796900913,
+  "id": "chatcmpl-0a5tf4zqdsvu0cef64j0u4i8",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -396,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 33,
+   "completion_tokens": 301,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -404,9 +76,173 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 861,
+   "prompt_tokens": 1886,
    "prompt_tokens_details": null,
-   "total_tokens": 894
+   "total_tokens": 2187
+  }
+ },
+ "43593baed8f2bd443bab77215ca5c6c281b8e12d7cfa8385891d3777310696de": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"Thomas Hesse\": [\"60 percent of Sony BMG CDs released in the United States currently have copy protection measures, and that they aim to hit 100 percent by early 2006.\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900912,
+  "id": "chatcmpl-xozvesie8rr7x7s141an1f",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 46,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1079,
+   "prompt_tokens_details": null,
+   "total_tokens": 1125
+  }
+ },
+ "4d66fcb645cb84799463a33d78bf41b3ac9333daa52b2f73128044e21304676e": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"California\": [\"The software violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law.\"], \"Mathew Gilliat-Smith\": [\"The software is 'benign content.'\"], \"Sony BMG Music Entertainment Vice President\": [\"Most people don't even know what a rootkit is, so why should they care about it?\"]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900911,
+  "id": "chatcmpl-35wi3l1dkmaalywe0f3n0p",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 81,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1165,
+   "prompt_tokens_details": null,
+   "total_tokens": 1246
+  }
+ },
+ "6ec4ec14ce3e6ecc3650b025da2a2b6686a21a42f3854861158d19c34b4c2acd": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"sources\": [{\"main\": \"California\", \"other\": [], \"kind\": \"organisation\", \"passages\": [{\"cue\": 9, \"segments\": [9, 10]}]}, {\"main\": \"Mathew Gilliat-Smith\", \"other\": [\"the CEO of First 4 Internet\"], \"kind\": \"person\", \"passages\": [{\"cue\": 14, \"segments\": [15, 16]}]}, {\"main\": \"Sony BMG Music Entertainment Vice President\", \"other\": [], \"kind\": \"person\", \"passages\": [{\"cue\": 17, \"segments\": [18, 19]}]}, {\"main\": \"Mark Russinovich\", \"other\": [\"programmer\"], \"kind\": \"person\", \"passages\": []}, {\"main\": \"security experts\", \"other\": [], \"kind\": \"unknown\", \"passages\": [{\"cue\": 25, \"segments\": [25, 25]}]}, {\"main\": \"media rights activists\", \"other\": [], \"kind\": \"unknown\", \"passages\": []}, {\"main\": \"artists\", \"other\": [], \"kind\": \"unknown\", \"passages\": []}, {\"main\": \"Thomas Hesse\", \"other\": [\"of Sony BMG\"], \"kind\": \"person\", \"passages\": [{\"cue\": 37, \"segments\": [37, 37]}]}]}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900906,
+  "id": "chatcmpl-mqxqfgcdcat3wbwe48cy",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 298,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 1215,
+   "prompt_tokens_details": null,
+   "total_tokens": 1513
+  }
+ },
+ "7035f34c82c1fba63c2fd651a7e23fec6d78fda4dc555f29f250ff06c5fd051c": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "logprobs": null,
+    "message": {
+     "annotations": null,
+     "audio": null,
+     "content": "{\"main_point\": \"Sony BMG faces class action lawsuits for secretly installing vulnerable rootkit DRM on CDs, sparking legal, security, and ethical backlash over consumer privacy and safety.\"}",
+     "function_call": null,
+     "reasoning_content": "",
+     "refusal": null,
+     "role": "assistant",
+     "tool_calls": []
+    }
+   }
+  ],
+  "created": 1796900910,
+  "id": "chatcmpl-1f2hbt0augy3lucrnsukn3",
+  "metadata": null,
+  "model": "qwen/qwen3.6-35b-a3b",
+  "moderation": null,
+  "object": "chat.completion",
+  "service_tier": null,
+  "stats": {},
+  "system_fingerprint": "qwen/qwen3.6-35b-a3b",
+  "usage": {
+   "completion_tokens": 38,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_tokens": 738,
+   "prompt_tokens_details": null,
+   "total_tokens": 776
   }
  }
 }

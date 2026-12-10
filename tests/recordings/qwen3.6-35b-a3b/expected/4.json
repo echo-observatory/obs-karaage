@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 1707,
  "text_sha256": "c7836c555258302a131a14ddf6cbadfdcc6257301b29bc9ed39bc909a93e1861",
- "main_point": "The U.S. Supreme Court unanimously ruled that file-sharing companies can be sued for copyright infringement if they actively encourage illegal use, sending a strong message against such business models while leaving specific legal tests for lower courts.",
+ "main_point": "The U.S. Supreme Court unanimously ruled that file-sharing companies can be held liable for copyright infringement if they actively encourage illegal use, sending a strong message against such business models while leaving specific legal tests for lower courts.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
@@ -13,12 +13,12 @@
    "canonical_name": "U.S. Supreme Court",
    "aliases": [
     "the court",
-    "the Justices"
+    "Justices"
    ],
    "kind": "organisation",
    "spans": [
     [
-     328,
+     349,
      472
     ]
    ]
@@ -55,14 +55,14 @@
    "actor_aliases": [
     "Justice David Souter"
    ],
-   "text": "Legal responsibility for third-party copyright infringement falls on entities that distribute devices with the specific intent of encouraging such violations. This intent is shown through clear statements or active measures that go beyond simply distributing the device while knowing about third-party actions. These entities are liable regardless of whether the device has legitimate uses.",
-   "char_start": 328,
+   "text": "Legal responsibility for third-party copyright infringement falls on entities that distribute devices with the specific goal of encouraging such violations. This liability applies even if the device has legitimate uses, provided there is clear evidence or active measures taken to promote infringement, rather than just distributing the device while knowing it might be used illegally by others.",
+   "char_start": 349,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0784,
-    "rouge2_precision_all": 0.1091,
+    "rouge2_precision": 0.0727,
+    "rouge2_precision_all": 0.0877,
     "longest_copied_run": 2,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
@@ -77,10 +77,10 @@
    "actor_aliases": [
     "U.S. Supreme Court",
     "the court",
-    "the Justices"
+    "Justices"
    ],
-   "text": "Companies created to help users break copyright rules face legal consequences for those violations.",
-   "char_start": 328,
+   "text": "Companies created to help people break copyright rules should face legal consequences for those violations.",
+   "char_start": 349,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
@@ -102,18 +102,18 @@
     "Fred von Lohmann",
     "senior staff attorney for the EFF"
    ],
-   "text": "Innovators may be deterred from pursuing uncertain projects due to the court's lack of a definitive legal standard for determining copyright infringement inducement.",
+   "text": "The Supreme Court's failure to establish a clear legal test for what constitutes inducement in copyright cases discourages innovators who are uncertain about the legality of their projects, despite remaining optimistic about the specific chances of the defendants Grokster and StreamCast in lower courts.",
    "char_start": 895,
    "char_end": 1707,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1304,
-    "rouge2_precision_all": 0.1304,
-    "longest_copied_run": 3,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
+    "rouge2_precision": 0.25,
+    "rouge2_precision_all": 0.3182,
+    "longest_copied_run": 5,
+    "paraphrase_cosine": false,
+    "paraphrase_same_meaning": null,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }

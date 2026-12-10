@@ -23,7 +23,7 @@ def load_nlp_pipeline() -> spacy.Language:
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
-# SEGMENTATION IN FOUR LAYERS
+# SEGMENTATION IN SIX LAYERS
 #
 # Goal: split text into segments fine enough that each one can be labelled
 # with a single actor (the narrator, a named person, etc.), while preserving
@@ -44,9 +44,16 @@ def load_nlp_pipeline() -> spacy.Language:
 #   individually to find syntactic clause boundaries — the points where the
 #   attributed source can change mid-sentence.
 #
-# Layer 3 — Micro-segment merging
-#   Absorbs very short fragments (≤ 2 chars) produced by Layer 2 into their
+# Layer 3 — Cuts around quotes and cues  (#76)
+#   Cuts at quotation marks, around reporting cues ("said X", "according to Y"),
+#   and at the clauses that reporting verbs govern at any depth (found in Layer 2).
+#
+# Layer 4 — Micro-segment merging
+#   Absorbs very short fragments (≤ 2 chars) produced by Layers 2 and 3 into their
 #   neighbours, keeping the segment list clean and attribution-friendly.
+#
+# Layer 5 — A leading "that" goes with the cue  (#76)
+#   Moves a segment's leading complementizer "that" to the segment before.
 # ═══════════════════════════════════════════════════════════════════════════════
 
 
@@ -150,8 +157,9 @@ def find_forced_boundaries(text):
 # ----------------------------------------
 # Scare quotes and embedded technical terms appear throughout:
 #   the 'protected' areas,  "clear objectives",  "restore"
-# These are noun phrases, not attributed speech, and must NOT create splits.
-# The colon immediately before an opening quote is the reliable discriminator.
+# These are noun phrases, not attributed speech, so this layer doesn't split there:
+# the colon immediately before an opening quote is the reliable discriminator.
+# Layer 3 later cuts around every quote, scare quotes included (#76).
 #
 # Guard against false positives
 # -----------------------------
@@ -349,12 +357,37 @@ def _direct_embedded_clauses(sent):
     return sorted(direct, key=lambda s: s.start_char)
 
 
+# Complements of reporting verbs, at any depth (#76)
+# -------------------------------------------------
+# Only the clauses directly under the root are cut above, so that segments don't multiply.
+# But the words that a reporting verb introduces can sit deeper in the tree:
+#   The Observer had a story [which was about … and revealed [that the tribe had been known…]]
+# Here the "that" clause is cut too: a verb phrase headed by a reporting verb (REPORTING_VERBS,
+# below) cuts at the start of the first clause that follows its verb, wherever it sits.
+
+def _reporting_complement_starts(sent):
+    """Character offsets, in the sentence, of the clauses that a reporting verb governs."""
+    starts = []
+    for vp in sent._.constituents:
+        if "VP" not in vp._.labels:
+            continue
+        children = list(vp._.children)
+        verb = next((c for c in children if len(c) == 1 and c[0].tag_.startswith("VB")), None)
+        if verb is None or verb[0].lemma_.lower() not in REPORTING_VERBS:
+            continue
+        clause = next((c for c in children if c.start_char > verb.start_char
+                       and {"S", "SBAR"} & set(c._.labels)), None)
+        if clause is not None:
+            starts.append(clause.start_char)
+    return starts
+
+
 def _span(text, base, start, end):
     """The segment dict for text[start:end], whose offsets in the full text start at `base`."""
     return {"text": text[start:end], "start": base + start, "end": base + end}
 
 
-def extract_clauses(segment, nlp, failures=None):
+def extract_clauses(segment, nlp, failures=None, complement_cuts=None):
     """
     Apply the constituency parser to one coarse segment and return fine-grained
     clause-level segments, with offsets back into the original full text.
@@ -367,6 +400,8 @@ def extract_clauses(segment, nlp, failures=None):
 
     `segment` — dict {'text', 'start', 'end'} from Layer 1.
     `nlp`     — spaCy pipeline with benepar added.
+    `complement_cuts` — if given, the offsets in the full text where a clause that a
+    reporting verb governs starts, at any depth, are added to it, for Layer 3.
     """
     base = segment["start"]
 
@@ -421,6 +456,8 @@ def extract_clauses(segment, nlp, failures=None):
             continue
 
         embedded = _direct_embedded_clauses(benepar_sent)
+        if complement_cuts is not None:
+            complement_cuts.extend(sent_base + pos for pos in _reporting_complement_starts(benepar_sent))
 
         if not embedded:
             # No embedded clause found: the whole sentence is one segment.
@@ -461,7 +498,186 @@ def extract_clauses(segment, nlp, failures=None):
 
 
 # ───────────────────────────────────────────────────────────────────────────────
-# LAYER 3  —  Micro-segment merging
+# LAYER 3  —  Cuts around quotes and cues  (#76)
+# ───────────────────────────────────────────────────────────────────────────────
+#
+# Problem
+# -------
+# Attribution gives whole segments to a speaker. A segment that holds both a
+# speaker's words and the text that introduces them, the cue, can only be given
+# whole: the cue then counts as the speaker's words, and extraction reads
+# "X said" as something X said. Layer 2 cuts at clauses, which misses the cases
+# where the words are a quote or a noun phrase rather than a clause:
+#   According to Geezer Butler, "It'll be the first time…"
+#   Joyce McMillan called the Fringe "the most amazing barometer…"
+#
+# Where the words of a speaker start and end
+# ------------------------------------------
+# When the named-actor-attribution dataset was annotated, a speaker's words started
+# and ended at three kinds of places:
+#   (a) quotation marks, where a quote explicitly starts and ends;
+#   (b) sentence ends, where it implicitly starts or ends: Layer 2 cuts there;
+#   (c) just before, or after, a cue: "he said that X", "X, said professor Y".
+# This layer adds cuts at (a) and (c), on top of the segments of Layers 0 to 2.
+# It only adds cuts: the segments still reconstruct the text exactly.
+#
+# The cuts
+# --------
+#   Quotes      — before an opening quotation mark and after its closing one
+#                 (with a comma or semicolon right after it), at every top-level
+#                 quote. Scare quotes get cut too: a few more segments, which
+#                 costs less than missing a short quote.
+#   Cues        — around a reporting verb with its subject and modifiers, found in
+#                 spaCy's dependency parse: "said Anna Berg, director of the
+#                 association, in a statement", "he told reporters", "according
+#                 to X". Not around its complement: the clause or quote it
+#                 introduces is the speaker's words. For verbs whose object is
+#                 what the speaker says ("called the plan a disaster", "defended
+#                 it as…"), the cue ends at the verb.
+#   Complements — where a clause that a reporting verb governs starts, at any
+#                 depth in benepar's tree (found in Layer 2).
+#
+# Measured against the gold of named-actor-attribution v1.1.0, these cuts, with
+# Layer 5, take the text that no attribution of whole segments could get right
+# from 2.9% to 0.7% of the speakers' words on the test split, for about a fifth
+# more segments (#76).
+
+# The verbs that introduce what someone says, writes or holds.
+REPORTING_VERBS = set("""
+    say tell add explain argue claim note write state insist warn comment reply respond ask admit
+    believe think suggest confirm announce report declare conclude point emphasize emphasise stress
+    acknowledge complain agree continue recall predict tweet post blog deny reiterate maintain accuse
+    urge assert contend observe remark mention reveal testify quip joke concede caution estimate
+    call describe defend dismiss label dub brand term praise criticise criticize condemn hail slam
+""".split())
+# Verbs whose object is what the speaker says: the cue ends at the verb.
+SPEECH_OBJECT_VERBS = set("call describe defend dismiss label dub brand term praise criticise criticize condemn hail slam".split())
+# The dependents of a reporting verb that belong to its cue.
+_CUE_DEPENDENTS = {"nsubj", "nsubjpass", "aux", "auxpass", "neg", "prt", "prep", "agent", "dative",
+                   "npadvmod", "advmod", "dobj", "attr", "appos"}
+_SUBJECT_AND_AUXILIARIES = {"nsubj", "nsubjpass", "aux", "auxpass", "neg"}
+_QUOTE_MARKS = set('"“”‘’')
+
+
+def quote_spans(text):
+    """The top-level quotations of `text`, as (opening mark, closing mark) offsets.
+
+    Curly double quotes pair by direction. A straight double quote opens after a
+    non-alphanumeric character and closes the open one. A curly single quote opens
+    after a non-alphanumeric character and closes before one, so that apostrophes
+    (don’t) are left alone. A blank line closes whatever is open."""
+    spans = []
+    double = single = straight = None
+    for i, ch in enumerate(text):
+        prev = text[i - 1] if i else " "
+        nxt = text[i + 1] if i + 1 < len(text) else " "
+        if ch == "\n" and nxt == "\n":
+            double = single = straight = None
+        elif ch == "“":
+            if double is None:
+                double = i
+        elif ch == "”":
+            if double is not None:
+                spans.append((double, i))
+                double = None
+        elif ch == '"':
+            if straight is None and not prev.isalnum():
+                straight = i
+            elif straight is not None:
+                spans.append((straight, i))
+                straight = None
+        elif ch == "‘" and not prev.isalnum():
+            if single is None and double is None and straight is None:
+                single = i
+        elif ch == "’" and not nxt.isalnum():
+            if single is not None:
+                spans.append((single, i))
+                single = None
+    return sorted(spans)
+
+
+def _after_closing_punctuation(text, pos):
+    """Step over a comma or semicolon, then spaces, that close a quote or a cue."""
+    while pos < len(text) and text[pos] in ",;":
+        pos += 1
+    while pos < len(text) and text[pos] in " \t":
+        pos += 1
+    return pos
+
+
+def quote_cuts(text):
+    """Cut points before each top-level quote and after it."""
+    cuts = set()
+    for opening, closing in quote_spans(text):
+        cuts.add(opening)
+        cuts.add(_after_closing_punctuation(text, closing + 1))
+    return cuts
+
+
+def cue_spans(doc):
+    """The reporting cues of a spaCy doc, as (start, end) character offsets: a reporting
+    verb with its subject and modifiers, without the clause or quote it introduces."""
+    spans = []
+    for verb in doc:
+        lemma = verb.lemma_.lower()
+        if lemma == "accord" and verb.lower_ == "according":
+            tokens = list(verb.subtree)
+        elif (lemma in REPORTING_VERBS and verb.pos_ in ("VERB", "AUX")
+              and any(c.dep_ in ("nsubj", "nsubjpass") for c in verb.children)):
+            tokens = [verb]
+            for child in verb.children:
+                if lemma in SPEECH_OBJECT_VERBS and child.dep_ not in _SUBJECT_AND_AUXILIARIES:
+                    continue
+                if child.dep_ not in _CUE_DEPENDENTS:
+                    continue
+                subtree = list(child.subtree)
+                if child.dep_ == "dobj" and (child.pos_ not in ("NOUN", "PROPN", "PRON")
+                                             or any(t.text in _QUOTE_MARKS for t in subtree)):
+                    continue   # an object that is what the speaker says
+                tokens += subtree
+        else:
+            continue
+        ids = {t.i for t in tokens}
+        first, last = min(ids), max(ids)
+        # Punctuation between two of the cue's tokens is part of it: "said X, director of Y, in a statement".
+        ids |= {k for k in range(first, last + 1) if doc[k].is_punct and doc[k].text not in _QUOTE_MARKS}
+        ids = sorted(ids)
+        # Keep the unbroken run of tokens around the verb.
+        at = ids.index(verb.i)
+        lo = hi = at
+        while lo > 0 and ids[lo - 1] == ids[lo] - 1:
+            lo -= 1
+        while hi < len(ids) - 1 and ids[hi + 1] == ids[hi] + 1:
+            hi += 1
+        span = doc[ids[lo]:ids[hi] + 1]
+        if any(t.text in _QUOTE_MARKS for t in span):
+            continue
+        spans.append((span.start_char, span.end_char))
+    return spans
+
+
+def cue_cuts(text, doc):
+    """Cut points before each reporting cue and after it."""
+    cuts = set()
+    for start, end in cue_spans(doc):
+        cuts.add(start)
+        cuts.add(_after_closing_punctuation(text, end))
+    return cuts
+
+
+def apply_cuts(segments, text, cuts):
+    """Split the segments at the cut points that fall inside them."""
+    result = []
+    for seg in segments:
+        inner = sorted(p for p in cuts if seg["start"] < p < seg["end"])
+        bounds = [seg["start"]] + inner + [seg["end"]]
+        for start, end in zip(bounds, bounds[1:]):
+            result.append({"text": text[start:end], "start": start, "end": end})
+    return result
+
+
+# ───────────────────────────────────────────────────────────────────────────────
+# LAYER 4  —  Micro-segment merging
 # ───────────────────────────────────────────────────────────────────────────────
 #
 # Problem
@@ -630,12 +846,39 @@ def merge_microsegments(segments, original_text):
 # ORCHESTRATOR
 # ───────────────────────────────────────────────────────────────────────────────
 
-def segment_text(text, nlp, failures=None):
+
+# ───────────────────────────────────────────────────────────────────────────────
+# LAYER 5  —  A leading "that" goes with the cue  (#76)
+# ───────────────────────────────────────────────────────────────────────────────
+#
+# Layers 2 and 3 cut at the start of a clause, its "that" included:
+#   "and revealed | that the tribe had been known…"
+# The dataset's gold leaves "that" out of the speaker's words, and it reads as part
+# of the cue. So a lowercase "that" that opens a segment moves, with the space after
+# it, to the end of the segment before, when spaCy reads it as the complementizer
+# of a clause (`mark`). A determiner stays: "That decision was wrong", "that deal".
+
+_LEADING_THAT_RE = re.compile(r"that\s+")
+
+
+def move_leading_that(segments, text, doc):
+    """Move a segment's leading complementizer "that" to the end of the previous segment."""
+    marks = {t.idx for t in doc if t.text == "that" and t.dep_ == "mark"}
+    result = [dict(seg) for seg in segments]
+    for prev, seg in zip(result, result[1:]):
+        m = _LEADING_THAT_RE.match(seg["text"])
+        if m and seg["start"] in marks and m.end() < len(seg["text"]):
+            prev["end"] = seg["start"] = seg["start"] + m.end()
+    return [{"text": text[seg["start"]:seg["end"]], "start": seg["start"], "end": seg["end"]} for seg in result]
+
+def segment_text(text, nlp, failures=None, stats=None):
     """
-    Run the four segmentation layers and return fine-grained segment dicts.
+    Run the segmentation layers and return fine-grained segment dicts.
 
     Each returned dict has: {'id': int, 'text': str, 'start': int, 'end': int}
     Sentences benepar could not parse, which stay unsplit, are added to `failures`.
+    If `stats` is a dict, the number of cuts that Layers 3 and 5 make is added to it,
+    for the report.
 
     Guarantee: ''.join(seg['text'] for seg in result) == text
     """
@@ -643,16 +886,31 @@ def segment_text(text, nlp, failures=None):
     coarse = discourse_split(text, forced)         # Layer 1
     log.debug("Layer 0: forced boundaries at %s", forced)
     log.debug("Layer 1: %d coarse segment(s)", len(coarse))
-    fine = []
+    fine, complements = [], []
     benepar_failures = failures if failures is not None else []
     for seg in coarse:
-        fine.extend(extract_clauses(seg, nlp, failures=benepar_failures))  # Layer 2
+        fine.extend(extract_clauses(seg, nlp, failures=benepar_failures, complement_cuts=complements))  # Layer 2
     for f in benepar_failures:
         log.debug("benepar failed on characters %d–%d, left unsplit: %r", f["start"], f["end"], f["text"])
-    raw = merge_microsegments(fine, text)          # Layer 3
+
+    with nlp.select_pipes(disable=["benepar"]):
+        doc = nlp(text)                            # dependency parse, for Layers 3 and 5
+    existing = {seg["start"] for seg in fine}
+    kinds = {"quotes": quote_cuts(text), "cues": cue_cuts(text, doc), "complements": set(complements)}
+    cuts = set().union(*kinds.values())
+    cut = apply_cuts(fine, text, cuts)             # Layer 3
+    raw = merge_microsegments(cut, text)           # Layer 4
+    moved = move_leading_that(raw, text, doc)      # Layer 5
+    if stats is not None:
+        made = {seg["start"] for seg in raw} - existing
+        for kind, points in kinds.items():
+            stats[kind] = stats.get(kind, 0) + len(made & points)
+        stats["that_moved"] = stats.get("that_moved", 0) + sum(a["start"] != b["start"] for a, b in zip(raw, moved))
+        stats["segments_before"] = stats.get("segments_before", 0) + len(merge_microsegments(fine, text))
+    log.debug("Layer 3: %d cut(s) added around quotes, cues and complements", len({s["start"] for s in raw} - existing))
     return [
         {"id": i, "text": seg["text"], "start": seg["start"], "end": seg["end"]}
-        for i, seg in enumerate(raw)
+        for i, seg in enumerate(moved)
     ]
 
 
@@ -663,29 +921,53 @@ def step_1_segment(text, nlp):
     segments     — list of dicts: {'id': int, 'text': str, 'start': int, 'end': int}
     html_content — monitoring HTML string for the report
     """
-    segments = segment_text(text, nlp)
-    html_content = segmentation_monitoring_html(segments)
+    stats = {}
+    segments = segment_text(text, nlp, stats=stats)
+    html_content = segmentation_monitoring_html(segments, stats)
     return segments, html_content
 
 
-def segmentation_monitoring_html(segments: list) -> str:
+def segmentation_monitoring_html(segments: list, stats: dict | None = None) -> str:
     method_description = (
-        "The text is split into fine-grained segments in four layers. "
+        "The text is split into fine-grained segments, so that each one can be given to a single actor: "
+        "attribution gives whole segments, so a segment that mixes a speaker's words with other text "
+        "can't be attributed right. Every layer only adds cuts: the segments reconstruct the text exactly."
         "<ul><li><b>Layer 0</b> detects section headings that were merged into body prose during HTML scraping "
         "and forces a boundary before the following sentence. </li>"
         "<li><b>Layer 1</b> splits at discourse-level boundaries: colons that introduce direct quotations "
-        "(e.g. <i>X said: “…”</i>), while ignoring scare quotes and embedded terms. </li>"
+        "(e.g. <i>X said: “…”</i>). </li>"
         "<li><b>Layer 2</b> applies a two-pass strategy per coarse segment: first spaCy’s dependency "
         "parser (without benepar) detects sentence boundaries; then benepar runs on each sentence "
         "individually to split further at syntactic clause boundaries—the S, SBAR, SINV, and SQ nodes "
         "directly beneath the sentence root—which mark where the attributed actor can change "
-        "mid-sentence. This design aims to mitigate issues when Benepar fails occasionally.</li>"
-        "<li><b>Layer 3</b> absorbs any stray micro-fragments (≤2 chars, e.g. lone commas or quotes) "
+        "mid-sentence. Deeper in the tree, only the clause that a reporting verb governs is cut "
+        "(<i>…and revealed | that the tribe had been known…</i>). Sentences benepar fails on stay unsplit.</li>"
+        "<li><b>Layer 3</b> cuts where a speaker's words start and end, as found when annotating the "
+        "named-actor-attribution dataset (#76): at quotation marks, before an opening quote and after its "
+        "closing one; around cues, a reporting verb with its subject and modifiers "
+        "(<i>“…,” | said Anna Berg, director of the association, in a statement.</i>, "
+        "<i>According to X, | “…”</i>), found in spaCy’s dependency parse, while the clause or quote it "
+        "introduces stays with the speaker; and at the clauses of Layer 2’s reporting verbs. "
+        "Sentence ends, the other place where words start and end, are already cut. "
+        "Scare quotes are cut too, which costs a few segments.</li>"
+        "<li><b>Layer 4</b> absorbs any stray micro-fragments (≤2 chars, e.g. lone commas or quotes) "
         "into their neighbours. </li>"
+        "<li><b>Layer 5</b> moves a segment’s leading <i>that</i>, when spaCy reads it as the complementizer "
+        "of a clause, to the end of the segment before: it goes with the cue "
+        "(<i>he said that | the plan…</i>), as in the dataset’s gold.</li>"
         "</ul>"
-        "The result is a lossless partition of the original text: concatenating all segments "
-        "reconstructs the input exactly."
+        "Measured on the gold of named-actor-attribution v1.1.0 (test split, in aggregate), Layers 3 and 5 "
+        "bring the speakers' words that no attribution of whole segments could get right from 2.9% to 0.7%, "
+        "for about a fifth more segments."
     )
+    if stats:
+        added = stats.get("quotes", 0) + stats.get("cues", 0) + stats.get("complements", 0)
+        method_description += (
+            f"<p>In this text: {len(segments)} segments, {stats.get('segments_before', len(segments))} without "
+            f"Layers 3 and 5. Layer 3 made {added} cut{'s' if added != 1 else ''}: "
+            f"{stats.get('quotes', 0)} at quotes, {stats.get('cues', 0)} around cues and "
+            f"{stats.get('complements', 0)} at complement clauses (a cut can be of more than one kind). "
+            f"Layer 5 moved {stats.get('that_moved', 0)} <i>that</i>.</p>")
     content = "".join(
         f'<mark class="seg{seg["id"] % 2}">{html_lib.escape(seg["text"])}</mark>'
         for seg in segments

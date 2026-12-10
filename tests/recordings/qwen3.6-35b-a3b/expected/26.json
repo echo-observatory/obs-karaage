@@ -5,20 +5,17 @@
  "warnings": [],
  "text_length": 3229,
  "text_sha256": "21ef0022bb4ca9690a0c4a5c7c82034fa3d126f67196367f57faf77d718ed1f6",
- "main_point": "The European Parliament's rejection of ACTA, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals.",
+ "main_point": "The European Parliament's rejection of ACTA marks a victory for public activism against a secretive trade deal that threatened internet freedom and democratic transparency.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
   {
    "canonical_name": "UK's Open Rights Group (ORG)",
-   "aliases": [
-    "Open Rights Group",
-    "ORG"
-   ],
+   "aliases": [],
    "kind": "organisation",
    "spans": [
     [
-     440,
+     445,
      664
     ]
    ]
@@ -26,19 +23,13 @@
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
-    "The Guardian's technology editor",
-    "Arthur",
-    "he"
+    "The Guardian's technology editor"
    ],
    "kind": "person",
    "spans": [
     [
      1036,
-     1075
-    ],
-    [
-     1472,
-     1569
+     1556
     ]
    ]
   },
@@ -50,8 +41,30 @@
    "kind": "person",
    "spans": [
     [
-     2174,
-     2247
+     2176,
+     2244
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Electronic Frontier Foundation",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     1819,
+     1921
+    ]
+   ]
+  },
+  {
+   "canonical_name": "Obama administration",
+   "aliases": [],
+   "kind": "organisation",
+   "spans": [
+    [
+     2079,
+     2171
     ]
    ]
   },
@@ -63,8 +76,8 @@
    "kind": "organisation",
    "spans": [
     [
-     2558,
-     2687
+     2615,
+     2690
     ]
    ]
   },
@@ -76,7 +89,7 @@
    "kind": "organisation",
    "spans": [
     [
-     2967,
+     2992,
      3229
     ]
    ]
@@ -87,19 +100,17 @@
    "id": "26-s1",
    "actor": "UK's Open Rights Group (ORG)",
    "actor_aliases": [
-    "UK's Open Rights Group (ORG)",
-    "Open Rights Group",
-    "ORG"
+    "UK's Open Rights Group (ORG)"
    ],
-   "text": "Karel de Gucht, the EU Trade Commissioner, has delayed a decision on the European Commission's next steps regarding the Anti-Counterfeiting Trade Agreement until after a European Court of Justice ruling on the agreement's compatibility with European law.",
+   "text": "European Commissioner for Trade Karel de Gucht deferred any decision on how the European Commission will move forward regarding the Anti-Counterfeiting Trade Agreement until after a ruling from the European Court of Justice on the agreement's compatibility with European law.",
    "char_start": 0,
-   "char_end": 1569,
+   "char_end": 1036,
    "valid": false,
    "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.3846,
-    "rouge2_precision_all": 0.4615,
-    "longest_copied_run": 4,
+    "rouge2_precision": 0.6875,
+    "rouge2_precision_all": 0.7317,
+    "longest_copied_run": 6,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
@@ -112,19 +123,61 @@
    "actor": "Charles Arthur",
    "actor_aliases": [
     "Charles Arthur",
-    "The Guardian's technology editor",
-    "Arthur",
-    "he"
+    "The Guardian's technology editor"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement, negotiated in secret, failed because of its ambiguous language. This ambiguity created fears that customs officials might inspect travelers' electronic devices for copyright violations. These concerns arose even though the pact aimed to tackle legitimate issues regarding counterfeit medications.",
-   "char_start": 0,
-   "char_end": 1569,
+   "text": "The Anti-Counterfeiting Trade Agreement failed due to its ambiguous language, which created a risk that customs officials might search travelers' electronic devices for copyright-infringing content. This risk was greater than the legitimate concerns about fake drugs, leading to its defeat by an internet-driven public opposition.",
+   "char_start": 1036,
+   "char_end": 1556,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.119,
+    "rouge2_precision_all": 0.1277,
+    "longest_copied_run": 4,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "no",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s3",
+   "actor": "Electronic Frontier Foundation",
+   "actor_aliases": [
+    "Electronic Frontier Foundation"
+   ],
+   "text": "The Obama administration kept the Anti-Counterfeiting Trade Agreement negotiations secret, classifying all but ten of the 800-plus pages of related material under national security grounds. This classification was initially applied during George W. Bush's presidency and was maintained despite freedom of information requests.",
+   "char_start": 1556,
+   "char_end": 2171,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
+    "rouge2_precision": 0.25,
+    "rouge2_precision_all": 0.2889,
+    "longest_copied_run": 4,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "26-s4",
+   "actor": "Obama administration",
+   "actor_aliases": [
+    "Obama administration"
+   ],
+   "text": "The Obama administration claimed that national security issues warranted the secrecy of the full Anti-Counterfeiting Trade Agreement draft and associated papers. This stance was taken in reaction to freedom of information requests after the George W. Bush presidency ended.",
+   "char_start": 1556,
+   "char_end": 2171,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0526,
-    "rouge2_precision_all": 0.1163,
-    "longest_copied_run": 2,
+    "rouge2_precision": 0.1786,
+    "rouge2_precision_all": 0.2308,
+    "longest_copied_run": 3,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
@@ -133,49 +186,49 @@
    }
   },
   {
-   "id": "26-s3",
+   "id": "26-s5",
    "actor": "Accessnow.org",
    "actor_aliases": [
     "Accessnow.org",
     "US-based pressure group"
    ],
-   "text": "Among the signatories of the Anti-Counterfeiting Trade Agreement, which are Australia, Canada, Japan, Morocco, New Zealand, Singapore, South Korea, and the United States, the United States holds a structural competitive advantage over the other countries.",
-   "char_start": 2558,
-   "char_end": 2967,
+   "text": "According to Accessnow.org, a pressure group based in the United States, the Anti-Counterfeiting Trade Agreement provides the United States with a structural competitive advantage over other countries.",
+   "char_start": 2171,
+   "char_end": 2992,
    "valid": false,
    "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.4167,
-    "rouge2_precision_all": 0.6,
+    "rouge2_precision": 0.5833,
+    "rouge2_precision_all": 0.5,
+    "longest_copied_run": 7,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "26-s6",
+   "actor": "Wikileaks",
+   "actor_aliases": [
+    "Wikileaks",
+    "whistleblowing site"
+   ],
+   "text": "According to an analysis released by Wikileaks, a leaked draft of the Anti-Counterfeiting Trade Agreement included measures that would act as a 'Pirate Bay killer,' force internet service providers to reveal customer details, and probably ban multi-region CD/DVD players.",
+   "char_start": 2992,
+   "char_end": 3229,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.25,
+    "rouge2_precision_all": 0.3171,
     "longest_copied_run": 5,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "26-s4",
-   "actor": "Wikileaks",
-   "actor_aliases": [
-    "Wikileaks",
-    "whistleblowing site"
-   ],
-   "text": "According to a leaked draft, the Anti-Counterfeiting Trade Agreement would act as a 'Pirate Bay killer' by requiring internet service providers to disclose customer information and likely banning multi-region CD/DVD players.",
-   "char_start": 2967,
-   "char_end": 3229,
-   "valid": false,
-   "rejection_reason": "too similar to source",
-   "diagnostics": {
-    "rouge2_precision": 0.3636,
-    "rouge2_precision_all": 0.3939,
-    "longest_copied_run": 4,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
-    "in_text": "yes",
-    "actor_correct": "no"
    }
   }
  ],

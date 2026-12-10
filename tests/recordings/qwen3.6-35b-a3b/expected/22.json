@@ -5,26 +5,26 @@
  "warnings": [],
  "text_length": 1640,
  "text_sha256": "304e2cebefdff49a89687195d4aadc4fdb8952f81acc921b87fe2b0bf11d0aa5",
- "main_point": "Aaron Swartz, a prominent open-source advocate, faces severe criminal charges for downloading academic journals from JSTOR, sparking a backlash where supporters illegally distribute public domain papers to protest the prosecution.",
+ "main_point": "Aaron Swartz's arrest for downloading JSTOR articles highlights the conflict between open access advocates and restrictive academic publishing, raising stakes for digital freedom and legal consequences for information sharing.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
   {
-   "canonical_name": "indictment",
-   "aliases": [],
-   "kind": null,
+   "canonical_name": "Aaron Swartz",
+   "aliases": [
+    "Swartz"
+   ],
+   "kind": "person",
    "spans": [
     [
-     513,
-     913
+     0,
+     1004
     ]
    ]
   },
   {
    "canonical_name": "Greg Maxwell",
-   "aliases": [
-    "a contributor to Wikipedia and Wikimedia Commons"
-   ],
+   "aliases": [],
    "kind": "person",
    "spans": [
     [
@@ -37,46 +37,23 @@
  "statements": [
   {
    "id": "22-s1",
-   "actor": "indictment",
+   "actor": "Greg Maxwell",
    "actor_aliases": [
-    "indictment"
+    "Greg Maxwell"
    ],
-   "text": "After Aaron Swartz plugged a laptop into the MIT network inside a computer lab and utilized a script to retrieve JSTOR documents, he handed back the storage device. Although JSTOR chose not to file a civil lawsuit, the U.S. District Court in Massachusetts proceeded with criminal charges against him.",
-   "char_start": 513,
-   "char_end": 913,
+   "text": "A 33Gb torrent containing pre-1923 public domain papers from the Philosophical Transactions of the Royal Society was published on The Pirate Bay, making these documents freely available after they had previously been accessible only through paid JSTOR subscriptions.",
+   "char_start": 1288,
+   "char_end": 1640,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1875,
-    "rouge2_precision_all": 0.2857,
-    "longest_copied_run": 3,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
+    "rouge2_precision": 0.1053,
+    "rouge2_precision_all": 0.3158,
+    "longest_copied_run": 2,
+    "paraphrase_cosine": false,
+    "paraphrase_same_meaning": null,
+    "paraphrased": false,
     "in_text": "yes",
-    "actor_correct": "yes"
-   }
-  },
-  {
-   "id": "22-s2",
-   "actor": "Greg Maxwell",
-   "actor_aliases": [
-    "Greg Maxwell",
-    "a contributor to Wikipedia and Wikimedia Commons"
-   ],
-   "text": "After Aaron Swartz was indicted, Greg Maxwell uploaded a torrent to The Pirate Bay. This torrent contained 33 gigabytes of public domain papers from the Philosophical Transactions of the Royal Society. These papers were published before 1923. They had previously been available only at a cost from JSTOR. Maxwell’s action served as a protest against the prosecution.",
-   "char_start": 1288,
-   "char_end": 1640,
-   "valid": false,
-   "rejection_reason": "not found in source text",
-   "diagnostics": {
-    "rouge2_precision": 0.25,
-    "rouge2_precision_all": 0.3509,
-    "longest_copied_run": 4,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
-    "in_text": "no",
     "actor_correct": "yes"
    }
   }
