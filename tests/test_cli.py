@@ -90,6 +90,15 @@ def replay(resources, monkeypatch):
     if resources.client.mode != "replay":
         pytest.skip("replays recorded responses")
     monkeypatch.setattr(karaage, "setup", lambda **kwargs: resources)
+    # Look up each document's own recording first, named as in test_articles: recordings of
+    # one article with other settings share some requests, with other responses.
+    run = karaage.run
+
+    def run_own_recording(document, resources, **kw):
+        suffix = "" if kw.get("paraphrase", True) else "-no-paraphrase"
+        resources.client.use_recording(f"{document['id']}{suffix}")
+        return run(document, resources, **kw)
+    monkeypatch.setattr(karaage, "run", run_own_recording)
     return resources
 
 

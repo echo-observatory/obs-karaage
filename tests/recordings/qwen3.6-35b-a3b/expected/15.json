@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 1194,
  "text_sha256": "01ae3fa28f5449d93958c0c64275ec955d1a7678d584222994b135886253e066",
- "main_point": "A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site’s operators dismiss the verdict as mere theater, insisting the platform will remain operational and appeal the ruling.",
+ "main_point": "A Swedish court sentenced The Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site dismisses the verdict as mere theater and vows to continue operations while appealing.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
@@ -31,18 +31,7 @@
    "spans": [
     [
      679,
-     802
-    ]
-   ]
-  },
-  {
-   "canonical_name": "Investigators",
-   "aliases": [],
-   "kind": null,
-   "spans": [
-    [
-     1097,
-     1194
+     901
     ]
    ]
   }
@@ -55,18 +44,18 @@
     "Stockholm district court",
     "a statement released by the court"
    ],
-   "text": "Four people were convicted by the Stockholm district court of aiding and abetting copyright infringement, and each received a one-year prison sentence.",
+   "text": "The Stockholm district court found four administrators of The Pirate Bay guilty of being accessories to copyright infringement and sentenced each to one year in prison.",
    "char_start": 337,
-   "char_end": 575,
+   "char_end": 679,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.125,
-    "rouge2_precision_all": 0.2273,
-    "longest_copied_run": 2,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
+    "rouge2_precision": 0.2,
+    "rouge2_precision_all": 0.32,
+    "longest_copied_run": 3,
+    "paraphrase_cosine": false,
+    "paraphrase_same_meaning": null,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -78,14 +67,14 @@
     "a spokesman for TPB",
     "TPB"
    ],
-   "text": "The file-sharing site The Pirate Bay will remain operational and unaffected by the verdict, dismissing the court's ruling as mere media theater and refusing to pay the imposed damages.",
-   "char_start": 575,
-   "char_end": 1097,
+   "text": "The Pirate Bay will not shut down, file sharing operations will continue unaffected, and the site dismisses the court verdict as mere media theater while refusing to pay the imposed damages.",
+   "char_start": 679,
+   "char_end": 901,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0769,
-    "rouge2_precision_all": 0.0667,
+    "rouge2_precision": 0.1111,
+    "rouge2_precision_all": 0.1,
     "longest_copied_run": 2,
     "paraphrase_cosine": false,
     "paraphrase_same_meaning": null,

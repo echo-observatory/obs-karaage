@@ -9,7 +9,7 @@ Read `AGENTS.md` first. When an issue and these notes disagree, or neither settl
 Karaage takes one English text and returns the statements made in it, each with the actor who made it and the excerpt it comes from.
 It runs seven steps, one module each:
 
-1. **Segmentation** (`segmentation.py`): splits the text into clause-level segments with spaCy and benepar. Lossless: the segments joined give back the text.
+1. **Segmentation** (`segmentation.py`): splits the text into clause-level segments with spaCy and benepar. Lossless: the segments joined give back the text. Since #76, it also cuts at quote marks, around reporting cues and before reported clauses, so that a speaker's words rarely share a segment with other text; the report's segmentation section describes the layers.
 2. **Attribution** (`attribution.py`): an LLM assigns ranges of segments to the actors quoted or cited in the text, then overlapping ranges are resolved. A text whose prompt doesn't fit the context, or whose answer can't be used, is split in two at a sentence end, and each half is attributed (section 4.3).
 3. **Excerpts** (`excerpts.py`): groups consecutive segments into short excerpts, each dominated by one actor where possible.
 4. **Extraction** (`extraction.py`): an LLM states the main point of the text, then extracts up to four statements per actor and excerpt.
