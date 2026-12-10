@@ -107,7 +107,8 @@ def read_document(document) -> tuple[str, str, str | None, str | None, bool | No
     return str(document_id), text, title or None, published_at or None, narrator_statements
 
 
-def run(document, resources: Resources, *, paraphrase: bool = True, narrator_statements: bool = False) -> RunResult:
+def run(document, resources: Resources, *, paraphrase: bool = True, narrator_statements: bool = False,
+        topic_anchor: str | None = None) -> RunResult:
     """Process one document: a dict with an `id` (string or integer) and a `text`,
     and optionally a `title` and a `published_at` date, given as context to the main point step,
     and `narrator_statements`, which overrides the argument of the same name for this document.
@@ -118,6 +119,10 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
 
     `narrator_statements=False` (the default) extracts no statements for the text's own
     voice (`base_author`), nor for the sources it only describes, of kind "unknown" (#57, #56).
+
+    `topic_anchor`, the corpus's topic anchor from obs-topic-anchor, guides which context
+    rephrasing mentions: the context that connects a statement to the centre of the corpus's
+    discussion (#88). Without it, the article's central claim alone places the statements.
 
     Never raises on a failing step: the output then has the status `failed`, with the error.
     """
@@ -161,7 +166,8 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
     unknown_actors = {actor.canonical_name for actor in attribution.actors if actor.kind == "unknown"} if attribution else set()
     key_statements, step_html["extraction"]   = _step("extraction",   lambda: step_4_key_statements(segments, excerpts_list, title, published_at,
                                                                                                   narrator_statements, unknown_actors))
-    rephrased,      step_html["rephrasing"]   = _step("rephrasing",   lambda: step_5_rephrase(key_statements.statements, excerpts_list, key_statements.main_point))
+    rephrased,      step_html["rephrasing"]   = _step("rephrasing",   lambda: step_5_rephrase(key_statements.statements, excerpts_list, key_statements.main_point,
+                                                                                                   topic_anchor))
     paraphrased,    step_html["paraphrasing"] = _step("paraphrasing", lambda: step_6_paraphrase(rephrased, resources.sim_model, resources.nlp, paraphrase))
     validated,      step_html["validation"]   = _step("validation",   lambda: step_7_validate(paraphrased, excerpts_list, check_similarity=paraphrase))
 
@@ -172,6 +178,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
         **resources.client.provenance(),
         "paraphrase": paraphrase,
         "narrator_statements": narrator_statements,
+        "topic_anchor": topic_anchor or None,
         "inferred_at": timestamp(datetime.datetime.now(datetime.timezone.utc)),
         "step_seconds": step_seconds,
     }

@@ -1,6 +1,7 @@
 """Command line: `karaage <command>`."""
 
 import argparse
+import json
 import logging
 import sys
 from pathlib import Path
@@ -51,6 +52,20 @@ def turn_on_debug_logs() -> None:
     logger.setLevel(logging.DEBUG)
 
 
+def read_topic_anchor(path: Path) -> str:
+    """The `topic_anchor` of an obs-topic-anchor output: a JSONL file of one line."""
+    lines = [line for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if len(lines) != 1:
+        raise ValueError(f"{path}: a topic anchor file has one line, not {len(lines)}.")
+    try:
+        anchor = json.loads(lines[0]).get("topic_anchor")
+    except (json.JSONDecodeError, AttributeError):
+        raise ValueError(f"{path}: the line is not a JSON object.") from None
+    if not isinstance(anchor, str) or not anchor.strip():
+        raise ValueError(f"{path}: no topic_anchor text.")
+    return anchor.strip()
+
+
 def run(args, parser) -> int:
     """`karaage run`: one output per document of a JSONL file. Exit code 1 if a document failed."""
     from karaage.batch import InputError, parse_fields, read_documents, run_documents
@@ -58,11 +73,16 @@ def run(args, parser) -> int:
         documents = read_documents(args.input, parse_fields(args.field))
     except (InputError, OSError) as e:
         parser.error(str(e))
+    try:
+        topic_anchor = read_topic_anchor(args.topic_anchor) if args.topic_anchor else None
+    except (ValueError, OSError) as e:
+        parser.error(str(e))
     if args.verbose:
         turn_on_debug_logs()
     resources = karaage.setup(profile=args.profile)
     statuses = run_documents(documents, args.output, resources, report=args.report,
-                             paraphrase=not args.no_paraphrase, narrator_statements=args.narrator_statements)
+                             paraphrase=not args.no_paraphrase, narrator_statements=args.narrator_statements,
+                             topic_anchor=topic_anchor)
     return 1 if statuses["failed"] else 0
 
 
@@ -110,6 +130,11 @@ def main(argv=None) -> int:
         help="also extract the statements of the text's own voice (base_author), and of the sources it "
              "only describes (kind unknown); a document's own "
              "narrator_statements field, true or false, overrides this",
+    )
+    run_parser.add_argument(
+        "--topic-anchor", type=Path, metavar="FILE",
+        help="the corpus's topic anchor, an output of obs-topic-anchor (its topic_anchor field is read): "
+             "it guides which context rephrasing mentions, toward the centre of the corpus's discussion",
     )
     run_parser.add_argument(
         "--verbose", action="store_true",

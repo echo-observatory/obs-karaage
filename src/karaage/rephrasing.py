@@ -6,13 +6,12 @@ What the step is for, and why its rules are as they are (#81):
   statements cover the whole text instead of summing it up in a few claims at the level of
   the document, too general to be useful. Rephrasing fleshes the seed out in its context,
   the excerpts around it, into a statement that stands on its own.
-- **Backdrop.** A statement is placed as a contribution to a topic. When it is far from the
-  topic, because the document covers several things, several facets of the topic or takes
-  detours, the context to add is how this statement ties to the topic, or to an argument
-  that someone (byline, quoted actor or source) makes about it. Statements unrelated to the
-  topic should go, which can be done after this step. The backdrop is now the article's
-  main point, which is irrelevant when an off-topic article gets through; it is to come from
-  a corpus anchor, a text defining the topic, possibly combined with the main point.
+- **Backdrop.** The article's main point gives the article's context. A topic anchor, when
+  given (obs-topic-anchor; #88), describes the centre of the corpus's discussion. It nudges
+  which part of the context to mention: the part that connects the statement to the centre.
+  It never acts on what the actor claimed, and a statement far from the centre takes little
+  or no context from it, rather than being tied to the topic, which would add claims. The
+  anchor is a centre, not a border: statements unrelated to the topic are not dropped here.
 - **Typology of claims** (a problem, a solution, expertise, blame, a problem frame, values):
   it nudges the model to make explicit the context that is useful sociologically. It can also
   lead the model to add what the actor didn't say: the two are to be balanced. The typology
@@ -55,12 +54,12 @@ RESTATED_LENGTH_MAX = 800     # Hard character limit enforced via JSON schema
 MAX_TOKENS_PER_STATEMENT = 400
 
 
-SYSTEM_PROMPT_REPHRASING = f'''You are a journalist-analyst.
+_PROMPT_TEMPLATE = '''You are a journalist-analyst.
 
 Your task:
 Rephrase the statement made by the specified actor in the source text so that it is fully understandable even in the absence of the original context.
 
-You will be provided indications about where in the full text the statement is located, who the actor is, and what the article's central claim is.
+You will be provided indications about where in the full text the statement is located, who the actor is, {what_is_given}
 
 Actor statements are made by an actor. The actor is either cited in the article, or the actor is the author of the article.
 
@@ -73,7 +72,7 @@ Rules:
   Where it fits naturally, the source of the central claim may be named directly in the statement — for instance when an actor is explicitly reacting to or distancing themselves from it.
   Where it does not fit naturally, the central claim should simply function as implicit backdrop without being named.
   Where the actor is themselves the originator of the central claim — for instance the author of a report or the person making the announcement — they should reference it as their own work or decision rather than as an external source.
-
+{anchor_rule}
 - If it is the case, make it explicit that:
     - The actor is arguing that there is a problem (then what is the problem, for whom, and what is causing it?)
     - The actor is proposing a particular solution (if so, what is it, and why do they believe it will work?)
@@ -100,6 +99,27 @@ Rules:
 
 - Use well-formed, everyday language, in your own wording rather than the excerpt's; keep names, figures and quoted terms.
 '''
+
+# With a topic anchor (#88), the prompt presents it and says what it is for: a nudge on which
+# context to mention, never on what the actor claimed. Without one, the prompt is unchanged.
+GIVEN = "and what the article's central claim is."
+GIVEN_WITH_ANCHOR = ("what the article's central claim is, and the topic anchor: "
+                     "a description of the centre of the discussion that the corpus of articles is about.")
+ANCHOR_RULE = (
+    "\n- Use the topic anchor only to choose which context to mention: among the context the excerpts give, "
+    "prefer what connects the statement to the centre that the anchor describes. "
+    "Take nothing from the anchor itself into the statement, and never make the statement say something about "
+    "the topic that the actor does not say. "
+    "A statement far from that centre takes little or no context from the anchor: never reframe it to fit.\n")
+
+SYSTEM_PROMPT_REPHRASING = _PROMPT_TEMPLATE.format(what_is_given=GIVEN, anchor_rule="")
+
+
+def system_prompt(topic_anchor: str | None = None) -> str:
+    """The system prompt, with the topic anchor's rule when there is an anchor."""
+    if not topic_anchor:
+        return SYSTEM_PROMPT_REPHRASING
+    return _PROMPT_TEMPLATE.format(what_is_given=GIVEN_WITH_ANCHOR, anchor_rule=ANCHOR_RULE)
 
 
 class StatementResult(BaseModel):
@@ -128,7 +148,8 @@ def excerpts_in(span: list[int], excerpts: list) -> list[dict]:
     return [{"id": i, "text": excerpts[i]['text']} for i in range(span[0], span[1] + 1)]
 
 
-def plan_batches(statements: list, excerpts: list, main_point: str) -> list[tuple[list, list[int]]]:
+def plan_batches(statements: list, excerpts: list, main_point: str,
+                 topic_anchor: str | None = None) -> list[tuple[list, list[int]]]:
     """The batches that rephrasing sends, each with its context span; validation sends the same.
 
     Batches of BATCH_SIZE statements, with EXCERPT_CONTEXT_OFFSET excerpts of context on each side.
@@ -140,7 +161,7 @@ def plan_batches(statements: list, excerpts: list, main_point: str) -> list[tupl
     budget = llm.context_tokens()
 
     def fits(batch, span):
-        prompt = SYSTEM_PROMPT_REPHRASING + make_batch_prompt(batch, excerpts, main_point, span)
+        prompt = system_prompt(topic_anchor) + make_batch_prompt(batch, excerpts, main_point, span, topic_anchor)
         return estimate_tokens(prompt) + MAX_TOKENS_PER_STATEMENT * len(batch) <= budget
 
     def plan(batch):
@@ -161,12 +182,13 @@ def plan_batches(statements: list, excerpts: list, main_point: str) -> list[tupl
     return [planned for batch in batches for planned in plan(batch)]
 
 
-def make_batch_prompt(batch, excerpts: list, main_point: str, span: list[int]) -> str:
+def make_batch_prompt(batch, excerpts: list, main_point: str, span: list[int], topic_anchor: str | None = None) -> str:
     context_excerpts = excerpts_in(span, excerpts)
     items = {str(s["id"]): {"excerpt_id": s["excerpt_index"], "actor": s["actor"], "statement": s["statement"]} for s in batch}
     return "\n\n".join([
         f"<task>\nFor each item: copy the first {ECHO_PREFIX_LENGTH} characters of its statement field verbatim into 'original', then write the rephrasing into 'rephrased'. Process each item independently, keyed by its id (as a string). Use the excerpt_id to locate the statement within the provided excerpts.\n</task>",
         f"<central_claim>\n{main_point}\n</central_claim>",
+        *([f"<topic_anchor>\n{topic_anchor}\n</topic_anchor>"] if topic_anchor else []),
         f"<excerpts>{json.dumps(context_excerpts, ensure_ascii=False, indent=2)}</excerpts>",
         f"<statements>{json.dumps(items, ensure_ascii=False, indent=2)}</statements>",
     ])
@@ -192,17 +214,18 @@ def build_statements(all_statements: list, excerpts: list) -> list[dict]:
     return statements
 
 
-def rephrase_statements(statements: list, excerpts: list, main_point: str) -> list[dict]:
+def rephrase_statements(statements: list, excerpts: list, main_point: str,
+                        topic_anchor: str | None = None) -> list[dict]:
     """Rephrase the statements in the batches of `plan_batches`. Each statement records its
     batch and the batch's context span, for validation."""
-    for number, (batch, span) in enumerate(tqdm(plan_batches(statements, excerpts, main_point),
+    for number, (batch, span) in enumerate(tqdm(plan_batches(statements, excerpts, main_point, topic_anchor),
                                                 desc="Rephrasing batches")):
         for s in batch:
             s['batch'], s['context_span'] = number, span
-        user_prompt = make_batch_prompt(batch, excerpts, main_point, span)
+        user_prompt = make_batch_prompt(batch, excerpts, main_point, span, topic_anchor)
         try:
             schema = make_batch_schema(batch)
-            result = llm.complete_model(SYSTEM_PROMPT_REPHRASING, user_prompt, schema,
+            result = llm.complete_model(system_prompt(topic_anchor), user_prompt, schema,
                                         max_tokens=MAX_TOKENS_PER_STATEMENT * len(batch))
             rephrased = result.model_dump()
             for s in batch:
@@ -216,13 +239,13 @@ def rephrase_statements(statements: list, excerpts: list, main_point: str) -> li
     print(f"-> Rephrasing for {n_ok} statement{'s' if n_ok != 1 else ''} succeeded, {n_err} failed.")
     return statements
 
-def step_5_rephrase(all_statements, excerpts, main_point):
+def step_5_rephrase(all_statements, excerpts, main_point, topic_anchor: str | None = None):
     statements = build_statements(all_statements, excerpts)
-    rephrased_statements = rephrase_statements(statements, excerpts, main_point)
-    html_rephrasing_content = rephrasing_monitoring_html(rephrased_statements, main_point)
+    rephrased_statements = rephrase_statements(statements, excerpts, main_point, topic_anchor)
+    html_rephrasing_content = rephrasing_monitoring_html(rephrased_statements, main_point, topic_anchor)
     return rephrased_statements, html_rephrasing_content
 
-def rephrasing_monitoring_html(statements: list, main_point: str) -> str:
+def rephrasing_monitoring_html(statements: list, main_point: str, topic_anchor: str | None = None) -> str:
     """Return rephrasing_content for the monitoring report."""
     method_description = (
         "The raw statements extracted in step 4 are rephrased into self-contained, assertive sentences "
@@ -246,7 +269,13 @@ def rephrasing_monitoring_html(statements: list, main_point: str) -> str:
         "(3) geographic, institutional, and situational context is added for self-containment; "
         "(4) the output uses third-person assertive style with no attribution phrases "
         "(<i>“X argues that…”</i>, <i>“according to X…”</i>) and no first-person pronouns.</li>"
-        "</ul>"
+        + ("<li><b>Topic anchor.</b> The corpus's topic anchor, a description of the centre of its discussion, "
+           "is sent with each batch. It only guides which context to mention: the context that connects a "
+           "statement to that centre. Nothing is taken from the anchor itself, and a statement far from the "
+           "centre takes little or no context from it.</li>"
+           if topic_anchor else
+           "<li><b>No topic anchor.</b> None was given, so only the central claim places the statements.</li>")
+        + "</ul>"
         f"Each rephrased statement is capped at {RESTATED_LENGTH_MAX} characters. Attribution is handled "
         "exclusively through metadata (i.e. from earlier attribution step)."
     )
@@ -266,6 +295,7 @@ def rephrasing_monitoring_html(statements: list, main_point: str) -> str:
     return (
         f"\n<article><h3>Method</h3>{method_description}</article>\n"
         f'<p><mark><strong>Central argument: </strong>{html_lib.escape(main_point)}</mark></p>\n'
+        + (f'<p><mark><strong>Topic anchor: </strong>{html_lib.escape(topic_anchor)}</mark></p>\n' if topic_anchor else "")
         + "".join(content_parts)
         + "\n"
     )

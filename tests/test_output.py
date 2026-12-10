@@ -30,7 +30,7 @@ PROVENANCE = {
     "profile_settings": {"name": "qwen3.5-9b", "description": "", "context_tokens": 8000, "temperature": 0.0,
                          "embedding_model": "e", "backends": {}, "seed": None, "custom": False},
     "backend": "lmstudio", "model": "qwen/qwen3.5-9b", "model_reported": "qwen/qwen3.5-9b", "model_build": None,
-    "paraphrase": True, "narrator_statements": True,
+    "paraphrase": True, "narrator_statements": True, "topic_anchor": None,
     "inferred_at": "2026-11-03T10:11:00Z", "step_seconds": {"segmentation": 0.4},
 }
 
