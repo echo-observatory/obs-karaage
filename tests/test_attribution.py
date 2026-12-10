@@ -308,3 +308,19 @@ def test_the_split_leaves_segments_on_both_sides():
     # No sentence end at all, in a range of two segments: the fallback, the middle, is the last one.
     segments = [{"id": i, "text": t, "start": 0, "end": 0} for i, t in enumerate(["a", "b"])]
     assert attribution.find_split(segments, 0, 1) == 0
+
+
+
+def test_ranges_are_not_joined_across_the_actors_cue():
+    # "…" said Ann. "…": the cue between the two parts of the quote stays out (#76).
+    segments = [{"id": i, "text": "x" * 20, "start": 20 * i, "end": 20 * (i + 1)} for i in range(4)]
+    answer = AttributionResult.model_validate({"sources": [
+        {"main": "Ann", "other": [], "kind": "person",
+         "passages": [{"cue": 1, "segments": [0, 0]}, {"cue": 1, "segments": [2, 3]}]},
+        {"main": "Bob", "other": [], "kind": "person", "passages": [{"cue": None, "segments": [0, 0]}]},
+    ]})
+    assert answer.actors[0].cues == [1, 1] and "cues" not in answer.actors[0].model_dump()
+    resolved = resolve_actor_ranges(AttributionResult(actors=answer.actors[:1]), segments)
+    assert resolved.actors[0].segments == [[0, 0], [2, 3]]
+    without_cue = AttributionResult(actors=[Actor(canonical_name="Ann", aliases=[], segments=[[0, 0], [2, 3]])])
+    assert resolve_actor_ranges(without_cue, segments).actors[0].segments == [[0, 3]]
