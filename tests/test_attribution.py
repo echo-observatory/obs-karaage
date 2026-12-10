@@ -324,3 +324,19 @@ def test_ranges_are_not_joined_across_the_actors_cue():
     assert resolved.actors[0].segments == [[0, 0], [2, 3]]
     without_cue = AttributionResult(actors=[Actor(canonical_name="Ann", aliases=[], segments=[[0, 0], [2, 3]])])
     assert resolve_actor_ranges(without_cue, segments).actors[0].segments == [[0, 3]]
+
+
+@pytest.mark.parametrize("passage, ranges", [
+    ({"cue": 3, "segments": [1, 3]}, [[1, 2]]),             # the cue ends the range
+    ({"cue": 1, "segments": [1, 3]}, [[2, 3]]),             # the cue starts it
+    ({"cue": 2, "segments": [1, 3]}, [[1, 1], [3, 3]]),     # "…" said X. "…": split in two
+    ({"cue": 2, "segments": [2, 2]}, [[2, 2]]),             # the cue and the words share a segment
+    ({"cue": 5, "segments": [1, 3]}, [[1, 3]]),             # the cue is outside the range
+    ({"cue": None, "segments": [1, 3]}, [[1, 3]]),          # no cue
+    ({"cue": 2, "segments": [1, 2, 4]}, [[1, 1], [4, 4]]),  # a list of single segments
+])
+def test_the_passages_cue_leaves_its_range(passage, ranges):
+    # #79
+    answer = AttributionResult.model_validate({"sources": [
+        {"main": "Ann", "other": [], "kind": "person", "passages": [passage]}]})
+    assert normalize_answer(answer).actors[0].segments == ranges
