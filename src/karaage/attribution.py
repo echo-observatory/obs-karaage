@@ -17,8 +17,11 @@ log = logging.getLogger(__name__)
 #
 # The answer gives each actor's ranges as "passages", each with its cue: the segment that
 # names the source or signals their words, such as "she said". Asking for the cue first leads
-# the model to leave it out of the range (#53). An actor keeps the passages' ranges, and their
-# cues only to keep range resolution from joining two of its ranges across one of them (#76).
+# the model to leave it out of the range (#53), but it often includes it anyway. So the code
+# takes each passage's cue out of its range, splitting the range when the cue is inside it,
+# unless the range is the cue alone: the cue and the words then share a segment (#79). An
+# actor keeps the passages' cues only to keep range resolution from joining two of its ranges
+# across one of them (#76).
 
 class Actor(BaseModel):
     model_config = ConfigDict(validate_by_name=True, validate_by_alias=True)
@@ -34,9 +37,34 @@ class Actor(BaseModel):
         """Read the answer's passages into the actor's ranges and cues."""
         if isinstance(data, dict) and "passages" in data:
             passages = [p for p in data.pop("passages") if isinstance(p, dict)]
-            data = {**data, "segments": [p["segments"] for p in passages if "segments" in p],
-                    "cues": [p["cue"] for p in passages if isinstance(p.get("cue"), int) and not isinstance(p.get("cue"), bool)]}
+            data = {**data, "segments": [r for p in passages if "segments" in p
+                                         for r in without_cue(p["segments"], cue_of(p))],
+                    "cues": [cue for p in passages if (cue := cue_of(p)) is not None]}
         return data
+
+
+def cue_of(passage: dict) -> int | None:
+    """The passage's cue segment, if the answer gives one."""
+    cue = passage.get("cue")
+    return cue if isinstance(cue, int) and not isinstance(cue, bool) else None
+
+
+def without_cue(r, cue: int | None) -> list:
+    """A passage's range without its cue's segment (#79): one, two or no ranges.
+
+    A range that is the cue alone stays whole, and so does anything that isn't a list of
+    integers: normalize_answer reads it as before.
+    """
+    if cue is None or not isinstance(r, list) or not all(isinstance(i, int) and not isinstance(i, bool) for i in r):
+        return [r]
+    if len(r) == 2 and r[0] <= r[1]:
+        start, end = r
+        if start == end or not start <= cue <= end:
+            return [r]
+        return [part for part in ([start, cue - 1], [cue + 1, end]) if part[0] <= part[1]]
+    if len(r) != 2 and cue in r and len(set(r)) > 1:   # a list of single segments
+        return [[i, i] for i in r if i != cue]
+    return [r]
 
 
 class AttributionResult(BaseModel):
