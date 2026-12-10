@@ -315,6 +315,7 @@ The JSON Schema of the output lives in `src/karaage/schemas/` and is the referen
 - **Provenance:**
   - `commit` is the git commit Karaage was built from, recorded at build time, so that installed releases carry it too;
   - `profile_settings` is the resolved profile, and `paraphrase` whether paraphrasing was on (section 3.10);
+  - `topic_anchor` is the corpus's topic anchor that rephrasing was given, or `null` (#88);
   - `backend` is the profile's backend, `model` the id the profile asks for on it, and `model_reported` the id the server returns;
   - `model_build` is the loaded build as LM Studio reports it (section 4.1); on OpenRouter, the providers that served the document's requests, since they may run different precisions; `null` on other backends.
 - **`inferred_at`:** UTC in the snapshot format `YYYY-MM-DDTHH:MM:SSZ`.

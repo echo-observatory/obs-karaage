@@ -57,6 +57,26 @@ def test_input_problems_are_listed_before_running(tmp_path):
     assert lines == ["line 2", "line 3", "line 4", "line 5", "line 6", "line 8"]
 
 
+def test_topic_anchor_file(tmp_path):
+    path = tmp_path / "anchor.jsonl"
+    path.write_text(json.dumps({"query": "cheese", "language": "en", "topic_anchor": " About cheese. ",
+                                "rationale": "…"}) + "\n")
+    assert cli.read_topic_anchor(path) == "About cheese."
+    for content in ("", "{}\n", '{"topic_anchor": ""}\n', "[1]\n", "not json\n", '{"topic_anchor": "A"}\n{"topic_anchor": "B"}\n'):
+        path.write_text(content)
+        with pytest.raises(ValueError):
+            cli.read_topic_anchor(path)
+
+
+def test_a_bad_topic_anchor_file_stops_the_run(tmp_path, capsys):
+    (tmp_path / "in.jsonl").write_text(json.dumps({"id": "a", "text": "A text."}) + "\n")
+    (tmp_path / "anchor.jsonl").write_text("{}\n")
+    with pytest.raises(SystemExit) as stop:
+        cli.main(["run", "--input", str(tmp_path / "in.jsonl"), "--output", str(tmp_path / "out"),
+                  "--topic-anchor", str(tmp_path / "anchor.jsonl")])
+    assert stop.value.code == 2 and "no topic_anchor text" in capsys.readouterr().err
+
+
 def test_done_means_ok_on_the_same_text():
     sha = hashlib.sha256("A text.".encode()).hexdigest()
     assert is_done({"status": "ok", "text_sha256": sha}, "A text.")
@@ -129,4 +149,4 @@ def test_run_command_without_paraphrasing(tmp_path, articles, replay, capsys):
     # Without the flag, these outputs are skipped as done, with a warning that they were made otherwise.
     capsys.readouterr()
     assert cli.main(argv) == 0
-    assert "3 of them were made by another profile, Karaage version, paraphrasing setting or narrator setting" in capsys.readouterr().out
+    assert "3 of them were made by another profile, Karaage version, paraphrasing setting, narrator setting or topic anchor" in capsys.readouterr().out

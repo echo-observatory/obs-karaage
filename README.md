@@ -30,7 +30,7 @@ Karaage runs seven steps on each text, one module each in `src/karaage/`:
 2. **Attribution:** an LLM assigns the segments to the actors quoted or cited in the text. Segments in the text's own voice go to `base_author`.
 3. **Excerpts:** groups consecutive segments into excerpts of about 2,000 characters at most, each dominated by one actor where possible.
 4. **Extraction:** an LLM states the main point of the text, then extracts up to four statements per actor and excerpt. The text's own voice gets statements only when they are asked for (see [Narrator's statements](#narrators-statements)).
-5. **Rephrasing:** an LLM rewrites each statement so that it stands alone.
+5. **Rephrasing:** an LLM rewrites each statement so that it stands alone, with the text's main point as backdrop, and the corpus's topic anchor when one is given (see [Topic anchor](#topic-anchor)).
 6. **Paraphrasing:** statements too close to the source wording are paraphrased again, with an embedding check that the meaning is kept. It can be turned off (see [Paraphrasing](#paraphrasing)).
 7. **Validation:** an LLM checks that each statement, as rephrased, is in the text and attributed to the right actor. It sees the excerpts that rephrasing saw. Statements that fail are kept in the output, marked as rejected.
 
@@ -154,7 +154,7 @@ Documents, in English. Karaage does not translate: sources in other languages mu
 `karaage run` reads a JSONL file, one document per line:
 
 ```bash
-karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-paraphrase] [--narrator-statements] [--verbose] [--field FIELD=NAME]...
+karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-paraphrase] [--narrator-statements] [--topic-anchor FILE] [--verbose] [--field FIELD=NAME]...
 ```
 
 - **Output:** `out/<id>.json` for each document, and `out/<id>.html` with `--report`. Characters unsafe in file names are percent-encoded, e.g. id `a/b` gives `a%2Fb.json`.
@@ -162,6 +162,7 @@ karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-p
 - **Input check:** every line is checked before anything runs: valid JSON, an id and a text, and unique ids. Ids that differ only by case are refused, since some file systems ignore case.
 - **Paraphrasing:** `--no-paraphrase` turns it off; see [Paraphrasing](#paraphrasing).
 - **Narrator's statements:** `--narrator-statements` asks for them; see [Narrator's statements](#narrators-statements).
+- **Topic anchor:** `--topic-anchor FILE` gives the corpus's anchor; see [Topic anchor](#topic-anchor).
 - **Debug logs:** `--verbose` writes them on stderr; see [Debug logs](#debug-logs).
 - **Resume:** running the same command again skips the documents whose output is `ok` and was made from the same text. Documents that failed or are partial are run again, so the same command also retries them.
 - **Summary:** at the end, the number of documents per status, and the time per 1,000 characters.
@@ -175,7 +176,7 @@ karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-p
 import karaage
 
 resources = karaage.setup()   # or e.g. karaage.setup(profile="my-profile.toml")
-result = karaage.run({"id": "doc-1", "text": text, "title": title}, resources)   # paraphrase=False, narrator_statements=True
+result = karaage.run({"id": "doc-1", "text": text, "title": title}, resources)   # paraphrase=False, narrator_statements=True, topic_anchor="…"
 result.data                   # the output, described below
 karaage.save(result, data_path="out/doc-1.json", html_path="out/doc-1.html")
 ```
@@ -225,6 +226,14 @@ The same goes for the sources the text does not name but only describes, such as
 
 `--narrator-statements`, or `narrator_statements=True` in Python, asks for both. A document's own `narrator_statements` field, `true` or `false`, overrides the run's setting, so that a caller can ask for them for some documents only, such as opinion pieces. The output records the setting used in `provenance.narrator_statements`.
 
+### Topic anchor
+
+A topic anchor is a short English description of the centre of a corpus's discussion, written by `obs-topic-anchor` from the corpus's query, then rewritten by a person. `--topic-anchor FILE` reads it from that tool's output, a JSONL file of one line, taking its `topic_anchor` field. In Python, `topic_anchor="…"` gives the text itself.
+
+Rephrasing then uses the anchor as a nudge: among the context the excerpts give, it prefers what connects a statement to that centre (#88). The anchor never changes what a statement claims. Nothing is taken from it into a statement, and a statement far from the centre takes little or no context from it, rather than being tied to the topic. It is a centre, not a border, so no statement is dropped for being off topic.
+
+Without an anchor, the main point alone places the statements, as before. The output records the anchor in `provenance.topic_anchor` (`null` without one), and the HTML report shows it under Rephrasing.
+
 Retriever data is always processed with paraphrasing on (team rule).
 
 ### Time
@@ -248,7 +257,7 @@ Each document's output is a JSON object, described by the JSON Schema [`src/kara
 | `attribution_splits` | Where attribution cut the text in parts, each attributed on its own with the actors merged by name, in text order: `{"reason", "char_offset", "error"}`. The reason is `context` when the part would not fit the model's context, or `unusable-answer` when its answer was cut off, empty or invalid, with the error. `char_offset` is where the second part starts. Near a cut, a pronoun or a short name may not be linked to an actor named in the other part. Empty when the text was attributed in one call. |
 | `actors` | The actors quoted or cited (*inferred actors*, in the snapshot specification's terms): `canonical_name` (without a leading "The", except for a person), `aliases`, `kind` (`person`, `organisation`, or `null`), and `spans`: the text attributed to the actor, as sorted `[start, end]` pairs in code points, end excluded. Spans of different actors don't overlap, and text in no span is the text's own voice (`base_author`). |
 | `statements` | Every statement extracted, rejected ones included (below). |
-| `provenance` | Karaage version and commit, profile and its settings, backend, model and its build, whether paraphrasing was on (`paraphrase`), whether the narrator's statements were extracted (`narrator_statements`), `inferred_at` (UTC, `YYYY-MM-DDTHH:MM:SSZ`), and the duration of each step. |
+| `provenance` | Karaage version and commit, profile and its settings, backend, model and its build, whether paraphrasing was on (`paraphrase`), whether the narrator's statements were extracted (`narrator_statements`), the topic anchor (`topic_anchor`), `inferred_at` (UTC, `YYYY-MM-DDTHH:MM:SSZ`), and the duration of each step. |
 
 Each statement has:
 - `id`: `<document_id>-s<n>`, numbered from 1 in extraction order;

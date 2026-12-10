@@ -98,7 +98,8 @@ def is_done(previous: dict | None, text: str) -> bool:
 
 
 def run_documents(documents: list[dict], output_dir, resources, *, report: bool = False,
-                  paraphrase: bool = True, narrator_statements: bool = False) -> Counter:
+                  paraphrase: bool = True, narrator_statements: bool = False,
+                  topic_anchor: str | None = None) -> Counter:
     """Run each document and write `<name>.json`, plus `<name>.html` with `report`.
 
     Documents whose output is already ok are skipped, so an interrupted run resumes where
@@ -116,14 +117,15 @@ def run_documents(documents: list[dict], output_dir, resources, *, report: bool 
             statuses["skipped"] += 1
             provenance = previous.get("provenance") or {}
             current = (resources.client.profile.label, karaage.__version__, paraphrase,
-                       document.get("narrator_statements", narrator_statements))
+                       document.get("narrator_statements", narrator_statements), topic_anchor or None)
             other_runs += (provenance.get("profile"), provenance.get("version"), provenance.get("paraphrase"),
-                           provenance.get("narrator_statements")) != current
+                           provenance.get("narrator_statements"), provenance.get("topic_anchor")) != current
             continue
         started = timestamp(datetime.datetime.now(datetime.timezone.utc))
         print(f"\n[{i}/{len(documents)}] Document {document_id} - {started}")
         t0 = time.perf_counter()
-        result = karaage.run(document, resources, paraphrase=paraphrase, narrator_statements=narrator_statements)
+        result = karaage.run(document, resources, paraphrase=paraphrase, narrator_statements=narrator_statements,
+                             topic_anchor=topic_anchor)
         seconds += time.perf_counter() - t0
         chars += len(document["text"])
         karaage.save(result, data_path=output_dir / f"{name}.json",
@@ -141,7 +143,7 @@ def print_summary(statuses: Counter, seconds: float, chars: int, other_runs: int
     if statuses["skipped"]:
         print("Skipped documents already had an ok output, made from the same text.")
     if other_runs:
-        print(f"⚠️  {other_runs} of them were made by another profile, Karaage version, paraphrasing setting or narrator setting. "
+        print(f"⚠️  {other_runs} of them were made by another profile, Karaage version, paraphrasing setting, narrator setting or topic anchor. "
               f"Use another output directory to run them again.")
     if statuses["failed"] or statuses["partial"]:
         print("Run the same command again to retry the failed and partial documents.")

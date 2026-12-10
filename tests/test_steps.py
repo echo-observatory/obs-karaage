@@ -205,6 +205,25 @@ def test_each_statement_of_a_failed_rephrasing_batch_keeps_the_answer(monkeypatc
     assert all(s["rephrasing_error"].startswith("ValueError: The answer was cut off") for s in result)
 
 
+def test_the_topic_anchor_is_sent_only_when_given(monkeypatch):
+    # Without an anchor, rephrasing sends what it sent before #88.
+    sent = []
+    def recording_call(system, user, model_cls, *, max_tokens, **kwargs):
+        sent.append((system, user))
+        raise RuntimeError("stop here")
+    monkeypatch.setattr(rephrasing.llm, "complete_model", recording_call)
+    monkeypatch.setattr(rephrasing.llm, "context_tokens", lambda: 8000)
+    statements = [{"id": 0, "actor": "Ann", "statement": "S", "excerpt": "P", "excerpt_index": 0}]
+
+    rephrasing.rephrase_statements([dict(s) for s in statements], [{"text": "P"}], "main point")
+    rephrasing.rephrase_statements([dict(s) for s in statements], [{"text": "P"}], "main point", "Cheese and its making.")
+    (system, user), (system_anchored, user_anchored) = sent
+    assert system == rephrasing.SYSTEM_PROMPT_REPHRASING and "topic anchor" not in system
+    assert "<topic_anchor>" not in user
+    assert rephrasing.ANCHOR_RULE in system_anchored and "and the topic anchor:" in system_anchored
+    assert "<topic_anchor>\nCheese and its making.\n</topic_anchor>" in user_anchored
+
+
 def test_a_failed_validation_keeps_its_answer(monkeypatch):
     monkeypatch.setattr(validation.llm, "complete_model", failing_on_an_answer)
     monkeypatch.setattr(validation.llm, "context_tokens", lambda: 8000)
