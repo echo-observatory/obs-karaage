@@ -12,7 +12,11 @@
   {
    "canonical_name": "California",
    "aliases": [],
+   "descriptions": [
+    "the first to bring litigation against Sony BMG's digital rights management (DRM) software found in at least 20 music discs released by Sony"
+   ],
    "kind": "organisation",
+   "named": true,
    "spans": [
     [
      528,
@@ -22,10 +26,12 @@
   },
   {
    "canonical_name": "Mathew Gilliat-Smith",
-   "aliases": [
-    "the CEO of First 4 Internet"
+   "aliases": [],
+   "descriptions": [
+    "the CEO of First 4 Internet, the company that created the software"
    ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
      860,
@@ -34,9 +40,13 @@
    ]
   },
   {
-   "canonical_name": "Sony BMG Music Entertainment Vice President",
+   "canonical_name": "a Sony BMG Music Entertainment Vice President",
    "aliases": [],
+   "descriptions": [
+    "a Sony BMG Music Entertainment Vice President"
+   ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
      968,
@@ -45,26 +55,17 @@
    ]
   },
   {
-   "canonical_name": "security experts",
-   "aliases": [],
-   "kind": null,
-   "spans": [
-    [
-     1315,
-     1418
-    ]
-   ]
-  },
-  {
    "canonical_name": "Thomas Hesse",
-   "aliases": [
+   "aliases": [],
+   "descriptions": [
     "of Sony BMG"
    ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
-     1826,
-     1898
+     1898,
+     2047
     ]
    ]
   }
@@ -96,17 +97,16 @@
    "id": "5-s2",
    "actor": "Thomas Hesse",
    "actor_aliases": [
-    "Thomas Hesse",
-    "of Sony BMG"
+    "Thomas Hesse"
    ],
-   "text": "Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with the company aiming to apply these measures to 100 percent of releases by early 2006.",
+   "text": "Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with a target to apply these measures to 100 percent of releases by early 2006.",
    "char_start": 0,
    "char_end": 2047,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2941,
-    "rouge2_precision_all": 0.5484,
+    "rouge2_precision": 0.25,
+    "rouge2_precision_all": 0.5333,
     "longest_copied_run": 5,
     "paraphrase_cosine": false,
     "paraphrase_same_meaning": null,
@@ -119,8 +119,7 @@
    "id": "5-s3",
    "actor": "Mathew Gilliat-Smith",
    "actor_aliases": [
-    "Mathew Gilliat-Smith",
-    "the CEO of First 4 Internet"
+    "Mathew Gilliat-Smith"
    ],
    "text": "The digital rights management software created by First 4 Internet constitutes benign content.",
    "char_start": 0,
@@ -140,11 +139,11 @@
   },
   {
    "id": "5-s4",
-   "actor": "Sony BMG Music Entertainment Vice President",
+   "actor": "a Sony BMG Music Entertainment Vice President",
    "actor_aliases": [
-    "Sony BMG Music Entertainment Vice President"
+    "a Sony BMG Music Entertainment Vice President"
    ],
-   "text": "Most consumers do not understand what a rootkit is, so they should not be concerned about its presence in Sony BMG's digital rights management software.",
+   "text": "Most consumers are unaware of what a rootkit is, so they should not be concerned about its presence in Sony BMG's digital rights management software.",
    "char_start": 0,
    "char_end": 2047,
    "valid": true,

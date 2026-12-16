@@ -5,16 +5,18 @@
  "warnings": [],
  "text_length": 1194,
  "text_sha256": "01ae3fa28f5449d93958c0c64275ec955d1a7678d584222994b135886253e066",
- "main_point": "A Swedish court sentenced The Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site dismisses the verdict as mere theater and vows to continue operations while appealing.",
+ "main_point": "A Swedish court sentenced four Pirate Bay administrators to prison and heavy fines for copyright infringement, but the site dismisses the verdict as mere theater and vows to continue operations while appealing.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
   {
    "canonical_name": "Stockholm district court",
-   "aliases": [
-    "a statement released by the court"
+   "aliases": [],
+   "descriptions": [
+    "a court in Sweden"
    ],
    "kind": "organisation",
+   "named": true,
    "spans": [
     [
      337,
@@ -23,11 +25,15 @@
    ]
   },
   {
-   "canonical_name": "spokesman for TPB",
+   "canonical_name": "a spokesman for TPB",
    "aliases": [
+    "TPB"
+   ],
+   "descriptions": [
     "a spokesman"
    ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
      679,
@@ -47,15 +53,15 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Four operators of The Pirate Bay, a file-sharing platform, were given prison terms of no less than 12 months and ordered to pay $3.5 million in compensation by a judicial body in Sweden. The ruling found them guilty of aiding copyright violations.",
+   "text": "Four individuals who managed The Pirate Bay were ordered by a court in Sweden to serve a minimum of one year behind bars and pay $3.5 million in compensation for aiding copyright violations.",
    "char_start": 0,
    "char_end": 337,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0769,
-    "rouge2_precision_all": 0.186,
-    "longest_copied_run": 2,
+    "rouge2_precision": 0.2105,
+    "rouge2_precision_all": 0.303,
+    "longest_copied_run": 3,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
@@ -67,14 +73,13 @@
    "id": "15-s2",
    "actor": "Stockholm district court",
    "actor_aliases": [
-    "Stockholm district court",
-    "a statement released by the court"
+    "Stockholm district court"
    ],
    "text": "Four people received a one-year prison sentence from the Stockholm district court for aiding copyright infringement.",
    "char_start": 337,
    "char_end": 679,
-   "valid": true,
-   "rejection_reason": null,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
     "rouge2_precision": 0.1,
     "rouge2_precision_all": 0.25,
@@ -83,7 +88,7 @@
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   },
   {
@@ -92,43 +97,43 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Four people were convicted by the Stockholm district court for violating copyright regulations and received one-year prison sentences. The Pirate Bay declared that its file-sharing services would remain unchanged.",
+   "text": "The Stockholm district court found four individuals guilty and sentenced them to one year in prison, while the file-sharing site The Pirate Bay stated that its operations would not be affected.",
    "char_start": 337,
    "char_end": 679,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.1429,
-    "rouge2_precision_all": 0.2,
-    "longest_copied_run": 2,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
+    "rouge2_precision": 0.3,
+    "rouge2_precision_all": 0.3871,
+    "longest_copied_run": 4,
+    "paraphrase_cosine": false,
+    "paraphrase_same_meaning": null,
+    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "15-s4",
-   "actor": "spokesman for TPB",
+   "actor": "a spokesman for TPB",
    "actor_aliases": [
-    "spokesman for TPB",
-    "a spokesman"
+    "a spokesman for TPB",
+    "TPB"
    ],
-   "text": "The file-sharing site The Pirate Bay will continue operations and its administrators will not be personally affected by the verdict, which is dismissed as media theater; the site refuses to pay the imposed damages and intends to appeal.",
+   "text": "The file-sharing site The Pirate Bay will not be shut down, file sharing operations will not be affected, and the site considers the court verdict mere theater for the media, refusing to pay the imposed damages.",
    "char_start": 679,
    "char_end": 901,
-   "valid": false,
-   "rejection_reason": "not found in source text",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0882,
-    "rouge2_precision_all": 0.0789,
-    "longest_copied_run": 2,
+    "rouge2_precision": 0.25,
+    "rouge2_precision_all": 0.2222,
+    "longest_copied_run": 4,
     "paraphrase_cosine": false,
     "paraphrase_same_meaning": null,
     "paraphrased": false,
-    "in_text": "no",
-    "actor_correct": "no"
+    "in_text": "yes",
+    "actor_correct": "yes"
    }
   },
   {
@@ -137,19 +142,19 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The file-sharing site The Pirate Bay dismisses the Swedish court's guilty verdict against its administrators as 'theater for the media,' asserting that the site will not shut down and will not pay the imposed damages.",
+   "text": "The file-sharing site The Pirate Bay dismissed the Swedish court's guilty verdict against its administrators as 'theater for the media' and stated that the site will not pay the court-ordered damages.",
    "char_start": 679,
    "char_end": 901,
    "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "rejection_reason": "not found in source text",
    "diagnostics": {
-    "rouge2_precision": 0.3,
-    "rouge2_precision_all": 0.25,
-    "longest_copied_run": 5,
+    "rouge2_precision": 0.2593,
+    "rouge2_precision_all": 0.2121,
+    "longest_copied_run": 4,
     "paraphrase_cosine": false,
     "paraphrase_same_meaning": null,
     "paraphrased": false,
-    "in_text": "yes",
+    "in_text": "no",
     "actor_correct": "no"
    }
   },
@@ -159,18 +164,84 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The file-sharing site The Pirate Bay is expected to appeal the conviction following a two-week trial that concluded on March 2, in a lawsuit brought by Sony Music, Warner Bros., and Columbia Pictures regarding at least 33 specific films and songs tracked on the platform.",
+   "text": "The Pirate Bay, a file-sharing platform, is anticipated to submit an appeal regarding the decision made by a Swedish court.",
    "char_start": 901,
    "char_end": 1194,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
+    "rouge2_precision": 0.0667,
+    "rouge2_precision_all": 0.05,
+    "longest_copied_run": 2,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s7",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The legal proceedings concerning the file-sharing platform The Pirate Bay concluded on March 2, following a two-week duration.",
+   "char_start": 901,
+   "char_end": 1194,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.1053,
+    "longest_copied_run": 1,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  },
+  {
+   "id": "15-s8",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The lawsuit against the file-sharing site The Pirate Bay was filed by Sony Music, Warner Bros., and Columbia Pictures.",
+   "char_start": 901,
+   "char_end": 1194,
+   "valid": false,
+   "rejection_reason": "not found in source text",
+   "diagnostics": {
     "rouge2_precision": 0.25,
-    "rouge2_precision_all": 0.3478,
-    "longest_copied_run": 4,
+    "rouge2_precision_all": 0.3684,
+    "longest_copied_run": 2,
     "paraphrase_cosine": false,
     "paraphrase_same_meaning": null,
     "paraphrased": false,
+    "in_text": "no",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "15-s9",
+   "actor": "base_author",
+   "actor_aliases": [
+    "base_author"
+   ],
+   "text": "The Pirate Bay was monitored by investigators for the presence of no fewer than 33 distinct songs and movies.",
+   "char_start": 901,
+   "char_end": 1194,
+   "valid": true,
+   "rejection_reason": null,
+   "diagnostics": {
+    "rouge2_precision": 0.0,
+    "rouge2_precision_all": 0.0,
+    "longest_copied_run": 1,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }

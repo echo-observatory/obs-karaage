@@ -1,5 +1,5 @@
 {
- "265512e96aa265e8e02adaa2880459763a4c2b8f77b703e24de39fde359ed263": {
+ "2a26922adf7bfe7946aec304ff5ff4167dbbb6ece0ac16f52e4430778ff60aa8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -8,7 +8,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"US Constitution\": [\"The Constitution promotes the progress of useful arts by securing exclusive rights to authors and inventors for limited times.\"]}",
+     "content": "{\"0\": {\"original\": \"In 1982, he testified that the VCR was as dangerous to American film producers\", \"rephrased\": \"In 1982, Jack Valenti testified that the VCR was as dangerous to American film producers and the public as the 'Boston strangler.'\"}, \"1\": {\"original\": \"Asked Jack Valenti to sign a Betamax tape at the Supreme Court\", \"rephrased\": \"Annalee Newitz asked Jack Valenti to sign a Betamax tape at the Supreme Court courthouse.\"}, \"2\": {\"original\": \"Grokster allows distribution of millions of perfect copies, unlike Betamax\", \"rephrased\": \"Grokster allows the distribution of millions of perfect copies, unlike Betamax which produced inferior quality copies.\"}, \"3\": {\"original\": \"The Constitution promotes progress by securing exclusive rights to authors\", \"rephrased\": \"The US Constitution promotes progress by securing exclusive rights to authors and inventors for limited times.\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -17,8 +17,8 @@
     }
    }
   ],
-  "created": 1796903378,
-  "id": "chatcmpl-jo8oae9jb99h5nc6sgdl",
+  "created": 1797459472,
+  "id": "chatcmpl-87kwdb9yyqr8awlgfj7pzi",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -27,7 +27,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 28,
+   "completion_tokens": 215,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -35,12 +35,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1074,
+   "prompt_tokens": 1867,
    "prompt_tokens_details": null,
-   "total_tokens": 1102
+   "total_tokens": 2082
   }
  },
- "51f616134be686b92e78c5af9bee0b92c367d103dbdd8f733fe6f579a3ddcaf8": {
+ "742a419aaac2f7499daea5be3b5942748ec207628eec8df470cf3552a2293a3f": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -49,7 +49,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"Sheryl Crow\": [\"Betamax produced measurably inferior copies, whereas Grokster allows distribution of millions of perfect copies.\"], \"Jack Valenti\": [\"The VCR is to the American film producer and public as the Boston strangler is to the woman home alone.\"]}",
+     "content": "{\"Jack Valenti\": [\"In 1982, he testified that the VCR was as dangerous to American film producers and the public as the 'Boston strangler.'\"], \"Annalee Newitz\": [\"Asked Jack Valenti to sign a Betamax tape at the Supreme Court courthouse.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -58,8 +58,8 @@
     }
    }
   ],
-  "created": 1796903377,
-  "id": "chatcmpl-5c6nk9ssaw7ikuvm5w9lrf",
+  "created": 1797459469,
+  "id": "chatcmpl-3vddqmkvfcz2bpdwkyz4h3",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -68,7 +68,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 59,
+   "completion_tokens": 63,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -78,10 +78,10 @@
    },
    "prompt_tokens": 1108,
    "prompt_tokens_details": null,
-   "total_tokens": 1167
+   "total_tokens": 1171
   }
  },
- "7991de2dbd0407860e9db026a74b0ffd56ebc6571fa44406202ee47b09aa03df": {
+ "78107661f75a7af61074f59a9efd4c6c448220c06540ac8eaae7b9f3b0e996f2": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -90,7 +90,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"original\": \"Betamax produced measurably inferior copies, whereas Grokster allows\", \"rephrased\": \"Betamax technology produced copies of measurably inferior quality, whereas the Grokster file-sharing software enables the distribution of millions of perfectly reproduced copies, highlighting a key distinction between the 1982 Betamax case and the current Supreme Court case involving MGM and Grokster regarding digital media copying.\"}, \"1\": {\"original\": \"The VCR is to the American film producer and public as the\", \"rephrased\": \"The VCR represents a threat to the American film producer and the American public comparable to the Boston Strangler's threat to a woman home alone, reflecting the stance taken by Jack Valenti, then president of the Motion Picture Association of America, during 1982 congressional testimony opposing Sony's Betamax standard.\"}, \"2\": {\"original\": \"The Constitution promotes the progress of useful arts by securing\", \"rephrased\": \"The US Constitution promotes the progress of science and useful arts by securing for limited times the exclusive rights to authors and inventors for their respective writings and discoveries, a principle cited in discussions surrounding the legal disputes over new media technologies like Betamax and Grokster.\"}}",
+     "content": "{\"sources\": [{\"main\": \"Seth Schoen\", \"other\": [], \"descriptions\": [\"EFF Staff Technologist\"], \"kind\": \"person\", \"passages\": []}, {\"main\": \"Annalee Newitz\", \"other\": [], \"descriptions\": [\"EFF Media Coordinator\"], \"kind\": \"person\", \"passages\": [{\"cue\": 5, \"segments\": [5, 6]}]}, {\"main\": \"Jack Valenti\", \"other\": [\"Valenti\"], \"descriptions\": [\"until recently the president of the Motion Picture Association of America (MPAA)\"], \"kind\": \"person\", \"passages\": [{\"cue\": 9, \"segments\": [12, 13]}]}, {\"main\": \"Sheryl Crow\", \"other\": [], \"descriptions\": [\"Recording Artists' Coalition spokesperson and professional singer\"], \"kind\": \"person\", \"passages\": [{\"cue\": 19, \"segments\": [21, 23]}]}, {\"main\": \"US Constitution\", \"other\": [], \"descriptions\": [], \"kind\": \"document\", \"passages\": [{\"cue\": 24, \"segments\": [25, 26]}]}]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -99,8 +99,8 @@
     }
    }
   ],
-  "created": 1796903379,
-  "id": "chatcmpl-ylufc3mz4nksk8aoxf8hhl",
+  "created": 1797459462,
+  "id": "chatcmpl-pw9hs9sdq8uhj7noypfa",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -109,7 +109,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 262,
+   "completion_tokens": 253,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -117,9 +117,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1816,
+   "prompt_tokens": 1213,
    "prompt_tokens_details": null,
-   "total_tokens": 2078
+   "total_tokens": 1466
   }
  },
  "916d9ff0ec96baf9a222f3ca5b49625a170db0ef20ef1bafb2ea746d2640495a": {
@@ -131,7 +131,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"main_point\": \"As the Supreme Court weighs the Grokster file-sharing case, EFF protesters ironically had MPAA’s Jack Valenti sign Betamax tapes, highlighting the stark contrast between his 1982 condemnation of VCRs and today’s digital distribution challenges.\"}",
+     "content": "{\"main_point\": \"As the Supreme Court hears the Grokster case, EFF protesters ironically had MPAA's Jack Valenti sign Betamax tapes, highlighting the stark contrast between his 1982 condemnation of copying technology and today's digital distribution challenges.\"}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -140,8 +140,8 @@
     }
    }
   ],
-  "created": 1796903376,
-  "id": "chatcmpl-2lfme5888m0fjsjxhmv0e9",
+  "created": 1797459468,
+  "id": "chatcmpl-qgwt3tmv14n257lng5re",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -150,7 +150,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 58,
+   "completion_tokens": 55,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -160,10 +160,10 @@
    },
    "prompt_tokens": 682,
    "prompt_tokens_details": null,
-   "total_tokens": 740
+   "total_tokens": 737
   }
  },
- "9d3d978ecedb3b18496d85442182db91dd5c71008b732cb33ce142e57cb69dd5": {
+ "ca1ebfc8ac61fd9f332a963150f96df8e67f4977d85089d510a314cedd7e28e8": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -172,7 +172,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"sources\": [{\"main\": \"Seth Schoen\", \"other\": [\"EFF Staff Technologist\"], \"kind\": \"person\", \"passages\": []}, {\"main\": \"Jack Valenti\", \"other\": [\"president of the Motion Picture Association of America\", \"MPAA\"], \"kind\": \"person\", \"passages\": [{\"cue\": 11, \"segments\": [12, 13]}]}, {\"main\": \"Annalee Newitz\", \"other\": [\"EFF Media Coordinator\"], \"kind\": \"person\", \"passages\": []}, {\"main\": \"Sheryl Crow\", \"other\": [\"Recording Artists' Coalition spokesperson\", \"professional singer\"], \"kind\": \"person\", \"passages\": [{\"cue\": 19, \"segments\": [20, 23]}]}, {\"main\": \"US Constitution\", \"other\": [], \"kind\": \"document\", \"passages\": [{\"cue\": 24, \"segments\": [25, 26]}]}]}",
+     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"2\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"3\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -181,8 +181,8 @@
     }
    }
   ],
-  "created": 1796903373,
-  "id": "chatcmpl-1l7epjiidgo287v8vlu2taj",
+  "created": 1797459476,
+  "id": "chatcmpl-3qo1aeedf8ujmloidfyv",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -191,7 +191,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 211,
+   "completion_tokens": 69,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -199,12 +199,12 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 1144,
+   "prompt_tokens": 895,
    "prompt_tokens_details": null,
-   "total_tokens": 1355
+   "total_tokens": 964
   }
  },
- "eecb1a19592dd0601dbe473dfa0cfb2e6bf2724bac9053de6e4c7a2020d23a28": {
+ "ca73f2ed154948284a219d4d82a28047aec567befe6caba3b57b50b74c07b611": {
   "choices": [
    {
     "finish_reason": "stop",
@@ -213,7 +213,7 @@
     "message": {
      "annotations": null,
      "audio": null,
-     "content": "{\"0\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"1\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}, \"2\": {\"in_text\": \"yes\", \"actor_correct\": \"yes\"}}",
+     "content": "{\"Sheryl Crow\": [\"Grokster allows distribution of millions of perfect copies, unlike Betamax which produced inferior quality copies.\"], \"US Constitution\": [\"The Constitution promotes progress by securing exclusive rights to authors and inventors for limited times.\"]}",
      "function_call": null,
      "reasoning_content": "",
      "refusal": null,
@@ -222,8 +222,8 @@
     }
    }
   ],
-  "created": 1796903382,
-  "id": "chatcmpl-zdir3hekpdnzj5oxvxwrga",
+  "created": 1797459471,
+  "id": "chatcmpl-0u7sd36fip5oownebxhjnsh",
   "metadata": null,
   "model": "qwen/qwen3.6-35b-a3b",
   "moderation": null,
@@ -232,7 +232,7 @@
   "stats": {},
   "system_fingerprint": "qwen/qwen3.6-35b-a3b",
   "usage": {
-   "completion_tokens": 52,
+   "completion_tokens": 51,
    "completion_tokens_details": {
     "accepted_prediction_tokens": null,
     "audio_tokens": null,
@@ -240,9 +240,9 @@
     "rejected_prediction_tokens": null,
     "text_tokens": null
    },
-   "prompt_tokens": 943,
+   "prompt_tokens": 1096,
    "prompt_tokens_details": null,
-   "total_tokens": 995
+   "total_tokens": 1147
   }
  }
 }

@@ -10,25 +10,29 @@
  "attribution_splits": [],
  "actors": [
   {
-   "canonical_name": "Aaron Swartz",
-   "aliases": [
-    "Swartz"
-   ],
-   "kind": "person",
+   "canonical_name": "indictment",
+   "aliases": [],
+   "descriptions": [],
+   "kind": null,
+   "named": true,
    "spans": [
     [
-     0,
-     1004
+     542,
+     1001
     ]
    ]
   },
   {
    "canonical_name": "Greg Maxwell",
    "aliases": [],
+   "descriptions": [
+    "a contributor to Wikipedia and Wikimedia Commons"
+   ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
-     1288,
+     1508,
      1640
     ]
    ]
@@ -37,24 +41,24 @@
  "statements": [
   {
    "id": "22-s1",
-   "actor": "Greg Maxwell",
+   "actor": "indictment",
    "actor_aliases": [
-    "Greg Maxwell"
+    "indictment"
    ],
-   "text": "A 33Gb torrent containing pre-1923 public domain papers from the Philosophical Transactions of the Royal Society was published on The Pirate Bay, making these documents freely available after they had previously been accessible only through paid JSTOR subscriptions.",
-   "char_start": 1288,
-   "char_end": 1640,
-   "valid": true,
-   "rejection_reason": null,
+   "text": "Aaron Swartz was charged by the U.S. District Court in Massachusetts. The charges stem from his actions at MIT, where he entered a computer lab, linked a laptop to the network as a guest user, and executed a script to download files from JSTOR, an academic journal repository. After he was discovered, Swartz gave JSTOR back the hard drive that held the documents. JSTOR plans not to file a civil lawsuit. Swartz was released on a $100,000 unsecured bond after he pleaded not guilty to all charges.",
+   "char_start": 542,
+   "char_end": 1001,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.1053,
-    "rouge2_precision_all": 0.3158,
-    "longest_copied_run": 2,
-    "paraphrase_cosine": false,
-    "paraphrase_same_meaning": null,
-    "paraphrased": false,
+    "rouge2_precision": 0.2857,
+    "rouge2_precision_all": 0.3295,
+    "longest_copied_run": 6,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
    }
   }
  ],
