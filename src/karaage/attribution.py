@@ -27,6 +27,7 @@ class Actor(BaseModel):
     model_config = ConfigDict(validate_by_name=True, validate_by_alias=True)
     canonical_name: str = Field(alias="main")
     aliases: list[str] = Field(alias="other")
+    descriptions: list[str] = Field(default_factory=list)   # roles, titles, affiliations: not names (#103)
     kind: str | None = None    # one of ACTOR_KINDS
     segments: list[list[int]]  # list of [start, end] inclusive ranges
     cues: list[int] = Field(default_factory=list, exclude=True)   # the passages' cue segments, not output
@@ -96,7 +97,8 @@ Example: in `[5] The deal will close by March, [6] she confirmed.` — the cue i
 
 For each source, provide:
 - "main": canonical name: the full name of a person, the official name of an organization, or the title of a document, as far as the text gives it
-- "other": list of the other names and descriptions the text uses for the source (may be empty); do not include pronouns
+- "other": list of the other names the text uses for the source, such as other spellings, short forms, a surname used alone, or an acronym (may be empty)
+- "descriptions": list of the descriptions the text gives the source, such as roles, titles and affiliations, as the text gives them: "the minister", "security expert", "a spokesperson for the company" (may be empty)
 - "kind": "person" or "organisation" for a source the text names; "document" for a document; "unknown" for a source the text does not name but only describes, such as "officials", "a man" or "researchers", with the description as its "main" name
 - "passages": list of passages, each with:
   - "cue": the ID of the segment holding the passage's cue, or null when the text gives none
@@ -104,7 +106,7 @@ For each source, provide:
 
 Rules:
 - Do not include the base author/narrator.
-- "other" lists names and descriptions only, never pronouns such as "I", "we", "she", "they" or "our".
+- "other" lists names only: a description goes in "descriptions". Neither lists pronouns such as "I", "we", "she", "they" or "our".
 - Prefer a human as the source when one is named. When no human is named but a document, study, or report is identified, use that as the "main" name.
 - Ranges are inclusive: [3, 5] covers segments 3, 4, and 5. A single segment is [n, n].
 - If a source's statements appear in non-contiguous parts, list each contiguous block as a separate passage.
@@ -123,6 +125,7 @@ ATTRIBUTION_SCHEMA = {
                 "properties": {
                     "main": {"type": "string"},
                     "other": {"type": "array", "items": {"type": "string"}, "maxItems": MAX_ALIASES},
+                    "descriptions": {"type": "array", "items": {"type": "string"}, "maxItems": MAX_ALIASES},
                     "kind": {"type": "string", "enum": ACTOR_KINDS},
                     "passages": {
                         "type": "array",
@@ -142,7 +145,7 @@ ATTRIBUTION_SCHEMA = {
                         },
                     },
                 },
-                "required": ["main", "other", "kind", "passages"],
+                "required": ["main", "other", "descriptions", "kind", "passages"],
             },
         }
     },
@@ -202,6 +205,7 @@ def merge_actors(actors: list[Actor]) -> list[Actor]:
             by_name[actor.canonical_name] = Actor(
                 canonical_name=actor.canonical_name,
                 aliases=list(dict.fromkeys(existing.aliases + actor.aliases)),   # keeps the order, unlike a set
+                descriptions=list(dict.fromkeys(existing.descriptions + actor.descriptions)),
                 kind=existing.kind or actor.kind,
                 segments=existing.segments + actor.segments,
                 cues=existing.cues + actor.cues,
@@ -296,7 +300,8 @@ def normalize_answer(result: AttributionResult) -> AttributionResult:
             elif len(r) > 2:
                 ranges.extend([i, i] for i in r)
         actors.append(Actor(canonical_name=without_leading_the(actor.canonical_name, actor.kind),
-                            aliases=list(dict.fromkeys(actor.aliases)), kind=actor.kind, segments=ranges,
+                            aliases=list(dict.fromkeys(actor.aliases)),
+                            descriptions=list(dict.fromkeys(actor.descriptions)), kind=actor.kind, segments=ranges,
                             cues=actor.cues))
     return AttributionResult(actors=merge_actors(actors))
 
@@ -575,6 +580,7 @@ def resolve_actor_ranges(
             new_actors.append(Actor(
                 canonical_name=actor.canonical_name,
                 aliases=actor.aliases,
+                descriptions=actor.descriptions,
                 kind=actor.kind,
                 segments=remaining,
                 cues=actor.cues,
@@ -646,15 +652,17 @@ def segment_html(seg: dict, marks: dict) -> str:
 
 
 def legend_html(ranked: list, *, with_kind: bool) -> str:
-    """The list items of the actors' legend, with their aliases, and their kinds if `with_kind`."""
+    """The list items of the actors' legend, with their aliases and descriptions, and their kinds if `with_kind`."""
     items = []
     for css_class, actor in ranked:
         also_names = " aka ".join(f'"{html_lib.escape(n)}"' for n in actor.aliases)
         also = f' <span>aka {also_names}</span>' if actor.aliases else ""
+        described = "; ".join(html_lib.escape(d) for d in actor.descriptions)
+        described = f' <span>— {described}</span>' if actor.descriptions else ""
         kind = f' ({html_lib.escape(str(actor.kind))})' if with_kind else ""
         items.append(
             f'  <li>'
-            f'<mark class="{css_class}"><strong>{html_lib.escape(actor.canonical_name)}</strong></mark>{kind}{also}'
+            f'<mark class="{css_class}"><strong>{html_lib.escape(actor.canonical_name)}</strong></mark>{kind}{also}{described}'
             f'</li>'
         )
     return "\n".join(items)

@@ -222,7 +222,7 @@ This isn't needed when the source's wording may be reproduced, typically when it
 
 By default, Karaage extracts statements only for the actors that a text quotes or cites, not for its own voice (`base_author`). Their statements are often not used: the naive claim builder sets them aside by default. Skipping them saves the extraction, rephrasing, paraphrasing and validation calls they would cost. The narrator's text is still identified: it is the text in no actor's span.
 
-The same goes for the sources the text does not name but only describes, such as "officials" or "a man". Attribution gives them the kind `unknown` (`null` in the output) and the description as their name. They stay among the actors, with their spans, but get no statements unless the narrator's are asked for.
+The same goes for the sources the text does not name but only describes, such as "officials" or "a man". Attribution gives them the kind `unknown` (`null` in the output, with `named` false) and the description as their name. They stay among the actors, with their spans, but get no statements unless the narrator's are asked for.
 
 `--narrator-statements`, or `narrator_statements=True` in Python, asks for both. A document's own `narrator_statements` field, `true` or `false`, overrides the run's setting, so that a caller can ask for them for some documents only, such as opinion pieces. The output records the setting used in `provenance.narrator_statements`.
 
@@ -255,13 +255,13 @@ Each document's output is a JSON object, described by the JSON Schema [`src/kara
 | `main_point` | One sentence stating the central argument of the text. |
 | `main_point_method` | `single`, or `chunked` when the text did not fit the model's context: its parts were summarised, and the summaries combined. |
 | `attribution_splits` | Where attribution cut the text in parts, each attributed on its own with the actors merged by name, in text order: `{"reason", "char_offset", "error"}`. The reason is `context` when the part would not fit the model's context, or `unusable-answer` when its answer was cut off, empty or invalid, with the error. `char_offset` is where the second part starts. Near a cut, a pronoun or a short name may not be linked to an actor named in the other part. Empty when the text was attributed in one call. |
-| `actors` | The actors quoted or cited (*inferred actors*, in the snapshot specification's terms): `canonical_name` (without a leading "The", except for a person), `aliases`, `kind` (`person`, `organisation`, or `null`), and `spans`: the text attributed to the actor, as sorted `[start, end]` pairs in code points, end excluded. Spans of different actors don't overlap, and text in no span is the text's own voice (`base_author`). |
+| `actors` | The actors quoted or cited (*inferred actors*, in the snapshot specification's terms): `canonical_name` (without a leading "The", except for a person), `aliases`: the other names the text uses for the actor (spellings, short forms, a surname alone, acronyms), `descriptions`: the roles, titles and affiliations the text gives it, which don't identify it, `kind` (`person`, `organisation`, or `null`), `named`: `false` for a source the text only describes (below), and `spans`: the text attributed to the actor, as sorted `[start, end]` pairs in code points, end excluded. Spans of different actors don't overlap, and text in no span is the text's own voice (`base_author`). |
 | `statements` | Every statement extracted, rejected ones included (below). |
 | `provenance` | Karaage version and commit, profile and its settings, backend, model and its build, whether paraphrasing was on (`paraphrase`), whether the narrator's statements were extracted (`narrator_statements`), the topic anchor (`topic_anchor`), `inferred_at` (UTC, `YYYY-MM-DDTHH:MM:SSZ`), and the duration of each step. |
 
 Each statement has:
 - `id`: `<document_id>-s<n>`, numbered from 1 in extraction order;
-- `actor`: the actor's canonical name, or `base_author` for the text's own voice, only when the narrator's statements were asked for. `actor_aliases` lists the canonical name, then the aliases;
+- `actor`: the actor's canonical name, or `base_author` for the text's own voice, only when the narrator's statements were asked for. `actor_aliases` lists the canonical name, then the aliases, without the descriptions;
 - `text`: the statement, rephrased to stand alone, or `null` if rephrasing failed. Karaage writes no shorter version since 2.0.0 (#82);
 - `char_start` and `char_end`: the offsets of the excerpt the statement comes from, in code points, end excluded;
 - `valid` and `rejection_reason`: `validation error`, `rephrasing error`, `too similar to source`, `not found in source text` or `wrong actor attribution`;

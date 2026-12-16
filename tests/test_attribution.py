@@ -146,20 +146,22 @@ def test_a_leading_the_leaves_the_canonical_name():
     # The same actor with and without "The" becomes one.
     raw = AttributionResult(actors=[
         Actor(canonical_name="The Observer", aliases=[], kind="organisation", segments=[[1, 2]]),
-        Actor(canonical_name="Observer", aliases=["the paper"], kind="organisation", segments=[[5, 5]]),
+        Actor(canonical_name="Observer", aliases=["Obs"], descriptions=["the paper"], kind="organisation", segments=[[5, 5]]),
     ])
     actor, = normalize_answer(raw).actors
-    assert (actor.canonical_name, actor.aliases, actor.segments) == ("Observer", ["the paper"], [[1, 2], [5, 5]])
+    assert (actor.canonical_name, actor.aliases, actor.descriptions, actor.segments) == (
+        "Observer", ["Obs"], ["the paper"], [[1, 2], [5, 5]])
 
 
 def test_repeated_actors_and_aliases_are_merged():
     # A looping model may list the same actor again and again (article 24).
     raw = AttributionResult(actors=[
-        Actor(canonical_name="Ann", aliases=["A.", "we", "A."], segments=[[1, 2]]),
+        Actor(canonical_name="Ann", aliases=["A.", "we", "A."], descriptions=["a nurse"], segments=[[1, 2]]),
         Actor(canonical_name="Bob", aliases=[], segments=[[5, 5]]),
-        Actor(canonical_name="Ann", aliases=["Dr Ann"], segments=[[1, 2], [8, 9]]),
+        Actor(canonical_name="Ann", aliases=["Dr Ann"], descriptions=["a nurse", "the head of ward"], segments=[[1, 2], [8, 9]]),
     ])
     merged = normalize_answer(raw)
+    assert merged.actors[0].descriptions == ["a nurse", "the head of ward"]
     assert [(s.canonical_name, s.aliases, s.segments) for s in merged.actors] == [
         ("Ann", ["A.", "we", "Dr Ann"], [[1, 2], [1, 2], [8, 9]]),
         ("Bob", [], [[5, 5]]),

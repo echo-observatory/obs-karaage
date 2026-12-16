@@ -194,8 +194,9 @@ def build_output(
         actor_list = attribution.actors
         warnings += actor_warnings(text, actor_list)
         actors = [
-            {"canonical_name": actor.canonical_name, "aliases": list(actor.aliases), "kind": snapshot_kind(actor.kind),
-             "spans": actor_spans(actor, segments)}
+            {"canonical_name": actor.canonical_name, "aliases": list(actor.aliases),
+             "descriptions": list(actor.descriptions), "kind": snapshot_kind(actor.kind),
+             "named": actor.kind != "unknown", "spans": actor_spans(actor, segments)}
             for actor in actor_list
         ]
         aliases_by_actor = {actor.canonical_name: list(dict.fromkeys([actor.canonical_name, *actor.aliases])) for actor in actor_list}
