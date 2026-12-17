@@ -5,14 +5,18 @@
  "warnings": [],
  "text_length": 1561,
  "text_sha256": "c7c3c5162f91e97e261f3473094142731f9883634ecda0c2d0a2ba9f6ce8c525",
- "main_point": "The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal step in combating online piracy and setting a precedent for future enforcement actions by copyright holders.",
+ "main_point": "The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal step in combating online piracy and setting a precedent for future site-blocking orders under new legislation.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
   {
    "canonical_name": "Peter Tonagh",
    "aliases": [],
+   "descriptions": [
+    "the chief executive of copyright holders Foxtel"
+   ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
      898,
@@ -23,7 +27,11 @@
   {
    "canonical_name": "Graham Bruke",
    "aliases": [],
+   "descriptions": [
+    "co-executive of the other copyright holder in the case, Village Roadshow"
+   ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
      1214,
@@ -39,15 +47,15 @@
    "actor_aliases": [
     "Peter Tonagh"
    ],
-   "text": "The Australian Federal Court's order for Internet service providers to block five major copyright-infringing websites represents a significant measure in directly combating online piracy and educating the public that accessing content through these sites constitutes theft.",
+   "text": "The Australian Federal Court's order for Internet service providers to block five major copyright-infringing websites, including Pirate Bay and SolarMovie, represents a significant legal measure to directly combat online piracy and educate the public that accessing content through these sites constitutes theft.",
    "char_start": 0,
    "char_end": 1561,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.5,
-    "rouge2_precision_all": 0.4865,
-    "longest_copied_run": 11,
+    "rouge2_precision": 0.3871,
+    "rouge2_precision_all": 0.3953,
+    "longest_copied_run": 8,
     "paraphrase_cosine": false,
     "paraphrase_same_meaning": null,
     "paraphrased": false,
@@ -61,14 +69,14 @@
    "actor_aliases": [
     "Graham Bruke"
    ],
-   "text": "Individuals who pirate copyrighted material are characterized as leeches and thieves, with their actions compared to those of heroin sellers.",
+   "text": "Individuals who pirate copyrighted material are characterized as leeches and thieves, comparable to heroin sellers, reflecting the severe moral condemnation of those who infringe on the rights of copyright holders like Foxtel and Village Roadshow.",
    "char_start": 0,
    "char_end": 1561,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.2632,
-    "rouge2_precision_all": 0.2632,
+    "rouge2_precision": 0.2667,
+    "rouge2_precision_all": 0.3235,
     "longest_copied_run": 3,
     "paraphrase_cosine": false,
     "paraphrase_same_meaning": null,

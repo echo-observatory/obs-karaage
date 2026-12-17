@@ -5,16 +5,20 @@
  "warnings": [],
  "text_length": 3229,
  "text_sha256": "21ef0022bb4ca9690a0c4a5c7c82034fa3d126f67196367f57faf77d718ed1f6",
- "main_point": "The European Parliament's rejection of ACTA marks a victory for public activism against a secretive trade deal that threatened internet freedom and democratic transparency.",
+ "main_point": "The European Parliament's rejection of ACTA, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals that threatened internet freedom.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
   {
    "canonical_name": "Open Rights Group",
    "aliases": [
-    "the UK's Open Rights Group (ORG)"
+    "ORG"
+   ],
+   "descriptions": [
+    "the UK's Open Rights Group"
    ],
    "kind": "organisation",
+   "named": true,
    "spans": [
     [
      445,
@@ -25,11 +29,13 @@
   {
    "canonical_name": "Charles Arthur",
    "aliases": [
-    "The Guardian's technology editor Charles Arthur",
-    "Arthur",
-    "he"
+    "Arthur"
+   ],
+   "descriptions": [
+    "The Guardian's technology editor"
    ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
      1036,
@@ -42,22 +48,11 @@
    ]
   },
   {
-   "canonical_name": "Sebastian Nerz",
-   "aliases": [
-    "vice-president of the Pirate Party of Germany"
-   ],
-   "kind": "person",
-   "spans": [
-    [
-     2176,
-     2244
-    ]
-   ]
-  },
-  {
    "canonical_name": "Electronic Frontier Foundation",
    "aliases": [],
+   "descriptions": [],
    "kind": "organisation",
+   "named": true,
    "spans": [
     [
      1819,
@@ -66,9 +61,13 @@
    ]
   },
   {
-   "canonical_name": "Obama administration",
+   "canonical_name": "Barack Obama",
    "aliases": [],
-   "kind": "organisation",
+   "descriptions": [
+    "Obama administration"
+   ],
+   "kind": "person",
+   "named": true,
    "spans": [
     [
      2079,
@@ -77,11 +76,28 @@
    ]
   },
   {
+   "canonical_name": "Sebastian Nerz",
+   "aliases": [],
+   "descriptions": [
+    "vice-president of the Pirate Party of Germany"
+   ],
+   "kind": "person",
+   "named": true,
+   "spans": [
+    [
+     2176,
+     2244
+    ]
+   ]
+  },
+  {
    "canonical_name": "Accessnow.org",
-   "aliases": [
-    "US-based pressure group Accessnow.org"
+   "aliases": [],
+   "descriptions": [
+    "US-based pressure group"
    ],
    "kind": "organisation",
+   "named": true,
    "spans": [
     [
      2615,
@@ -92,7 +108,11 @@
   {
    "canonical_name": "Wikileaks",
    "aliases": [],
+   "descriptions": [
+    "whistleblowing site"
+   ],
    "kind": "organisation",
+   "named": true,
    "spans": [
     [
      2992,
@@ -108,14 +128,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The European Parliament defeated the Anti-Counterfeiting Trade Agreement (ACTA) with 478 votes against, 39 supporting, and 165 abstentions, marking a victory for public activism against a secretive trade deal that threatened internet freedom and democratic transparency.",
+   "text": "The European Parliament's rejection of the Anti-Counterfeiting Trade Agreement (ACTA) with 478 votes against, driven by public opposition to its secrecy and vague provisions, marks a significant victory for digital rights and democracy over secretive trade deals that threatened internet freedom.",
    "char_start": 0,
    "char_end": 1819,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.05,
-    "rouge2_precision_all": 0.2778,
+    "rouge2_precision": 0.069,
+    "rouge2_precision_all": 0.2619,
     "longest_copied_run": 3,
     "paraphrase_cosine": false,
     "paraphrase_same_meaning": null,
@@ -129,13 +149,13 @@
    "actor": "Open Rights Group",
    "actor_aliases": [
     "Open Rights Group",
-    "the UK's Open Rights Group (ORG)"
+    "ORG"
    ],
    "text": "Karel de Gucht, the European Commissioner for Trade, postponed a decision on the Commission's next steps until the European Court of Justice issues a ruling on whether ACTA complies with European law.",
    "char_start": 0,
    "char_end": 1819,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
     "rouge2_precision": 0.1667,
     "rouge2_precision_all": 0.4688,
@@ -144,7 +164,7 @@
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   },
   {
@@ -152,19 +172,17 @@
    "actor": "Charles Arthur",
    "actor_aliases": [
     "Charles Arthur",
-    "The Guardian's technology editor Charles Arthur",
-    "Arthur",
-    "he"
+    "Arthur"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement failed to survive the massive online backlash because of its unclear language and closed-door negotiations, even though it did tackle legitimate issues such as counterfeit medications.",
+   "text": "The Anti-Counterfeiting Trade Agreement, which was negotiated in secret, failed because of massive online opposition. This failure occurred because the agreement's unclear language suggested that customs and border officials might search travelers' electronic devices for content that violates copyright laws.",
    "char_start": 0,
    "char_end": 1819,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0,
-    "rouge2_precision_all": 0.0968,
-    "longest_copied_run": 1,
+    "rouge2_precision": 0.1111,
+    "rouge2_precision_all": 0.1707,
+    "longest_copied_run": 3,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
@@ -178,14 +196,14 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "The Obama administration refused Freedom of Information Act requests for ACTA documents, claiming that national security justified keeping the entire draft secret.",
+   "text": "Under the Obama administration, requests for information about the Anti-Counterfeiting Trade Agreement were rejected. Officials claimed that national security issues warranted the secrecy of the full draft and associated documents.",
    "char_start": 1819,
    "char_end": 2992,
-   "valid": false,
-   "rejection_reason": "too similar to source",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.3333,
-    "rouge2_precision_all": 0.381,
+    "rouge2_precision": 0.1818,
+    "rouge2_precision_all": 0.2333,
     "longest_copied_run": 3,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
@@ -200,15 +218,15 @@
    "actor_aliases": [
     "base_author"
    ],
-   "text": "Accessnow.org, a pressure group based in the United States, states that the Anti-Counterfeiting Trade Agreement (ACTA) gives the United States a structural competitive advantage over other countries.",
+   "text": "The United States, Australia, Canada, Japan, Morocco, New Zealand, Singapore, and South Korea were among the signatories of the Anti-Counterfeiting Trade Agreement.",
    "char_start": 1819,
    "char_end": 2992,
-   "valid": false,
-   "rejection_reason": "too similar to source",
+   "valid": true,
+   "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.6364,
+    "rouge2_precision": 0.0,
     "rouge2_precision_all": 0.5,
-    "longest_copied_run": 7,
+    "longest_copied_run": 1,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
@@ -222,59 +240,58 @@
    "actor_aliases": [
     "Electronic Frontier Foundation"
    ],
-   "text": "The Electronic Frontier Foundation pointed out that national security concerns led to the classification of nearly all of the 800+ pages of documents associated with the Anti-Counterfeiting Trade Agreement (ACTA), with only ten pages remaining unclassified.",
+   "text": "The Anti-Counterfeiting Trade Agreement's documentation, exceeding 800 pages, was classified for national security reasons.",
    "char_start": 1819,
    "char_end": 2992,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "diagnostics": {
-    "rouge2_precision": 0.25,
-    "rouge2_precision_all": 0.2222,
-    "longest_copied_run": 4,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
-    "in_text": "no",
-    "actor_correct": "no"
-   }
-  },
-  {
-   "id": "26-s7",
-   "actor": "Obama administration",
-   "actor_aliases": [
-    "Obama administration"
-   ],
-   "text": "The Obama administration cited national security issues to maintain the confidentiality of the full Anti-Counterfeiting Trade Agreement (ACTA) draft and associated papers, even when Freedom of Information requests were submitted.",
-   "char_start": 1819,
-   "char_end": 2992,
-   "valid": true,
-   "rejection_reason": null,
-   "diagnostics": {
-    "rouge2_precision": 0.1667,
-    "rouge2_precision_all": 0.2667,
+    "rouge2_precision": 0.1429,
+    "rouge2_precision_all": 0.2,
     "longest_copied_run": 2,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "yes"
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "26-s7",
+   "actor": "Barack Obama",
+   "actor_aliases": [
+    "Barack Obama"
+   ],
+   "text": "The complete draft of the Anti-Counterfeiting Trade Agreement and associated documents were kept confidential due to national security concerns.",
+   "char_start": 1819,
+   "char_end": 2992,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "diagnostics": {
+    "rouge2_precision": 0.2308,
+    "rouge2_precision_all": 0.2632,
+    "longest_copied_run": 3,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "no"
    }
   },
   {
    "id": "26-s8",
    "actor": "Accessnow.org",
    "actor_aliases": [
-    "Accessnow.org",
-    "US-based pressure group Accessnow.org"
+    "Accessnow.org"
    ],
-   "text": "Accessnow.org, a pressure group based in the United States, states that the Anti-Counterfeiting Trade Agreement (ACTA) provides the United States with a structural competitive advantage over other countries.",
+   "text": "The United States gains a structural competitive advantage over other countries through the Anti-Counterfeiting Trade Agreement.",
    "char_start": 1819,
    "char_end": 2992,
    "valid": false,
    "rejection_reason": "too similar to source",
    "diagnostics": {
-    "rouge2_precision": 0.5833,
-    "rouge2_precision_all": 0.4828,
+    "rouge2_precision": 0.75,
+    "rouge2_precision_all": 0.5625,
     "longest_copied_run": 7,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
@@ -289,14 +306,14 @@
    "actor_aliases": [
     "Wikileaks"
    ],
-   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement included a provision to block the Pirate Bay file-sharing site, required internet service providers to reveal customer details, and probably banned multi-region CD and DVD players.",
+   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement (ACTA) included a clause dubbed the 'Pirate Bay killer'. This clause required internet service providers to give minimal disclosure of customer data. It also probably banned multi-region CD/DVD players.",
    "char_start": 2992,
    "char_end": 3229,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.24,
-    "rouge2_precision_all": 0.25,
+    "rouge2_precision": 0.2963,
+    "rouge2_precision_all": 0.3333,
     "longest_copied_run": 4,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",

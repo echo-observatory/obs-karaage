@@ -11,11 +11,13 @@
  "actors": [
   {
    "canonical_name": "U.S. Supreme Court",
-   "aliases": [
+   "aliases": [],
+   "descriptions": [
     "the court",
-    "Justices"
+    "the Justices"
    ],
    "kind": "organisation",
+   "named": true,
    "spans": [
     [
      349,
@@ -25,8 +27,14 @@
   },
   {
    "canonical_name": "Justice David Souter",
-   "aliases": [],
+   "aliases": [
+    "Souter"
+   ],
+   "descriptions": [
+    "Writing for the court"
+   ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
      526,
@@ -37,12 +45,16 @@
   {
    "canonical_name": "Fred von Lohmann",
    "aliases": [
+    "von Lohmann"
+   ],
+   "descriptions": [
     "senior staff attorney for the EFF"
    ],
    "kind": "person",
+   "named": true,
    "spans": [
     [
-     1480,
+     1547,
      1614
     ]
    ]
@@ -53,17 +65,18 @@
    "id": "4-s1",
    "actor": "Justice David Souter",
    "actor_aliases": [
-    "Justice David Souter"
+    "Justice David Souter",
+    "Souter"
    ],
-   "text": "Legal responsibility for third-party copyright infringement falls on entities that distribute devices with the specific goal of encouraging such violations. This liability applies even if the device has legitimate uses, provided there is clear evidence or active measures taken to promote infringement, rather than just distributing the device while knowing it might be used illegally by others.",
+   "text": "If an entity distributes a device with the clear goal of encouraging its use for copyright violations, it can be held responsible for third-party infringement. This liability applies even if the device has legitimate uses. The intent to promote infringement must be shown through explicit statements or active measures that go beyond simply distributing the device while knowing others might misuse it.",
    "char_start": 349,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.0727,
-    "rouge2_precision_all": 0.0877,
-    "longest_copied_run": 2,
+    "rouge2_precision": 0.15,
+    "rouge2_precision_all": 0.1613,
+    "longest_copied_run": 5,
     "paraphrase_cosine": true,
     "paraphrase_same_meaning": "yes",
     "paraphrased": true,
@@ -75,11 +88,9 @@
    "id": "4-s2",
    "actor": "U.S. Supreme Court",
    "actor_aliases": [
-    "U.S. Supreme Court",
-    "the court",
-    "Justices"
+    "U.S. Supreme Court"
    ],
-   "text": "Companies created to help people break copyright rules should face legal consequences for those violations.",
+   "text": "Companies created to help people break copyright rules must face legal consequences for those violations.",
    "char_start": 349,
    "char_end": 895,
    "valid": true,
@@ -100,16 +111,16 @@
    "actor": "Fred von Lohmann",
    "actor_aliases": [
     "Fred von Lohmann",
-    "senior staff attorney for the EFF"
+    "von Lohmann"
    ],
-   "text": "The Supreme Court's failure to establish a clear legal test for what constitutes inducement in copyright cases discourages innovators who are uncertain about the legality of their projects, despite remaining optimistic about the specific chances of the defendants Grokster and StreamCast in lower courts.",
+   "text": "The U.S. Supreme Court's failure to provide a clear legal test for what constitutes inducement of copyright infringement will discourage innovators who are uncertain about the legality of their projects.",
    "char_start": 895,
    "char_end": 1707,
    "valid": true,
    "rejection_reason": null,
    "diagnostics": {
-    "rouge2_precision": 0.25,
-    "rouge2_precision_all": 0.3182,
+    "rouge2_precision": 0.28,
+    "rouge2_precision_all": 0.2903,
     "longest_copied_run": 5,
     "paraphrase_cosine": false,
     "paraphrase_same_meaning": null,

@@ -53,7 +53,7 @@ TEXT = "The mayor spoke. Jane Doe said the school would open in May."
 SEGMENTS = [{"id": 0, "text": "The mayor spoke. ", "start": 0, "end": 17},
             {"id": 1, "text": "Jane Doe said the school would open in May.", "start": 17, "end": 60}]
 ACTORS = AttributionResult(actors=[
-    Actor(canonical_name="Jane Doe", aliases=["Doe", "the mayor"], kind="person", segments=[[1, 1]])])
+    Actor(canonical_name="Jane Doe", aliases=["Doe"], descriptions=["the mayor"], kind="person", segments=[[1, 1]])])
 
 
 def statement(n, actor="Jane Doe", **fields):
@@ -83,11 +83,11 @@ def test_ok_output():
     ])
     assert data["status"] == "ok" and data["errors"] == [] and data["warnings"] == []
     assert data["text_length"] == 60 and len(data["text_sha256"]) == 64
-    assert data["actors"] == [{"canonical_name": "Jane Doe", "aliases": ["Doe", "the mayor"], "kind": "person",
-                               "spans": [[17, 60]]}]
+    assert data["actors"] == [{"canonical_name": "Jane Doe", "aliases": ["Doe"], "descriptions": ["the mayor"],
+                               "kind": "person", "named": True, "spans": [[17, 60]]}]
     valid, rejected = data["statements"]
     assert valid == {
-        "id": "doc-7-s1", "actor": "Jane Doe", "actor_aliases": ["Jane Doe", "Doe", "the mayor"],
+        "id": "doc-7-s1", "actor": "Jane Doe", "actor_aliases": ["Jane Doe", "Doe"],
         "text": "The school opens in May.",
         "char_start": 0, "char_end": 60, "valid": True, "rejection_reason": None,
         "diagnostics": {"rouge2_precision": 0.1, "rouge2_precision_all": 0.1, "longest_copied_run": 2,
@@ -95,6 +95,16 @@ def test_ok_output():
     }
     assert (rejected["id"], rejected["actor_aliases"], rejected["valid"], rejected["rejection_reason"]) == (
         "doc-7-s2", ["base_author"], False, "not found in source text")
+
+
+def test_unnamed_sources_are_flagged():
+    """A source the text only describes keeps a null kind, as documents do, and is the one not named (#103)."""
+    attribution = AttributionResult(actors=[
+        Actor(canonical_name="officials", aliases=[], kind="unknown", segments=[[1, 1]]),
+        Actor(canonical_name="Annual Report", aliases=[], kind="document", segments=[]),
+    ])
+    data = output(attribution=attribution)
+    assert [(a["kind"], a["named"]) for a in data["actors"]] == [(None, False), (None, True)]
 
 
 def test_actor_names_not_in_the_text_are_flagged():
