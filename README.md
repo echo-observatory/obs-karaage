@@ -18,7 +18,7 @@ On the test dataset of 30 articles, with [uv](https://docs.astral.sh/uv/) and [L
    uv run karaage run --input data/test-datasets/wikinews-piracy-30/articles.jsonl --output out/ --report --field published_at=date
    ```
 
-3. Open `out/19.html` to see how one article was processed, and `out/19.json` for its output.
+3. Open `out/index.html` for an overview of the run, `out/19.html` to see how one article was processed, and `out/19.json` for its output.
 
 The run takes about 12 minutes on an Apple M5 Pro laptop. You can interrupt it at any time: the same command resumes where it stopped.
 
@@ -156,7 +156,7 @@ Documents, in English. Karaage does not translate: sources in other languages mu
 karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--narrator-statements] [--topic-anchor FILE] [--no-articulation] [--verbose] [--field FIELD=NAME]...
 ```
 
-- **Output:** `out/<id>.json` for each document, and `out/<id>.html` with `--report`. Characters unsafe in file names are percent-encoded, e.g. id `a/b` gives `a%2Fb.json`.
+- **Output:** `out/<id>.json` for each document, and with `--report` `out/<id>.html` and the run's overview, `out/index.html`. Characters unsafe in file names are percent-encoded, e.g. id `a/b` gives `a%2Fb.json`. With `--report`, a document whose file name would be `index` is refused.
 - **Field names:** `--field FIELD=NAME` reads a field under another name, e.g. `--field published_at=date`.
 - **Input check:** every line is checked before anything runs: valid JSON, an id and a text, and unique ids. Ids that differ only by case are refused, since some file systems ignore case.
 - **Narrator's statements:** `--narrator-statements` asks for them; see [Narrator's statements](#narrators-statements).
@@ -288,7 +288,10 @@ Each statement has:
 - `partial`: every step ran, but some excerpts or statements failed, and statements may be missing.
 - `failed`: a step failed as a whole. There are no actors, statements or main point, but the output is still written, with the error.
 
-**HTML report:** with `--report`, or `html_path` in `save()`, a page showing each step's result, for checking by hand. It is self-contained and opens offline.
+**HTML report:** with `--report`, or `html_path` in `save()`, a page per document showing each step's result, for checking by hand. It is self-contained and opens offline. It follows the pipeline's conventions for monitoring reports (`pipeline` README, "Monitoring reports"):
+- Each step's section opens with its method, then shows its result. The step sections name a statement `s<n>`, the end of its id.
+- A last section, Statements, gives the statements as the output does, each under its id as an anchor (`19.html#19-s2`), with the excerpt its offsets point to.
+- With `karaage run`, the page links to the run's overview, `index.html`. It is built from the outputs of the input's documents once the run ends, so that it covers a resumed run. It has the run's settings, the steps' method, the figures (documents by status, actors, statements kept and rejected by reason, articulations, errors, warnings, time by step), a table of every document linking to its page, every error and warning, and the outputs made by another version, profile or setting.
 
 ### Snapshot bundles
 
@@ -306,7 +309,7 @@ Karaage outputs are meant to go into snapshot bundles (specification 1.0, in `ob
 | `inference_tool`, `inference_version` | `provenance.tool`, `provenance.version` |
 | `inference_profile` (flex field) | `provenance.profile` |
 
-`main_point` goes into `source_documents`, and the HTML report under `monitoring/`. Specification 1.0 has no field for `articulation` yet (obs-corpus-snapshot): claim inference is to use it for its claims' contexts (obs-claim-builder#7). The profile settings go under `snapshot.statement_inference` in the descriptor.
+`main_point` goes into `source_documents`, and the HTML report under `monitoring/`, with the run's overview as `monitoring/index.html`, whose links to the documents' pages still work there. Specification 1.0 has no field for `articulation` yet (obs-corpus-snapshot): claim inference is to use it for its claims' contexts (obs-claim-builder#7). The profile settings go under `snapshot.statement_inference` in the descriptor.
 Karaage's actors are not reconciled, so they don't fill `inferred_actors`. [`tests/test_snapshot.py`](tests/test_snapshot.py) builds a valid bundle from the test dataset this way.
 
 ## Versions

@@ -188,7 +188,8 @@ def run(document, resources: Resources, *, narrator_statements: bool = False,
         attribution_splits=attribution_splits,
         provenance=provenance,
     )
-    html_report = build_report(data, step_html, failure=failure, steps_run=step_seconds, attribution=attribution)
+    html_report = build_report(data, step_html, failure=failure, steps_run=step_seconds, attribution=attribution,
+                               text=text)
 
     print_time(step_seconds, chars=len(text))
 
@@ -211,10 +212,14 @@ def save(
     *,
     data_path=None,
     html_path=None,
+    overview=None,
 ) -> None:
-    """Write the output as JSON to data_path, and the HTML report to html_path. Failed documents are written too."""
-    from karaage.output import save_results, write_file
+    """Write the output as JSON to data_path, and the HTML report to html_path. Failed documents are written too.
+
+    `overview`, the path of the run's overview relative to the report, adds a link to it (`karaage run`).
+    """
+    from karaage.output import save_results, with_overview_link, write_file
     if html_path is not None:   # before the data, whose ok status tells a rerun the document is done
-        write_file(html_path, result.html_report)
+        write_file(html_path, with_overview_link(result.html_report, overview) if overview else result.html_report)
     if data_path is not None:
         save_results(pathlib.Path(data_path), result.data)

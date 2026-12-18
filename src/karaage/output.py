@@ -96,7 +96,12 @@ def error(step: str, message: str, *, excerpt: int | None = None, statement: str
 
 def statement_id(document_id: str, s: dict) -> str:
     """<document_id>-s<n>, n counted from 1 in extraction order (s["id"] counts from 0)."""
-    return f"{document_id}-s{s['id'] + 1}"
+    return f"{document_id}-{statement_label(s)}"
+
+
+def statement_label(s: dict) -> str:
+    """s<n>, as the report's step sections name a statement: the end of its id in the output."""
+    return f"s{s['id'] + 1}"
 
 
 def build_statement(s: dict, document_id: str, segments_by_id: dict, aliases_by_actor: dict) -> dict:
@@ -260,11 +265,40 @@ def _problems_html(data: dict) -> str:
     return "\n".join(parts)
 
 
+def statements_html(data: dict, text: str) -> str:
+    """The report's last section: the statements as the output gives them, each under its id, as an anchor."""
+    intro = ("<p>The statements as the output gives them, valid or not. In the sections above, a statement is "
+             "named <code>s&lt;n&gt;</code>, the end of its id. Each one here has its id as an anchor, so that "
+             "another report can link to it, and shows the excerpt it comes from, which its offsets point to.</p>")
+    if not data["statements"]:
+        return intro + "<p><em>No statements.</em></p>"
+    parts = []
+    for s in data["statements"]:
+        sid = html_lib.escape(s["id"])
+        verdict = "valid" if s["valid"] else f"rejected: {html_lib.escape(s['rejection_reason'] or 'unknown')}"
+        a = s["articulation"]
+        articulation = ""
+        if a:
+            articulation = f"<br><small>Articulation: <i>{a['category'].replace('_', ' ')}</i>"
+            if a.get("connection"):
+                articulation += f" — {html_lib.escape(a['connection'])}"
+            articulation += "</small>"
+        rephrased = html_lib.escape(s["text"]) if s["text"] else "<em>no rephrased statement</em>"
+        parts.append(
+            f'<section id="{sid}"><p><code>{sid}</code> <small>({verdict}; characters '
+            f'{s["char_start"]}–{s["char_end"]})</small><br><em>{html_lib.escape(s["actor"])}:</em> '
+            f'{rephrased}{articulation}</p>'
+            f'<details><summary>Excerpt</summary><p>{html_lib.escape(text[s["char_start"]:s["char_end"]])}</p>'
+            f'</details></section>')
+    return intro + "\n".join(parts)
+
+
 def build_report(data: dict, step_html: dict, *, failure: dict | None, steps_run,
-                 attribution: AttributionResult | None) -> str:
+                 attribution: AttributionResult | None, text: str = "") -> str:
     """The report of one document: a section per step (STEPS), from the step's HTML
-    (`step_html`, by step name). The step that failed shows its error, and the steps
-    after it, which are not in `steps_run`, show that they were skipped."""
+    (`step_html`, by step name), then the statements as the output gives them. The step
+    that failed shows its error, and the steps after it, which are not in `steps_run`,
+    show that they were skipped."""
     def section_html(name):
         if failure and failure["step"] == name:
             exc_escaped = html_lib.escape(failure["message"])
@@ -278,8 +312,29 @@ def build_report(data: dict, step_html: dict, *, failure: dict | None, steps_run
         return step_html[name]
 
     sections = [{"title": title, "html": section_html(name)} for name, title in STEPS.items()]
+    sections.append({"title": "Statements", "html": statements_html(data, text)})
     actor_styles = build_actor_styles(attribution) if attribution is not None else ""
     return build_html_report(data, actor_styles, sections)
+
+
+# Where a page written by `karaage run` links to the run's overview (`with_overview_link`).
+OVERVIEW_MARK = "        <!-- run overview -->"
+
+
+def with_overview_link(page: str, href: str) -> str:
+    """A document's page with a link to the run's overview, first in its navigation."""
+    return page.replace(OVERVIEW_MARK, f'        <a href="{html_lib.escape(href)}">Run overview</a>', 1)
+
+
+def _run_line(provenance: dict) -> str:
+    """What made the output: version, commit, profile, model and build, and when (pipeline README, "Monitoring reports")."""
+    build = provenance.get("model_build") or {}
+    build_str = (f", {build.get('format')} {build.get('quantization')}" if build.get("format")
+                 else f", providers {', '.join(build['providers'])}" if build.get("providers") else "")
+    commit = provenance.get("commit") or "unknown"
+    return html_lib.escape(f"karaage v{provenance['version']}, commit {commit[:12]} \u2014 profile {provenance['profile']}: "
+                           f"{provenance.get('model')}{build_str} on {provenance.get('backend')} \u2014 "
+                           f"{provenance['inferred_at']}")
 
 
 def build_html_report(data: dict, actor_styles: str, sections: list) -> str:
@@ -318,12 +373,12 @@ def build_html_report(data: dict, actor_styles: str, sections: list) -> str:
     <body>
     <header>
     <nav>
+{OVERVIEW_MARK}
 {nav}
     </nav>
     </header>
     <h1>Monitoring Report</h1>
-    <p><small>Document {document_id} &mdash; status {data["status"]} &mdash; karaage v{html_lib.escape(provenance["version"])},
-    profile {html_lib.escape(provenance["profile"])} &mdash; {provenance["inferred_at"]}</small></p>
+    <p><small>Document {document_id} &mdash; status {data["status"]} &mdash; {_run_line(provenance)}</small></p>
     {_problems_html(data)}
 
 {body}

@@ -109,17 +109,44 @@ def test_run_command(tmp_path, articles, replay, monkeypatch):
             "--report", "--field", "published_at=date"]
     assert cli.main(argv) == 1   # a document failed
     assert sorted(p.name for p in out.iterdir()) == [
-        "15.html", "15.json", "4.html", "4.json", "invented%2F1.html", "invented%2F1.json"]
+        "15.html", "15.json", "4.html", "4.json", "index.html", "invented%2F1.html", "invented%2F1.json"]
     for article_id in (4, 15):
         data = json.loads((out / f"{article_id}.json").read_text(encoding="utf-8"))
         check_output(data, articles[article_id]["text"])
         assert comparable(data) == json.loads((EXPECTED / f"{article_id}.json").read_text(encoding="utf-8"))
+        page = (out / f"{article_id}.html").read_text(encoding="utf-8")
+        assert '<a href="index.html">Run overview</a>' in page
+        for s in data["statements"]:   # each statement under its id, as an anchor (#111)
+            assert f'<section id="{s["id"]}">' in page
     assert json.loads((out / "invented%2F1.json").read_text(encoding="utf-8"))["status"] == "failed"
+
+    # The run's overview links to every document's page, and lists the failure (#111).
+    overview = (out / "index.html").read_text(encoding="utf-8")
+    assert "<link" not in overview   # self-contained
+    for href in ("4", "15", "invented%252F1"):   # the file invented%2F1.html
+        assert f'<a href="{href}.html">' in overview
+    assert "3: 2 ok, 0 partial, 1 failed" in overview and "No recorded response" in overview
 
     # Running again skips the documents that are ok, and retries the one that failed.
     calls, run = [], karaage.run
     monkeypatch.setattr(karaage, "run", lambda document, resources, **kw: calls.append(document["id"]) or run(document, resources, **kw))
     assert cli.main(argv) == 1 and calls == ["invented/1"]
+
+
+def test_overview_name_is_refused_with_report(tmp_path, capsys):
+    path = write_jsonl(tmp_path / "docs.jsonl", [{"id": "Index", "text": "A text."}])
+    with pytest.raises(SystemExit):
+        cli.main(["run", "--input", str(path), "--output", str(tmp_path / "out"), "--report"])
+    assert "index.html" in capsys.readouterr().err
+
+
+def test_overview_covers_a_resumed_run(tmp_path, articles, replay):
+    documents = [as_document(articles[i]) for i in (4, 15)]
+    out = tmp_path / "out"
+    run_documents(documents[:1], out, replay, report=True)
+    run_documents(documents, out, replay, report=True)   # 4 is skipped, 15 is run
+    overview = (out / "index.html").read_text(encoding="utf-8")
+    assert '<a href="4.html">' in overview and '<a href="15.html">' in overview and "2: 2 ok" in overview
 
 
 def test_interrupted_run_resumes(tmp_path, articles, replay, monkeypatch):
