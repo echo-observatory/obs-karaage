@@ -128,7 +128,7 @@
         "char_end": {"type": "integer", "minimum": 1, "description": "End of that excerpt, exclusive."},
         "valid": {"type": "boolean", "description": "Whether the statement passed validation."},
         "rejection_reason": {"enum": ["validation error", "rephrasing error", "not found in source text", "wrong actor attribution", null], "description": "Why the statement was rejected; null when it is valid."},
-        "articulation": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/articulation"}], "description": "How the statement connects to the topic anchor (step 8, since 2.4.0). Null when articulation didn't run, for a rejected statement, and when its call failed (the error is in errors)."},
+        "articulation": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/articulation"}], "description": "How the statement connects to the topic anchor (step 7 since 3.0.0, step 8 in 2.4.0). Null when articulation didn't run, for a rejected statement, and when its call failed (the error is in errors)."},
         "diagnostics": {
           "type": "object",
           "additionalProperties": false,
@@ -201,7 +201,7 @@
         "model_build": {"type": ["object", "null"], "description": "On LM Studio, the loaded build (publisher, format, quantization, loaded, context_length). On OpenRouter, {\"providers\": [...]}, the providers that served this document's requests. Null when unknown."},
         "narrator_statements": {"type": "boolean", "description": "Whether statements were extracted for the text's own voice (base_author). Off by default since 1.6.0; set per run or per document."},
         "topic_anchor": {"type": ["string", "null"], "minLength": 1, "description": "The corpus's topic anchor that rephrasing and articulation were given, from obs-topic-anchor; null when none was. In rephrasing, it guides which context a statement mentions, never what it claims."},
-        "articulation": {"type": "boolean", "description": "Whether step 8 articulated the valid statements with the topic anchor (since 2.4.0): with an anchor, unless turned off."},
+        "articulation": {"type": "boolean", "description": "Whether articulation (step 7 since 3.0.0) articulated the valid statements with the topic anchor (since 2.4.0): with an anchor, unless turned off."},
         "inferred_at": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$", "description": "When the document was processed, in UTC, in the snapshot format YYYY-MM-DDTHH:MM:SSZ."},
         "step_seconds": {
           "type": "object",
