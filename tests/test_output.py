@@ -4,7 +4,6 @@ import jsonschema
 
 from karaage.attribution import Actor, AttributionResult
 from karaage.output import actor_spans, build_output, output_schema, output_splits, text_warnings
-from karaage.paraphrasing import record_final_versions
 
 # Invented texts on the same subject, written for these tests.
 ENGLISH = ("The council decided today to build a new school in the north of the town. The mayor said that the "
@@ -28,9 +27,9 @@ NOT_ENGLISH = {
 PROVENANCE = {
     "tool": "karaage", "version": "1.1.0", "commit": None, "profile": "qwen3.5-9b",
     "profile_settings": {"name": "qwen3.5-9b", "description": "", "context_tokens": 8000, "temperature": 0.0,
-                         "embedding_model": "e", "backends": {}, "seed": None, "custom": False},
+                         "backends": {}, "seed": None, "custom": False},
     "backend": "lmstudio", "model": "qwen/qwen3.5-9b", "model_reported": "qwen/qwen3.5-9b", "model_build": None,
-    "paraphrase": True, "narrator_statements": True, "topic_anchor": None, "articulation": False,
+    "narrator_statements": True, "topic_anchor": None, "articulation": False,
     "inferred_at": "2026-11-03T10:11:00Z", "step_seconds": {"segmentation": 0.4},
 }
 
@@ -59,7 +58,6 @@ ACTORS = AttributionResult(actors=[
 def statement(n, actor="Jane Doe", **fields):
     s = {"id": n, "actor": actor, "statement": "S", "excerpt": TEXT, "segments": [0, 1],
          "rephrased_statement": "The school opens in May.",
-         "rephrased_overlap": {"rouge2": 0.1, "rouge2_all": 0.1, "copied_run": 2, "copied_stretch": "opens in"},
          "in_text": "yes", "actor_correct": "yes", "valid": True, "invalid_reason": None}
     return {**s, **fields}
 
@@ -69,8 +67,6 @@ def output(**overrides):
                 main_point="A school will open.", main_point_method="single", attribution_splits=[],
                 provenance=PROVENANCE)
     args.update(overrides)
-    if args["statements"]:   # their final versions, as step 6 records them
-        args["statements"] = record_final_versions([dict(s) for s in args["statements"]])
     data = build_output("doc-7", TEXT, **args)
     jsonschema.Draft202012Validator(output_schema()).validate(data)
     return data
@@ -90,8 +86,7 @@ def test_ok_output():
         "id": "doc-7-s1", "actor": "Jane Doe", "actor_aliases": ["Jane Doe", "Doe"],
         "text": "The school opens in May.",
         "char_start": 0, "char_end": 60, "valid": True, "rejection_reason": None, "articulation": None,
-        "diagnostics": {"rouge2_precision": 0.1, "rouge2_precision_all": 0.1, "longest_copied_run": 2,
-                        "paraphrase_cosine": None, "paraphrase_same_meaning": None, "paraphrased": False, "in_text": "yes", "actor_correct": "yes"},
+        "diagnostics": {"in_text": "yes", "actor_correct": "yes"},
     }
     assert (rejected["id"], rejected["actor_aliases"], rejected["valid"], rejected["rejection_reason"]) == (
         "doc-7-s2", ["base_author"], False, "not found in source text")
@@ -153,7 +148,7 @@ def test_actor_spans_are_sorted_and_clipped_to_the_segments():
 
 def test_partial_output_lists_what_failed():
     rephrasing_failed = {k: v for k, v in statement(3).items()
-                         if k not in ("rephrased_statement", "rephrased_overlap")}
+                         if k != "rephrased_statement"}
     data = output(
         excerpt_errors=[{"excerpt_index": 0, "error": "RuntimeError: backend down", "answer": None}],
         statements=[
@@ -171,13 +166,13 @@ def test_partial_output_lists_what_failed():
     ]
     s4 = data["statements"][1]
     d = s4["diagnostics"]
-    assert (s4["text"], d["rouge2_precision"], d["rouge2_precision_all"], d["longest_copied_run"]) == (None, None, None, None)
+    assert (s4["text"], d["in_text"], d["actor_correct"]) == (None, None, None)
 
 
 def test_errors_keep_the_answers_they_were_raised_on():
     answer = {"content": '{"a"', "finish_reason": "length", "usage": {"completion_tokens": 8000}, "provider": "InventedCloud"}
     rephrasing_failed = {k: v for k, v in statement(3).items()
-                         if k not in ("rephrased_statement", "rephrased_overlap")}
+                         if k != "rephrased_statement"}
     data = output(
         excerpt_errors=[{"excerpt_index": 0, "error": "ValueError: cut off", "answer": answer}],
         statements=[
@@ -206,12 +201,12 @@ def test_schema_rejects_inconsistent_outputs():
     data = output(statements=[statement(0)])
     assert not validator.is_valid({**data, "status": "partial"})            # partial without errors
     assert not validator.is_valid({**data, "status": "failed"})             # failed without errors
-    assert not validator.is_valid({**data, "statements": [{**data["statements"][0], "rejection_reason": "too similar to source"}]})
+    assert not validator.is_valid({**data, "statements": [{**data["statements"][0], "rejection_reason": "not found in source text"}]})
     assert not validator.is_valid({**data, "extra": 1})
-    paraphrase_off = {**data["provenance"], "paraphrase": False}
+    # Since 3.0.0, statements are never rejected for being close to the source.
     rejected = {**data["statements"][0], "valid": False, "rejection_reason": "too similar to source"}
-    assert not validator.is_valid({**data, "provenance": paraphrase_off, "statements": [rejected]})
-    assert validator.is_valid({**data, "provenance": paraphrase_off})
+    assert not validator.is_valid({**data, "statements": [rejected]})
+    assert not validator.is_valid({**data, "provenance": {**data["provenance"], "paraphrase": True}})
     narrator_off = {**data["provenance"], "narrator_statements": False}
     assert validator.is_valid({**data, "provenance": narrator_off})
     narrator = {**data["statements"][0], "actor": "base_author", "actor_aliases": ["base_author"]}

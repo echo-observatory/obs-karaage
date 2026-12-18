@@ -24,18 +24,17 @@ The run takes about 15 minutes on an Apple M5 Pro laptop. You can interrupt it a
 
 ## How it works
 
-Karaage runs seven steps on each text, and an eighth when a topic anchor is given, one module each in `src/karaage/`:
+Karaage runs six steps on each text, and a seventh when a topic anchor is given, one module each in `src/karaage/`:
 
 1. **Segmentation:** splits the text into clause-level segments, with spaCy and benepar, and cuts where a speaker's words start and end: at quote marks, around cues such as "she said", and before reported clauses.
 2. **Attribution:** an LLM assigns the segments to the actors quoted or cited in the text. Segments in the text's own voice go to `base_author`.
 3. **Excerpts:** groups consecutive segments into excerpts of about 2,000 characters at most, each dominated by one actor where possible.
 4. **Extraction:** an LLM states the main point of the text, then extracts up to four statements per actor and excerpt. The text's own voice gets statements only when they are asked for (see [Narrator's statements](#narrators-statements)).
 5. **Rephrasing:** an LLM rewrites each statement so that it stands alone, with the text's main point as backdrop, and the corpus's topic anchor when one is given (see [Topic anchor](#topic-anchor)).
-6. **Paraphrasing:** statements too close to the source wording are paraphrased again, with an embedding check that the meaning is kept. It can be turned off (see [Paraphrasing](#paraphrasing)).
-7. **Validation:** an LLM checks that each statement, as rephrased, is in the text and attributed to the right actor. It sees the excerpts that rephrasing saw. Statements that fail are kept in the output, marked as rejected.
-8. **Articulation:** with a topic anchor, an LLM says how each valid statement connects to it, next to the statement, never in it, and a second call checks the connection. A statement for which no connection is found is flagged, not dropped (see [Articulation](#articulation)).
+6. **Validation:** an LLM checks that each statement, as rephrased, is in the text and attributed to the right actor. It sees the excerpts that rephrasing saw. Statements that fail are kept in the output, marked as rejected.
+7. **Articulation:** with a topic anchor, an LLM says how each valid statement connects to it, next to the statement, never in it, and a second call checks the connection. A statement for which no connection is found is flagged, not dropped (see [Articulation](#articulation)).
 
-Karaage never modifies the text: all offsets point into the text as given.
+Karaage never modifies the text: all offsets point into the text as given. It doesn't paraphrase statements since 3.0.0: see [Statements and the source's wording](#statements-and-the-sources-wording).
 
 ## Installation
 
@@ -71,7 +70,7 @@ uv run karaage download-models
 `uv sync` installs the library versions pinned in `uv.lock`. Library versions can change the output, so use it for any run whose results matter; `pip` resolves versions within the bounds of `pyproject.toml` instead.
 In a clone, prefix commands with `uv run`, or activate `.venv`.
 
-`karaage download-models` puts the benepar parser in `~/nltk_data` and the profile's embedding model in the Hugging Face cache. The spaCy model is installed as a dependency.
+`karaage download-models` puts the benepar parser in `~/nltk_data`. The spaCy model is installed as a dependency. Karaage needs no embedding model since 3.0.0; `--profile` is still accepted, and ignored.
 
 ## Configuration
 
@@ -86,7 +85,7 @@ Set them with `KARAAGE_*` environment variables, or in a `.env` file in the work
 
 Before 1.2.0, `KARAAGE_BACKEND` chose the backend. The profile does now, and Karaage refuses to run while `KARAAGE_BACKEND` is set, so that a run doesn't go elsewhere than intended.
 
-> **Team rule:** Retriever data must never be sent to OpenRouter or any other external API, and is always processed with paraphrasing on. Karaage does not check this; process such data with a profile on a local backend, such as the default profile on LM Studio, without `--no-paraphrase`.
+> **Team rule:** Retriever data must never be sent to OpenRouter or any other external API, and what is published from it is always distanced from the source's wording. Karaage does not check this; process such data with a profile on a local backend, such as the default profile on LM Studio. Since 3.0.0, the distancing is done in claim inference (`obs-claim-builder`, with paraphrasing on), not here: Karaage's statements can be close to the source.
 
 ### Backends
 
@@ -113,7 +112,6 @@ name = "my-profile"
 description = "What this profile is for."
 context_tokens = 8000            # LM Studio must load the model with at least this context length
 temperature = 0
-embedding_model = "intfloat/multilingual-e5-large-instruct"
 # seed = 0                       # optional; sent with every request when set
 
 [backends.lmstudio]              # exactly one section: the backend the profile runs on
@@ -155,13 +153,12 @@ Documents, in English. Karaage does not translate: sources in other languages mu
 `karaage run` reads a JSONL file, one document per line:
 
 ```bash
-karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-paraphrase] [--narrator-statements] [--topic-anchor FILE] [--no-articulation] [--verbose] [--field FIELD=NAME]...
+karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--narrator-statements] [--topic-anchor FILE] [--no-articulation] [--verbose] [--field FIELD=NAME]...
 ```
 
 - **Output:** `out/<id>.json` for each document, and `out/<id>.html` with `--report`. Characters unsafe in file names are percent-encoded, e.g. id `a/b` gives `a%2Fb.json`.
 - **Field names:** `--field FIELD=NAME` reads a field under another name, e.g. `--field published_at=date`.
 - **Input check:** every line is checked before anything runs: valid JSON, an id and a text, and unique ids. Ids that differ only by case are refused, since some file systems ignore case.
-- **Paraphrasing:** `--no-paraphrase` turns it off; see [Paraphrasing](#paraphrasing).
 - **Narrator's statements:** `--narrator-statements` asks for them; see [Narrator's statements](#narrators-statements).
 - **Topic anchor:** `--topic-anchor FILE` gives the corpus's anchor; see [Topic anchor](#topic-anchor). `--no-articulation` keeps it from articulating the statements; see [Articulation](#articulation).
 - **Debug logs:** `--verbose` writes them on stderr; see [Debug logs](#debug-logs).
@@ -177,7 +174,7 @@ karaage run --input docs.jsonl --output out/ [--report] [--profile NAME] [--no-p
 import karaage
 
 resources = karaage.setup()   # or e.g. karaage.setup(profile="my-profile.toml")
-result = karaage.run({"id": "doc-1", "text": text, "title": title}, resources)   # paraphrase=False, narrator_statements=True, topic_anchor="…", articulation=False
+result = karaage.run({"id": "doc-1", "text": text, "title": title}, resources)   # narrator_statements=True, topic_anchor="…", articulation=False
 result.data                   # the output, described below
 karaage.save(result, data_path="out/doc-1.json", html_path="out/doc-1.html")
 ```
@@ -197,7 +194,6 @@ Karaage logs what happens inside a run with Python's `logging` module, one logge
 - **Attribution:** the estimated size of each part of the text, where it is split to fit the context, and the actors' ranges before and after range resolution.
 - **Excerpts:** the weighted HHI before and after hill-climbing, and the number of moves.
 - **Extraction:** for each excerpt, the actors queried, and those left out when the narrator's statements aren't asked for.
-- **Paraphrasing:** the cosine and ROUGE-2 of each attempt.
 
 `karaage run --verbose` turns on every Karaage logger, on stderr. In Python:
 
@@ -209,15 +205,11 @@ logging.getLogger("karaage").setLevel(logging.DEBUG)   # or "karaage.attribution
 
 Debug logs contain the text. Keep logs of runs on other corpora out of the repo (`AGENTS.md`, Data).
 
-### Paraphrasing
+### Statements and the source's wording
 
-Statements must never quote their source, for ethical and legal reasons, and we must be able to show it. A statement is too close to its excerpt when either of two measures crosses its threshold:
-- **Shared word pairs** (ROUGE-2 precision): the share of its pairs of consecutive words that also occur in the excerpt. Too close above 0.3.
-- **Longest copied stretch:** the most words it copies in a row from the excerpt. Too close at 8 words or more.
+Up to 2.4.0, Karaage paraphrased the statements too close to their excerpt's wording, and rejected those that stayed too close ("too similar to source"). Since 3.0.0 it doesn't (#106). Rephrasing makes a statement stand alone, and validation checks it against the source with no paraphrase in between. Distancing the wording is done once, where what is published is written: in claim inference, which measures each claim against the excerpts of its statements, with the same measure, and paraphrases it when it is too close (`obs-claim-builder`).
 
-Both are about the source's phrasing, not its facts, so they leave out names and figures: words that spaCy tags as part of a named entity (people, organisations, places, nationalities, laws, works, events, products, dates, times, numbers, amounts, percentages, quantities), or as a proper noun or a number (#91). Step 6 paraphrases the statements too close to their excerpt, and validation rejects those that stay too close ("too similar to source"). A paraphrase is kept only if it keeps the meaning: its cosine similarity to the rephrased statement is at least 0.75, and a meaning check by the LLM finds it claims exactly the same, with the same certainty, conditions and numbers (#93). When no attempt keeps the meaning, the rephrased statement stays. Each statement reports its measures in `diagnostics`, and the HTML report shows them for every statement, with the method, under Paraphrasing.
-
-This isn't needed when the source's wording may be reproduced, typically when it is in the public domain or under a licence that allows it. `--no-paraphrase`, or `paraphrase=False` in Python, then turns off both the paraphrasing and the rejection. The similarity is still measured and reported in each statement's `diagnostics`, and the output records the setting in `provenance.paraphrase`.
+So a statement can be close to its source's wording, and so can the HTML report. Karaage's outputs are handled as holding source text, and claim inference must run with paraphrasing on for data whose wording may not be reproduced, such as Retriever data.
 
 ### Narrator's statements
 
@@ -237,11 +229,9 @@ With an anchor, each valid statement is also articulated with it (see [Articulat
 
 Without an anchor, the main point alone places the statements, as before, and nothing is articulated. The output records the anchor in `provenance.topic_anchor` (`null` without one), and the HTML report shows it under Rephrasing and Articulation. Karaage reads only the anchor, not its `scope` (obs-topic-anchor 0.3.0 and later).
 
-Retriever data is always processed with paraphrasing on (team rule).
-
 ### Articulation
 
-A statement can be valid and stand alone, and still leave a reader asking what it has to do with the corpus: it bears on the topic through something it doesn't say, which the article often says near it. Rephrasing can't add it, since it keeps to the actor's words, and the link is often the journalist's fact. Claim inference can't recover it, since it never sees the source. So when a topic anchor is given, step 8 articulates each valid statement with it, and writes the result next to the statement, never into it (#105).
+A statement can be valid and stand alone, and still leave a reader asking what it has to do with the corpus: it bears on the topic through something it doesn't say, which the article often says near it. Rephrasing can't add it, since it keeps to the actor's words, and the link is often the journalist's fact. Claim inference reads the source only to measure how close its claims are to it. So when a topic anchor is given, step 7 articulates each valid statement with it, and writes the result next to the statement, never into it (#105).
 
 **The rule.** When the statement makes its link to the anchor plain, we follow the actor's argument: it is `explicit`. When it doesn't, a connection is assumed to exist, since the article was selected for the topic, and is made explicit: from the text when the text states it (`text`), otherwise from general knowledge (`general_knowledge`). Only when no concrete connection can be found is the statement `unarticulable`. The anchor stays a centre: a statement far from it is kept if it can be articulated with it.
 
@@ -274,7 +264,7 @@ Each document's output is a JSON object, described by the JSON Schema [`src/kara
 | --- | --- |
 | `document_id` | The input id, as a string. |
 | `status` | `ok`, `partial` or `failed` (see below). |
-| `errors` | What failed: `{"step", "excerpt", "statement", "message", "answer"}`, with `excerpt` (numbered from 1, as in the report) or `statement` saying which part, when only part of a step failed. `answer` is the model's answer that the error was raised on, for an answer that is cut off, empty or doesn't match the schema: `{"content", "finish_reason", "usage", "provider"}`, with `provider` on OpenRouter. When a rephrasing batch fails, the error of each of its statements holds the batch's answer. It is `null` for other errors, such as an HTTP error from the backend. It comes before paraphrasing, so like the HTML report it can hold the source's wording. The report doesn't show it. |
+| `errors` | What failed: `{"step", "excerpt", "statement", "message", "answer"}`, with `excerpt` (numbered from 1, as in the report) or `statement` saying which part, when only part of a step failed. `answer` is the model's answer that the error was raised on, for an answer that is cut off, empty or doesn't match the schema: `{"content", "finish_reason", "usage", "provider"}`, with `provider` on OpenRouter. When a rephrasing batch fails, the error of each of its statements holds the batch's answer. It is `null` for other errors, such as an HTTP error from the backend. Like the HTML report, it can hold the source's wording. The report doesn't show it. |
 | `warnings` | Input or results that look wrong: `{"code", "message"}`, with the codes `text-not-nfc`, `text-has-carriage-return` and `text-not-english` about the text, and `actor-name-not-in-text` when an actor's canonical name does not occur in the text (ignoring case and spacing). Karaage runs anyway, and keeps the name as the model gave it. |
 | `text_length`, `text_sha256` | Length of the text in Unicode code points, and SHA-256 of its UTF-8 bytes, to detect a later change to the text. |
 | `main_point` | One sentence stating the central argument of the text. |
@@ -282,16 +272,16 @@ Each document's output is a JSON object, described by the JSON Schema [`src/kara
 | `attribution_splits` | Where attribution cut the text in parts, each attributed on its own with the actors merged by name, in text order: `{"reason", "char_offset", "error"}`. The reason is `context` when the part would not fit the model's context, or `unusable-answer` when its answer was cut off, empty or invalid, with the error. `char_offset` is where the second part starts. Near a cut, a pronoun or a short name may not be linked to an actor named in the other part. Empty when the text was attributed in one call. |
 | `actors` | The actors quoted or cited (*inferred actors*, in the snapshot specification's terms): `canonical_name` (without a leading "The", except for a person), `aliases`: the other names the text uses for the actor (spellings, short forms, a surname alone, acronyms), `descriptions`: the roles, titles and affiliations the text gives it, which don't identify it, `kind` (`person`, `organisation`, or `null`), `named`: `false` for a source the text only describes (below), and `spans`: the text attributed to the actor, as sorted `[start, end]` pairs in code points, end excluded. Spans of different actors don't overlap, and text in no span is the text's own voice (`base_author`). |
 | `statements` | Every statement extracted, rejected ones included (below). |
-| `provenance` | Karaage version and commit, profile and its settings, backend, model and its build, whether paraphrasing was on (`paraphrase`), whether the narrator's statements were extracted (`narrator_statements`), the topic anchor (`topic_anchor`), whether the statements were articulated with it (`articulation`), `inferred_at` (UTC, `YYYY-MM-DDTHH:MM:SSZ`), and the duration of each step. |
+| `provenance` | Karaage version and commit, profile and its settings, backend, model and its build, whether the narrator's statements were extracted (`narrator_statements`), the topic anchor (`topic_anchor`), whether the statements were articulated with it (`articulation`), `inferred_at` (UTC, `YYYY-MM-DDTHH:MM:SSZ`), and the duration of each step. |
 
 Each statement has:
 - `id`: `<document_id>-s<n>`, numbered from 1 in extraction order;
 - `actor`: the actor's canonical name, or `base_author` for the text's own voice, only when the narrator's statements were asked for. `actor_aliases` lists the canonical name, then the aliases, without the descriptions;
 - `text`: the statement, rephrased to stand alone, or `null` if rephrasing failed. Karaage writes no shorter version since 2.0.0 (#82);
 - `char_start` and `char_end`: the offsets of the excerpt the statement comes from, in code points, end excluded;
-- `valid` and `rejection_reason`: `validation error`, `rephrasing error`, `too similar to source`, `not found in source text` or `wrong actor attribution`;
+- `valid` and `rejection_reason`: `validation error`, `rephrasing error`, `not found in source text` or `wrong actor attribution`;
 - `articulation`: how the statement connects to the topic anchor (see [Articulation](#articulation)): `category` (`explicit`, `text`, `general_knowledge` or `unarticulable`), `connection` (`null` unless `text` or `general_knowledge`), `quote` (the source's words that state it, `null` unless `text`), and `attempts`, each connection written with the check's `verdict` and `reason`. `null` when articulation didn't run, for a rejected statement, and when its call failed;
-- `diagnostics`: the distance from the excerpt (see [Paraphrasing](#paraphrasing)): shared word pairs without names and figures (`rouge2_precision`) and over all words (`rouge2_precision_all`, reported only), and the longest copied stretch (`longest_copied_run`); whether the statement was paraphrased, and if so its cosine to the rephrased statement (`paraphrase_cosine`) and the meaning check's verdict (`paraphrase_same_meaning`); and the validator's answers.
+- `diagnostics`: the validator's answers, `in_text` and `actor_correct`. The measures of the distance from the excerpt, and the paraphrase's, went with paraphrasing in 3.0.0.
 
 **Status:**
 - `ok`: every step ran without error. A document with no statements can be `ok`.
@@ -316,7 +306,7 @@ Karaage outputs are meant to go into snapshot bundles (specification 1.0, in `ob
 | `inference_tool`, `inference_version` | `provenance.tool`, `provenance.version` |
 | `inference_profile` (flex field) | `provenance.profile` |
 
-`main_point` goes into `source_documents`, and the HTML report under `monitoring/`. Specification 1.0 has no field for `articulation` yet (obs-corpus-snapshot): claim inference is to use it for its claims' contexts (obs-claim-builder#7). The profile settings, and whether paraphrasing was on, go under `snapshot.statement_inference` in the descriptor.
+`main_point` goes into `source_documents`, and the HTML report under `monitoring/`. Specification 1.0 has no field for `articulation` yet (obs-corpus-snapshot): claim inference is to use it for its claims' contexts (obs-claim-builder#7). The profile settings go under `snapshot.statement_inference` in the descriptor.
 Karaage's actors are not reconciled, so they don't fill `inferred_actors`. [`tests/test_snapshot.py`](tests/test_snapshot.py) builds a valid bundle from the test dataset this way.
 
 ## Versions

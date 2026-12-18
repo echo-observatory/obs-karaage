@@ -8,27 +8,22 @@ from pathlib import Path
 
 import karaage
 from karaage import __version__
-from karaage.config import profile_from_env
-from karaage.profile import load_profile
 
 
-def download_models(embedding_model: str) -> None:
+def download_models() -> None:
     """Fetch the models that are not installed as Python packages.
 
     The spaCy model `en_core_web_md` is a dependency of the package and is
-    already installed. The benepar parser and the embedding model are
-    downloaded to their libraries' usual caches (nltk_data and Hugging Face).
+    already installed. The benepar parser is downloaded to its library's usual
+    cache (nltk_data). No embedding model is needed since 3.0.0.
     """
     import benepar
-    from sentence_transformers import SentenceTransformer
     from karaage.segmentation import load_nlp_pipeline
 
     print("Downloading the benepar model benepar_en3...")
     benepar.download("benepar_en3")
     print("Loading the NLP pipeline, which also fetches the tokenizer benepar uses...")
     load_nlp_pipeline()
-    print(f"Downloading the embedding model {embedding_model}...")
-    SentenceTransformer(embedding_model)
     print("All models are ready.")
 
 
@@ -81,7 +76,7 @@ def run(args, parser) -> int:
         turn_on_debug_logs()
     resources = karaage.setup(profile=args.profile)
     statuses = run_documents(documents, args.output, resources, report=args.report,
-                             paraphrase=not args.no_paraphrase, narrator_statements=args.narrator_statements,
+                             narrator_statements=args.narrator_statements,
                              topic_anchor=topic_anchor, articulation=not args.no_articulation)
     return 1 if statuses["failed"] else 0
 
@@ -96,12 +91,11 @@ def main(argv=None) -> int:
 
     download = commands.add_parser(
         "download-models",
-        help="download the NLP and embedding models Karaage needs",
+        help="download the NLP models Karaage needs",
     )
     download.add_argument(
         "--profile",
-        help="profile whose embedding model to download: a shipped profile name or a file "
-             "(default: KARAAGE_PROFILE, or the default profile)",
+        help="accepted for callers of earlier versions, and ignored: since 3.0.0 no model depends on the profile",
     )
 
     run_parser = commands.add_parser(
@@ -121,11 +115,6 @@ def main(argv=None) -> int:
     )
     run_parser.add_argument("--report", action="store_true", help="also write the HTML report of each document")
     run_parser.add_argument(
-        "--no-paraphrase", action="store_true",
-        help="don't paraphrase statements too close to the source's wording, nor reject them for it; "
-             "only for sources whose wording may be reproduced, e.g. in the public domain, never for Retriever data",
-    )
-    run_parser.add_argument(
         "--narrator-statements", action="store_true",
         help="also extract the statements of the text's own voice (base_author), and of the sources it "
              "only describes (kind unknown); a document's own "
@@ -139,7 +128,7 @@ def main(argv=None) -> int:
     )
     run_parser.add_argument(
         "--no-articulation", action="store_true",
-        help="with --topic-anchor, don't articulate the valid statements with the anchor (step 8)",
+        help="with --topic-anchor, don't articulate the valid statements with the anchor (step 7)",
     )
     run_parser.add_argument(
         "--verbose", action="store_true",
@@ -153,8 +142,7 @@ def main(argv=None) -> int:
 
     args = parser.parse_args(argv)
     if args.command == "download-models":
-        profile = load_profile(args.profile or profile_from_env())
-        download_models(profile.embedding_model)
+        download_models()
     elif args.command == "run":
         return run(args, run_parser)
     return 0

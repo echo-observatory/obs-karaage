@@ -95,8 +95,7 @@ def replay(resources, monkeypatch):
     run = karaage.run
 
     def run_own_recording(document, resources, **kw):
-        suffix = "" if kw.get("paraphrase", True) else "-no-paraphrase"
-        resources.client.use_recording(f"{document['id']}{suffix}")
+        resources.client.use_recording(str(document["id"]))
         return run(document, resources, **kw)
     monkeypatch.setattr(karaage, "run", run_own_recording)
     return resources
@@ -142,20 +141,13 @@ def test_interrupted_run_resumes(tmp_path, articles, replay, monkeypatch):
     assert calls == [15] and statuses["skipped"] == 1 and sum(statuses.values()) == 2
 
 
-def test_run_command_without_paraphrasing(tmp_path, articles, replay, capsys):
-    from test_articles import WITHOUT_PARAPHRASING
-    records = [{k: articles[i][k] for k in ("id", "text", "title", "date")} for i in WITHOUT_PARAPHRASING]
+def test_outputs_made_otherwise_are_skipped_with_a_warning(tmp_path, articles, replay, capsys):
+    records = [{k: articles[i][k] for k in ("id", "text", "title", "date")} for i in (4, 15)]
     out = tmp_path / "out"
     argv = ["run", "--input", str(write_jsonl(tmp_path / "docs.jsonl", records)), "--output", str(out),
             "--field", "published_at=date"]
-    assert cli.main(argv + ["--no-paraphrase"]) == 0
-    for article_id in WITHOUT_PARAPHRASING:
-        data = json.loads((out / f"{article_id}.json").read_text(encoding="utf-8"))
-        check_output(data, articles[article_id]["text"])
-        expected = EXPECTED / f"{article_id}-no-paraphrase.json"
-        assert comparable(data) == json.loads(expected.read_text(encoding="utf-8"))
-
-    # Without the flag, these outputs are skipped as done, with a warning that they were made otherwise.
-    capsys.readouterr()
     assert cli.main(argv) == 0
-    assert "3 of them were made by another profile, Karaage version, paraphrasing setting, narrator setting, topic anchor or articulation setting" in capsys.readouterr().out
+    # With another setting, these outputs are skipped as done, with a warning that they were made otherwise.
+    capsys.readouterr()
+    assert cli.main(argv + ["--narrator-statements"]) == 0
+    assert "2 of them were made by another profile, Karaage version, narrator setting, topic anchor or articulation setting" in capsys.readouterr().out

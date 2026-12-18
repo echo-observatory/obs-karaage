@@ -24,7 +24,6 @@ STEPS = {
     "excerpts": "Excerpts",
     "extraction": "Key statements extraction",
     "rephrasing": "Rephrasing",
-    "paraphrasing": "Paraphrasing",
     "validation": "Validation",
     "articulation": "Articulation",
 }
@@ -101,26 +100,20 @@ def statement_id(document_id: str, s: dict) -> str:
 
 
 def build_statement(s: dict, document_id: str, segments_by_id: dict, aliases_by_actor: dict) -> dict:
-    """A statement of the output, from its final versions (`paraphrasing.record_final_versions`)."""
+    """A statement of the output, as rephrased and validated."""
     return {
         "id": statement_id(document_id, s),
         "actor": s["actor"],
         "actor_aliases": aliases_by_actor.get(s["actor"], [s["actor"]]),
-        "text": s["final_text"] or None,
+        "text": s.get("rephrased_statement") or None,
         # The excerpt's offsets (docs/design-1.1.0.md, section 3.2).
         "char_start": segments_by_id[min(s["segments"])]["start"],
         "char_end": segments_by_id[max(s["segments"])]["end"],
         "valid": s["valid"],
         "rejection_reason": s["invalid_reason"],
-        # Step 8 (#105): null when it didn't run, for a rejected statement, or when its call failed.
+        # Step 7 (#105): null when it didn't run, for a rejected statement, or when its call failed.
         "articulation": s.get("articulation"),
         "diagnostics": {
-            "rouge2_precision": (s.get("final_overlap") or {}).get("rouge2"),
-            "rouge2_precision_all": (s.get("final_overlap") or {}).get("rouge2_all"),
-            "longest_copied_run": (s.get("final_overlap") or {}).get("copied_run"),
-            "paraphrase_cosine": s.get("paraphrased_cosine_rephrased") if s["paraphrased"] else None,
-            "paraphrase_same_meaning": (s.get("paraphrased_meaning") or {}).get("same_meaning") if s["paraphrased"] else None,
-            "paraphrased": s["paraphrased"],
             "in_text": s.get("in_text"),
             "actor_correct": s.get("actor_correct"),
         },
@@ -186,7 +179,7 @@ def build_output(
     failure: the error of a step that failed as a whole, or None. The document
     is then `failed`, and the results of the steps that ran are left out.
     excerpt_errors: the excerpts whose extraction failed ({"excerpt_index", "error"}).
-    statements: the statements as validated by step 7.
+    statements: the statements as validated by step 6.
     attribution_splits: the splits made by attribution (`run_attribution`).
     """
     warnings = text_warnings(text)
