@@ -26,6 +26,7 @@ STEPS = {
     "rephrasing": "Rephrasing",
     "paraphrasing": "Paraphrasing",
     "validation": "Validation",
+    "articulation": "Articulation",
 }
 
 # A text looks English when enough of its words are frequent English function words.
@@ -111,6 +112,8 @@ def build_statement(s: dict, document_id: str, segments_by_id: dict, aliases_by_
         "char_end": segments_by_id[max(s["segments"])]["end"],
         "valid": s["valid"],
         "rejection_reason": s["invalid_reason"],
+        # Step 8 (#105): null when it didn't run, for a rejected statement, or when its call failed.
+        "articulation": s.get("articulation"),
         "diagnostics": {
             "rouge2_precision": (s.get("final_overlap") or {}).get("rouge2"),
             "rouge2_precision_all": (s.get("final_overlap") or {}).get("rouge2_all"),
@@ -147,7 +150,7 @@ def output_splits(splits: list, segments: list) -> list[dict]:
 
 
 def statement_errors(statements: list, document_id: str) -> list[dict]:
-    """Statements whose rephrasing batch or validation call failed."""
+    """Statements whose rephrasing batch, validation call or articulation failed."""
     errors = []
     for s in statements:
         if "rephrasing_error" in s:
@@ -157,6 +160,10 @@ def statement_errors(statements: list, document_id: str) -> list[dict]:
         if s.get("validation_error"):
             errors.append(error("validation", s["validation_error"], statement=statement_id(document_id, s),
                                 answer=s.get("validation_answer")))
+    for s in statements:
+        if s.get("articulation_error"):
+            errors.append(error("articulation", s["articulation_error"], statement=statement_id(document_id, s),
+                                answer=s.get("articulation_answer")))
     return errors
 
 
@@ -273,7 +280,8 @@ def build_report(data: dict, step_html: dict, *, failure: dict | None, steps_run
                 f'<strong>❌ Step failed:</strong><br><code>{exc_escaped}</code></p>'
             )
         if name not in steps_run:
-            return '<p><em>Step skipped — a prior step failed.</em></p>'
+            # A step that didn't run for its own reason, such as articulation without an anchor, says why.
+            return step_html.get(name) or '<p><em>Step skipped — a prior step failed.</em></p>'
         return step_html[name]
 
     sections = [{"title": title, "html": section_html(name)} for name, title in STEPS.items()]

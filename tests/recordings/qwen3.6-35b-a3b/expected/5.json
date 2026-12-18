@@ -82,6 +82,7 @@
    "char_end": 1898,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.0667,
     "rouge2_precision_all": 0.5581,
@@ -104,6 +105,7 @@
    "char_end": 1898,
    "valid": true,
    "rejection_reason": null,
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.2759,
     "rouge2_precision_all": 0.3429,
@@ -126,6 +128,7 @@
    "char_end": 1898,
    "valid": true,
    "rejection_reason": null,
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.2963,
     "rouge2_precision_all": 0.303,
@@ -148,6 +151,7 @@
    "char_end": 2047,
    "valid": false,
    "rejection_reason": "not found in source text",
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.1538,
     "rouge2_precision_all": 0.3721,
@@ -185,6 +189,7 @@
   "model_reported": "qwen/qwen3.6-35b-a3b",
   "paraphrase": true,
   "narrator_statements": false,
-  "topic_anchor": null
+  "topic_anchor": null,
+  "articulation": false
  }
 }

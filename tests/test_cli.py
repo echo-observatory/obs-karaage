@@ -158,4 +158,4 @@ def test_run_command_without_paraphrasing(tmp_path, articles, replay, capsys):
     # Without the flag, these outputs are skipped as done, with a warning that they were made otherwise.
     capsys.readouterr()
     assert cli.main(argv) == 0
-    assert "3 of them were made by another profile, Karaage version, paraphrasing setting, narrator setting or topic anchor" in capsys.readouterr().out
+    assert "3 of them were made by another profile, Karaage version, paraphrasing setting, narrator setting, topic anchor or articulation setting" in capsys.readouterr().out
