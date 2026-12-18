@@ -82,7 +82,7 @@ def run(args, parser) -> int:
     resources = karaage.setup(profile=args.profile)
     statuses = run_documents(documents, args.output, resources, report=args.report,
                              paraphrase=not args.no_paraphrase, narrator_statements=args.narrator_statements,
-                             topic_anchor=topic_anchor)
+                             topic_anchor=topic_anchor, articulation=not args.no_articulation)
     return 1 if statuses["failed"] else 0
 
 
@@ -134,7 +134,12 @@ def main(argv=None) -> int:
     run_parser.add_argument(
         "--topic-anchor", type=Path, metavar="FILE",
         help="the corpus's topic anchor, an output of obs-topic-anchor (its topic_anchor field is read): "
-             "it guides which context rephrasing mentions, toward the centre of the corpus's discussion",
+             "it guides which context rephrasing mentions, toward the centre of the corpus's discussion, "
+             "and each valid statement is articulated with it",
+    )
+    run_parser.add_argument(
+        "--no-articulation", action="store_true",
+        help="with --topic-anchor, don't articulate the valid statements with the anchor (step 8)",
     )
     run_parser.add_argument(
         "--verbose", action="store_true",

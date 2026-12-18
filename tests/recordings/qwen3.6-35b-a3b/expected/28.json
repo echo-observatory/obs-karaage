@@ -52,6 +52,7 @@
    "char_end": 1561,
    "valid": true,
    "rejection_reason": null,
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.1282,
     "rouge2_precision_all": 0.2,
@@ -74,6 +75,7 @@
    "char_end": 1561,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.2857,
     "rouge2_precision_all": 0.2857,
@@ -111,6 +113,7 @@
   "model_reported": "qwen/qwen3.6-35b-a3b",
   "paraphrase": true,
   "narrator_statements": false,
-  "topic_anchor": null
+  "topic_anchor": null,
+  "articulation": false
  }
 }

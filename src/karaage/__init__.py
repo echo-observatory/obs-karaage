@@ -108,7 +108,7 @@ def read_document(document) -> tuple[str, str, str | None, str | None, bool | No
 
 
 def run(document, resources: Resources, *, paraphrase: bool = True, narrator_statements: bool = False,
-        topic_anchor: str | None = None) -> RunResult:
+        topic_anchor: str | None = None, articulation: bool = True) -> RunResult:
     """Process one document: a dict with an `id` (string or integer) and a `text`,
     and optionally a `title` and a `published_at` date, given as context to the main point step,
     and `narrator_statements`, which overrides the argument of the same name for this document.
@@ -123,6 +123,8 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
     `topic_anchor`, the corpus's topic anchor from obs-topic-anchor, guides which context
     rephrasing mentions: the context that connects a statement to the centre of the corpus's
     discussion (#88). Without it, the article's central claim alone places the statements.
+    With it, step 8 also articulates each valid statement with the anchor (#105), unless
+    `articulation=False`: how what it is about connects to the anchor, next to the statement.
 
     Never raises on a failing step: the output then has the status `failed`, with the error.
     """
@@ -133,6 +135,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
     from karaage.rephrasing import step_5_rephrase
     from karaage.paraphrasing import step_6_paraphrase
     from karaage.validation import step_7_validate
+    from karaage.articulation import not_run_html, step_8_articulate
     from karaage.output import STEPS, TOOL, build_output, build_report, error, timestamp
 
     document_id, text, title, published_at, own_setting = read_document(document)
@@ -170,6 +173,12 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
                                                                                                    topic_anchor))
     paraphrased,    step_html["paraphrasing"] = _step("paraphrasing", lambda: step_6_paraphrase(rephrased, resources.sim_model, resources.nlp, paraphrase))
     validated,      step_html["validation"]   = _step("validation",   lambda: step_7_validate(paraphrased, excerpts_list, check_similarity=paraphrase))
+    articulates = bool(topic_anchor) and articulation
+    if articulates:
+        articulated, step_html["articulation"] = _step("articulation", lambda: step_8_articulate(
+            validated, excerpts_list, title, key_statements.main_point, topic_anchor))
+    else:
+        articulated, step_html["articulation"] = validated, not_run_html(topic_anchor)
 
     provenance = {
         "tool": TOOL,
@@ -179,6 +188,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
         "paraphrase": paraphrase,
         "narrator_statements": narrator_statements,
         "topic_anchor": topic_anchor or None,
+        "articulation": articulates,
         "inferred_at": timestamp(datetime.datetime.now(datetime.timezone.utc)),
         "step_seconds": step_seconds,
     }
@@ -188,7 +198,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
         excerpt_errors=key_statements.errors if key_statements else [],
         segments=segments,
         attribution=attribution,
-        statements=validated,
+        statements=articulated,
         main_point=key_statements.main_point if key_statements else None,
         main_point_method=key_statements.main_point_method if key_statements else None,
         attribution_splits=attribution_splits,

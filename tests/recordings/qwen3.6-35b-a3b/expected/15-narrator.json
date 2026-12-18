@@ -58,6 +58,7 @@
    "char_end": 337,
    "valid": true,
    "rejection_reason": null,
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.2105,
     "rouge2_precision_all": 0.303,
@@ -80,6 +81,7 @@
    "char_end": 679,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.1,
     "rouge2_precision_all": 0.25,
@@ -102,6 +104,7 @@
    "char_end": 679,
    "valid": true,
    "rejection_reason": null,
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.3,
     "rouge2_precision_all": 0.3871,
@@ -125,6 +128,7 @@
    "char_end": 901,
    "valid": true,
    "rejection_reason": null,
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.25,
     "rouge2_precision_all": 0.2222,
@@ -147,6 +151,7 @@
    "char_end": 901,
    "valid": false,
    "rejection_reason": "not found in source text",
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.2593,
     "rouge2_precision_all": 0.2121,
@@ -169,6 +174,7 @@
    "char_end": 1194,
    "valid": true,
    "rejection_reason": null,
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.0667,
     "rouge2_precision_all": 0.05,
@@ -191,6 +197,7 @@
    "char_end": 1194,
    "valid": true,
    "rejection_reason": null,
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.0,
     "rouge2_precision_all": 0.1053,
@@ -213,6 +220,7 @@
    "char_end": 1194,
    "valid": false,
    "rejection_reason": "not found in source text",
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.25,
     "rouge2_precision_all": 0.3684,
@@ -235,6 +243,7 @@
    "char_end": 1194,
    "valid": true,
    "rejection_reason": null,
+   "articulation": null,
    "diagnostics": {
     "rouge2_precision": 0.0,
     "rouge2_precision_all": 0.0,
@@ -272,6 +281,7 @@
   "model_reported": "qwen/qwen3.6-35b-a3b",
   "paraphrase": true,
   "narrator_statements": true,
-  "topic_anchor": null
+  "topic_anchor": null,
+  "articulation": false
  }
 }

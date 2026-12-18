@@ -30,7 +30,7 @@ PROVENANCE = {
     "profile_settings": {"name": "qwen3.5-9b", "description": "", "context_tokens": 8000, "temperature": 0.0,
                          "embedding_model": "e", "backends": {}, "seed": None, "custom": False},
     "backend": "lmstudio", "model": "qwen/qwen3.5-9b", "model_reported": "qwen/qwen3.5-9b", "model_build": None,
-    "paraphrase": True, "narrator_statements": True, "topic_anchor": None,
+    "paraphrase": True, "narrator_statements": True, "topic_anchor": None, "articulation": False,
     "inferred_at": "2026-11-03T10:11:00Z", "step_seconds": {"segmentation": 0.4},
 }
 
@@ -89,7 +89,7 @@ def test_ok_output():
     assert valid == {
         "id": "doc-7-s1", "actor": "Jane Doe", "actor_aliases": ["Jane Doe", "Doe"],
         "text": "The school opens in May.",
-        "char_start": 0, "char_end": 60, "valid": True, "rejection_reason": None,
+        "char_start": 0, "char_end": 60, "valid": True, "rejection_reason": None, "articulation": None,
         "diagnostics": {"rouge2_precision": 0.1, "rouge2_precision_all": 0.1, "longest_copied_run": 2,
                         "paraphrase_cosine": None, "paraphrase_same_meaning": None, "paraphrased": False, "in_text": "yes", "actor_correct": "yes"},
     }
