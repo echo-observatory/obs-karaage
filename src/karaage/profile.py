@@ -12,7 +12,7 @@ from pathlib import Path
 # How to turn the model's reasoning off; `request-parameter` is translated per backend in llm.py.
 REASONING_OFF = ("none", "no-think-tag", "prefill-empty-think", "request-parameter")
 
-_TOP_KEYS = {"name", "description", "context_tokens", "temperature", "seed", "embedding_model", "backends"}
+_TOP_KEYS = {"name", "description", "context_tokens", "temperature", "seed", "backends"}
 
 # The keys of a profile's backend section, per backend. Besides the model, a section fixes
 # the build the backend serves where it can: the build changes the answers (section 4.1).
@@ -44,7 +44,6 @@ class Profile:
     description: str
     context_tokens: int
     temperature: float
-    embedding_model: str
     backends: dict[str, BackendModel]   # exactly one: the backend the profile runs on
     seed: int | None = None
     custom: bool = False
@@ -122,7 +121,6 @@ def _parse(data: dict, *, custom: bool) -> Profile:
         description=data.get("description", ""),
         context_tokens=int(data["context_tokens"]),
         temperature=float(data["temperature"]),
-        embedding_model=data["embedding_model"],
         backends={backend: backend_model},
         seed=data.get("seed"),
         custom=custom,

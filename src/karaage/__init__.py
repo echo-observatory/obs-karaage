@@ -16,7 +16,6 @@ import pathlib
 from collections.abc import Mapping
 from dataclasses import dataclass
 
-from sentence_transformers import SentenceTransformer
 from karaage import llm
 from karaage.config import load_settings
 from karaage.profile import load_profile
@@ -29,7 +28,6 @@ logging.getLogger(__name__).addHandler(logging.NullHandler())
 class Resources:
     client: llm.LLMClient   # backend and profile
     nlp: object             # spacy.Language
-    sim_model: SentenceTransformer
 
 
 @dataclass
@@ -39,12 +37,6 @@ class RunResult:
     # intermediate state, for custom code
     all_statements: list
     excerpts: list
-
-
-def load_embedding_model(model_name: str) -> SentenceTransformer:
-    # On the CPU everywhere, so that results don't depend on the machine's GPU (Apple MPS, CUDA).
-    # The model only embeds a few sentences per document.
-    return SentenceTransformer(model_name, device="cpu")
 
 
 def setup(*, profile=None, base_url=None, api_key=None) -> Resources:
@@ -72,9 +64,8 @@ def _setup(settings, *, llm_mode: str = "live", recordings=None) -> Resources:
     build_str = f", {build['format']} {build['quantization']}" if build else ""
     replay = " (replaying recorded responses)" if client.mode == "replay" else ""
     print(f"Profile {client.profile.label}: {client.model}{build_str} on {client.backend} at {client.base_url}{replay}")
-    sim_model = load_embedding_model(client.profile.embedding_model)
     nlp = load_nlp_pipeline()
-    return Resources(client=client, nlp=nlp, sim_model=sim_model)
+    return Resources(client=client, nlp=nlp)
 
 
 def read_document(document) -> tuple[str, str, str | None, str | None, bool | None]:
@@ -107,15 +98,11 @@ def read_document(document) -> tuple[str, str, str | None, str | None, bool | No
     return str(document_id), text, title or None, published_at or None, narrator_statements
 
 
-def run(document, resources: Resources, *, paraphrase: bool = True, narrator_statements: bool = False,
+def run(document, resources: Resources, *, narrator_statements: bool = False,
         topic_anchor: str | None = None, articulation: bool = True) -> RunResult:
     """Process one document: a dict with an `id` (string or integer) and a `text`,
     and optionally a `title` and a `published_at` date, given as context to the main point step,
     and `narrator_statements`, which overrides the argument of the same name for this document.
-
-    `paraphrase=False` turns off step 6, which rewords statements too close to their
-    source, and validation's check for them. Only for sources whose wording may be
-    reproduced, e.g. in the public domain; never for Retriever data (README).
 
     `narrator_statements=False` (the default) extracts no statements for the text's own
     voice (`base_author`), nor for the sources it only describes, of kind "unknown" (#57, #56).
@@ -123,7 +110,7 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
     `topic_anchor`, the corpus's topic anchor from obs-topic-anchor, guides which context
     rephrasing mentions: the context that connects a statement to the centre of the corpus's
     discussion (#88). Without it, the article's central claim alone places the statements.
-    With it, step 8 also articulates each valid statement with the anchor (#105), unless
+    With it, step 7 also articulates each valid statement with the anchor (#105), unless
     `articulation=False`: how what it is about connects to the anchor, next to the statement.
 
     Never raises on a failing step: the output then has the status `failed`, with the error.
@@ -133,9 +120,8 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
     from karaage.excerpts import step_3_excerpts
     from karaage.extraction import step_4_key_statements
     from karaage.rephrasing import step_5_rephrase
-    from karaage.paraphrasing import step_6_paraphrase
-    from karaage.validation import step_7_validate
-    from karaage.articulation import not_run_html, step_8_articulate
+    from karaage.validation import step_6_validate
+    from karaage.articulation import not_run_html, step_7_articulate
     from karaage.output import STEPS, TOOL, build_output, build_report, error, timestamp
 
     document_id, text, title, published_at, own_setting = read_document(document)
@@ -171,11 +157,10 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
                                                                                                   narrator_statements, unknown_actors))
     rephrased,      step_html["rephrasing"]   = _step("rephrasing",   lambda: step_5_rephrase(key_statements.statements, excerpts_list, key_statements.main_point,
                                                                                                    topic_anchor))
-    paraphrased,    step_html["paraphrasing"] = _step("paraphrasing", lambda: step_6_paraphrase(rephrased, resources.sim_model, resources.nlp, paraphrase))
-    validated,      step_html["validation"]   = _step("validation",   lambda: step_7_validate(paraphrased, excerpts_list, check_similarity=paraphrase))
+    validated,      step_html["validation"]   = _step("validation",   lambda: step_6_validate(rephrased, excerpts_list))
     articulates = bool(topic_anchor) and articulation
     if articulates:
-        articulated, step_html["articulation"] = _step("articulation", lambda: step_8_articulate(
+        articulated, step_html["articulation"] = _step("articulation", lambda: step_7_articulate(
             validated, excerpts_list, title, key_statements.main_point, topic_anchor))
     else:
         articulated, step_html["articulation"] = validated, not_run_html(topic_anchor)
@@ -185,7 +170,6 @@ def run(document, resources: Resources, *, paraphrase: bool = True, narrator_sta
         "version": __version__,
         "commit": __commit_id__,
         **resources.client.provenance(),
-        "paraphrase": paraphrase,
         "narrator_statements": narrator_statements,
         "topic_anchor": topic_anchor or None,
         "articulation": articulates,

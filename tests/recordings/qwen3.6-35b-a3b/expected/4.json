@@ -68,19 +68,13 @@
     "Justice David Souter",
     "Souter"
    ],
-   "text": "If an entity distributes a device with the clear goal of encouraging its use for copyright violations, it can be held responsible for third-party infringement. This liability applies even if the device has legitimate uses. The intent to promote infringement must be shown through explicit statements or active measures that go beyond simply distributing the device while knowing others might misuse it.",
+   "text": "Entities that distribute devices with the explicit intent of promoting their use for copyright infringement, demonstrated through clear expression or affirmative steps taken to foster such infringement beyond mere distribution with knowledge of third-party action, are legally liable for the resulting acts of infringement by third parties using the device, regardless of the device's lawful uses.",
    "char_start": 349,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.15,
-    "rouge2_precision_all": 0.1613,
-    "longest_copied_run": 5,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -91,19 +85,13 @@
    "actor_aliases": [
     "U.S. Supreme Court"
    ],
-   "text": "Companies created to help people break copyright rules must face legal consequences for those violations.",
+   "text": "Businesses established with the specific purpose of enabling users to commit copyright violations must be held legally liable for the resulting infringement.",
    "char_start": 349,
    "char_end": 895,
    "valid": true,
    "rejection_reason": null,
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.0,
-    "rouge2_precision_all": 0.0,
-    "longest_copied_run": 1,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -115,19 +103,13 @@
     "Fred von Lohmann",
     "von Lohmann"
    ],
-   "text": "The U.S. Supreme Court's failure to provide a clear legal test for what constitutes inducement of copyright infringement will discourage innovators who are uncertain about the legality of their projects.",
+   "text": "The U.S. Supreme Court's failure to establish a clear legal test for determining what constitutes inducement of copyright infringement will discourage innovators who are uncertain about the legality of their projects.",
    "char_start": 895,
    "char_end": 1707,
    "valid": true,
    "rejection_reason": null,
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.28,
-    "rouge2_precision_all": 0.2903,
-    "longest_copied_run": 5,
-    "paraphrase_cosine": false,
-    "paraphrase_same_meaning": null,
-    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -141,7 +123,6 @@
    "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
    "context_tokens": 8000,
    "temperature": 0.0,
-   "embedding_model": "intfloat/multilingual-e5-large-instruct",
    "backends": {
     "lmstudio": {
      "model": "qwen/qwen3.6-35b-a3b",
@@ -156,7 +137,6 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.6-35b-a3b",
   "model_reported": "qwen/qwen3.6-35b-a3b",
-  "paraphrase": true,
   "narrator_statements": false,
   "topic_anchor": null,
   "articulation": false

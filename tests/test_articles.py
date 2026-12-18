@@ -10,8 +10,7 @@ model loaded in LM Studio:
 Recording an article rewrites its file from scratch. One article alone:
     KARAAGE_LLM_MODE=record uv run pytest "tests/test_articles.py::test_article[26]"
 
-Three short articles are also run without paraphrasing, recorded as
-<id>-no-paraphrase.json, two with the narrator's statements, recorded as
+Two short articles are also run with the narrator's statements, recorded as
 <id>-narrator.json, and two with a topic anchor, recorded as <id>-anchor.json;
 they are recorded with the others.
 
@@ -78,25 +77,6 @@ def report_attribution(report: str, text: str) -> dict:
     return {name: joined(s) for name, s in spans.items()}
 
 
-# Short articles where paraphrasing changed statements, run without it too (#28).
-WITHOUT_PARAPHRASING = [3, 5, 28]
-
-
-@pytest.mark.parametrize("article_id", WITHOUT_PARAPHRASING)
-def test_article_without_paraphrasing(article_id, articles, resources):
-    """Recorded as `<id>-no-paraphrase`; one alone: "tests/test_articles.py::test_article_without_paraphrasing[28]"."""
-    name = f"{article_id}-no-paraphrase"
-    resources.client.use_recording(name)
-    result = karaage.run(as_document(articles[article_id]), resources, paraphrase=False)
-    data = result.data
-    check_output(data, articles[article_id]["text"])
-    assert data["provenance"]["paraphrase"] is False
-    assert not any(s["diagnostics"]["paraphrased"] for s in data["statements"])
-    assert "too similar to source" not in {s["rejection_reason"] for s in data["statements"]}
-    assert "Paraphrasing was turned off" in result.html_report
-    compare_with_expected(name, data, resources)
-
-
 # Short articles also run with the narrator's statements (#57).
 WITH_NARRATOR_STATEMENTS = [15, 26]
 
@@ -139,8 +119,9 @@ def test_article_with_a_topic_anchor(article_id, articles, resources):
 
 
 def test_articulation_can_be_turned_off(articles, resources):
-    # Rephrasing still gets the anchor: its answers are replayed from the article's -anchor recording.
-    resources.client.use_recording("26-anchor")
+    # Rephrasing still gets the anchor. Recorded as `26-anchor-off`, so that recording it doesn't
+    # overwrite `26-anchor`; in replay, its requests are also found in `26-anchor`.
+    resources.client.use_recording("26-anchor-off")
     result = karaage.run(as_document(articles[26]), resources, topic_anchor=ANCHOR, articulation=False)
     data = result.data
     check_output(data, articles[26]["text"])

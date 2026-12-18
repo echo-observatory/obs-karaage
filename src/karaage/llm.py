@@ -87,7 +87,7 @@ class LLMClient:
 
         In replay mode, responses are looked up in that recording first, then in all the
         others. So when two recordings hold the same request, as an article run with and
-        without paraphrasing does, each replays its own response.
+        with and without the narrator's statements does, each replays its own response.
         """
         self._recording_name = name
         if self.mode == "record":

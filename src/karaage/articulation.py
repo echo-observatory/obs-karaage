@@ -1,4 +1,4 @@
-"""Step 8: articulate each valid statement with the corpus's topic anchor (#105).
+"""Step 7: articulate each valid statement with the corpus's topic anchor (#105).
 
 What the step is for, and why it is built as it is:
 
@@ -118,7 +118,7 @@ def articulate_statement(s: dict, excerpts: list, title: str | None, main_point:
     Each attempt is {connection, quote, verdict, reason}; an attempt that found no connection
     has no verdict. Raises when a call fails: the caller keeps the statement as it was.
     """
-    statement = s["final_text"]
+    statement = s["rephrased_statement"]
     shown = llm.complete_model(SYSTEM_PROMPT_SHOWN,
                                f"TOPIC: {topic_anchor}\n\nACTOR: {s['actor']}\n\nSTATEMENT: {statement}",
                                Shown, max_tokens=MAX_TOKENS_SHOWN)
@@ -179,7 +179,7 @@ def articulate(statements: list, excerpts: list, title: str | None, main_point: 
     return statements
 
 
-def step_8_articulate(statements, excerpts, title, main_point, topic_anchor: str):
+def step_7_articulate(statements, excerpts, title, main_point, topic_anchor: str):
     """Articulate the valid statements with the topic anchor."""
     statements = articulate(statements, excerpts, title, main_point, topic_anchor)
     return statements, articulation_monitoring_html(statements, topic_anchor)
@@ -225,7 +225,7 @@ def articulation_monitoring_html(statements: list, topic_anchor: str) -> str:
         badge = (f'<span style="background:{colours[a["category"]]};padding:2px 6px;border-radius:3px;'
                  f'font-size:0.85em">{a["category"].replace("_", " ")}</span>')
         part = (f"<p><code>{s['id']}</code> {badge} <em>{html_lib.escape(s['actor'])}:</em> "
-                f"{html_lib.escape(s['final_text'])}<br>")
+                f"{html_lib.escape(s['rephrased_statement'])}<br>")
         if a["connection"]:
             part += f"<strong>Connection:</strong> {html_lib.escape(a['connection'])}<br>"
         if a["quote"]:

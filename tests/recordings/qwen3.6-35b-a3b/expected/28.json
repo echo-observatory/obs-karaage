@@ -5,7 +5,7 @@
  "warnings": [],
  "text_length": 1561,
  "text_sha256": "c7c3c5162f91e97e261f3473094142731f9883634ecda0c2d0a2ba9f6ce8c525",
- "main_point": "The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal step in combating online piracy and setting a precedent for future enforcement actions by copyright holders.",
+ "main_point": "The Australian Federal Court has ordered ISPs to block five major copyright-infringing websites, marking a significant legal step in combating online piracy and setting a precedent for future site-blocking actions.",
  "main_point_method": "single",
  "attribution_splits": [],
  "actors": [
@@ -47,19 +47,13 @@
    "actor_aliases": [
     "Peter Tonagh"
    ],
-   "text": "The Australian Federal Court has mandated that internet service providers block five prominent websites involved in copyright infringement. This action marks a significant move toward directly addressing online piracy. It also serves to inform the public that using these sites to access content is considered theft.",
+   "text": "The Australian Federal Court's order for Internet service providers to block five major copyright-infringing websites, including Pirate Bay and Torrentz, represents a significant legal measure to directly combat online piracy and educate the public that accessing content through these sites constitutes theft.",
    "char_start": 0,
    "char_end": 1561,
    "valid": true,
    "rejection_reason": null,
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.1282,
-    "rouge2_precision_all": 0.2,
-    "longest_copied_run": 3,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -70,21 +64,15 @@
    "actor_aliases": [
     "Graham Bruke"
    ],
-   "text": "In the legal case concerning the moral and legal gravity of such infringement, copyright holders characterize individuals who pirate copyrighted material as leeches and thieves, comparable to heroin sellers.",
+   "text": "Individuals who pirate copyrighted material are characterized as leeches and thieves, comparable to heroin sellers, reflecting the severe moral condemnation of those who infringe on the rights of copyright holders such as Foxtel and Village Roadshow.",
    "char_start": 0,
    "char_end": 1561,
-   "valid": false,
-   "rejection_reason": "wrong actor attribution",
+   "valid": true,
+   "rejection_reason": null,
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.2857,
-    "rouge2_precision_all": 0.2857,
-    "longest_copied_run": 3,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
-    "actor_correct": "no"
+    "actor_correct": "yes"
    }
   }
  ],
@@ -96,7 +84,6 @@
    "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
    "context_tokens": 8000,
    "temperature": 0.0,
-   "embedding_model": "intfloat/multilingual-e5-large-instruct",
    "backends": {
     "lmstudio": {
      "model": "qwen/qwen3.6-35b-a3b",
@@ -111,7 +98,6 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.6-35b-a3b",
   "model_reported": "qwen/qwen3.6-35b-a3b",
-  "paraphrase": true,
   "narrator_statements": false,
   "topic_anchor": null,
   "articulation": false

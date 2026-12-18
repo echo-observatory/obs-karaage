@@ -19,7 +19,6 @@ name = "my-test"
 context_tokens = 16000
 temperature = 0
 seed = 7
-embedding_model = "x"
 
 [backends.openai]
 model = "m"
@@ -320,7 +319,6 @@ def test_setup_is_live_whatever_the_environment_says(source, monkeypatch, tmp_pa
     import karaage
     from karaage import llm, segmentation
     monkeypatch.setattr(LLMClient, "check", lambda self: None)   # no backend to reach
-    monkeypatch.setattr(karaage, "load_embedding_model", lambda name: None)
     monkeypatch.setattr(segmentation, "load_nlp_pipeline", lambda: None)
     monkeypatch.setattr(llm, "_active", llm._active)   # setup() activates its client; restore the previous one
     if source == ".env":

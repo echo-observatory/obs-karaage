@@ -13,7 +13,7 @@
    "canonical_name": "California",
    "aliases": [],
    "descriptions": [
-    "the first to bring litigation against Sony BMG's digital rights management (DRM) software found in at least 20 music discs released by Sony"
+    "the California lawsuit"
    ],
    "kind": "organisation",
    "named": true,
@@ -25,10 +25,26 @@
    ]
   },
   {
+   "canonical_name": "New York",
+   "aliases": [],
+   "descriptions": [
+    "the upcoming lawsuit in New York"
+   ],
+   "kind": "organisation",
+   "named": true,
+   "spans": [
+    [
+     680,
+     763
+    ]
+   ]
+  },
+  {
    "canonical_name": "Mathew Gilliat-Smith",
    "aliases": [],
    "descriptions": [
-    "the CEO of First 4 Internet, the company that created the software"
+    "the CEO of First 4 Internet",
+    "the company that created the software"
    ],
    "kind": "person",
    "named": true,
@@ -77,19 +93,13 @@
    "actor_aliases": [
     "California"
    ],
-   "text": "The DRM software installed on Sony BMG music discs violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law, forming the basis of litigation in California against the company for secretly installing vulnerable rootkit technology.",
+   "text": "The DRM software installed on Sony BMG music discs violates the Consumer Legal Remedies Act, the Consumer Protection Against Computer Spyware Act, and the California Unfair Competition Law, forming the basis of the initial litigation filed in California against the company for secretly installing vulnerable rootkit technology.",
    "char_start": 0,
    "char_end": 1898,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.0667,
-    "rouge2_precision_all": 0.5581,
-    "longest_copied_run": 2,
-    "paraphrase_cosine": false,
-    "paraphrase_same_meaning": null,
-    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "no"
    }
@@ -100,66 +110,65 @@
    "actor_aliases": [
     "a Sony BMG Music Entertainment Vice President"
    ],
-   "text": "Most consumers do not understand what a rootkit is, so they should not be concerned about the security vulnerabilities created by Sony BMG's digital rights management software, which automatically installs hidden files on Windows computers.",
+   "text": "Most consumers do not understand what a rootkit is, so they should not be concerned about the security vulnerabilities created by the hidden DRM software installed on Sony BMG CDs, a stance taken by a Sony BMG Music Entertainment Vice President amidst the backlash over consumer privacy and safety.",
    "char_start": 0,
    "char_end": 1898,
    "valid": true,
    "rejection_reason": null,
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.2759,
-    "rouge2_precision_all": 0.3429,
-    "longest_copied_run": 5,
-    "paraphrase_cosine": false,
-    "paraphrase_same_meaning": null,
-    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
    "id": "5-s3",
+   "actor": "New York",
+   "actor_aliases": [
+    "New York"
+   ],
+   "text": "The upcoming lawsuit in New York seeks financial restitution for consumers nationwide, extending the legal challenges against Sony BMG beyond California to address the widespread impact of the secretly installed rootkit DRM on user computers.",
+   "char_start": 0,
+   "char_end": 1898,
+   "valid": false,
+   "rejection_reason": "wrong actor attribution",
+   "articulation": null,
+   "diagnostics": {
+    "in_text": "yes",
+    "actor_correct": "no"
+   }
+  },
+  {
+   "id": "5-s4",
    "actor": "Mathew Gilliat-Smith",
    "actor_aliases": [
     "Mathew Gilliat-Smith"
    ],
-   "text": "The digital rights management software created by First 4 Internet is benign content, despite its function as a rootkit that creates security vulnerabilities in users' Windows computers and exposes them to trojan horse attacks.",
+   "text": "The DRM software installed on Sony BMG music discs is benign content, a claim made by Mathew Gilliat-Smith, CEO of First 4 Internet, the creator of the software, despite the discovery of security vulnerabilities and trojan horse exploits associated with the hidden rootkit.",
    "char_start": 0,
    "char_end": 1898,
    "valid": true,
    "rejection_reason": null,
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.2963,
-    "rouge2_precision_all": 0.303,
-    "longest_copied_run": 3,
-    "paraphrase_cosine": false,
-    "paraphrase_same_meaning": null,
-    "paraphrased": false,
     "in_text": "yes",
     "actor_correct": "yes"
    }
   },
   {
-   "id": "5-s4",
+   "id": "5-s5",
    "actor": "Thomas Hesse",
    "actor_aliases": [
     "Thomas Hesse"
    ],
-   "text": "Sixty percent of Sony BMG CDs released in the United States currently include copy protection measures, with the company aiming to apply these measures to 100 percent of releases by early 2006, contributing to the widespread installation of vulnerable rootkit DRM on consumer media.",
+   "text": "Sixty percent of Sony BMG CDs released in the United States currently have copy protection measures, and the company aims to reach 100 percent coverage by early 2006.",
    "char_start": 1898,
    "char_end": 2047,
    "valid": false,
-   "rejection_reason": "not found in source text",
+   "rejection_reason": "wrong actor attribution",
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.1538,
-    "rouge2_precision_all": 0.3721,
-    "longest_copied_run": 5,
-    "paraphrase_cosine": false,
-    "paraphrase_same_meaning": null,
-    "paraphrased": false,
-    "in_text": "no",
+    "in_text": "yes",
     "actor_correct": "no"
    }
   }
@@ -172,7 +181,6 @@
    "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
    "context_tokens": 8000,
    "temperature": 0.0,
-   "embedding_model": "intfloat/multilingual-e5-large-instruct",
    "backends": {
     "lmstudio": {
      "model": "qwen/qwen3.6-35b-a3b",
@@ -187,7 +195,6 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.6-35b-a3b",
   "model_reported": "qwen/qwen3.6-35b-a3b",
-  "paraphrase": true,
   "narrator_statements": false,
   "topic_anchor": null,
   "articulation": false

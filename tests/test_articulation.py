@@ -12,7 +12,7 @@ EXCERPTS = [{"text": "The dairy closed in May."},
 
 
 def statement(**fields):
-    return {"id": 0, "actor": "Ann", "final_text": "The valley's farmers must find new buyers.",
+    return {"id": 0, "actor": "Ann", "rephrased_statement": "The valley's farmers must find new buyers.",
             "excerpt_index": 1, "context_span": [0, 2], "valid": True, **fields}
 
 

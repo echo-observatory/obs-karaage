@@ -3,7 +3,6 @@ import json
 from pydantic import BaseModel, create_model
 from typing import Literal
 from karaage import llm
-from karaage.paraphrasing import too_close
 from karaage.rephrasing import excerpts_in
 
 # Output limit per statement of a batch: its answer is its id and two enum values, under 40 tokens.
@@ -33,8 +32,8 @@ def make_batch_schema(batch):
 
 
 def make_batch_prompt(batch, excerpts: list) -> str:
-    """The batch's statements, in their final version, with the excerpts that rephrasing gave them."""
-    items = {str(s["id"]): {"excerpt_id": s["excerpt_index"], "actor": s["actor"], "statement": s["final_text"]}
+    """The batch's statements, as rephrased, with the excerpts that rephrasing gave them."""
+    items = {str(s["id"]): {"excerpt_id": s["excerpt_index"], "actor": s["actor"], "statement": s["rephrased_statement"]}
              for s in batch}
     return "\n\n".join([
         f"<excerpts>{json.dumps(excerpts_in(batch[0]['context_span'], excerpts), ensure_ascii=False, indent=2)}</excerpts>",
@@ -83,18 +82,17 @@ def run_validation(statements: list, excerpts: list) -> list[dict]:
 # Validation criteria (applied in priority order — first match wins)
 #   0. Validation error: the LLM call itself failed
 #   1. Rephrasing error: rephrased_statement is an empty string
-#   2. Too similar to source: still too close to its excerpt after paraphrasing (paraphrasing.too_close)
-#   3. Not in text: LLM judged the statement not grounded in the excerpt
-#   4. Wrong actor: LLM judged the attribution incorrect
+#   2. Not in text: LLM judged the statement not grounded in the excerpt
+#   3. Wrong actor: LLM judged the attribution incorrect
+# Statements are not paraphrased nor rejected for their closeness to the source since 3.0.0:
+# claim inference distances the claims from the source (obs-karaage#106).
 
-def validate_statement(s, check_similarity=True):
-    """Whether a statement is kept, and why not. `check_similarity` is off when paraphrasing is."""
+def validate_statement(s):
+    """Whether a statement is kept, and why not."""
     if s.get("validation_error"):
         return False, "validation error"
     if not s.get("rephrased_statement", "").strip():
         return False, "rephrasing error"
-    if check_similarity and s.get("final_overlap") and too_close(s["final_overlap"]):
-        return False, "too similar to source"
     if s.get("in_text") != "yes":
         return False, "not found in source text"
     if s.get("actor_correct") == "no":
@@ -102,27 +100,27 @@ def validate_statement(s, check_similarity=True):
     return True, None
 
 
-def apply_validation_filter(validated_statements: list, check_similarity=True) -> list[dict]:
+def apply_validation_filter(validated_statements: list) -> list[dict]:
     for s in validated_statements:
-        s["valid"], s["invalid_reason"] = validate_statement(s, check_similarity)
+        s["valid"], s["invalid_reason"] = validate_statement(s)
     valid_count = sum(1 for s in validated_statements if s["valid"])
     invalid_count = len(validated_statements) - valid_count
     print(f"📦 {valid_count} statement{'s' if valid_count != 1 else ''} retained ({invalid_count} candidate{'s' if invalid_count != 1 else ''} rejected)")
     return validated_statements
 
-def step_7_validate(paraphrased_statements, excerpts, check_similarity=True):
-    validated_statements = run_validation(paraphrased_statements, excerpts)
-    filtered_statements = apply_validation_filter(validated_statements, check_similarity)
-    html_validation_content = validation_monitoring_html(filtered_statements, check_similarity)
+def step_6_validate(rephrased_statements, excerpts):
+    validated_statements = run_validation(rephrased_statements, excerpts)
+    filtered_statements = apply_validation_filter(validated_statements)
+    html_validation_content = validation_monitoring_html(filtered_statements)
     return filtered_statements, html_validation_content
 
-def validation_monitoring_html(validated_statements: list, check_similarity=True) -> str:
+def validation_monitoring_html(validated_statements: list) -> str:
     """Return validation_content for the monitoring report."""
     method_description = (
-        "Each statement is checked against two independent signals, then filtered by four criteria applied in priority order. "
+        "Each statement is checked against two independent signals, then filtered by three criteria applied in priority order. "
         "<ul>"
         "<li><b>LLM grounding check.</b> The model receives the statements in the batches of the rephrasing step, "
-        "each in its final version (paraphrased if it was), with its attributed actor, and the excerpts that "
+        "each as rephrased, with its attributed actor, and the excerpts that "
         "rephrasing had: the statements' own and up to three on each side. "
         "It returns two three-way verdicts per statement: <i>in_text</i> (is its content represented in the "
         "excerpts: what it says the actor holds in its own excerpt, its context in any of them?) "
@@ -130,14 +128,12 @@ def validation_monitoring_html(validated_statements: list, check_similarity=True
         "The statement is checked as the output gives it, so that what rephrasing added to it is caught here.</li>"
         "<li><b>Filtering.</b> A statement is dropped if: "
         "(1) its rephrased form is empty (rephrasing error); "
-        "(2) it is still too close to the source after paraphrasing: shared word pairs above 0.30, or a copied "
-        "stretch of 8 words or more, names and figures not counted (see Paraphrasing); "
-        "(3) <i>in_text</i> is not “yes” (content not found or uncertain); "
-        "(4) <i>actor_correct</i> is “no” (attribution judged wrong; “uncertain” passes).</li>"
+        "(2) <i>in_text</i> is not “yes” (content not found or uncertain); "
+        "(3) <i>actor_correct</i> is “no” (attribution judged wrong; “uncertain” passes).</li>"
         "</ul>"
     )
-    if not check_similarity:
-        method_description += "<p><em>Paraphrasing was turned off for this run, so criterion (2) was not applied.</em></p>"
+    method_description += ("<p>Statements are not paraphrased, nor rejected for being close to the source's wording: "
+                           "claim inference distances the claims from the source (since 3.0.0).</p>")
     content_parts = []
     for entry in validated_statements:
         if entry.get("valid"):
@@ -147,7 +143,7 @@ def validation_monitoring_html(validated_statements: list, check_similarity=True
             reason = html_lib.escape(entry.get("invalid_reason") or "unknown")
             badge = f'<span style="background:#f8d7da;color:#721c24;padding:2px 6px;border-radius:3px;font-size:0.85em">Invalid: {reason}</span><br>'
             opc_att = "style='opacity: 0.3;'"
-        final_rephrased = entry["final_text"] or ""
+        final_rephrased = entry.get("rephrased_statement") or ""
         section = f"<p><code>{entry['id']}</code> {badge}<span {opc_att}><em>{html_lib.escape(entry['actor'])}:</em><br>"
         if entry.get('validation_error'):
             err = html_lib.escape(entry['validation_error'])

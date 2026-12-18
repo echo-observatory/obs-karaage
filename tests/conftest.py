@@ -12,8 +12,8 @@ from karaage.output import output_schema
 DATASET = Path(__file__).parent.parent / "data" / "test-datasets" / "wikinews-piracy-30" / "articles.jsonl"
 ARTICLE_IDS = range(1, 31)   # the 30 articles of the test dataset
 # The articles whose LLM responses are recorded: short ones, so that recording again stays quick.
-# Together they cover each rejection reason, actors with and without a kind, and the articles run
-# without paraphrasing. Quality is measured by the evals, not by these tests.
+# Together they cover the rejection reasons, actors with and without a kind, and the articles run
+# with the narrator's statements and with a topic anchor. Quality is measured by the evals, not by these tests.
 RECORDED_IDS = [3, 4, 5, 15, 22, 26, 28]
 PROFILE = "qwen3.6-35b-a3b"
 RECORDINGS = Path(__file__).parent / "recordings"
@@ -71,12 +71,8 @@ def run_article(articles, resources):
 
 
 def comparable(data: dict) -> dict:
-    """The output without what changes between runs. The paraphrase's cosine comes from embeddings computed
-    on the CPU, whose last digits differ between machines: only whether there is one is compared."""
-    def statement(s):
-        cosine = s["diagnostics"].get("paraphrase_cosine")
-        return {**s, "diagnostics": {**s["diagnostics"], "paraphrase_cosine": cosine is not None}}
-    return {**data, "statements": [statement(s) for s in data["statements"]],
+    """The output without what changes between runs."""
+    return {**data,
             "provenance": {k: v for k, v in data["provenance"].items() if k not in VOLATILE}}
 
 
