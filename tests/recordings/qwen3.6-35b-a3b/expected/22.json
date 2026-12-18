@@ -21,21 +21,6 @@
      1001
     ]
    ]
-  },
-  {
-   "canonical_name": "Greg Maxwell",
-   "aliases": [],
-   "descriptions": [
-    "a contributor to Wikipedia and Wikimedia Commons"
-   ],
-   "kind": "person",
-   "named": true,
-   "spans": [
-    [
-     1508,
-     1640
-    ]
-   ]
   }
  ],
  "statements": [
@@ -45,19 +30,13 @@
    "actor_aliases": [
     "indictment"
    ],
-   "text": "Aaron Swartz was charged by the U.S. District Court in Massachusetts. The charges stem from his actions at MIT, where he entered a computer lab, linked a laptop to the network as a guest user, and executed a script to download files from JSTOR, an academic journal repository. After he was discovered, Swartz gave JSTOR back the hard drive that held the documents. JSTOR plans not to file a civil lawsuit. Swartz was released on a $100,000 unsecured bond after he pleaded not guilty to all charges.",
+   "text": "Aaron Swartz is accused of sneaking a laptop into MIT, connecting it to the MIT network as a guest, and running a script to download files from JSTOR; after being caught, he returned the hard drive containing the downloaded documents to JSTOR, which intends not to pursue civil litigation against him, but he has been indicted by the U.S. District Court in Massachusetts and bailed on a $100,000 unsecured bond after pleading not guilty to all charges.",
    "char_start": 542,
    "char_end": 1001,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.2857,
-    "rouge2_precision_all": 0.3295,
-    "longest_copied_run": 6,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
    }
@@ -71,7 +50,6 @@
    "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
    "context_tokens": 8000,
    "temperature": 0.0,
-   "embedding_model": "intfloat/multilingual-e5-large-instruct",
    "backends": {
     "lmstudio": {
      "model": "qwen/qwen3.6-35b-a3b",
@@ -86,7 +64,6 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.6-35b-a3b",
   "model_reported": "qwen/qwen3.6-35b-a3b",
-  "paraphrase": true,
   "narrator_statements": false,
   "topic_anchor": null,
   "articulation": false

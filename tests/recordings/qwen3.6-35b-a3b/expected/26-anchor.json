@@ -16,7 +16,7 @@
     "ORG"
    ],
    "descriptions": [
-    "the UK's Open Rights Group"
+    "the UK's Open Rights Group (ORG)"
    ],
    "kind": "organisation",
    "named": true,
@@ -51,7 +51,9 @@
   {
    "canonical_name": "Electronic Frontier Foundation",
    "aliases": [],
-   "descriptions": [],
+   "descriptions": [
+    "the Electronic Frontier Foundation"
+   ],
    "kind": "organisation",
    "named": true,
    "spans": [
@@ -63,9 +65,11 @@
   },
   {
    "canonical_name": "Barack Obama",
-   "aliases": [],
+   "aliases": [
+    "Obama"
+   ],
    "descriptions": [
-    "Obama administration"
+    "Barack Obama"
    ],
    "kind": "person",
    "named": true,
@@ -95,7 +99,7 @@
    "canonical_name": "Accessnow.org",
    "aliases": [],
    "descriptions": [
-    "US-based pressure group"
+    "US-based pressure group Accessnow.org"
    ],
    "kind": "organisation",
    "named": true,
@@ -110,7 +114,7 @@
    "canonical_name": "Wikileaks",
    "aliases": [],
    "descriptions": [
-    "whistleblowing site"
+    "whistleblowing site Wikileaks"
    ],
    "kind": "organisation",
    "named": true,
@@ -131,31 +135,25 @@
     "Open Rights Group",
     "ORG"
    ],
-   "text": "Karel de Gucht, who serves as the European Trade Commissioner, has delayed any choices regarding the Commission's future actions on the Anti-Counterfeiting Trade Agreement. These decisions will wait until the European Court of Justice issues a ruling on whether the agreement aligns with European law.",
+   "text": "European Trade Commissioner Karel de Gucht deferred decisions on the Commission's next steps regarding the Anti-Counterfeiting Trade Agreement until after a European Court of Justice ruling on the deal's compatibility with European law.",
    "char_start": 0,
    "char_end": 1819,
    "valid": true,
    "rejection_reason": null,
    "articulation": {
-    "category": "text",
-    "connection": "ACTA aimed to enforce copyright and trademark laws against online infringement, so its legal review determines whether such enforcement mechanisms can legally restrict file sharing and digital rights.",
-    "quote": "Karel de Gucht, current European Commissioner for Trade, deferred any decision as to how the Commission will move forward until after a ruling from the European Court of Justice on ACTA's compatibility with European law.",
+    "category": "general_knowledge",
+    "connection": "The Anti-Counterfeiting Trade Agreement (ACTA) targeted file-sharing platforms like The Pirate Bay and imposed restrictions on media devices, which directly affected the people who copy and share media and software.",
+    "quote": null,
     "attempts": [
      {
-      "connection": "ACTA aimed to enforce copyright and trademark laws against online infringement, so its legal review determines whether such enforcement mechanisms can legally restrict file sharing and digital rights.",
-      "quote": "Karel de Gucht, current European Commissioner for Trade, deferred any decision as to how the Commission will move forward until after a ruling from the European Court of Justice on ACTA's compatibility with European law.",
+      "connection": "The Anti-Counterfeiting Trade Agreement (ACTA) targeted file-sharing platforms like The Pirate Bay and imposed restrictions on media devices, which directly affected the people who copy and share media and software.",
+      "quote": "one part of the document was 'a 'Pirate Bay killer' ', and the then-leaked draft would force internet service providers to provide 'perfunctionary disclosure of customer information' and would 'likely outlaw multi-region CD/DVD players.'",
       "verdict": "substantive",
-      "reason": "The connection explicitly links the specific legal review of ACTA (the statement's subject) to the topic's core concepts of 'copyright', 'online infringement', and 'file sharing' by explaining that the review determines if these enforcement mechanisms can legally restrict such activities. This is a concrete, substantive link supported by the excerpts which mention ACTA's focus on copyright/trademark and fears regarding 'copyright-infringing content'."
+      "reason": "The connection explicitly links ACTA to 'file-sharing platforms like The Pirate Bay' and 'people who copy and share media', which directly addresses the specific subject of the topic (piracy, file sharing, and the people/platforms involved) using concrete details found in the excerpts (Excerpt 3 mentions 'Pirate Bay' and Excerpt 1/3 discuss restrictions on devices and content)."
      }
     ]
    },
    "diagnostics": {
-    "rouge2_precision": 0.0909,
-    "rouge2_precision_all": 0.3478,
-    "longest_copied_run": 2,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -167,7 +165,7 @@
     "Charles Arthur",
     "Arthur"
    ],
-   "text": "The Anti-Counterfeiting Trade Agreement failed to survive the massive online backlash because its unclear language and closed-door negotiations sparked broad public opposition.",
+   "text": "The Anti-Counterfeiting Trade Agreement never stood a chance against the internet tidal wave of opposition due to its vague wording and secretive negotiation, which raised concerns about travelers' electronic devices being searched for copyright-infringing content at border checkpoints.",
    "char_start": 0,
    "char_end": 1819,
    "valid": true,
@@ -179,12 +177,6 @@
     "attempts": []
    },
    "diagnostics": {
-    "rouge2_precision": 0.0556,
-    "rouge2_precision_all": 0.1739,
-    "longest_copied_run": 2,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -195,19 +187,13 @@
    "actor_aliases": [
     "Electronic Frontier Foundation"
    ],
-   "text": "The government withheld public access to the draft Anti-Counterfeiting Trade Agreement by classifying over 800 pages of related material for national security reasons, even after freedom of information requests were submitted.",
+   "text": "More than 800 pages of material related to the Anti-Counterfeiting Trade Agreement were classified in the interest of national security, with both the Bush and Obama administrations denying freedom of information requests to keep the draft and related documents secret.",
    "char_start": 1819,
    "char_end": 2992,
    "valid": false,
    "rejection_reason": "wrong actor attribution",
    "articulation": null,
    "diagnostics": {
-    "rouge2_precision": 0.2917,
-    "rouge2_precision_all": 0.2903,
-    "longest_copied_run": 4,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "no"
    }
@@ -216,33 +202,28 @@
    "id": "26-s4",
    "actor": "Barack Obama",
    "actor_aliases": [
-    "Barack Obama"
+    "Barack Obama",
+    "Obama"
    ],
-   "text": "The Obama administration claimed that national security issues warranted the secrecy of the full Anti-Counterfeiting Trade Agreement draft and associated papers, in response to freedom of information requests.",
+   "text": "National security concerns justified keeping the entire Anti-Counterfeiting Trade Agreement draft and related documents secret, as asserted by the Obama administration in response to freedom of information requests.",
    "char_start": 1819,
    "char_end": 2992,
    "valid": true,
    "rejection_reason": null,
    "articulation": {
     "category": "text",
-    "connection": "The secrecy surrounding ACTA's drafting prevented public scrutiny of its provisions, which included measures to combat copyright infringement and counterfeiting, thereby fueling opposition to the agreement's impact on file sharing and digital rights.",
-    "quote": "access was denied with the Obama administration asserting that national security concerns justified the entire draft and related documents remaining secret.",
+    "connection": "The secrecy surrounding ACTA's draft prevented public scrutiny of its provisions, which included measures to combat online piracy and file sharing by forcing internet service providers to disclose customer information.",
+    "quote": "the Obama administration asserting that national security concerns justified the entire draft and related documents remaining secret",
     "attempts": [
      {
-      "connection": "The secrecy surrounding ACTA's drafting prevented public scrutiny of its provisions, which included measures to combat copyright infringement and counterfeiting, thereby fueling opposition to the agreement's impact on file sharing and digital rights.",
-      "quote": "access was denied with the Obama administration asserting that national security concerns justified the entire draft and related documents remaining secret.",
+      "connection": "The secrecy surrounding ACTA's draft prevented public scrutiny of its provisions, which included measures to combat online piracy and file sharing by forcing internet service providers to disclose customer information.",
+      "quote": "the Obama administration asserting that national security concerns justified the entire draft and related documents remaining secret",
       "verdict": "substantive",
-      "reason": "The connection explicitly links the secrecy of ACTA to its provisions on 'copyright infringement' and 'counterfeiting', which directly addresses the topic's focus on piracy, file sharing, and digital rights management. It asserts concrete facts (that ACTA contained these measures and that secrecy fueled opposition) supported by the excerpts mentioning the agreement's nature, the leaked draft's description as a 'Pirate Bay killer', and the public opposition."
+      "reason": "The connection explicitly links the statement's subject (ACTA's secrecy) to the topic's subject (piracy and file sharing) by identifying a specific provision of the agreement (forcing ISPs to disclose customer information) as a measure to combat online piracy, which is a concrete detail supported by the excerpts."
      }
     ]
    },
    "diagnostics": {
-    "rouge2_precision": 0.2857,
-    "rouge2_precision_all": 0.3214,
-    "longest_copied_run": 3,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -253,19 +234,31 @@
    "actor_aliases": [
     "Accessnow.org"
    ],
-   "text": "According to Accessnow.org, a pressure group based in the United States, the Anti-Counterfeiting Trade Agreement provides the United States with a structural competitive advantage over other countries.",
+   "text": "The Anti-Counterfeiting Trade Agreement grants the United States a structural competitive advantage over other countries, as indicated by the US-based pressure group Accessnow.org.",
    "char_start": 1819,
    "char_end": 2992,
-   "valid": false,
-   "rejection_reason": "too similar to source",
-   "articulation": null,
+   "valid": true,
+   "rejection_reason": null,
+   "articulation": {
+    "category": "unarticulable",
+    "connection": null,
+    "quote": null,
+    "attempts": [
+     {
+      "connection": "ACTA's provisions on intellectual property enforcement and digital rights management would favor US rights holders, thereby influencing the global landscape of file sharing and piracy by imposing stricter controls on copying and distribution.",
+      "quote": "The trade agreement, which US-based pressure group Accessnow.org described as 'giving the U.S. a structural competitive advantage over other countries'",
+      "verdict": "shallow",
+      "reason": "The connection asserts that ACTA favors US rights holders and influences file sharing by imposing stricter controls, but the provided excerpts only state that Accessnow.org described ACTA as giving the US a 'structural competitive advantage' without explaining the mechanism (favoring rights holders) or linking it to file sharing/piracy dynamics. The specific causal link between 'competitive advantage' and 'influencing file sharing' is not stated in the text and relies on external assumptions."
+     },
+     {
+      "connection": "ACTA imposes stricter intellectual property enforcement and digital rights management measures, which benefit US rights holders by restricting the copying and distribution of media and software, thereby influencing the global landscape of piracy and file sharing.",
+      "quote": "The trade agreement, which US-based pressure group Accessnow.org described as 'giving the U.S. a structural competitive advantage over other countries'",
+      "verdict": "shallow",
+      "reason": "The connection asserts that ACTA benefits US rights holders by restricting copying and distribution, but the provided excerpts only state that Accessnow.org described ACTA as giving the US a 'structural competitive advantage' without explaining the mechanism or linking it to piracy/file sharing dynamics. The specific claim about benefiting rights holders through DRM restrictions is not supported by the text."
+     }
+    ]
+   },
    "diagnostics": {
-    "rouge2_precision": 0.5833,
-    "rouge2_precision_all": 0.5357,
-    "longest_copied_run": 7,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -276,7 +269,7 @@
    "actor_aliases": [
     "Wikileaks"
    ],
-   "text": "According to Wikileaks, a leaked draft of the Anti-Counterfeiting Trade Agreement included measures that would act as a 'Pirate Bay killer,' require internet service providers to reveal customer details, and probably ban multi-region CD and DVD players.",
+   "text": "A leaked draft of the Anti-Counterfeiting Trade Agreement contained provisions that would force internet service providers to disclose customer information and likely outlaw multi-region CD/DVD players, effectively targeting platforms like The Pirate Bay, according to analysis by Wikileaks.",
    "char_start": 2992,
    "char_end": 3229,
    "valid": true,
@@ -288,12 +281,6 @@
     "attempts": []
    },
    "diagnostics": {
-    "rouge2_precision": 0.2593,
-    "rouge2_precision_all": 0.2895,
-    "longest_copied_run": 4,
-    "paraphrase_cosine": true,
-    "paraphrase_same_meaning": "yes",
-    "paraphrased": true,
     "in_text": "yes",
     "actor_correct": "yes"
    }
@@ -307,7 +294,6 @@
    "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
    "context_tokens": 8000,
    "temperature": 0.0,
-   "embedding_model": "intfloat/multilingual-e5-large-instruct",
    "backends": {
     "lmstudio": {
      "model": "qwen/qwen3.6-35b-a3b",
@@ -322,7 +308,6 @@
   "backend": "lmstudio",
   "model": "qwen/qwen3.6-35b-a3b",
   "model_reported": "qwen/qwen3.6-35b-a3b",
-  "paraphrase": true,
   "narrator_statements": false,
   "topic_anchor": "The discussion is about piracy and file sharing: the people who copy, share and download media and software, the peer-to-peer networks and platforms they use, the rights holders whose works are copied, and the digital rights management that restricts what can be done with a file. Copyright law comes into it insofar as it governs the online distribution and downloading of these works.",
   "articulation": true
