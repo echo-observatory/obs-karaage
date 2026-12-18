@@ -291,6 +291,7 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
     )
 
     content_parts = []
+    number = 0   # statements are numbered in this order when rephrasing builds them (s1, s2, ...)
     for entry in all_statements:
         idx = entry["excerpt_index"]
         excerpt = excerpts[idx]
@@ -298,7 +299,8 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
         statements_html = ""
         for actor, stmts in entry["statements"].items():
             for stmt in stmts:
-                statements_html += html_lib.escape(stmt)
+                number += 1
+                statements_html += f"<code>s{number}</code> " + html_lib.escape(stmt)
                 statements_html += f"<br>— <em>{html_lib.escape(actor)}</em><br><br>"
         content_parts.append(f"<section>{excerpt_html}{statements_html}</section>")
 

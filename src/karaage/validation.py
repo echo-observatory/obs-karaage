@@ -1,4 +1,5 @@
 import html as html_lib
+from karaage.output import statement_label
 import json
 from pydantic import BaseModel, create_model
 from typing import Literal
@@ -144,7 +145,7 @@ def validation_monitoring_html(validated_statements: list) -> str:
             badge = f'<span style="background:#f8d7da;color:#721c24;padding:2px 6px;border-radius:3px;font-size:0.85em">Invalid: {reason}</span><br>'
             opc_att = "style='opacity: 0.3;'"
         final_rephrased = entry.get("rephrased_statement") or ""
-        section = f"<p><code>{entry['id']}</code> {badge}<span {opc_att}><em>{html_lib.escape(entry['actor'])}:</em><br>"
+        section = f"<p><code>{statement_label(entry)}</code> {badge}<span {opc_att}><em>{html_lib.escape(entry['actor'])}:</em><br>"
         if entry.get('validation_error'):
             err = html_lib.escape(entry['validation_error'])
             section += f'<em style="color:red">[VALIDATION ERROR: {err}]</em><br>'

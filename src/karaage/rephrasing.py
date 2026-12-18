@@ -36,6 +36,7 @@ What the step is for, and why its rules are as they are (#81):
 import json
 import logging
 import html as html_lib
+from karaage.output import statement_label
 from tqdm import tqdm
 from pydantic import BaseModel, Field, create_model
 from karaage import llm
@@ -287,7 +288,7 @@ def rephrasing_monitoring_html(statements: list, main_point: str, topic_anchor: 
             error = html_lib.escape(entry.get('rephrasing_error', 'unknown error'))
             rephrased = f'<em style="color:red">[ERROR: {error}]</em>'
         content_parts.append(
-            f"<p><code>{entry['id']}</code> "
+            f"<p><code>{statement_label(entry)}</code> "
             f"<strong>{html_lib.escape(entry['statement'])}</strong><br>"
             f"<code>Rephrased:</code> {rephrased}<br>"
             f"— {html_lib.escape(entry['actor'])}</p>"

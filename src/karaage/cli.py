@@ -63,9 +63,11 @@ def read_topic_anchor(path: Path) -> str:
 
 def run(args, parser) -> int:
     """`karaage run`: one output per document of a JSONL file. Exit code 1 if a document failed."""
-    from karaage.batch import InputError, parse_fields, read_documents, run_documents
+    from karaage.batch import InputError, check_report_names, parse_fields, read_documents, run_documents
     try:
         documents = read_documents(args.input, parse_fields(args.field))
+        if args.report:
+            check_report_names(documents)
     except (InputError, OSError) as e:
         parser.error(str(e))
     try:
@@ -102,7 +104,7 @@ def main(argv=None) -> int:
         "run",
         help="run Karaage on a JSONL file of documents",
         description="Run Karaage on a JSONL file, one document per line with an id, a text, and optionally "
-                    "a title, a published_at date and narrator_statements. Writes <id>.json per document, and <id>.html with --report. "
+                    "a title, a published_at date and narrator_statements. Writes <id>.json per document, and with --report <id>.html and the run's overview, index.html. "
                     "Documents whose output is already ok are skipped, so running the same command again "
                     "resumes an interrupted run and retries the documents that failed. The backend comes "
                     "from KARAAGE_* environment variables or a .env file.",
@@ -113,7 +115,8 @@ def main(argv=None) -> int:
         "--profile",
         help="a shipped profile name or a file (default: KARAAGE_PROFILE, or the default profile)",
     )
-    run_parser.add_argument("--report", action="store_true", help="also write the HTML report of each document")
+    run_parser.add_argument("--report", action="store_true",
+                            help="also write the HTML report of each document, and the run's overview, index.html")
     run_parser.add_argument(
         "--narrator-statements", action="store_true",
         help="also extract the statements of the text's own voice (base_author), and of the sources it "

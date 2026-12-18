@@ -29,6 +29,7 @@ What the step is for, and why it is built as it is:
 """
 
 import html as html_lib
+from karaage.output import statement_label
 import logging
 import re
 from typing import Literal
@@ -220,11 +221,11 @@ def articulation_monitoring_html(statements: list, topic_anchor: str) -> str:
         a = s.get("articulation")
         if a is None:
             error = html_lib.escape(s.get("articulation_error", "no articulation"))
-            parts.append(f"<p><code>{s['id']}</code> <em style=\"color:red\">[ERROR: {error}]</em></p>")
+            parts.append(f"<p><code>{statement_label(s)}</code> <em style=\"color:red\">[ERROR: {error}]</em></p>")
             continue
         badge = (f'<span style="background:{colours[a["category"]]};padding:2px 6px;border-radius:3px;'
                  f'font-size:0.85em">{a["category"].replace("_", " ")}</span>')
-        part = (f"<p><code>{s['id']}</code> {badge} <em>{html_lib.escape(s['actor'])}:</em> "
+        part = (f"<p><code>{statement_label(s)}</code> {badge} <em>{html_lib.escape(s['actor'])}:</em> "
                 f"{html_lib.escape(s['rephrased_statement'])}<br>")
         if a["connection"]:
             part += f"<strong>Connection:</strong> {html_lib.escape(a['connection'])}<br>"
