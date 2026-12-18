@@ -11,8 +11,9 @@ Recording an article rewrites its file from scratch. One article alone:
     KARAAGE_LLM_MODE=record uv run pytest "tests/test_articles.py::test_article[26]"
 
 Three short articles are also run without paraphrasing, recorded as
-<id>-no-paraphrase.json, and two with the narrator's statements, recorded as
-<id>-narrator.json; they are recorded with the others.
+<id>-no-paraphrase.json, two with the narrator's statements, recorded as
+<id>-narrator.json, and two with a topic anchor, recorded as <id>-anchor.json;
+they are recorded with the others.
 
 After a change to the output alone, which changes no LLM request, rewrite the
 expected outputs from a replay instead:
@@ -25,6 +26,7 @@ import json
 import logging
 import os
 import re
+from pathlib import Path
 
 import pytest
 from openai.types.chat import ChatCompletion
@@ -112,6 +114,46 @@ def test_article_with_narrator_statements(article_id, articles, resources):
     assert data["provenance"]["narrator_statements"] is True
     assert "base_author" in {s["actor"] for s in data["statements"]}
     compare_with_expected(name, data, resources)
+
+
+# Short articles also run with a topic anchor, which rephrasing takes as a nudge (#88) and
+# articulation connects each valid statement to (#105). The anchor is in tests/topic-anchor.jsonl.
+WITH_ANCHOR = [22, 26]
+ANCHOR = json.loads((Path(__file__).parent / "topic-anchor.jsonl").read_text(encoding="utf-8"))["topic_anchor"]
+
+
+@pytest.mark.parametrize("article_id", WITH_ANCHOR)
+def test_article_with_a_topic_anchor(article_id, articles, resources):
+    """Recorded as `<id>-anchor`; one alone: "tests/test_articles.py::test_article_with_a_topic_anchor[26]"."""
+    name = f"{article_id}-anchor"
+    resources.client.use_recording(name)
+    result = karaage.run(as_document(articles[article_id]), resources, topic_anchor=ANCHOR)
+    data = result.data
+    check_output(data, articles[article_id]["text"])
+    assert data["provenance"]["topic_anchor"] == ANCHOR and data["provenance"]["articulation"] is True
+    assert "articulation" in data["provenance"]["step_seconds"]
+    for s in data["statements"]:
+        assert (s["articulation"] is not None) == s["valid"], s["id"]
+    assert ANCHOR in result.html_report.split('<a name="articulation"></a>')[1]
+    compare_with_expected(name, data, resources)
+
+
+def test_articulation_can_be_turned_off(articles, resources):
+    # Rephrasing still gets the anchor: its answers are replayed from the article's -anchor recording.
+    resources.client.use_recording("26-anchor")
+    result = karaage.run(as_document(articles[26]), resources, topic_anchor=ANCHOR, articulation=False)
+    data = result.data
+    check_output(data, articles[26]["text"])
+    assert data["provenance"]["articulation"] is False and "articulation" not in data["provenance"]["step_seconds"]
+    assert all(s["articulation"] is None for s in data["statements"])
+    assert "Articulation didn't run: it was turned off." in result.html_report
+
+
+def test_without_an_anchor_articulation_doesnt_run(articles, run_article):
+    data = run_article(26).data
+    assert data["provenance"]["articulation"] is False
+    assert all(s["articulation"] is None for s in data["statements"])
+    assert "Articulation didn't run: no topic anchor was given." in run_article(26).html_report
 
 
 def compare_with_expected(name: str, data: dict, resources) -> None:

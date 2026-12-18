@@ -1,0 +1,84 @@
+{
+ "document_id": "22",
+ "status": "ok",
+ "errors": [],
+ "warnings": [],
+ "text_length": 1640,
+ "text_sha256": "304e2cebefdff49a89687195d4aadc4fdb8952f81acc921b87fe2b0bf11d0aa5",
+ "main_point": "Aaron Swartz's arrest for downloading JSTOR articles highlights the conflict between open access advocates and restrictive academic publishing, raising stakes for digital freedom and legal consequences for information sharing.",
+ "main_point_method": "single",
+ "attribution_splits": [],
+ "actors": [
+  {
+   "canonical_name": "indictment",
+   "aliases": [],
+   "descriptions": [],
+   "kind": null,
+   "named": true,
+   "spans": [
+    [
+     542,
+     1001
+    ]
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "22-s1",
+   "actor": "indictment",
+   "actor_aliases": [
+    "indictment"
+   ],
+   "text": "According to the charges filed against Aaron Swartz, he accessed a computer laboratory at the Massachusetts Institute of Technology. He then linked a laptop to the MIT network under guest status. Finally, he executed a script to retrieve documents from the JSTOR academic journal archive.",
+   "char_start": 542,
+   "char_end": 1001,
+   "valid": true,
+   "rejection_reason": null,
+   "articulation": {
+    "category": "explicit",
+    "connection": null,
+    "quote": null,
+    "attempts": []
+   },
+   "diagnostics": {
+    "rouge2_precision": 0.1034,
+    "rouge2_precision_all": 0.1136,
+    "longest_copied_run": 3,
+    "paraphrase_cosine": true,
+    "paraphrase_same_meaning": "yes",
+    "paraphrased": true,
+    "in_text": "yes",
+    "actor_correct": "yes"
+   }
+  }
+ ],
+ "provenance": {
+  "tool": "karaage",
+  "profile": "qwen3.6-35b-a3b",
+  "profile_settings": {
+   "name": "qwen3.6-35b-a3b",
+   "description": "Qwen3.6 35B-A3B on LM Studio, MLX 4-bit, with reasoning off. Default profile: a mixture-of-experts model, faster than Qwen3.5 9B and more accurate in the attribution eval.",
+   "context_tokens": 8000,
+   "temperature": 0.0,
+   "embedding_model": "intfloat/multilingual-e5-large-instruct",
+   "backends": {
+    "lmstudio": {
+     "model": "qwen/qwen3.6-35b-a3b",
+     "reasoning_off": "request-parameter",
+     "format": "mlx",
+     "quantization": "4bit"
+    }
+   },
+   "seed": null,
+   "custom": false
+  },
+  "backend": "lmstudio",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "model_reported": "qwen/qwen3.6-35b-a3b",
+  "paraphrase": true,
+  "narrator_statements": false,
+  "topic_anchor": "The discussion is about piracy and file sharing: the people who copy, share and download media and software, the peer-to-peer networks and platforms they use, the rights holders whose works are copied, and the digital rights management that restricts what can be done with a file. Copyright law comes into it insofar as it governs the online distribution and downloading of these works.",
+  "articulation": true
+ }
+}
