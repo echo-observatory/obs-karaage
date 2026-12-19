@@ -298,7 +298,7 @@ def excerpts_monitoring_html(
                 for actor, pct in p["actor_pcts"].items()
             )
             info = f'HHI: {p["hhi"]:.1f}% — {actors_str}'
-            body_parts.append(f"<h3>Excerpt {excerpt_idx + 1} [{seg_range}]</h3>\n")
+            body_parts.append(f'<h3 id="excerpt-{excerpt_idx + 1}">Excerpt {excerpt_idx + 1} [{seg_range}]</h3>\n')
             body_parts.append(f"<i>{info}</i>\n")
             body_parts.append("<p>")
             current_excerpt_idx = excerpt_idx

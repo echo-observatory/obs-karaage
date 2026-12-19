@@ -2,8 +2,9 @@
 
 Karaage doesn't assemble bundles (docs/design-1.1.0.md, section 1). This test is a
 minimal bundle builder following the mapping of section 6.4, to check that the
-outputs fit snapshot specification 1.0. It needs the validator, installed from a
-clone of obs-corpus-snapshot next to this repo, for this run only:
+outputs, and the reports, fit snapshot specification 2.0 (a draft, on the main
+branch of obs-corpus-snapshot). It needs the validator, installed from a clone of
+obs-corpus-snapshot next to this repo, for this run only:
 
     uv run --with ../obs-corpus-snapshot pytest tests/test_snapshot.py
 """
@@ -14,6 +15,7 @@ import json
 import pytest
 
 import karaage
+from karaage.batch import write_overview
 from conftest import RECORDED_IDS
 
 obs_corpus_snapshot = pytest.importorskip(
@@ -36,8 +38,8 @@ FIELDS = {
         ("url", "string", False, "Public URL of the document.", {}),
         ("language", "string", False, "BCP 47 language tag of the document.", {}),
         ("main_point", "string", False, "The document's main point, as identified by Karaage.", {}),
-        ("monitoring_report_path", "string", False,
-         "Path of the latest processing monitoring report, relative to the bundle root and starting with monitoring/.", {}),
+        ("inference_status", "string", False, "How statement inference went on the document.",
+         {"enum": ["ok", "partial", "failed"]}),
     ],
     "inferred_actors": [
         ("id", "string", True, "Actor id, unique in the snapshot.", {}),
@@ -48,7 +50,9 @@ FIELDS = {
     "inferred_statements": [
         ("id", "string", True, "Statement id, unique in the snapshot.", {}),
         ("source_document_id", "string", True, "Document the statement was inferred from.", {}),
-        ("claim_id", "string", False, "Claim the statement belongs to; null when set aside.", {}),
+        ("claim_id", "string", False, "Claim the statement belongs to; null when it is in no claim.", {}),
+        ("claim_status", "string", True, "Whether the statement is in a claim: claimed, set-aside or claim-rejected.",
+         {"enum": ["claimed", "set-aside", "claim-rejected"]}),
         ("text", "string", True, "The statement, in English.", {}),
         ("inferred_at", "datetime", True, "When the statement was inferred (UTC).", {}),
         ("inference_tool", "string", True, "Name of the statement inference tool.", {}),
@@ -70,6 +74,11 @@ FIELDS = {
         ("inference_version", "string", True, "Version of the claim inference tool.", {}),
     ],
 }
+# Sharing labels (specification, section 4.6): the source's words are restricted, and so are Karaage's
+# main point and statements, which can be close to them; the rest is public.
+RESTRICTED = {("source_documents", "text"), ("source_documents", "main_point"), ("inferred_statements", "text")}
+STATEMENTS_REPORT = "reports/statements"
+
 KEYS = {
     "inferred_statements": [
         {"fields": ["source_document_id"], "reference": {"resource": "source_documents", "fields": ["id"]}},
@@ -81,7 +90,7 @@ KEYS = {
 }
 
 
-def schema_field(name, type_, required, description, constraints):
+def schema_field(resource, name, type_, required, description, constraints):
     field = {"name": name, "type": type_}
     if type_ == "datetime":
         field["format"] = TIMESTAMP_FORMAT
@@ -90,13 +99,14 @@ def schema_field(name, type_, required, description, constraints):
     constraints = {"required": True, **constraints} if required else constraints
     if constraints:
         field["constraints"] = constraints
-    return {**field, "description": description}
+    sharing = "restricted" if (resource, name) in RESTRICTED else "public"
+    return {**field, "description": description, "sharing": sharing}
 
 
 def descriptor(profile: str, profile_settings: dict) -> dict:
     resources = []
     for name, fields in FIELDS.items():
-        schema = {"fields": [schema_field(*f) for f in fields], "primaryKey": ["id"]}
+        schema = {"fields": [schema_field(name, *f) for f in fields], "primaryKey": ["id"]}
         if name in KEYS:
             schema["foreignKeys"] = KEYS[name]
         resources.append({"name": name, "type": "table", "path": f"data/{name}.csv", "format": "csv",
@@ -107,7 +117,7 @@ def descriptor(profile: str, profile_settings: dict) -> dict:
         "title": "Karaage outputs on the wikinews-piracy-30 test dataset",
         "created": UPDATED_AT,
         "snapshot": {
-            "spec_version": "1.0.0",
+            "spec_version": "2.0.0",
             "producer": {"name": "obs-karaage tests/test_snapshot.py", "version": karaage.__version__},
             "statement_inference": {
                 "description": f"Statements inferred by Karaage {karaage.__version__} with profile {profile}.",
@@ -115,6 +125,13 @@ def descriptor(profile: str, profile_settings: dict) -> dict:
                 "profile_settings": profile_settings,
             },
             "claim_inference": {"description": "None: this bundle has no claims, so every statement is set aside."},
+            "reports": [{
+                "path": f"{STATEMENTS_REPORT}/index.html", "step": "Infer statements", "mediatype": "text/html",
+                "description": "Karaage's run overview, with a page per document that anchors each statement.",
+                "links": {"source_documents": f"{STATEMENTS_REPORT}/{{id}}.html",
+                          "inferred_statements": f"{STATEMENTS_REPORT}/{{source_document_id}}.html#{{id}}"},
+            }],
+            "files": [{"path": "reports/", "sharing": "restricted"}],
         },
         "resources": resources,
     }
@@ -132,21 +149,22 @@ def test_outputs_make_a_valid_snapshot(tmp_path, articles, run_article, resource
     if resources.client.mode != "replay":
         pytest.skip("converts replayed outputs")
     (tmp_path / "data").mkdir()
-    (tmp_path / "monitoring").mkdir()
+    reports = tmp_path / STATEMENTS_REPORT
     documents, statements = [], []
     for article_id in RECORDED_IDS:
         article, result = articles[article_id], run_article(article_id)
         data, provenance = result.data, result.data["provenance"]
-        report_path = f"monitoring/{data['document_id']}.html"
-        (tmp_path / report_path).write_text(result.html_report, encoding="utf-8")
+        # Karaage's own writer, as karaage run --report: the page, its assets and its output (for the overview).
+        karaage.save(result, data_path=reports / f"{data['document_id']}.json",
+                     html_path=reports / f"{data['document_id']}.html", overview="index.html")
         documents.append({
             "id": data["document_id"], "text": article["text"], "origin_system": "wikinews",
             "origin_id": str(article["page_id"]), "type": "article", "updated_at": UPDATED_AT,
             "published_at": article["date"], "title": article["title"], "url": article["url"], "language": "en",
-            "main_point": data["main_point"], "monitoring_report_path": report_path,
+            "main_point": data["main_point"], "inference_status": data["status"],
         })
         statements += [{
-            "id": s["id"], "source_document_id": data["document_id"], "claim_id": None,
+            "id": s["id"], "source_document_id": data["document_id"], "claim_id": None, "claim_status": "set-aside",
             "text": s["text"], "inferred_at": provenance["inferred_at"],
             "inference_tool": provenance["tool"], "inference_version": provenance["version"],
             "source_text_length": data["text_length"], "char_start": s["char_start"], "char_end": s["char_end"],
@@ -154,6 +172,12 @@ def test_outputs_make_a_valid_snapshot(tmp_path, articles, run_article, resource
             "inference_profile": provenance["profile"],
         } for s in data["statements"] if s["valid"]]   # the bundle builder drops rejected statements
 
+    write_overview([{"id": d["id"]} for d in documents], reports, {
+        "version": karaage.__version__, "commit": karaage.__commit_id__, "provenance": resources.client.provenance(),
+        "topic_anchor": None, "articulation": True, "narrator_statements": False, "written_at": UPDATED_AT})
+    (tmp_path / "reports" / "index.html").write_text(
+        '<!doctype html><html lang="en"><meta charset="utf-8"><title>Reports</title>'
+        '<p><a href="statements/index.html">Statement inference</a></p></html>\n', encoding="utf-8")
     write_table(tmp_path, "source_documents", documents)
     write_table(tmp_path, "inferred_actors", [])       # reconciled actors come from claim inference
     write_table(tmp_path, "inferred_statements", statements)

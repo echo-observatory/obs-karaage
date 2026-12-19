@@ -15,6 +15,7 @@ authors = [{ name = "DTU RSO Observatory" }]
 dependencies = [
     "benepar==0.2.0",
     "en-core-web-md @ https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.8.0/en_core_web_md-3.8.0-py3-none-any.whl",
+    "obs-report-style @ git+https://github.com/echo-observatory/obs-report-style@v1.0.0",
     "openai>=3,<4",
     "pydantic>=2,<3",
     "python-dotenv>=1.2.4",
@@ -36,7 +37,7 @@ version-file = "src/karaage/_version.py"
 [tool.hatch.build.hooks.custom]
 
 [tool.hatch.metadata]
-# Needed for the spaCy model, which is not on PyPI.
+# Needed for the spaCy model and obs-report-style, which are not on PyPI.
 allow-direct-references = true
 
 [tool.hatch.build.targets.wheel]

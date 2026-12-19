@@ -27,6 +27,7 @@ import os
 import re
 from pathlib import Path
 
+import obs_report_style
 import pytest
 from openai.types.chat import ChatCompletion
 
@@ -42,7 +43,8 @@ def test_article(article_id, articles, run_article, resources):
     check_output(data, text)
     excerpts = {p["text"] for p in result.excerpts}
     assert all(text[s["char_start"]:s["char_end"]] in excerpts for s in data["statements"])
-    assert "<link" not in result.html_report   # self-contained
+    assert f'href="assets/{obs_report_style.CSS_NAME}"' in result.html_report   # the shared style, next to the page
+    assert not re.search(r'<(link|script)[^>]+(href|src)="(https?:)?//', result.html_report)   # nothing fetched: opens offline
     assert {a["canonical_name"]: joined(a["spans"]) for a in data["actors"] if a["spans"]} == \
         report_attribution(result.html_report, text)
     assert data["provenance"]["narrator_statements"] is False   # the default (#57)
@@ -63,7 +65,7 @@ def joined(spans: list) -> list:
 
 def report_attribution(report: str, text: str) -> dict:
     """The spans that the report's attribution section marks, by actor name."""
-    section = report.split('<a name="attribution"></a>')[1].split("<a name=")[0]
+    section = report.split('<h2 id="attribution">')[1].split("<h2 ")[0]
     marked_text = re.findall(r"<p>(.*?)</p>", section, re.DOTALL)[-1]
     spans, offset = {}, 0
     for name, marked, unmarked in re.findall(r'<mark class="actor\d+" title="([^"]*)">(.*?)</mark>|<span>(.*?)</span>',
@@ -114,7 +116,7 @@ def test_article_with_a_topic_anchor(article_id, articles, resources):
     assert "articulation" in data["provenance"]["step_seconds"]
     for s in data["statements"]:
         assert (s["articulation"] is not None) == s["valid"], s["id"]
-    assert ANCHOR in result.html_report.split('<a name="articulation"></a>')[1]
+    assert ANCHOR in result.html_report.split('<h2 id="articulation">')[1]
     compare_with_expected(name, data, resources)
 
 
