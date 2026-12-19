@@ -233,7 +233,7 @@ Each document gets `<id>.json`, plus `<id>.html` (the report) when asked for.
   - ASCII letters and digits, `-`, `_`, `.` and `~` are kept; anything else, `%` included, is percent-encoded, e.g. `a/b` → `a%2Fb.json`. A leading `.` is encoded too.
   - Ids that differ only by case are refused, since some file systems ignore case.
 - **Writing:** each file is written whole or not at all, and the report before the output, so an interrupted run leaves no partial files.
-- **Report:** self-contained, with CSS inlined rather than loaded from a CDN, so it can be copied into a bundle and opened offline.
+- **Report:** self-contained, with CSS inlined rather than loaded from a CDN, so it can be copied into a bundle and opened offline. Since #114, it loads the pipeline's shared style (obs-report-style) from an `assets/` folder written next to it instead: copied with its folder, it still opens offline.
 
 ### 6.2 Document status
 

@@ -337,51 +337,66 @@ def _run_line(provenance: dict) -> str:
                            f"{provenance['inferred_at']}")
 
 
-def build_html_report(data: dict, actor_styles: str, sections: list) -> str:
-    """The report of one document, self-contained so that it opens offline.
+# Where the shared style's files go, next to the pages that link to them (obs-report-style).
+ASSETS = "assets"
+H3_WITH_ID = re.compile(r'<h3 id="([^"]+)">(.*?)</h3>', re.S)
 
-    data: the document's output. sections: list of {"title": str, "html": str}.
+
+def write_assets(report_dir) -> None:
+    """Write the shared style's stylesheet and script into report_dir/assets, unless they are there already."""
+    import obs_report_style
+    folder = pathlib.Path(report_dir) / ASSETS
+    if not (folder / obs_report_style.CSS_NAME).is_file() or not (folder / obs_report_style.JS_NAME).is_file():
+        obs_report_style.write_assets(folder)
+
+
+def page(title: str, main: str, *, outline: list, header: str = "", style: str = "") -> str:
+    """A report page in the pipeline's shared style (obs-report-style): links to other pages in the
+    header, an outline of the h2 (and h3 with an id) in the aside, the content in main. It loads the
+    style from assets/ next to the page, which write_assets puts there, so that it opens offline.
+
+    outline: [(title, id, [(title, id), ...]), ...].
     """
-    css = files("karaage").joinpath("simple.min.css").read_text(encoding="utf-8")
+    import obs_report_style
+    items = []
+    for text, anchor, subs in outline:
+        sub = ("<ul>" + "".join(f'<li><a href="#{a}">{t}</a></li>' for t, a in subs) + "</ul>") if subs else ""
+        items.append(f'<li><a href="#{anchor}">{text}</a>{sub}</li>')
+    style_tag = f"<style>\n{style}\n</style>\n" if style.strip() else ""
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{title}</title>
+{obs_report_style.head(ASSETS + "/")}
+{style_tag}</head>
+<body>
+<header>
+{header}
+</header>
+<aside><nav><ul>{"".join(items)}</ul></nav></aside>
+<main>
+{main}
+</main>
+</body>
+</html>
+"""
+
+
+def build_html_report(data: dict, actor_styles: str, sections: list) -> str:
+    """The report of one document, in the shared style; it opens offline, with the style's files in assets/.
+
+    data: the document's output. sections: list of {"title": str, "html": str}. A section's h3 with an id
+    go under it in the outline.
+    """
     provenance = data["provenance"]
     document_id = html_lib.escape(data["document_id"])
-    nav = "\n".join(
-        f'        <a href="#{_slugify(s["title"])}">{s["title"]}</a>'
-        for s in sections
-    )
-    body = "\n\n".join(
-        f'    <a name="{_slugify(s["title"])}"></a>\n'
-        f'    <h2>{s["title"]}</h2>\n'
-        f'    {s["html"]}'
-        for s in sections
-    )
-    return f"""<!doctype html>
-    <html lang="en">
-    <head>
-    <meta charset="utf-8">
-    <title>Monitoring Report: document {document_id}</title>
-    <style>
-{css}
-    </style>
-    <style>
-        .seg0 {{ background-color: #eeeeee; }}
-        .seg1 {{ background-color: #d4e0ef; }}
-        mark {{ margin-right: 0.10em; font-style: normal; }}
-        {actor_styles}
-    </style>
-    </head>
-    <body>
-    <header>
-    <nav>
-{OVERVIEW_MARK}
-{nav}
-    </nav>
-    </header>
-    <h1>Monitoring Report</h1>
-    <p><small>Document {document_id} &mdash; status {data["status"]} &mdash; {_run_line(provenance)}</small></p>
-    {_problems_html(data)}
-
-{body}
-
-    </body>
-    </html>"""
+    outline = [(s["title"], _slugify(s["title"]),
+                [(re.sub(r"<[^>]+>", "", t), a) for a, t in H3_WITH_ID.findall(s["html"])]) for s in sections]
+    body = "\n\n".join(f'<h2 id="{_slugify(s["title"])}">{s["title"]}</h2>\n{s["html"]}' for s in sections)
+    main = (f"<h1>Monitoring Report</h1>\n"
+            f'<p><small>Document {document_id} &mdash; status {data["status"]} &mdash; {_run_line(provenance)}</small></p>\n'
+            f"{_problems_html(data)}\n\n{body}")
+    style = (".seg0 { background-color: #eeeeee; }\n.seg1 { background-color: #d4e0ef; }\n"
+             "mark { font-style: normal; }\n" + actor_styles)
+    return page(f"Monitoring Report: document {document_id}", main, outline=outline, header=OVERVIEW_MARK, style=style)

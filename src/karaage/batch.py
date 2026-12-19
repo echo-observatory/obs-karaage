@@ -159,7 +159,7 @@ def run_documents(documents: list[dict], output_dir, resources, *, report: bool 
 
 def write_overview(documents: list[dict], output_dir: Path, settings: dict) -> Path:
     """Write the run's overview, `index.html`, from the outputs of the input's documents."""
-    from karaage.output import write_file
+    from karaage.output import write_assets, write_file
     from karaage.overview import build_overview
     entries = []
     for document in documents:
@@ -168,6 +168,7 @@ def write_overview(documents: list[dict], output_dir: Path, settings: dict) -> P
                         "data": previous_output(output_dir / f"{name}.json"),
                         "report": (output_dir / f"{name}.html").exists()})
     path = output_dir / f"{OVERVIEW_NAME}.html"
+    write_assets(output_dir)
     write_file(path, build_overview(entries, settings))
     print(f"Run overview: {path}")
     return path

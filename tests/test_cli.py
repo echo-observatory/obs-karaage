@@ -3,6 +3,7 @@
 import hashlib
 import json
 
+import obs_report_style
 import pytest
 
 import karaage
@@ -109,7 +110,8 @@ def test_run_command(tmp_path, articles, replay, monkeypatch):
             "--report", "--field", "published_at=date"]
     assert cli.main(argv) == 1   # a document failed
     assert sorted(p.name for p in out.iterdir()) == [
-        "15.html", "15.json", "4.html", "4.json", "index.html", "invented%2F1.html", "invented%2F1.json"]
+        "15.html", "15.json", "4.html", "4.json", "assets", "index.html", "invented%2F1.html", "invented%2F1.json"]
+    assert sorted(p.name for p in (out / "assets").iterdir()) == [obs_report_style.CSS_NAME, obs_report_style.JS_NAME]
     for article_id in (4, 15):
         data = json.loads((out / f"{article_id}.json").read_text(encoding="utf-8"))
         check_output(data, articles[article_id]["text"])
@@ -122,7 +124,7 @@ def test_run_command(tmp_path, articles, replay, monkeypatch):
 
     # The run's overview links to every document's page, and lists the failure (#111).
     overview = (out / "index.html").read_text(encoding="utf-8")
-    assert "<link" not in overview   # self-contained
+    assert f'href="assets/{obs_report_style.CSS_NAME}"' in overview and "//" not in overview.split("</head>")[0]   # offline
     for href in ("4", "15", "invented%252F1"):   # the file invented%2F1.html
         assert f'<a href="{href}.html">' in overview
     assert "3: 2 ok, 0 partial, 1 failed" in overview and "No recorded response" in overview

@@ -288,9 +288,9 @@ Each statement has:
 - `partial`: every step ran, but some excerpts or statements failed, and statements may be missing.
 - `failed`: a step failed as a whole. There are no actors, statements or main point, but the output is still written, with the error.
 
-**HTML report:** with `--report`, or `html_path` in `save()`, a page per document showing each step's result, for checking by hand. It is self-contained and opens offline. It follows the pipeline's conventions for monitoring reports (`pipeline` README, "Monitoring reports"):
+**HTML report:** with `--report`, or `html_path` in `save()`, a page per document showing each step's result, for checking by hand. It follows the pipeline's conventions for monitoring reports (`pipeline` README, "Monitoring reports"), in their shared style ([obs-report-style](https://github.com/echo-observatory/obs-report-style)): an outline of the page beside it, and sortable tables. It opens offline: it loads the style's stylesheet and script from `assets/` next to it, which `save()` writes there. `RunResult.html_report` holds the page alone, which needs that folder beside it.
 - Each step's section opens with its method, then shows its result. The step sections name a statement `s<n>`, the end of its id.
-- A last section, Statements, gives the statements as the output does, each under its id as an anchor (`19.html#19-s2`), with the excerpt its offsets point to.
+- A last section, Statements, gives the statements as the output does, each under its id as an anchor (`19.html#19-s2`), with the excerpt its offsets point to. Each step's section is anchored by its name (`19.html#attribution`), and each excerpt by its number (`19.html#excerpt-2`).
 - With `karaage run`, the page links to the run's overview, `index.html`. It is built from the outputs of the input's documents once the run ends, so that it covers a resumed run. It has the run's settings, the steps' method, the figures (documents by status, actors, statements kept and rejected by reason, articulations, errors, warnings, time by step), a table of every document linking to its page, every error and warning, and the outputs made by another version, profile or setting.
 
 ### Snapshot bundles
@@ -309,7 +309,7 @@ Karaage outputs are meant to go into snapshot bundles (specification 1.0, in `ob
 | `inference_tool`, `inference_version` | `provenance.tool`, `provenance.version` |
 | `inference_profile` (flex field) | `provenance.profile` |
 
-`main_point` goes into `source_documents`, and the HTML report under `monitoring/`, with the run's overview as `monitoring/index.html`, whose links to the documents' pages still work there. Specification 1.0 has no field for `articulation` yet (obs-corpus-snapshot): claim inference is to use it for its claims' contexts (obs-claim-builder#7). The profile settings go under `snapshot.statement_inference` in the descriptor.
+`main_point` goes into `source_documents`, and the HTML report under `monitoring/`, with the run's overview as `monitoring/index.html` and the `assets/` folder beside them, so that the pages' links still work there. Specification 2.0, in preparation, moves them to `reports/statements/`, where `snapshot.reports` links each document and statement to its page by a template (`tests/test_snapshot.py` builds such a bundle). Specification 1.0 has no field for `articulation` yet (obs-corpus-snapshot): claim inference is to use it for its claims' contexts (obs-claim-builder#7). The profile settings go under `snapshot.statement_inference` in the descriptor.
 Karaage's actors are not reconciled, so they don't fill `inferred_actors`. [`tests/test_snapshot.py`](tests/test_snapshot.py) builds a valid bundle from the test dataset this way.
 
 ## Versions
@@ -361,5 +361,4 @@ See its README for sources, licences and attribution. Its canonical home is `ech
 
 Karaage is free software: you can redistribute it and modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License or (at your option) any later version. See [`LICENSE`](LICENSE). Copyright © 2026 the obs-karaage authors.
 
-- `src/karaage/simple.min.css` is [Simple.css](https://simplecss.org), under the MIT licence; its notice is in the file.
 - The test dataset has its own licences: see its README.

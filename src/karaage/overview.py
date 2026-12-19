@@ -9,11 +9,10 @@ with the run's settings, the figures, then every document, error and warning.
 import html as html_lib
 import urllib.parse
 from collections import Counter
-from importlib.resources import files
 
 from karaage.articulation import CATEGORIES
 from karaage.excerpts import EXCERPT_MAX_CHARS
-from karaage.output import STEPS
+from karaage.output import STEPS, page
 from karaage.rephrasing import BATCH_SIZE, EXCERPT_CONTEXT_OFFSET
 
 OVERVIEW_NAME = "index"     # index.html; `karaage run --report` refuses a document whose file name it would take
@@ -80,10 +79,28 @@ def _header_html(settings: dict) -> str:
             f"<details><summary>Profile settings</summary><ul>{profile_settings}</ul></details>{anchor}")
 
 
-def _table(header: list | None, rows: list) -> str:
-    head = "<thead><tr>" + "".join(f"<th>{h}</th>" for h in header) + "</tr></thead>" if header else ""
-    body = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in row) + "</tr>" for row in rows)
-    return f"<table>{head}<tbody>{body}</tbody></table>"
+FOLD_ROWS = 20   # a longer table folds under its size (obs-report-style)
+
+
+def _cell(value, number: bool) -> str:
+    """A cell; a (shown, sort key) pair sorts by its key (data-sort), and a number column is right-aligned."""
+    shown, key = value if isinstance(value, tuple) else (value, None)
+    attrs = (' class="num"' if number else "") + (f' data-sort="{_e(key)}"' if key is not None else "")
+    return f"<td{attrs}>{shown}</td>"
+
+
+def _table(header: list | None, rows: list, numbers: tuple = ()) -> str:
+    """A table in its figure. Without a header, a key-value table: each row's first cell is its label.
+    With one, a list: sortable from 3 rows, numbers right-aligned (columns `numbers`), folded past FOLD_ROWS."""
+    if header is None:
+        body = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
+        return f"<figure><table><tbody>{body}</tbody></table></figure>"
+    num = ' class="num"'
+    head = "<thead><tr>" + "".join(f"<th{num if i in numbers else ''}>{h}</th>" for i, h in enumerate(header)) + "</tr></thead>"
+    body = "".join("<tr>" + "".join(_cell(c, i in numbers) for i, c in enumerate(row)) + "</tr>" for row in rows)
+    sortable = ' class="sortable"' if len(rows) >= 3 else ""
+    table = f"<figure><table{sortable}>{head}<tbody>{body}</tbody></table></figure>"
+    return f"<details open><summary>Table: {len(rows):,} rows</summary>{table}</details>" if len(rows) > FOLD_ROWS else table
 
 
 def _where(e: dict) -> str:
@@ -150,7 +167,7 @@ def build_overview(entries: list, settings: dict) -> str:
         ("Time", f"{total_seconds:,.0f} s, {total_seconds / max(chars / 1000, 0.001):.1f} s per 1,000 characters: "
          + ", ".join(f"{STEPS.get(s, s).lower()} {seconds[s]:,.0f} s" for s in STEPS if s in seconds)),
     ]
-    figures_html = _table(None, [[f"<b>{k}</b>", v] for k, v in figures])
+    figures_html = _table(None, figures)
 
     def link(e):
         label = f"<code>{_e(e['id'])}</code>"
@@ -166,14 +183,14 @@ def build_overview(entries: list, settings: dict) -> str:
         n_kept = sum(s["valid"] for s in d["statements"])
         cats = Counter(s["articulation"]["category"] for s in d["statements"] if s["valid"] and s["articulation"])
         rows.append([
-            link(e), d["status"], f"{d['text_length']:,}", len(d["actors"]),
-            f"{n_kept} of {len(d['statements'])}",
+            (link(e), e["id"]), d["status"], (f"{d['text_length']:,}", d["text_length"]), len(d["actors"]),
+            (f"{n_kept} of {len(d['statements'])}", n_kept),
             ", ".join(f"{n} {c.replace('_', ' ')}" for c, n in cats.most_common()),
             len(d["errors"]), len(d["warnings"]),
             f"{sum(((d.get('provenance') or {}).get('step_seconds') or {}).values()):.0f}",
         ])
     documents_html = _table(["Document", "Status", "Characters", "Actors", "Kept", "Articulation", "Errors",
-                             "Warnings", "Seconds"], rows)
+                             "Warnings", "Seconds"], rows, numbers=(2, 3, 4, 6, 7, 8))
 
     def doc_link(d):
         e = next(x for x in entries if x["data"] is d)
@@ -200,27 +217,6 @@ def build_overview(entries: list, settings: dict) -> str:
         ("Warnings", warnings_html),
         ("Runs", other_html),
     ]
-    css = files("karaage").joinpath("simple.min.css").read_text(encoding="utf-8")
-    nav = "\n".join(f'        <a href="#{t.lower()}">{t}</a>' for t, _ in sections)
-    body = "\n".join(f'    <h2 id="{t.lower()}">{t}</h2>\n    {h}' for t, h in sections)
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Karaage run overview</title>
-<style>
-{css}
-</style>
-</head>
-<body>
-<header>
-<nav>
-{nav}
-</nav>
-</header>
-<h1>Karaage run overview</h1>
-{_header_html(settings)}
-{body}
-</body>
-</html>
-"""
+    body = "\n".join(f'<h2 id="{t.lower()}">{t}</h2>\n{h}' for t, h in sections)
+    main = f"<h1>Karaage run overview</h1>\n{_header_html(settings)}\n{body}"
+    return page("Karaage run overview", main, outline=[(t, t.lower(), []) for t, _ in sections])

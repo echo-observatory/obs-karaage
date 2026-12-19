@@ -217,9 +217,11 @@ def save(
     """Write the output as JSON to data_path, and the HTML report to html_path. Failed documents are written too.
 
     `overview`, the path of the run's overview relative to the report, adds a link to it (`karaage run`).
+    The report loads the shared style from `assets/` next to it, which is written there too.
     """
-    from karaage.output import save_results, with_overview_link, write_file
+    from karaage.output import save_results, with_overview_link, write_assets, write_file
     if html_path is not None:   # before the data, whose ok status tells a rerun the document is done
+        write_assets(pathlib.Path(html_path).parent)
         write_file(html_path, with_overview_link(result.html_report, overview) if overview else result.html_report)
     if data_path is not None:
         save_results(pathlib.Path(data_path), result.data)
