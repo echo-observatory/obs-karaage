@@ -39,10 +39,11 @@ def method_html(settings: dict) -> str:
         "extraction": "An LLM states the main point of the text, from summaries of its parts when it is longer "
                       "than the context, then extracts up to four statements per actor and excerpt, from the "
                       "actor's own words. "
-                      + ("The text's own voice and the sources it only describes were asked about too: narrator "
-                         "statements were on, by default." if narrator else
-                         "The text's own voice and the sources it only describes weren't asked about: narrator "
-                         "statements were off, by default (a document's own setting overrides it)."),
+                      + ("The text's own voice was asked about too: narrator statements were on, by default "
+                         "(a document's own setting overrides it)." if narrator else
+                         "The text's own voice wasn't asked about: narrator statements were off, by default "
+                         "(a document's own setting overrides it).")
+                      + " The sources the text only describes, such as \"officials\", never are.",
         "rephrasing": f"An LLM rewrites each statement so that it stands alone, in batches of {BATCH_SIZE}, with "
                       f"its excerpts and up to {EXCERPT_CONTEXT_OFFSET} on each side, the text's main point as "
                       "backdrop"

@@ -193,7 +193,7 @@ Karaage logs what happens inside a run with Python's `logging` module, one logge
 - **Segmentation:** how the layers cut the text and why, the cuts each layer made, the forced boundaries, the number of coarse segments, and the sentences benepar failed on, which stay unsplit.
 - **Attribution:** the estimated size of each part of the text, where it is split to fit the context, and the actors' ranges before and after range resolution.
 - **Excerpts:** the weighted HHI before and after hill-climbing, and the number of moves.
-- **Extraction:** for each excerpt, the actors queried, and those left out when the narrator's statements aren't asked for.
+- **Extraction:** for each excerpt, the actors queried, and those left out: the sources only described, and the narrator unless asked for.
 
 `karaage run --verbose` turns on every Karaage logger, on stderr. In Python:
 
@@ -215,9 +215,9 @@ So a statement can be close to its source's wording, and so can the HTML report.
 
 By default, Karaage extracts statements only for the actors that a text quotes or cites, not for its own voice (`base_author`). Their statements are often not used: the naive claim builder sets them aside by default. Skipping them saves the extraction, rephrasing, paraphrasing and validation calls they would cost. The narrator's text is still identified: it is the text in no actor's span.
 
-The same goes for the sources the text does not name but only describes, such as "officials" or "a man". Attribution gives them the kind `unknown` (`null` in the output, with `named` false) and the description as their name. They stay among the actors, with their spans, but get no statements unless the narrator's are asked for.
+`--narrator-statements`, or `narrator_statements=True` in Python, asks for them. A document's own `narrator_statements` field, `true` or `false`, overrides the run's setting, so that a caller can ask for them for some documents only, such as opinion pieces. The output records the setting used in `provenance.narrator_statements`.
 
-`--narrator-statements`, or `narrator_statements=True` in Python, asks for both. A document's own `narrator_statements` field, `true` or `false`, overrides the run's setting, so that a caller can ask for them for some documents only, such as opinion pieces. The output records the setting used in `provenance.narrator_statements`.
+The sources the text does not name but only describes, such as "officials" or "a man", never get statements, since a statement is only of use with someone to attribute it to. Attribution gives them the kind `unknown` (`null` in the output, with `named` false) and the description as their name, and they stay among the actors, with their spans. From 1.6.0 to 3.0.2, asking for the narrator's statements also asked for theirs.
 
 ### Topic anchor
 

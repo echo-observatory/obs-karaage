@@ -174,16 +174,16 @@ def extract_main_point(segments: list, excerpts: list, title=None, published_at=
 def analyze_excerpt(excerpts, excerpt_index, main_point, narrator_statements=True, unknown_actors=frozenset()):
     """Extract the statements of each actor of the excerpt.
 
-    Without `narrator_statements`, neither the narrator nor the `unknown_actors` (the sources
-    the text only describes, of kind "unknown") are asked about (#56).
+    The `unknown_actors` (the sources the text only describes, of kind "unknown") are never asked
+    about: nobody can be held to what "officials" say. Neither is the narrator, without `narrator_statements`.
     """
     excerpt = excerpts[excerpt_index]
     # Every actor is asked about, however little text they have in the excerpt: leaving out
     # those with under 40% of it or under 150 characters cost a third of the named speakers
     # their statements, for no gain in precision (#66).
-    left_out = set() if narrator_statements else {BASE_AUTHOR} | set(unknown_actors)
+    left_out = set(unknown_actors) | (set() if narrator_statements else {BASE_AUTHOR})
     retained = [actor for actor in excerpt['actor_pcts'] if actor not in left_out]
-    log.debug("Excerpt %d: queried %s; left out, since the narrator's statements weren't asked for: %s",
+    log.debug("Excerpt %d: queried %s; left out (sources only described, and the narrator unless asked for): %s",
               excerpt_index + 1, retained, sorted(set(excerpt['actor_pcts']) & left_out))
     if not retained:
         return {}
@@ -242,8 +242,8 @@ def extract_statements(excerpts: list, main_point: str, narrator_statements: boo
                        unknown_actors=frozenset()) -> tuple[list[dict], list[dict]]:
     """Extract statements excerpt by excerpt. An excerpt that fails is skipped and
     returned in the list of errors, so that the document can be marked as partial.
-    Without `narrator_statements`, the narrator (`base_author`) and the `unknown_actors`
-    are not asked about."""
+    The `unknown_actors` are not asked about, nor the narrator (`base_author`) without
+    `narrator_statements`."""
     all_statements = []
     errors = []
     for i in tqdm(range(len(excerpts)), desc="Extracting statements"):
@@ -273,7 +273,8 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
         "(up to 4 statements per actor, each capped at 200 characters). "
         "<ul>"
         "<li><b>Actors.</b> Every actor of the excerpt is queried, however little text they have in it. "
-        "Each actor's words are marked in the excerpt, and their statements are drawn from those words only.</li>"
+        "Each actor's words are marked in the excerpt, and their statements are drawn from those words only. "
+        "The sources the text only describes (kind <i>unknown</i>), such as \"officials\", are never queried.</li>"
         "<li><b>Statement types.</b> A statement can be a "
         "<i>claim</i> (knowledge, experience, or factual), "
         "a <i>position</i> (stance, values, commitment, or framing), "
@@ -285,8 +286,7 @@ def key_statements_monitoring_html(all_statements: list, excerpts: list, main_po
            "how situations are characterised, and what causal links are asserted.</li>"
            if narrator_statements else
            "<li><b>No narrator statements.</b> The author's own voice (<i>base_author</i>) was not "
-           "asked about, nor the sources the text only describes (kind <i>unknown</i>): "
-           "the narrator's statements weren't asked for.</li>")
+           "queried: the narrator's statements weren't asked for.</li>")
         + "</ul>"
     )
 

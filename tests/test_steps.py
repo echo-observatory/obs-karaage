@@ -25,8 +25,7 @@ def test_failed_excerpt_is_returned(monkeypatch):
 
 def test_every_actor_is_asked_about_however_little_text_they_have(monkeypatch):
     # Ann has 5% of the excerpt, under 100 characters: she is asked about all the same (#66).
-    # With the narrator's statements off, neither the narrator nor "officials" (kind "unknown")
-    # is asked about (#56, #57).
+    # "officials" (kind "unknown") are never asked about, and the narrator only when asked for (#57).
     asked, prompts = [], []
     def complete_json(system, prompt, schema, **kwargs):
         asked.append(sorted(schema["properties"]))
@@ -39,7 +38,7 @@ def test_every_actor_is_asked_about_however_little_text_they_have(monkeypatch):
                "actor_chars": {"officials": 600, "base_author": 350, "Ann": 50}}
     extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=False, unknown_actors={"officials"})
     extraction.analyze_excerpt([excerpt], 0, "main point", narrator_statements=True, unknown_actors={"officials"})
-    assert asked == [["Ann"], ["Ann", "base_author", "officials"]]
+    assert asked == [["Ann"], ["Ann", "base_author"]]
     # Each actor's words are marked in the focused excerpt (#75).
     assert ('<words of="officials">' + "o" * 600 + '</words><words of="base_author">' + "b" * 350
             + '</words><words of="Ann">' + "a" * 50 + "</words>") in prompts[0]
