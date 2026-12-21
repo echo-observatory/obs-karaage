@@ -119,8 +119,7 @@ def main(argv=None) -> int:
                             help="also write the HTML report of each document, and the run's overview, index.html")
     run_parser.add_argument(
         "--narrator-statements", action="store_true",
-        help="also extract the statements of the text's own voice (base_author), and of the sources it "
-             "only describes (kind unknown); a document's own "
+        help="also extract the statements of the text's own voice (base_author); a document's own "
              "narrator_statements field, true or false, overrides this",
     )
     run_parser.add_argument(

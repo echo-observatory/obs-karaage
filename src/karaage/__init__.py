@@ -105,7 +105,7 @@ def run(document, resources: Resources, *, narrator_statements: bool = False,
     and `narrator_statements`, which overrides the argument of the same name for this document.
 
     `narrator_statements=False` (the default) extracts no statements for the text's own
-    voice (`base_author`), nor for the sources it only describes, of kind "unknown" (#57, #56).
+    voice (`base_author`, #57). The sources it only describes, of kind "unknown", never get any.
 
     `topic_anchor`, the corpus's topic anchor from obs-topic-anchor, guides which context
     rephrasing mentions: the context that connects a statement to the centre of the corpus's
